@@ -98,8 +98,8 @@
 - **Repositório**: helenfernanda/gratis (https://github.com/helenfernanda/gratis)
 - **Estrelas**: 19 | **Licença**: CC0-1.0
 - **Commit**: d87e9b8 (2026-09-19)
-- **Entradas**: 114 → mantidas: 101 | rejeitadas: 13
-- **Motivos rejeição**: {'remocao-manual': 3, 'canal-portugal': 9, 'credenciais': 1}
+- **Entradas**: 114 → mantidas: 100 | rejeitadas: 14
+- **Motivos rejeição**: {'remocao-manual': 3, 'canal-portugal': 10, 'credenciais': 1}
 - **Canais (amostra)**:
   - CineMonde [Brasil: cinema] (video01.soultv.com.br)
   - DarkFlix HD [Brasil: cinema] (video01.soultv.com.br)
@@ -111,7 +111,7 @@
   - RunTime CinEspanto | Suspense e Terror [Brasil: cinema] (stream.ads.ottera.tv)
   - RunTime Comédia [Brasil: cinema] (stream.ads.ottera.tv)
   - RunTime Crime [Brasil: cinema] (stream.ads.ottera.tv)
-  - ... e mais 91
+  - ... e mais 90
 
 ### iptv-com-brasil (estrita)
 - **Repositório**: iptv-com/iptv (https://github.com/iptv-com/iptv)
@@ -234,9 +234,9 @@
 - **Por fonte**: {'ezebrdev-portais': 82, 'free-tv-brasil': 2}
 - **Por categoria**: {'TV Pública, Educativa e Cultura': 8, 'Outros': 12, 'TV Legislativa e Justiça': 35, 'TV Aberta, Regional e Comunitária': 25, 'Entretenimento e Variedades': 4}
 
-### Brasil-PT-BR-Ampliada.m3u (360 entradas)
-- **Por fonte**: {'iptv-org-brasil': 170, 'bitinfinitus-br': 3, 'free-tv-brasil': 2, 'helenfernanda-brasil': 73, 'nexonic-brasil': 2, '0uand-brasil': 97, 'barretospti-brasil': 13}
-- **Por categoria**: {'TV Pública, Educativa e Cultura': 15, 'TV Legislativa e Justiça': 7, 'Entretenimento e Variedades': 164, 'Religioso': 27, 'Outros': 10, 'Notícias': 19, 'Filmes e Séries': 62, 'Documentários e Natureza': 12, 'Esportes': 11, 'Infantil e Animação': 19, 'TV Aberta, Regional e Comunitária': 8, 'Música': 6}
+### Brasil-PT-BR-Ampliada.m3u (359 entradas)
+- **Por fonte**: {'iptv-org-brasil': 170, 'bitinfinitus-br': 3, 'free-tv-brasil': 2, 'helenfernanda-brasil': 72, 'nexonic-brasil': 2, '0uand-brasil': 97, 'barretospti-brasil': 13}
+- **Por categoria**: {'TV Pública, Educativa e Cultura': 15, 'TV Legislativa e Justiça': 7, 'Entretenimento e Variedades': 164, 'Religioso': 27, 'Outros': 10, 'Notícias': 18, 'Filmes e Séries': 62, 'Documentários e Natureza': 12, 'Esportes': 11, 'Infantil e Animação': 19, 'TV Aberta, Regional e Comunitária': 8, 'Música': 6}
 
 ### Radios-PT-BR.m3u (5 entradas)
 - **Por fonte**: {'helenfernanda-radios': 3, 'iptv-org-brasil': 1, '0uand-brasil': 1}

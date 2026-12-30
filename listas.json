@@ -33,30 +33,8 @@
       "caminho": "listas-prontas/Brasil-PT-BR-Ampliada.m3u",
       "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Brasil-PT-BR-Ampliada.m3u",
       "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/Brasil-PT-BR-Ampliada.m3u",
-      "canais": 360,
-      "bytes": 124695,
-      "playlist": ""
-    },
-    {
-      "nome": "Portugal",
-      "arquivo": "Portugal-PT-PT.m3u",
-      "categoria": null,
-      "caminho": "listas-prontas/Portugal-PT-PT.m3u",
-      "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Portugal-PT-PT.m3u",
-      "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/Portugal-PT-PT.m3u",
-      "canais": 61,
-      "bytes": 20893,
-      "playlist": ""
-    },
-    {
-      "nome": "Outros Países (PT/PALOP)",
-      "arquivo": "Outros-Paises-PT-PALOP.m3u",
-      "categoria": null,
-      "caminho": "listas-prontas/Outros-Paises-PT-PALOP.m3u",
-      "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Outros-Paises-PT-PALOP.m3u",
-      "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/Outros-Paises-PT-PALOP.m3u",
-      "canais": 25,
-      "bytes": 8298,
+      "canais": 359,
+      "bytes": 124317,
       "playlist": ""
     },
     {
@@ -68,17 +46,6 @@
       "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/Radios-PT-BR.m3u",
       "canais": 5,
       "bytes": 1676,
-      "playlist": ""
-    },
-    {
-      "nome": "Rádios PT-BR e Portugal",
-      "arquivo": "Radios-PT-BR-e-PT.m3u",
-      "categoria": null,
-      "caminho": "listas-prontas/Radios-PT-BR-e-PT.m3u",
-      "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Radios-PT-BR-e-PT.m3u",
-      "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/Radios-PT-BR-e-PT.m3u",
-      "canais": 86,
-      "bytes": 30021,
       "playlist": ""
     }
   ],
@@ -156,8 +123,8 @@
       "caminho": "listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-not-cias.m3u",
       "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-not-cias.m3u",
       "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-not-cias.m3u",
-      "canais": 19,
-      "bytes": 6324,
+      "canais": 18,
+      "bytes": 5946,
       "playlist": ""
     },
     {

@@ -14,11 +14,8 @@ separadas por origem e com listas prontas para uso direto.
 |---|---:|---|
 | Brasil — Canais Públicos/Oficiais | 31 | [abrir](https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Brasil-PT-BR-Oficial-Publico.m3u) |
 | Brasil — Portais Oficiais | 84 | [abrir](https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Brasil-PT-BR-Portais-Oficiais.m3u) |
-| Brasil — Lista Ampliada | 360 | [abrir](https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Brasil-PT-BR-Ampliada.m3u) |
-| Portugal | 61 | [abrir](https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Portugal-PT-PT.m3u) |
-| Outros Países (PT/PALOP) | 25 | [abrir](https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Outros-Paises-PT-PALOP.m3u) |
+| Brasil — Lista Ampliada | 359 | [abrir](https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Brasil-PT-BR-Ampliada.m3u) |
 | Rádios PT-BR | 5 | [abrir](https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Radios-PT-BR.m3u) |
-| Rádios PT-BR e Portugal | 86 | [abrir](https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Radios-PT-BR-e-PT.m3u) |
 
 - **Por categoria** (12 listas): veja na [página](https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/) ou em [`listas.json`](listas.json).
 - **Índice JSON:** https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas.json
@@ -50,7 +47,7 @@ Listas-IPTV-Brasil/
 
 - **Brasil-PT-BR-Oficial-Publico.m3u**: 31 entradas
 - **Brasil-PT-BR-Portais-Oficiais.m3u**: 84 entradas
-- **Brasil-PT-BR-Ampliada.m3u**: 360 entradas
+- **Brasil-PT-BR-Ampliada.m3u**: 359 entradas
 - **Radios-PT-BR.m3u**: 5 entradas
 
 ## Fontes Principais

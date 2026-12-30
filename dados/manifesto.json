@@ -34,8 +34,8 @@
     "helenfernanda-brasil": {
       "tipo": "mista",
       "originais": 114,
-      "mantidas": 101,
-      "rejeitadas": 13
+      "mantidas": 100,
+      "rejeitadas": 14
     },
     "samuelsantos-brasil": {
       "tipo": "mista",
@@ -83,7 +83,7 @@
   "listas_geradas": {
     "Brasil-PT-BR-Oficial-Publico": 31,
     "Brasil-PT-BR-Portais-Oficiais": 84,
-    "Brasil-PT-BR-Ampliada": 360,
+    "Brasil-PT-BR-Ampliada": 359,
     "Radios-PT-BR": 5
   }
 }

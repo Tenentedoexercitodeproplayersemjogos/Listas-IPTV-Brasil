@@ -42,10 +42,7 @@ TITULOS_PRINCIPAIS = {
     "Brasil-PT-BR-Oficial-Publico.m3u": "Brasil — Canais Públicos/Oficiais",
     "Brasil-PT-BR-Portais-Oficiais.m3u": "Brasil — Portais Oficiais",
     "Brasil-PT-BR-Ampliada.m3u": "Brasil — Lista Ampliada",
-    "Portugal-PT-PT.m3u": "Portugal",
-    "Outros-Paises-PT-PALOP.m3u": "Outros Países (PT/PALOP)",
     "Radios-PT-BR.m3u": "Rádios PT-BR",
-    "Radios-PT-BR-e-PT.m3u": "Rádios PT-BR e Portugal",
 }
 
 
@@ -80,10 +77,9 @@ def coletar() -> tuple[list[dict], list[dict]]:
     principais = [
         info_arquivo(p)
         for p in sorted(LISTAS_DIR.glob("*.m3u"))
-        if p.is_file()
+        if p.is_file() and p.name in TITULOS_PRINCIPAIS
     ]
-    principais.sort(key=lambda x: list(TITULOS_PRINCIPAIS).index(x["arquivo"])
-                    if x["arquivo"] in TITULOS_PRINCIPAIS else 999)
+    principais.sort(key=lambda x: list(TITULOS_PRINCIPAIS).index(x["arquivo"]))
 
     categorias = []
     cat_dir = LISTAS_DIR / "por-categoria"
@@ -221,10 +217,10 @@ def gerar_html(principais: list[dict], categorias: list[dict]) -> None:
 
   <h2 id="tb">🌍 Fontes e comunidades recomendadas</h2>
   <section class="como">
-    <p style="margin-top:0;color:#cbd5e1">As listas acima são curadas em PT-BR. Para mais canais (incluindo outros países), use diretamente as listas públicas da comunidade:</p>
+    <p style="margin-top:0;color:#cbd5e1">As listas acima são curadas em PT-BR. Para mais canais brasileiros, use diretamente as listas públicas da comunidade:</p>
     <ul>
-      <li><a href="https://github.com/iptv-org/iptv" target="_blank" rel="noopener">iptv-org/iptv</a> — maior catálogo mundial de canais públicos (tem lista do Brasil em <code>https://iptv-org.github.io/iptv/index.m3u</code>).</li>
-      <li><a href="https://github.com/Free-TV/IPTV" target="_blank" rel="noopener">Free-TV/IPTV</a> — canais públicos de vários países.</li>
+      <li><a href="https://iptv-org.github.io/iptv/countries/br.m3u" target="_blank" rel="noopener">iptv-org/iptv — Brasil</a> — canais públicos do Brasil (<code>https://iptv-org.github.io/iptv/countries/br.m3u</code>).</li>
+      <li><a href="https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_brazil.m3u8" target="_blank" rel="noopener">Free-TV/IPTV — Brasil</a> — canais públicos brasileiros.</li>
       <li><a href="https://github.com/iptv-com/iptv" target="_blank" rel="noopener">iptv-com/iptv</a> — canais comunitários.</li>
     </ul>
     <p style="margin-bottom:0;color:var(--muted);font-size:.85rem">A curadoria não garante disponibilidade contínua dos streams; canais de terceiros podem sair do ar ou mudar de URL sem aviso.</p>

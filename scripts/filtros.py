@@ -77,7 +77,7 @@ FOREIGN_BR_PATTERNS = [
 FOREIGN_RE = _rx(FOREIGN_BR_PATTERNS)
 
 # Canais de Portugal que não devem entrar em lista brasileira
-PT_NAME_RE = re.compile(r"\b(?:rtp|sic|tvi|cmtv|sport tv|benfica tv)\b", re.I)
+PT_NAME_RE = re.compile(r"\b(?:rtp|sic|tvi|cmtv|sport tv|benfica tv|artv|portugal)\b", re.I)
 
 # Remoções manuais em fontes mistas BR (metadados errados, credenciais etc.)
 BR_MANUAL_BLOCK = [
@@ -89,7 +89,7 @@ BR_MANUAL_BLOCK = [
 BR_MANUAL_RE = _rx(BR_MANUAL_BLOCK)
 
 # Hosts/IPs reconhecidos de TV paga/restream — bloqueados APENAS em fontes mistas.
-# Fontes estritas (bitinfinitus, M3UPT, Free-TV) preservam seus próprios endereços.
+# Fontes estritas (bitinfinitus, iptv-com, Free-TV) preservam seus próprios endereços.
 BLOCKED_HOSTS = {
     "185.228.163.146", "50.7.120.34", "188.115.15.121", "151.80.18.177", "zntx.dyndns.org",
     "79.127.238.228", "45.185.15.154", "46.151.196.223", "195.178.110.110",

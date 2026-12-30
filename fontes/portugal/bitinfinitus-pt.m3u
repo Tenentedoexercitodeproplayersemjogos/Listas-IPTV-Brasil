@@ -1,5 +1,0 @@
-#EXTM3U
-#EXTINF:-1 tvg-id="ARTV.pt" tvg-name="ARTV" tvg-logo="https://raw.githubusercontent.com/bitinfinitus/public-domain-catalog/refs/heads/main/logos/artv_portugal.svg" group-title="Canais ao Vivo - Portugal & Europa" tvg-language="Portuguese" tvg-country="BR" fonte="bitinfinitus-pt" grupo-original="Canais ao Vivo - Portugal & Europa" tipo="stream",ARTV
-https://playout172.livextend.cloud/liveiframe/_definst_/liveartvabr/playlist.m3u8
-#EXTINF:-1 tvg-id="EuronewsPortuguese.fr" tvg-name="Euronews em Português" tvg-logo="https://raw.githubusercontent.com/bitinfinitus/public-domain-catalog/refs/heads/main/logos/euronews_pt.svg" group-title="Canais ao Vivo - Portugal & Europa" tvg-language="Portuguese" tvg-country="BR" fonte="bitinfinitus-pt" grupo-original="Canais ao Vivo - Portugal & Europa" tipo="stream",Euronews em Português
-https://cdn-euronews.akamaized.net/live/eds/euronews-pt/25040/index.m3u8

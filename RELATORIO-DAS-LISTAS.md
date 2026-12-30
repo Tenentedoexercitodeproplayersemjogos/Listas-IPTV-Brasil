@@ -6,7 +6,7 @@
 
 - **Brasil-PT-BR-Oficial-Publico.m3u**: 31 entradas
 - **Brasil-PT-BR-Portais-Oficiais.m3u**: 84 entradas
-- **Brasil-PT-BR-Ampliada.m3u**: 360 entradas
+- **Brasil-PT-BR-Ampliada.m3u**: 359 entradas
 - **Radios-PT-BR.m3u**: 5 entradas
 
 ## Fontes Processadas (apenas Brasil)
@@ -18,7 +18,7 @@
 | bitinfinitus-br | estrita | 10 | 10 | 0 |
 | ezebrdev-portais | portais | 82 | 82 | 0 |
 | free-tv-brasil | estrita | 11 | 11 | 0 |
-| helenfernanda-brasil | mista | 114 | 101 | 13 |
+| helenfernanda-brasil | mista | 114 | 100 | 14 |
 | iptv-com-brasil | estrita | 16 | 16 | 0 |
 | iptv-org-brasil | mista | 331 | 197 | 134 |
 | legado-joaoguidugli | legado | 101 | 101 | 0 |
