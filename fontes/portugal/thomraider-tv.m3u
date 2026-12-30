@@ -1,0 +1,71 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="RTP1.pt" tvg-name="RTP 1" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/rtp1.png" group-title="Generalistas" tvg-language="Portuguese" tvg-country="BR" fonte="thomraider-tv" grupo-original="Generalistas" tipo="stream",RTP 1
+https://streaming-live.rtp.pt/liverepeater/smil:rtp1HD.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="RTP2.pt" tvg-name="RTP 2" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/rtp2.png" group-title="Generalistas" tvg-language="Portuguese" tvg-country="BR" fonte="thomraider-tv" grupo-original="Generalistas" tipo="stream",RTP 2
+https://streaming-live.rtp.pt/liverepeater/smil:rtp2HD.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="SIC.pt" tvg-name="SIC" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/sic.png" group-title="Generalistas" tvg-language="Portuguese" tvg-country="BR" fonte="thomraider-tv" grupo-original="Generalistas" tipo="stream",SIC
+https://sic.live.impresa.pt/sic1080p.m3u8
+#EXTINF:-1 tvg-id="TVI.pt" tvg-name="TVI" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/tvi.png" group-title="Generalistas" tvg-language="Portuguese" tvg-country="BR" fonte="thomraider-tv" grupo-original="Generalistas" tipo="stream",TVI
+https://github.com/thomraider12/canaistvpt/raw/main/m3u8s/tvi.m3u8
+#EXTINF:-1 tvg-id="SICNoticias.pt" tvg-name="SIC Notícias" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/sicnoticias.png" group-title="Generalistas" tvg-language="Portuguese" tvg-country="BR" fonte="thomraider-tv" grupo-original="Generalistas" tipo="stream",SIC Notícias
+https://sicnot.live.impresa.pt/sicnot.m3u8
+#EXTINF:-1 tvg-id="RTPNoticias.pt" tvg-name="RTP Notícias" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/rtpn.png" group-title="Generalistas" tvg-language="Portuguese" tvg-country="BR" fonte="thomraider-tv" grupo-original="Generalistas" tipo="stream",RTP Notícias
+https://streaming-live.rtp.pt/livetvhlsDVR/rtpnHDdvr.smil/playlist.m3u8?DVR
+#EXTINF:-1 tvg-id="CNNPortugal.pt" tvg-name="CNN Portugal" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/cnnpt.png" group-title="Generalistas" tvg-language="Portuguese" tvg-country="BR" fonte="thomraider-tv" grupo-original="Generalistas" tipo="stream",CNN Portugal
+https://github.com/thomraider12/canaistvpt/raw/main/m3u8s/cnnpt.m3u8
+#EXTINF:-1 tvg-id="VPlusTVI.pt" tvg-name="V+TVI" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/vmaistvi.png" group-title="Generalistas" tvg-language="Portuguese" tvg-country="BR" fonte="thomraider-tv" grupo-original="Generalistas" tipo="stream",V+TVI
+https://github.com/thomraider12/canaistvpt/raw/main/m3u8s/vmaistvi.m3u8
+#EXTINF:-1 tvg-id="PortoCanal.pt" tvg-name="Porto Canal" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/portocanal.png" group-title="Generalistas" tvg-language="Portuguese" tvg-country="BR" fonte="thomraider-tv" grupo-original="Generalistas" tipo="stream",Porto Canal
+https://pull-live-156-1.global.ssl.fastly.net/pc5865dc25400thmb-ea6bf03b14fa318f7133/pc1-jhrgyuoqe5865db-68tkgb14fa318f7133f03.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="EuronewsPortuguese.fr" tvg-name="Euronews em Português" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/euronews.png" group-title="Generalistas" tvg-language="Portuguese" tvg-country="BR" fonte="thomraider-tv" grupo-original="Generalistas" tipo="stream",Euronews em Português
+https://6e52fb8b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c1BvcnR1Z3Vlc19ITFM/playlist.m3u8
+#EXTINF:-1 tvg-id="ARTV.pt" tvg-name="ARTV" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/artv.png" group-title="Outros" tvg-language="Portuguese" tvg-country="BR" fonte="thomraider-tv" grupo-original="Outros" tipo="stream",ARTV
+https://playout175.livextend.cloud/livenlin4/_definst_/2liveartvpub2/playlist.m3u8
+#EXTINF:-1 tvg-id="RTPMemoria.pt" tvg-name="RTP Memória" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/rtpmemoria.png" group-title="Outros" tvg-language="Portuguese" tvg-country="BR" fonte="thomraider-tv" grupo-original="Outros" tipo="stream",RTP Memória
+https://streaming-live.rtp.pt/liverepeater/smil:rtpmem.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TVIReality.pt" tvg-name="TVI Reality" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/tvireality.png" group-title="Outros" tvg-language="Portuguese" tvg-country="BR" fonte="thomraider-tv" grupo-original="Outros" tipo="stream",TVI Reality
+https://github.com/thomraider12/canaistvpt/raw/main/m3u8s/tvireality.m3u8
+#EXTINF:-1 tvg-id="FamaTV.pt" tvg-name="Fama TV" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/famatv.png" group-title="Outros" tvg-language="Portuguese" tvg-country="BR" fonte="thomraider-tv" grupo-original="Outros" tipo="stream",Fama TV
+https://tv2.fastcast4u.com:3310/live/famatvlive.m3u8
+#EXTINF:-1 tvg-id="ConecTVAlgarve.pt" tvg-name="ConecTV Algarve" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/conectvalgarve.png" group-title="Outros" tvg-language="Portuguese" tvg-country="BR" fonte="thomraider-tv" grupo-original="Outros" tipo="stream",ConecTV Algarve
+https://stream01.msolutionbrasil.com.br/hls/conectv/live.m3u8
+#EXTINF:-1 tvg-id="rtp-internacional" tvg-name="RTP Mundo" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/rtpmundo.png" group-title="Internacionais" tvg-language="Portuguese" tvg-country="BR" fonte="thomraider-tv" grupo-original="Internacionais" tipo="stream",RTP Mundo
+http://streaming-live.rtp.pt/liverepeater/rtpi.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="RTPMadeira.pt" tvg-name="RTP Madeira" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/rtpmadeira.png" group-title="Internacionais" tvg-language="Portuguese" tvg-country="BR" fonte="thomraider-tv" grupo-original="Internacionais" tipo="stream",RTP Madeira
+http://streaming-live.rtp.pt/liverepeater/rtpmadeira.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="RTPAcores.pt" tvg-name="RTP Açores" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/rtpaçores.png" group-title="Internacionais" tvg-language="Portuguese" tvg-country="BR" fonte="thomraider-tv" grupo-original="Internacionais" tipo="stream",RTP Açores
+http://streaming-live.rtp.pt/liverepeater/rtpacoresHD.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="RTPAfrica.pt" tvg-name="RTP África" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/rtpafrica.png" group-title="Internacionais" tvg-language="Portuguese" tvg-country="BR" fonte="thomraider-tv" grupo-original="Internacionais" tipo="stream",RTP África
+http://streaming-live.rtp.pt/liverepeater/rtpafrica.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="SICInternacional.pt" tvg-name="SIC Internacional" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/sicinternacional.png" group-title="Internacionais" tvg-language="Portuguese" tvg-country="BR" fonte="thomraider-tv" grupo-original="Internacionais" tipo="stream",SIC Internacional
+https://stream.mdc.akamaized.net/live/ngrp:sicinternational_web/playlist.m3u8
+#EXTINF:-1 tvg-id="tviinternacional" tvg-name="TVI Internacional" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/tviinternacional.png" group-title="Internacionais" tvg-language="Portuguese" tvg-country="BR" fonte="thomraider-tv" grupo-original="Internacionais" tipo="stream",TVI Internacional
+https://github.com/thomraider12/canaistvpt/raw/main/m3u8s/tviint.m3u8
+#EXTINF:-1 tvg-id="Canal11.pt" tvg-name="Canal 11 Internacional" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/canal11internacional.png" group-title="Desporto" tvg-language="Portuguese" tvg-country="BR" fonte="thomraider-tv" grupo-original="Desporto" tipo="stream",Canal 11 Internacional
+https://dy4isoelz3s0x.cloudfront.net/0_hd.m3u8
+#EXTINF:-1 tvg-id="RTPDesporto1.pt" tvg-name="RTP Desporto 1" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/rtpdesporto1.png" group-title="Desporto" tvg-language="Portuguese" tvg-country="BR" fonte="thomraider-tv" grupo-original="Desporto" tipo="stream",RTP Desporto 1
+https://streaming-live.rtp.pt/liverepeater/smil:desporto1HD.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="RTPDesporto2.pt" tvg-name="RTP Desporto 2" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/rtpdesporto2.png" group-title="Desporto" tvg-language="Portuguese" tvg-country="BR" fonte="thomraider-tv" grupo-original="Desporto" tipo="stream",RTP Desporto 2
+https://streaming-live.rtp.pt/liverepeater/smil:desporto2HD.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="INBA4900004W9" tvg-name="InFast TV" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/infasttv.png" group-title="Desporto" tvg-language="Portuguese" tvg-country="BR" fonte="thomraider-tv" grupo-original="Desporto" tipo="stream",InFast TV
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00861-terninternation-lifestyle-xiaomi/playlist.m3u8
+#EXTINF:-1 tvg-id="fifa-plus-pt-new" tvg-name="FIFA+" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/fifaplus.png" group-title="Desporto" tvg-language="Portuguese" tvg-country="BR" fonte="thomraider-tv" grupo-original="Desporto" tipo="stream",FIFA+
+https://f7ccf7fc.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLXB0X0ZJRkFQbHVzUG9ydHVndWVzZV9ITFM/playlist.m3u8
+#EXTINF:-1 tvg-id="SICAltaDefinicao.pt" tvg-name="SIC Alta Definição" tvg-logo="https://github.com/thomraider12/icones_tv/raw/refs/heads/main/sicaltadefinicao.png" group-title="Entretenimento" tvg-language="Portuguese" tvg-country="BR" fonte="thomraider-tv" grupo-original="Entretenimento" tipo="stream",SIC Alta Definição
+https://production-fast-sic.content.okast.tv/fa2e8c4385712f9aa54bbe52b1bd9b6b/channels/d9070446-8448-455e-8075-773b1ba12562/cf37a93d-f1fe-472f-b03a-13b53377746b/index.m3u8
+#EXTINF:-1 tvg-id="SICReplay.pt" tvg-name="SIC Replay" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/SICReplay.png" group-title="Entretenimento" tvg-language="Portuguese" tvg-country="BR" fonte="thomraider-tv" grupo-original="Entretenimento" tipo="stream",SIC Replay
+https://production-fast-sic.content.okast.tv/fa2e8c4385712f9a7dce4ff2dcebac2e/channels/d9070446-8448-455e-8075-773b1ba12562/bec73a74-9427-4443-9829-dc5aba354a07/index.m3u8
+#EXTINF:-1 tvg-id="tvificcao" tvg-name="TVI Ficção" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/tvificcao.png" group-title="Entretenimento" tvg-language="Portuguese" tvg-country="BR" fonte="thomraider-tv" grupo-original="Entretenimento" tipo="stream",TVI Ficção
+https://github.com/thomraider12/canaistvpt/raw/main/m3u8s/tvificcao.m3u8
+#EXTINF:-1 tvg-id="USBC3900018K6" tvg-name="MyTime Movie Network (BR)" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/mtmn.png" group-title="Entretenimento" tvg-language="Portuguese" tvg-country="BR" fonte="thomraider-tv" grupo-original="Entretenimento" tipo="stream",MyTime Movie Network (BR)
+https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="KuriakosTV.pt" tvg-name="Kuriakos TV" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/kuriakostv.png" group-title="Religiosos" tvg-language="Portuguese" tvg-country="BR" fonte="thomraider-tv" grupo-original="Religiosos" tipo="stream",Kuriakos TV
+https://w1.manasat.com/ktv/smil:ktv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="KuriakosMusic.pt" tvg-name="Kuriakos Music" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/kuriakosmusic.png" group-title="Religiosos" tvg-language="Portuguese" tvg-country="BR" fonte="thomraider-tv" grupo-original="Religiosos" tipo="stream",Kuriakos Music
+http://195.23.211.179:1935/kmusic/smil:kmusic.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="KuriakosCine.pt" tvg-name="Kuriakos Cine" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/cinekuriakos.png" group-title="Religiosos" tvg-language="Portuguese" tvg-country="BR" fonte="thomraider-tv" grupo-original="Religiosos" tipo="stream",Kuriakos Cine
+https://w2.manasat.com/kcine/smil:kcine.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="KuriakosKids.pt" tvg-name="Kuriakos Kids" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/kuriakoskids.png" group-title="Religiosos" tvg-language="Portuguese" tvg-country="BR" fonte="thomraider-tv" grupo-original="Religiosos" tipo="stream",Kuriakos Kids
+https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="ADBTV.pt" tvg-name="ADB TV" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/adbtv.png" group-title="Religiosos" tvg-language="Portuguese" tvg-country="BR" fonte="thomraider-tv" grupo-original="Religiosos" tipo="stream",ADB TV
+https://live-tv.waytv.pt/adbtv/adbtv/playlist.m3u8

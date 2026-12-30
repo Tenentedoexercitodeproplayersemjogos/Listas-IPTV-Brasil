@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="TraceBrazuca.fr" tvg-name="Trace Brazuca" tvg-logo="https://i.imgur.com/453JQfl.png" group-title="Brasil: lifestyle e realities" tvg-language="Portuguese" tvg-country="BR" fonte="helenfernanda-brasil" grupo-original="Brasil: lifestyle e realities" tipo="stream",Trace Brazuca
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-xiaomi/playlist.m3u8
+#EXTINF:-1 tvg-id="cultura-do-par" tvg-name="Cultura do Pará" tvg-logo="https://i.imgur.com/vfYMS0k.png" group-title="Brasil: rádios" tvg-language="Portuguese" tvg-country="BR" fonte="helenfernanda-brasil" grupo-original="Brasil: rádios" tipo="stream",Cultura do Pará
+https://www.portalcultura.com.br/playerhtml/funtelpa/radio_funtelpa/playlist.m3u8
+#EXTINF:-1 tvg-id="KpopTVPlay.br" tvg-name="KpopTV Play" tvg-logo="https://i.imgur.com/Tf0vweF.png" group-title="Música" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" grupo-original="Música" tipo="stream",KpopTV Play
+https://live.kpoptv.top/cdn/index.m3u8
+#EXTINF:-1 tvg-id="LamoreRockShowWebTV.br" tvg-name="Lamore Rock Show WebTV" tvg-logo="https://www.lamorerockshowwebtv.com.br/wp-content/uploads/2024/11/logo_rockshow.avif" group-title="Música" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" grupo-original="Música" tipo="stream",Lamore Rock Show WebTV
+https://a.cdni.live/rodrigo2364/rodrigo2364/playlist.m3u8
+#EXTINF:-1 tvg-id="TikTokRadioBrasil.br" tvg-name="TikTok Radio Brasil" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/f4/TikTok_Radio.svg" group-title="Música" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="Música" tipo="stream",TikTok Radio Brasil
+https://jmp2.uk/plu-63dac32bda711800088a2ba3.m3u8
+#EXTINF:-1 tvg-id="PlutoTVShowsporStingray.us@BR" tvg-name="Pluto TV Shows por Stingray" tvg-logo="https://i.imgur.com/TrG7Y84.png" group-title="🇧🇷 Brasil | Música" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="🇧🇷 Brasil | Música" tipo="stream",Pluto TV Shows por Stingray
+https://jmp2.uk/plu-604b91e0692f770007d9f33f.m3u8

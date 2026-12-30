@@ -1,0 +1,89 @@
+{
+  "data_coleta": "2026-12-30",
+  "fontes_processadas": {
+    "bitinfinitus-br": {
+      "tipo": "estrita",
+      "originais": 10,
+      "mantidas": 10,
+      "rejeitadas": 0
+    },
+    "iptv-com-brasil": {
+      "tipo": "estrita",
+      "originais": 16,
+      "mantidas": 16,
+      "rejeitadas": 0
+    },
+    "free-tv-brasil": {
+      "tipo": "estrita",
+      "originais": 11,
+      "mantidas": 11,
+      "rejeitadas": 0
+    },
+    "ezebrdev-portais": {
+      "tipo": "portais",
+      "originais": 82,
+      "mantidas": 82,
+      "rejeitadas": 0
+    },
+    "ezebrdev-catalogo": {
+      "tipo": "portais",
+      "originais": 0,
+      "mantidas": 0,
+      "rejeitadas": 0
+    },
+    "helenfernanda-brasil": {
+      "tipo": "mista",
+      "originais": 114,
+      "mantidas": 101,
+      "rejeitadas": 13
+    },
+    "samuelsantos-brasil": {
+      "tipo": "mista",
+      "originais": 168,
+      "mantidas": 120,
+      "rejeitadas": 48
+    },
+    "barretospti-brasil": {
+      "tipo": "mista",
+      "originais": 208,
+      "mantidas": 165,
+      "rejeitadas": 43
+    },
+    "0uand-brasil": {
+      "tipo": "mista",
+      "originais": 456,
+      "mantidas": 278,
+      "rejeitadas": 178
+    },
+    "nexonic-brasil": {
+      "tipo": "mista",
+      "originais": 119,
+      "mantidas": 106,
+      "rejeitadas": 13
+    },
+    "iptv-org-brasil": {
+      "tipo": "mista",
+      "originais": 331,
+      "mantidas": 197,
+      "rejeitadas": 134
+    },
+    "legado-joaoguidugli": {
+      "tipo": "legado",
+      "originais": 101,
+      "mantidas": 101,
+      "rejeitadas": 0
+    },
+    "legado-jrgmayo-pluto": {
+      "tipo": "legado",
+      "originais": 58,
+      "mantidas": 58,
+      "rejeitadas": 0
+    }
+  },
+  "listas_geradas": {
+    "Brasil-PT-BR-Oficial-Publico": 31,
+    "Brasil-PT-BR-Portais-Oficiais": 84,
+    "Brasil-PT-BR-Ampliada": 360,
+    "Radios-PT-BR": 5
+  }
+}

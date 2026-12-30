@@ -1,0 +1,241 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="AWTV.br" tvg-name="AWTV" tvg-logo="https://i.imgur.com/2tdMyef.png" group-title="Clássicos" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Clássicos" tipo="stream",AWTV
+https://awtv.nuvemplay.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="1001Noites.br" tvg-name="1001 Noites" tvg-logo="https://i.imgur.com/dWA9y2J.png" group-title="Compras" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Compras" tipo="stream",1001 Noites
+https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8
+#EXTINF:-1 tvg-id="BemMaisTV.br" tvg-name="Bem Mais TV" tvg-logo="https://bemmaistv.com.br/wp-content/uploads/2025/08/0LASAmOtt4-150x150.jpg" group-title="Cultura" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Cultura" tipo="stream",Bem Mais TV
+https://video09.logicahost.com.br/bemmaistv01/bemmaistv01/playlist.m3u8
+#EXTINF:-1 tvg-id="TVLifeAmerica.br" tvg-name="TV Life America" tvg-logo="https://i.imgur.com/HZI0ilU.png" group-title="Cultura" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Cultura" tipo="stream",TV Life America
+https://streaming.cloudecast.com/hls/tvlifeamerica/index.m3u8
+#EXTINF:-1 tvg-id="TVERS.br" tvg-name="TVE RS" tvg-logo="https://i.imgur.com/MQ6lJpS.png" group-title="Cultura" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Cultura" tipo="stream",TVE RS
+https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8
+#EXTINF:-1 tvg-id="CanalEducacao.br" tvg-name="Canal Educação" tvg-logo="https://i.imgur.com/OOB7nrS.png" group-title="Educação" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Educação" tipo="stream",Canal Educação
+https://canaleducacao-stream.ebc.com.br/index.m3u8
+#EXTINF:-1 tvg-id="ISTV.br" tvg-name="ISTV" tvg-logo="https://i.imgur.com/RUKVrOH.png" group-title="Educação" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Educação" tipo="stream",ISTV
+https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8
+#EXTINF:-1 tvg-id="RedeMinas.br" tvg-name="Rede Minas" tvg-logo="https://i.imgur.com/MtQWAHv.png" group-title="Educação" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Educação" tipo="stream",Rede Minas
+https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
+#EXTINF:-1 tvg-id="UnisulTV.br" tvg-name="Unisul TV" tvg-logo="https://i.imgur.com/N0TvAFz.png" group-title="Educação" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Educação" tipo="stream",Unisul TV
+https://sitetv.brasilstream.com.br/hls/sitetv/index.m3u8?token=
+#EXTINF:-1 tvg-id="ChromaTV.br" tvg-name="Chroma TV" tvg-logo="https://i.imgur.com/SnaIMgj.png" group-title="Entretenimento" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Entretenimento" tipo="stream",Chroma TV
+https://5c483b9d1019c.streamlock.net/8054/8054/playlist.m3u8
+#EXTINF:-1 tvg-id="ConectaMaisTV.br" tvg-name="Conecta Mais TV" tvg-logo="https://i.imgur.com/qHwTWlz.png" group-title="Entretenimento" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Entretenimento" tipo="stream",Conecta Mais TV
+https://adylnet.streampool.net/10324/live/hls/Conecta/index.m3u8
+#EXTINF:-1 tvg-id="ElementalChannel.br" tvg-name="Elemental Channel" tvg-logo="https://i.imgur.com/8upyApg.png" group-title="Entretenimento" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Entretenimento" tipo="stream",Elemental Channel
+https://stmv1.samcast.com.br/ricardo2194/ricardo2194/playlist.m3u8
+#EXTINF:-1 tvg-id="ElyTV.br" tvg-name="ElyTV" tvg-logo="https://i.imgur.com/1eHNe91.png" group-title="Entretenimento" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Entretenimento" tipo="stream",ElyTV
+https://stmv1.srvsite.com/ely/ely/playlist.m3u8
+#EXTINF:-1 tvg-id="Loading.br" tvg-name="Loading" tvg-logo="https://i.imgur.com/R0aflu1.png" group-title="Entretenimento" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Entretenimento" tipo="stream",Loading
+https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8
+#EXTINF:-1 tvg-id="PetloversTV.br" tvg-name="Petlovers TV" tvg-logo="https://petloverstv.com.br/storage/357/config/yqP4nOugWRxRFCmgLqXF4gRKyM9ybsAOfHgUaqPt.png" group-title="Entretenimento" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Entretenimento" tipo="stream",Petlovers TV
+https://video04.logicahost.com.br/petloverstv/petloverstv/playlist.m3u8
+#EXTINF:-1 tvg-id="RedeNGT.br" tvg-name="Rede NGT" tvg-logo="https://i.imgur.com/ZFN1R4B.png" group-title="Entretenimento" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Entretenimento" tipo="stream",Rede NGT
+https://isaocorp.cloudecast.com/ngt/index.m3u8
+#EXTINF:-1 tvg-id="TVCuruca.br" tvg-name="TV Curuca" tvg-logo="https://i.imgur.com/JdCKNZ4.png" group-title="Entretenimento" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Entretenimento" tipo="stream",TV Curuca
+https://stmv1.srvif.com/tvcurucasp/tvcurucasp/playlist.m3u8
+#EXTINF:-1 tvg-id="TVGRANDENATALHDTVBRASIL.br" tvg-name="TV GRANDE NATAL HDTV BRASIL" tvg-logo="https://i.imgur.com/MTuErdw.png" group-title="Entretenimento" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Entretenimento" tipo="stream",TV GRANDE NATAL HDTV BRASIL
+http://tvgrandenatalhd.duckdns.org:8080/hls/live.m3u8
+#EXTINF:-1 tvg-id="TVMegaBrejo.br" tvg-name="TV Mega Brejo" tvg-logo="https://i.postimg.cc/fLR3wrpJ/Whats-App-Image-2026-11-30-at-21-30-08.jpg" group-title="Entretenimento" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Entretenimento" tipo="stream",TV Mega Brejo
+https://video11.logicahost.com.br/megabrejo/megabrejo/playlist.m3u8
+#EXTINF:-1 tvg-id="TVVicosa.br" tvg-name="TV Viçosa" tvg-logo="https://i.imgur.com/TZF55f9.png" group-title="Entretenimento" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Entretenimento" tipo="stream",TV Viçosa
+http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="TVZoom.br" tvg-name="TV Zoom" tvg-logo="https://i.imgur.com/jCGrjf5.png" group-title="Entretenimento" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Entretenimento" tipo="stream",TV Zoom
+https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8
+#EXTINF:-1 tvg-id="TVPlusPet.br" tvg-name="TV+Pet" tvg-logo="https://www.tvmaispet.com.br/images/tvpet-logo.png" group-title="Entretenimento" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Entretenimento" tipo="stream",TV+Pet
+https://stmv5.samcast.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8
+#EXTINF:-1 tvg-id="UMATV.br" tvg-name="UMA TV" tvg-logo="https://i.imgur.com/m0RVb79.png" group-title="Entretenimento" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Entretenimento" tipo="stream",UMA TV
+https://umatv.nuvemplay.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="CINDIETV.br" tvg-name="CINDIE TV" tvg-logo="https://a.jsrdn.com/hls/23208/cindie-tv/logo_20250225_222520_68.png" group-title="Filmes" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Filmes" tipo="stream",CINDIE TV
+https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8
+#EXTINF:-1 tvg-id="ClassiqueTV.br" tvg-name="Classique TV" tvg-logo="https://i.imgur.com/rHxcraT.png" group-title="Filmes" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Filmes" tipo="stream",Classique TV
+https://stmv1.srvif.com/classique/classique/playlist.m3u8
+#EXTINF:-1 tvg-id="MyTimeMovieNetwork.br" tvg-name="MyTime Movie Network" tvg-logo="https://i.imgur.com/aiGQtzI.png" group-title="Filmes" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Filmes" tipo="stream",MyTime Movie Network
+https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="PlusMaisUm.br" tvg-name="+MaisUm" tvg-logo="https://i.ibb.co/ZRDvqJcf/Logo-Mais-Um-original-sem-fundo.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",+MaisUm
+https://stream.ichibansys.com:3230/hybrid/play.m3u8
+#EXTINF:-1 tvg-id="AdessoTV.br" tvg-name="Adesso TV" tvg-logo="https://i.imgur.com/KgetM8j.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",Adesso TV
+https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8
+#EXTINF:-1 tvg-id="AmazonSat.br" tvg-name="Amazon Sat" tvg-logo="https://i.imgur.com/7rjCS5i.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",Amazon Sat
+https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
+#EXTINF:-1 tvg-id="ArarunaTV.br" tvg-name="Araruna TV" tvg-logo="https://i.imgur.com/jl39ula.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",Araruna TV
+https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8
+#EXTINF:-1 tvg-id="BoasNovas.br" tvg-name="Boas Novas" tvg-logo="https://i.imgur.com/ZqhizdP.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",Boas Novas
+https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8
+#EXTINF:-1 tvg-id="COMBrasil.br" tvg-name="COM Brasil" tvg-logo="https://i.imgur.com/GrjGwKM.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",COM Brasil
+https://br5093.streamingdevideo.com.br/abc/abc/playlist.m3u8
+#EXTINF:-1 tvg-id="Canal25Jundiai.br" tvg-name="Canal 25 Jundiai" tvg-logo="https://i.imgur.com/7igGMwH.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",Canal 25 Jundiai
+https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8
+#EXTINF:-1 tvg-id="CanalFDR.br" tvg-name="Canal FDR" tvg-logo="https://i.imgur.com/7SE4CkE.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",Canal FDR
+https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8
+#EXTINF:-1 tvg-id="CanalSete.br" tvg-name="Canal Sete" tvg-logo="https://i.imgur.com/0cq0BPp.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",Canal Sete
+http://play.canalsete.com.br:1935/canalsete/xpl-c7_source/playlist.m3u8
+#EXTINF:-1 tvg-id="CanalUOL.br" tvg-name="Canal UOL" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",Canal UOL
+https://video24.mais.uol.com.br/live/6146.m3u8
+#EXTINF:-1 tvg-id="CatveFM.br" tvg-name="Catve FM" tvg-logo="https://i.imgur.com/w89yw36.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",Catve FM
+https://5b33b873179a2.streamlock.net:1443/radiocamera/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="CatveMasterTV.br" tvg-name="Catve Master TV" tvg-logo="https://i.imgur.com/4m7Iazm.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",Catve Master TV
+https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="Catve2.br" tvg-name="Catve2" tvg-logo="https://i.imgur.com/qiVfsfB.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",Catve2
+https://5b33b873179a2.streamlock.net:1443/catve2/catve2/playlist.m3u8
+#EXTINF:-1 tvg-id="ConecTVBrasil.br" tvg-name="ConecTV Brasil" tvg-logo="https://i.imgur.com/XN6jjMR.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",ConecTV Brasil
+https://stream01.msolutionbrasil.com.br/hls/conectv/live.m3u8
+#EXTINF:-1 tvg-id="ConexaoTV.br" tvg-name="Conexão TV" tvg-logo="https://i.imgur.com/CJ9SPsZ.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",Conexão TV
+https://5ffab78b24f94.streamlock.net/conexaotv/conexaotv/playlist.m3u8
+#EXTINF:-1 tvg-id="CulturaFast.br" tvg-name="Cultura Fast" tvg-logo="https://eitv6.cdn.broadpeak.io/account351-i1438/channel/53/quadrada_-3-_pequeno-1723832301.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",Cultura Fast
+https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8
+#EXTINF:-1 tvg-id="DemaisTV.br" tvg-name="Demais TV" tvg-logo="https://i.imgur.com/Md3xibE.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",Demais TV
+https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8
+#EXTINF:-1 tvg-id="EUTV.br" tvg-name="EUTV" tvg-logo="https://i.imgur.com/8PxpamC.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",EUTV
+https://srt01.logicahost.com.br/kc_eutv/index.m3u8
+#EXTINF:-1 tvg-id="FalaLitoral.br" tvg-name="Fala Litoral" tvg-logo="https://i.imgur.com/NF6PL8O.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",Fala Litoral
+https://5c483b9d1019c.streamlock.net/falalitoraltv/falalitoraltv/playlist.m3u8
+#EXTINF:-1 tvg-id="Lke.br" tvg-name="L!ke" tvg-logo="https://i.imgur.com/chHsCzB.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",L!ke
+https://cnl-cl.otteravision.com/cnl/cl_h265/cl_h265.m3u8
+#EXTINF:-1 tvg-id="NTV.br" tvg-name="NTV" tvg-logo="https://i.imgur.com/n79nkVC.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",NTV
+https://cdn.livespanel.com/nossatv/nossatv/playlist.m3u8
+#EXTINF:-1 tvg-id="NovaEraTV.br" tvg-name="Nova Era TV" tvg-logo="https://i.imgur.com/IK3F9Uq.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",Nova Era TV
+http://wz3.dnip.com.br:1935/novaeratv/novaeratv.sdp/live.m3u8
+#EXTINF:-1 tvg-id="ODiaTV.br" tvg-name="O Dia TV" tvg-logo="https://i.imgur.com/1LUbAVP.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",O Dia TV
+https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8
+#EXTINF:-1 tvg-id="PlayTV.br" tvg-name="Play TV" tvg-logo="https://i.imgur.com/Ikrj3lk.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",Play TV
+https://isaocorp.cloudecast.com/playtv/index.m3u8
+#EXTINF:-1 tvg-id="PrimerTV.br" tvg-name="Primer TV" tvg-logo="https://i.imgur.com/PMptSP3.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",Primer TV
+http://200.194.238.229:8383/live/primer/playlist.m3u8
+#EXTINF:-1 tvg-id="RBATV.br" tvg-name="RBATV" tvg-logo="https://i.imgur.com/ZWFxlU1.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",RBATV
+https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8
+#EXTINF:-1 tvg-id="REDESBC.br" tvg-name="REDE SBC" tvg-logo="https://i.ibb.co/wFN65L6s/IMG-20261221-WA0000.jpg" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",REDE SBC
+https://video01.brascast.com/rede1250/rede1250/playlist.m3u8
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RecordTV" tvg-logo="https://i.imgur.com/sz9gTTr.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",RecordTV
+https://cdn.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8
+#EXTINF:-1 tvg-id="RedeBrasil.br" tvg-name="Rede Brasil" tvg-logo="https://i.imgur.com/TXJKwzZ.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",Rede Brasil
+https://redebrasil.nuvemplay.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="RedeMeioNorte.br" tvg-name="Rede Meio Norte" tvg-logo="https://i.imgur.com/KVdTi0M.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",Rede Meio Norte
+https://maystreaming.cloudecast.com/redemeio/index.m3u8
+#EXTINF:-1 tvg-id="RedeSPTV.br" tvg-name="Rede SPTV" tvg-logo="https://i.imgur.com/kh3LGAP.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",Rede SPTV
+https://video01.logicahost.com.br/websptv/websptv/playlist.m3u8
+#EXTINF:-1 tvg-id="RedeTVMais.br" tvg-name="Rede TV! Mais" tvg-logo="https://i.ibb.co/F0Tm2WP/2103f4c07b851d64b4c96955765a9a95.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",Rede TV! Mais
+https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8
+#EXTINF:-1 tvg-id="RedeTVParana.br" tvg-name="RedeTV! Parana" tvg-logo="https://i.imgur.com/D8R0Af4.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",RedeTV! Parana
+https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8
+#EXTINF:-1 tvg-id="SBTInterior.br" tvg-name="SBT Interior" tvg-logo="https://i.imgur.com/IkZfa4j.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",SBT Interior
+https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8
+#EXTINF:-1 tvg-id="SBTNacional.br" tvg-name="SBT Nacional" tvg-logo="https://i.imgur.com/tc1ALuu.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",SBT Nacional
+https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8
+#EXTINF:-1 tvg-id="SBTNovaMutum.br" tvg-name="SBT Nova Mutum" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/d/d0/Logotipo_do_SBT_Nova_Mutum.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",SBT Nova Mutum
+https://video09.logicahost.com.br/sbtmutum/sbtmutum/playlist.m3u8
+#EXTINF:-1 tvg-id="SOUTV.br" tvg-name="SOU TV" tvg-logo="https://i.ibb.co/8cKmCNm/ezgif-com-gif-maker.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",SOU TV
+https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8
+#EXTINF:-1 tvg-id="TVACritica.br" tvg-name="TV A Critica" tvg-logo="https://i.imgur.com/j51rBro.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",TV A Critica
+https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/playlist.m3u8
+#EXTINF:-1 tvg-id="TVAldeia.br" tvg-name="TV Aldeia" tvg-logo="https://i.imgur.com/rsfnv4Z.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",TV Aldeia
+https://stmv1.samcast.com.br/giovane7843/giovane7843/playlist.m3u8
+#EXTINF:-1 tvg-id="TVAliancaCatarinense.br" tvg-name="TV Alianca Catarinense" tvg-logo="https://i.imgur.com/eqmOhtP.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",TV Alianca Catarinense
+https://video01.logicahost.com.br/tvalianca/tvalianca/playlist.m3u8
+#EXTINF:-1 tvg-id="TVAlternativa.br" tvg-name="TV Alternativa" tvg-logo="https://i.imgur.com/wM9xXhc.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",TV Alternativa
+https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8
+#EXTINF:-1 tvg-id="TVArapuan.br" tvg-name="TV Arapuan" tvg-logo="https://i.imgur.com/3395A2h.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",TV Arapuan
+https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8
+#EXTINF:-1 tvg-id="TVBRICSPortuguese.br" tvg-name="TV BRICS Portuguese" tvg-logo="https://i.imgur.com/vLpm8tN.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",TV BRICS Portuguese
+https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8
+#EXTINF:-1 tvg-id="TVCaravelas.br" tvg-name="TV Caravelas" tvg-logo="https://i.imgur.com/naVyW1Z.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",TV Caravelas
+https://video09.logicahost.com.br/tvcaravelas/tvcaravelas/playlist.m3u8
+#EXTINF:-1 tvg-id="TVCidadeVerdeCuiaba.br" tvg-name="TV Cidade Verde Cuiaba" tvg-logo="https://i.imgur.com/e67h04h.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",TV Cidade Verde Cuiaba
+https://televisaocidadeverde.brasilstream.com.br/hls/televisaocidadeverde/index.m3u8
+#EXTINF:-1 tvg-id="TVClube.br" tvg-name="TV Clube" tvg-logo="https://i.imgur.com/CpXjcyE.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",TV Clube
+https://5c483b9d1019c.streamlock.net/8186/8186/playlist.m3u8
+#EXTINF:-1 tvg-id="TVComunitaria.br" tvg-name="TV Comunitária" tvg-logo="https://i.imgur.com/uxefHY3.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",TV Comunitária
+https://5b7f3c45ab7c2.streamlock.net/8008/smil:8008.smil/playlist.m3u8?DVR=
+#EXTINF:-1 tvg-id="TVDifusao.br" tvg-name="TV Difusao" tvg-logo="https://storage.googleapis.com/soultv-prod-media/media/brand/LOGO_TV_DIFUS%C3%83O_100x100px_doiivZN.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",TV Difusao
+https://tvdsoultv.acessaradios.com.br/tvdsoultv/tvdsoultv.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="TVGuara.br" tvg-name="TV Guara" tvg-logo="https://i.imgur.com/8PErNBT.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",TV Guara
+https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8
+#EXTINF:-1 tvg-id="TVGuarapari.br" tvg-name="TV Guarapari" tvg-logo="https://i.imgur.com/eDNzwK0.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",TV Guarapari
+https://video.welltecnologia.com.br/tvguarapari/tvguarapari/playlist.m3u8
+#EXTINF:-1 tvg-id="TVMarajoara.br" tvg-name="TV Marajoara" tvg-logo="https://i.imgur.com/9d9vBN7.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",TV Marajoara
+https://tv02.zas.media:1936/tvmarajoara/tvmarajoara/playlist.m3u8
+#EXTINF:-1 tvg-id="TVMetropole.br" tvg-name="TV Metropole" tvg-logo="https://i.imgur.com/bJyjLpg.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",TV Metropole
+https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8
+#EXTINF:-1 tvg-id="TVPassoFundo.br" tvg-name="TV Passo Fundo" tvg-logo="https://i.imgur.com/QFE6TiV.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",TV Passo Fundo
+https://5a57bda70564a.streamlock.net/tvpasso/tvpasso.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="TVPetropolis.br" tvg-name="TV Petropolis" tvg-logo="https://web2.petropolis.rj.gov.br/imc/film-commission/uploads/profissional/perfil/785b645d9c574b4d88504a85dbd6ef37.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",TV Petropolis
+https://video02.logicahost.com.br/tvpetropolis/tvpetropolis/playlist.m3u8
+#EXTINF:-1 tvg-id="TVSaoRaimundo.br" tvg-name="TV São Raimundo" tvg-logo="https://i.imgur.com/f34CQIG.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",TV São Raimundo
+https://stmv1.voxtvhd.com.br/9030/9030/playlist.m3u8
+#EXTINF:-1 tvg-id="TVShowFortaleza.br" tvg-name="TV Show Fortaleza" tvg-logo="https://static.wixstatic.com/media/9af6b8_e963e864c8fb40d3954f5c1c8cab1b40~mv2.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",TV Show Fortaleza
+https://stmv8.samcast.com.br/raimundoanselmolimamororo1908/raimundoanselmolimamororo1908/playlist.m3u8
+#EXTINF:-1 tvg-id="TVVilaReal.br" tvg-name="TV Vila Real" tvg-logo="https://i.imgur.com/Z1uWe7g.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",TV Vila Real
+https://cdn.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8
+#EXTINF:-1 tvg-id="TVCOMMaceio.br" tvg-name="TVCOM Maceio" tvg-logo="https://i.imgur.com/IE7IZzi.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",TVCOM Maceio
+https://srv5.zcast.com.br/tvcommaceio/tvcommaceio/playlist.m3u8
+#EXTINF:-1 tvg-id="TVEBahia.br" tvg-name="TVE Bahia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/TVE_Bahia_logo.svg/960px-TVE_Bahia_logo.svg.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",TVE Bahia
+http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8
+#EXTINF:-1 tvg-id="TVLatinaSat.br" tvg-name="TVLatinaSat" tvg-logo="https://latinasat.com.br/logo.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",TVLatinaSat
+https://www.latinasat.com.br/hls/live/stream/index.m3u8
+#EXTINF:-1 tvg-id="TVNBN.br" tvg-name="TVNBN" tvg-logo="https://i.imgur.com/zoHBxn1.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",TVNBN
+https://cdn.jmvstream.com/w/LVW-8410/LVW8410_uiZOVm6vz1/playlist.m3u8
+#EXTINF:-1 tvg-id="TVitape.br" tvg-name="TVitape" tvg-logo="https://i.imgur.com/XeqcwKe.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",TVitape
+https://stream01.msolutionbrasil.com.br/hls/tvitape/live.m3u8
+#EXTINF:-1 tvg-id="CanalGov.br" tvg-name="Canal Gov" tvg-logo="https://i.imgur.com/rHPY0Yv.png" group-title="Legislativo" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Legislativo" tipo="stream",Canal Gov
+https://canalgov-stream.ebc.com.br/index.m3u8
+#EXTINF:-1 tvg-id="TVCamara.br" tvg-name="TV Câmara" tvg-logo="https://i.imgur.com/Sdou1Ab.png" group-title="Legislativo" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Legislativo" tipo="stream",TV Câmara
+https://stream3.camara.gov.br/tv1/manifest.m3u8
+#EXTINF:-1 tvg-id="KpopTVPlay.br" tvg-name="KpopTV Play" tvg-logo="https://i.imgur.com/Tf0vweF.png" group-title="Música" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Música" tipo="stream",KpopTV Play
+https://live.kpoptv.top/cdn/index.m3u8
+#EXTINF:-1 tvg-id="LamoreRockShowWebTV.br" tvg-name="Lamore Rock Show WebTV" tvg-logo="https://www.lamorerockshowwebtv.com.br/wp-content/uploads/2024/11/logo_rockshow.avif" group-title="Música" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Música" tipo="stream",Lamore Rock Show WebTV
+https://a.cdni.live/rodrigo2364/rodrigo2364/playlist.m3u8
+#EXTINF:-1 tvg-id="TikTokRadioBrasil.br" tvg-name="TikTok Radio Brasil" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/f4/TikTok_Radio.svg" group-title="Música" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Música" tipo="stream",TikTok Radio Brasil
+https://jmp2.uk/plu-63dac32bda711800088a2ba3.m3u8
+#EXTINF:-1 tvg-id="AratuOn.br" tvg-name="Aratu On" tvg-logo="https://i.imgur.com/Ht4jCab.png" group-title="Notícias" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Notícias" tipo="stream",Aratu On
+https://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/playlist.m3u8
+#EXTINF:-1 tvg-id="BMCNews.br" tvg-name="BM&C News" tvg-logo="https://i.imgur.com/pOUY2Uz.png" group-title="Notícias" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Notícias" tipo="stream",BM&C News
+https://jmp2.uk/plu-666c9c60a7efd40008f552f0.m3u8
+#EXTINF:-1 tvg-id="Canal38.br" tvg-name="Canal 38" tvg-logo="https://i.imgur.com/co7TCWC.png" group-title="Notícias" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Notícias" tipo="stream",Canal 38
+https://cdn.jmvstream.com/w/LVW-8503/LVW8503_d0V5oduFlK/playlist.m3u8
+#EXTINF:-1 tvg-id="CanalMetropolitanodeNoticias.br" tvg-name="Canal Metropolitano de Noticias" tvg-logo="https://i.imgur.com/G0x4xqa.png" group-title="Notícias" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Notícias" tipo="stream",Canal Metropolitano de Noticias
+https://stmv5.samcast.com.br/claudio8701/claudio8701/playlist.m3u8
+#EXTINF:-1 tvg-id="J3NEWSTV.br" tvg-name="J3NEWS TV" tvg-logo="https://i.imgur.com/lezIQyL.png" group-title="Notícias" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Notícias" tipo="stream",J3NEWS TV
+https://video01.brascast.com/d92ebb4f/d92ebb4f/playlist.m3u8
+#EXTINF:-1 tvg-id="NERYTV.br" tvg-name="NERY TV" tvg-logo="https://nerytv.pages.dev/logo.png" group-title="Notícias" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Notícias" tipo="stream",NERY TV
+https://stmv8.samcast.com.br/neryfm/neryfm/playlist.m3u8
+#EXTINF:-1 tvg-id="PlenaTV.br" tvg-name="Plena TV" tvg-logo="https://i.imgur.com/lH4RT7b.png" group-title="Notícias" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Notícias" tipo="stream",Plena TV
+https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8
+#EXTINF:-1 tvg-id="SBTNews.br" tvg-name="SBT News" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/42/SBT_News_2025.svg" group-title="Notícias" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Notícias" tipo="stream",SBT News
+https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8
+#EXTINF:-1 tvg-id="STZTV.br" tvg-name="STZ TV" tvg-logo="https://i.imgur.com/SeF2I7q.png" group-title="Notícias" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Notícias" tipo="stream",STZ TV
+https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist.m3u8
+#EXTINF:-1 tvg-id="TVBrusque.br" tvg-name="TV Brusque" tvg-logo="https://i.imgur.com/J2EAZPS.png" group-title="Notícias" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Notícias" tipo="stream",TV Brusque
+https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8
+#EXTINF:-1 tvg-id="TVideoNews.br" tvg-name="TVideoNews" tvg-logo="https://i.imgur.com/vstHOYx.png" group-title="Notícias" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Notícias" tipo="stream",TVideoNews
+https://video01.logicahost.com.br/tvideonews/tvideonews/playlist.m3u8
+#EXTINF:-1 tvg-id="TimesBrasil.br" tvg-name="Times Brasil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bc/Times_Brasil_CNBC_logo_2025.svg" group-title="Notícias" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Notícias" tipo="stream",Times Brasil
+https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8
+#EXTINF:-1 tvg-id="VEJAPlusTV.br" tvg-name="VEJA+ TV" tvg-logo="https://i.imgur.com/n0pxHo4.png" group-title="Notícias" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Notícias" tipo="stream",VEJA+ TV
+https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8
+#EXTINF:-1 tvg-id="TVUFOP.br" tvg-name="TV UFOP" tvg-logo="https://raw.githubusercontent.com/daniloroxette/tvufop/refs/heads/main/images/tvufop_logo.png" group-title="Público" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Público" tipo="stream",TV UFOP
+https://app.tvufop.com.br/hls/tvufop.m3u8
+#EXTINF:-1 tvg-id="DespertarTV.br" tvg-name="Despertar TV" tvg-logo="https://res.cloudinary.com/dpkehkbpv/image/upload/v1721839192/logo/mixtv/despertar_tv_ieb2l3.png" group-title="Religioso" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Religioso" tipo="stream",Despertar TV
+https://br.conectmy.com.br/DespertarTV/index.m3u8
+#EXTINF:-1 tvg-id="GospelCartoon.br" tvg-name="Gospel Cartoon" tvg-logo="https://i.imgur.com/yxjPno5.png" group-title="Religioso" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Religioso" tipo="stream",Gospel Cartoon
+https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8
+#EXTINF:-1 tvg-id="GospelMovieTV.br" tvg-name="Gospel Movie TV" tvg-logo="https://i.imgur.com/cQN3nWt.png" group-title="Religioso" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Religioso" tipo="stream",Gospel Movie TV
+https://stmv1.srvif.com/gospelf/gospelf/playlist.m3u8
+#EXTINF:-1 tvg-id="IMPDTVWorldwide.br" tvg-name="IMPD TV Worldwide" tvg-logo="https://i.imgur.com/9dW3AUQ.png" group-title="Religioso" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Religioso" tipo="stream",IMPD TV Worldwide
+https://igrejamundial.nuvemplay.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="PlenitudeTV.br" tvg-name="Plenitude TV" group-title="Religioso" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Religioso" tipo="stream",Plenitude TV
+https://strv.painelvox.top/plenitude/plenitude/playlist.m3u8
+#EXTINF:-1 tvg-id="RITTV.br" tvg-name="RIT TV" tvg-logo="https://i.imgur.com/Unjs1wi.png" group-title="Religioso" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Religioso" tipo="stream",RIT TV
+https://acesso.ecast.site:3648/live/ritlive.m3u8
+#EXTINF:-1 tvg-id="RedeGospel.br" tvg-name="Rede Gospel" tvg-logo="https://i.imgur.com/mttSwgO.png" group-title="Religioso" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Religioso" tipo="stream",Rede Gospel
+https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8
+#EXTINF:-1 tvg-id="RedeImpactoGospelTV.br" tvg-name="Rede Impacto Gospel TV" tvg-logo="https://redeimpactogospel.com/assets/logo-512.png" group-title="Religioso" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Religioso" tipo="stream",Rede Impacto Gospel TV
+https://radiosnet.site/hls/redeimpactogospeltv/redeimpactogospeltv.m3u8
+#EXTINF:-1 tvg-id="TVAparecida.br" tvg-name="TV Aparecida" tvg-logo="https://i.imgur.com/kxrja0X.png" group-title="Religioso" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Religioso" tipo="stream",TV Aparecida
+https://cdn.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/playlist.m3u8
+#EXTINF:-1 tvg-id="TVMaanaim.br" tvg-name="TV Maanaim" tvg-logo="https://i.imgur.com/PZhdHvf.png" group-title="Religioso" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Religioso" tipo="stream",TV Maanaim
+https://cpbr.appflux.com.br:2000/hls/maranatalive1/maranatalive1.m3u8
+#EXTINF:-1 tvg-id="TVPadreCicero.br" tvg-name="TV Padre Cicero" tvg-logo="https://i.imgur.com/Y7b29VG.png" group-title="Religioso" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Religioso" tipo="stream",TV Padre Cicero
+https://video01.logicahost.com.br/tvpadrecicero/tvpadrecicero/playlist.m3u8
+#EXTINF:-1 tvg-id="TVTerceiroAnjo.br" tvg-name="TV Terceiro Anjo" tvg-logo="https://i.imgur.com/PExKWNv.png" group-title="Religioso" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Religioso" tipo="stream",TV Terceiro Anjo
+https://streamer1.streamhost.org/salive/GMI3anjoh/playlist.m3u8
+#EXTINF:-1 tvg-id="TVParanaTurismo.br" tvg-name="TV Parana Turismo" tvg-logo="https://i.imgur.com/I6pKoBd.png" group-title="Viagem" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Viagem" tipo="stream",TV Parana Turismo
+http://200.189.113.201/hls/tve.m3u8

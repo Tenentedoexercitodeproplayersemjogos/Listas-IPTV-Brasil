@@ -1,0 +1,21 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="TVBrasil.br" tvg-name="TV Brasil" tvg-logo="https://raw.githubusercontent.com/bitinfinitus/public-domain-catalog/refs/heads/main/logos/tv_brasil.svg" group-title="Canais ao Vivo - Brasil" tvg-language="Portuguese" tvg-country="BR" fonte="bitinfinitus-br" grupo-original="Canais ao Vivo - Brasil" tipo="stream",TV Brasil
+https://tvbrasil-stream.ebc.com.br/index.m3u8
+#EXTINF:-1 tvg-id="CanalGov.br" tvg-name="Canal Gov" tvg-logo="https://raw.githubusercontent.com/bitinfinitus/public-domain-catalog/refs/heads/main/logos/canal_gov.svg" group-title="Canais ao Vivo - Brasil" tvg-language="Portuguese" tvg-country="BR" fonte="bitinfinitus-br" grupo-original="Canais ao Vivo - Brasil" tipo="stream",Canal Gov
+https://canalgov-stream.ebc.com.br/index.m3u8
+#EXTINF:-1 tvg-id="CulturaFast.br" tvg-name="TV Cultura" tvg-logo="https://raw.githubusercontent.com/bitinfinitus/public-domain-catalog/refs/heads/main/logos/tv_cultura.svg" group-title="Canais ao Vivo - Brasil" tvg-language="Portuguese" tvg-country="BR" fonte="bitinfinitus-br" grupo-original="Canais ao Vivo - Brasil" tipo="stream",TV Cultura
+https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8
+#EXTINF:-1 tvg-id="TVSenado.br" tvg-name="TV Senado" tvg-logo="https://raw.githubusercontent.com/bitinfinitus/public-domain-catalog/refs/heads/main/logos/tv_senado.svg" group-title="Canais ao Vivo - Brasil" tvg-language="Portuguese" tvg-country="BR" fonte="bitinfinitus-br" grupo-original="Canais ao Vivo - Brasil" tipo="stream",TV Senado
+http://170.83.16.50/TV_SENADO/index.m3u8
+#EXTINF:-1 tvg-id="TVCamara.br" tvg-name="TV Câmara" tvg-logo="https://raw.githubusercontent.com/bitinfinitus/public-domain-catalog/refs/heads/main/logos/tv_camara.svg" group-title="Canais ao Vivo - Brasil" tvg-language="Portuguese" tvg-country="BR" fonte="bitinfinitus-br" grupo-original="Canais ao Vivo - Brasil" tipo="stream",TV Câmara
+https://stream3.camara.gov.br/tv1/manifest.m3u8
+#EXTINF:-1 tvg-id="TVJustica.br" tvg-name="TV Justiça" tvg-logo="https://raw.githubusercontent.com/bitinfinitus/public-domain-catalog/refs/heads/main/logos/tv_justica.svg" group-title="Canais ao Vivo - Brasil" tvg-language="Portuguese" tvg-country="BR" fonte="bitinfinitus-br" grupo-original="Canais ao Vivo - Brasil" tipo="stream",TV Justiça
+http://170.83.16.50/TV_JUSTICA/index.m3u8
+#EXTINF:-1 tvg-id="CanalEducacao.br" tvg-name="Canal Educação" tvg-logo="https://raw.githubusercontent.com/bitinfinitus/public-domain-catalog/refs/heads/main/logos/canal_educacao.svg" group-title="Canais ao Vivo - Brasil" tvg-language="Portuguese" tvg-country="BR" fonte="bitinfinitus-br" grupo-original="Canais ao Vivo - Brasil" tipo="stream",Canal Educação
+https://canaleducacao-stream.ebc.com.br/index.m3u8
+#EXTINF:-1 tvg-id="CanalFutura.br" tvg-name="Canal Futura" tvg-logo="https://raw.githubusercontent.com/bitinfinitus/public-domain-catalog/refs/heads/main/logos/canal_futura.svg" group-title="Canais ao Vivo - Brasil" tvg-language="Portuguese" tvg-country="BR" fonte="bitinfinitus-br" grupo-original="Canais ao Vivo - Brasil" tipo="stream",Canal Futura
+http://170.83.16.50/FUTURA/index.m3u8
+#EXTINF:-1 tvg-id="tve-rs" tvg-name="TVE RS" tvg-logo="https://raw.githubusercontent.com/bitinfinitus/public-domain-catalog/refs/heads/main/logos/tve_bahia.svg" group-title="Canais ao Vivo - Brasil" tvg-language="Portuguese" tvg-country="BR" fonte="bitinfinitus-br" grupo-original="Canais ao Vivo - Brasil" tipo="stream",TVE RS
+http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8
+#EXTINF:-1 tvg-id="CulturaPara.br" tvg-name="TV Cultura do Pará" tvg-logo="https://raw.githubusercontent.com/bitinfinitus/public-domain-catalog/refs/heads/main/logos/cultura_para.svg" group-title="Canais ao Vivo - Brasil" tvg-language="Portuguese" tvg-country="BR" fonte="bitinfinitus-br" grupo-original="Canais ao Vivo - Brasil" tipo="stream",TV Cultura do Pará
+http://www.portalcultura.com.br/playerhtml/funtelpa/tv_funtelpa/playlist.m3u8

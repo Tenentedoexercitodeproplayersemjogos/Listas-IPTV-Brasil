@@ -1,0 +1,179 @@
+{
+  "data_coleta": "2026-12-30",
+  "ferramentas": [
+    {
+      "nome": "iptv-checker (freearhey)",
+      "repo": "freearhey/iptv-checker",
+      "url": "https://github.com/freearhey/iptv-checker",
+      "estrelas": 639,
+      "licenca": "MIT",
+      "stack": "Node.js (CLI)",
+      "categoria": "Validação de links",
+      "comando": "npm install -g iptv-checker && iptv-checker playlist.m3u",
+      "descricao": "Verifica disponibilidade e metadados dos canais de uma playlist M3U. Requer ffprobe (ffmpeg) instalado.",
+      "ressalva": "Testa links um a um; playlists grandes demoram. Não hospeda nem distribui canais."
+    },
+    {
+      "nome": "IPTV Checker (zhimin-dev)",
+      "repo": "zhimin-dev/iptv-checker",
+      "url": "https://github.com/zhimin-dev/iptv-checker",
+      "estrelas": 2092,
+      "licenca": "MIT",
+      "stack": "Docker (Go)",
+      "categoria": "Validação de links (interface web)",
+      "comando": "docker run -d -p 8081:8089 --name iptv-checker zmisgod/iptvchecker",
+      "descricao": "Interface web para colar/importar lista M3U, testar canais, filtrar por status/velocidade e exportar resultados.",
+      "ressalva": "Interface em contêiner; acesse http://localhost:8081."
+    },
+    {
+      "nome": "M3U Editor (m3ue)",
+      "repo": "m3ue/m3u-editor",
+      "url": "https://github.com/m3ue/m3u-editor",
+      "estrelas": 930,
+      "licenca": "CC BY-NC-SA 4.0",
+      "stack": "Docker (Laravel/PHP)",
+      "categoria": "Editor e gestão de listas + EPG",
+      "comando": "docker run -d -p 36400:36400 ... (ver README do projeto)",
+      "descricao": "Editor auto-hospedado de playlists M3U, canais, grupos e EPG; importa, edita, organiza e exporta listas.",
+      "ressalva": "Licença não comercial (CC BY-NC-SA 4.0)."
+    },
+    {
+      "nome": "Dispatcharr",
+      "repo": "Dispatcharr/Dispatcharr",
+      "url": "https://github.com/Dispatcharr/Dispatcharr",
+      "estrelas": 4705,
+      "licenca": "AGPL-3.0",
+      "stack": "Docker (Django/React)",
+      "categoria": "Gestão/proxy de streams e EPG",
+      "comando": "docker compose up -d (ver README do projeto)",
+      "descricao": "Gerenciador de fontes M3U/EPG, mapeamento de canais, proxy e saída para clientes (Jellyfin/Emby/Plex etc.).",
+      "ressalva": "AGPL-3.0; projeto grande e em evolução — leia os requisitos de hardware."
+    },
+    {
+      "nome": "Threadfin",
+      "repo": "Threadfin/Threadfin",
+      "url": "https://github.com/Threadfin/Threadfin",
+      "estrelas": 1797,
+      "licenca": "MIT",
+      "stack": "Docker (Go)",
+      "categoria": "Proxy M3U para Plex/Jellyfin/Emby",
+      "comando": "docker run -d ... (ver README do projeto)",
+      "descricao": "Proxy M3U derivado do xTeVe: recebe listas M3U/XMLTV, filtra canais e expõe como sintonizador virtual para Plex/Jellyfin/Emby.",
+      "ressalva": "Mantido pela comunidade; verifique compatibilidade com seu servidor de mídia."
+    },
+    {
+      "nome": "iptv-org/epg",
+      "repo": "iptv-org/epg",
+      "url": "https://github.com/iptv-org/epg",
+      "estrelas": 3649,
+      "licenca": "Unlicense",
+      "stack": "Node.js",
+      "categoria": "Geração de EPG (XMLTV)",
+      "comando": "npm run grab --- --sites=...",
+      "descricao": "Baixa e monta grades XMLTV para milhares de canais a partir de sites de programação; usado com listas M3U.",
+      "ressalva": "Cada site pode ter termos de uso próprios; confira antes de raspar."
+    },
+    {
+      "nome": "ipytv (m3u-ipytv)",
+      "repo": "Beer4Ever83/ipytv",
+      "url": "https://github.com/Beer4Ever83/ipytv",
+      "estrelas": 47,
+      "licenca": "MIT",
+      "stack": "Python",
+      "categoria": "Biblioteca para manipular M3U/M3U Plus",
+      "comando": "pip install m3u-ipytv",
+      "descricao": "Biblioteca Python para ler, editar, filtrar e salvar playlists M3U/M3U Plus (atributos, grupos, ordenação).",
+      "ressalva": "Biblioteca, não CLI; útil para scripts próprios."
+    },
+    {
+      "nome": "iptv_playlist_browser (PhunkyBob)",
+      "repo": "PhunkyBob/iptv_playlist_browser",
+      "url": "https://github.com/PhunkyBob/iptv_playlist_browser",
+      "estrelas": 89,
+      "licenca": "GPL-3.0",
+      "stack": "Windows (aplicativo desktop)",
+      "categoria": "Navegação/consulta de playlists",
+      "comando": "Baixar release para Windows (sem reprodução embutida)",
+      "descricao": "Navega e pesquisa playlists M3U grandes, com filtros e visualização de atributos; não é player.",
+      "ressalva": "Somente Windows; projeto sem atualizações recentes."
+    },
+    {
+      "nome": "IPTV-API (Guovin)",
+      "repo": "Guovin/iptv-api",
+      "url": "https://github.com/Guovin/iptv-api",
+      "estrelas": 26802,
+      "licenca": "AGPL-3.0",
+      "stack": "Python/Docker",
+      "categoria": "Coleta, verificação e geração de M3U",
+      "comando": "python main.py ou docker (ver README)",
+      "descricao": "Coleta fontes, testa velocidade/disponibilidade, organiza canais e gera saídas M3U/TXT/API; foco em canais da China e internacionais.",
+      "ressalva": "Documentação majoritariamente em chinês; AGPL-3.0; não é player."
+    },
+    {
+      "nome": "m3u-epg-editor (bebo-dot-dev)",
+      "repo": "bebo-dot-dev/m3u-epg-editor",
+      "url": "https://github.com/bebo-dot-dev/m3u-epg-editor",
+      "estrelas": 142,
+      "licenca": "Unlicense",
+      "stack": "Python",
+      "categoria": "Editor/otimizador de M3U + EPG",
+      "comando": "ver README do projeto",
+      "descricao": "Ferramenta para editar/otimizar listas M3U e associar EPG.",
+      "ressalva": "Projeto pequeno; teste antes de usar em produção."
+    },
+    {
+      "nome": "Tempest-EPG-Generator",
+      "repo": "K-vanc/Tempest-EPG-Generator",
+      "url": "https://github.com/K-vanc/Tempest-EPG-Generator",
+      "estrelas": 198,
+      "licenca": "CC BY-NC-ND (não comercial, sem derivados)",
+      "stack": "Windows (GUI)",
+      "categoria": "Geração de EPG (XMLTV)",
+      "comando": "Baixar release para Windows",
+      "descricao": "Gera grades XMLTV para canais dos EUA e de outros países.",
+      "ressalva": "Licença restritiva (sem derivados/venda); somente Windows."
+    },
+    {
+      "nome": "m3u_playlist_browser (EMRD95)",
+      "repo": "EMRD95/m3u_playlist_browser",
+      "url": "https://github.com/EMRD95/m3u_playlist_browser",
+      "estrelas": 1,
+      "licenca": "Sem licença declarada",
+      "stack": "Python",
+      "categoria": "Navegação/consulta de playlists",
+      "comando": "python ... (ver README)",
+      "descricao": "Programa simples para navegar e buscar em playlists M3U muito grandes.",
+      "ressalva": "Projeto experimental, 1 estrela e sem licença clara."
+    }
+  ],
+  "epg_recursos": [
+    {
+      "nome": "iptv-org/epg",
+      "url": "https://github.com/iptv-org/epg",
+      "estrelas": 3649,
+      "descricao": "Gerador/coletor de EPG XMLTV multi-país (Unlicense).",
+      "licenca": "Unlicense"
+    },
+    {
+      "nome": "iptv-com/epg",
+      "url": "https://github.com/iptv-com/epg",
+      "estrelas": 10,
+      "descricao": "Projeto brasileiro de EPG/listas curadas para canais abertos, regionais e legislativos.",
+      "licenca": "Unlicense"
+    },
+    {
+      "nome": "Gabriel-A-Gama/GamaTV-EPG",
+      "url": "https://github.com/Gabriel-A-Gama/GamaTV-EPG",
+      "estrelas": 1,
+      "descricao": "Script Python para consolidar, limpar e otimizar grades de programação (EPG).",
+      "licenca": "Verificar no repositório"
+    },
+    {
+      "nome": "f0nZ/epg-tv-portuguesa",
+      "url": "https://github.com/f0nZ/epg-tv-portuguesa",
+      "estrelas": 37,
+      "descricao": "Guia de TV portuguesa para IPTV; parado desde 2021.",
+      "licenca": "Sem licença declarada no cache"
+    }
+  ]
+}
