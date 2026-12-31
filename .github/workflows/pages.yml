@@ -1,15 +1,23 @@
-name: Publicar site no GitHub Pages
+name: Atualizar listas e EPG e publicar site
 
 on:
   push:
     branches: [main]
   schedule:
-    # Regenera o EPG duas vezes ao dia (UTC). Brasil = UTC-3.
-    - cron: "23 5,17 * * *"
+    # Horários em UTC (Brasil = UTC-3, sem horário de verão):
+    # 02:59 UTC = 23:59 BRT (horário de Brasília)
+    - cron: "59 2 * * *"
+    # 09:00 UTC = 06:00 BRT (horário de Brasília)
+    - cron: "0 9 * * *"
   workflow_dispatch:
+    inputs:
+      atualizar_fontes:
+        description: "Baixar fontes atualizadas e reconstruir as listas antes do EPG"
+        type: boolean
+        default: true
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -20,18 +28,28 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Configurar Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+
+      - name: Baixar fontes atualizadas
+        if: (github.event_name == 'schedule') || (github.event_name == 'workflow_dispatch' && inputs.atualizar_fontes)
+        run: python3 scripts/coletar_fontes.py
+
+      - name: Reconstruir listas IPTV
+        if: (github.event_name == 'schedule') || (github.event_name == 'workflow_dispatch' && inputs.atualizar_fontes)
+        run: python3 scripts/atualizar_listas_br.py
 
       - name: Gerar EPG XMLTV Brasil
         id: epg
@@ -51,6 +69,30 @@ jobs:
 
       - name: Atualizar site com a cobertura do EPG
         run: python3 scripts/gerar_site.py
+
+      - name: Validar listas geradas
+        run: python3 scripts/validar_saida.py
+
+      - name: Commitar atualizações automáticas
+        if: (github.event_name == 'schedule') || (github.event_name == 'workflow_dispatch')
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "Sem mudanças para commitar."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Atualização automática: listas IPTV, fontes e EPG ($(TZ=America/Sao_Paulo date +%Y-%m-%d\ %H:%M))"
+          for tentativa in 1 2 3; do
+            if git pull --rebase origin main && git push origin main; then
+              exit 0
+            fi
+            git rebase --abort || true
+            sleep 5
+          done
+          echo "Falha ao enviar as atualizações automáticas." >&2
+          exit 1
 
       - name: Configurar Pages
         uses: actions/configure-pages@v5
