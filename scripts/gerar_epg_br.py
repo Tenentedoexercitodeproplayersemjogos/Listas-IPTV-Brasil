@@ -39,7 +39,7 @@ from m3u_core import (
 )
 
 ROOT = Path(__file__).resolve().parent.parent
-LISTA = ROOT / "listas-prontas" / "Brasil-PT-BR-Ampliada.m3u"
+LISTA = ROOT / "listas-prontas" / "Brasil-PT-BR-Completa.m3u"
 SAIDA_DIR = ROOT / "epg"
 SAIDA_XML = SAIDA_DIR / "brasil.xml"
 SAIDA_GZ = SAIDA_DIR / "brasil.xml.gz"
@@ -219,7 +219,12 @@ def carregar_canais() -> tuple[list[Canal], dict[str, Canal], dict[str, set[str]
     entries = parse_m3u_file(LISTA)
     por_tvg: dict[str, Canal] = {}
     ordem: list[str] = []
+    total_entradas = 0
     for e in entries:
+        # O EPG é só de TV: rádios ficam de fora da cobertura.
+        if e.get("tipo") == "radio":
+            continue
+        total_entradas += 1
         tvg_id = (e.get("tvg-id") or "").strip()
         if not tvg_id:
             continue
@@ -242,7 +247,7 @@ def carregar_canais() -> tuple[list[Canal], dict[str, Canal], dict[str, set[str]
             for variante in (norm_text(nome), norm_text(clean_channel_name(nome))):
                 if variante:
                     por_nome[variante].add(canal.tvg_id)
-    return canais, por_tvg, por_nome, len(entries)
+    return canais, por_tvg, por_nome, total_entradas
 
 
 def ids_por_nome(por_nome: dict[str, set[str]], nome: str) -> set[str]:
@@ -740,9 +745,9 @@ def escrever_saidas(
         "url_publica": EPG_URL,
         "url_gzip": PAGES_URL + "epg/brasil.xml.gz",
         "url_cobertura": EPG_COBERTURA_URL,
-        "total_entradas_ampliada": total_entradas,
+        "total_entradas_lista": total_entradas,
         "entradas_com_epg": entradas_com_epg,
-        "total_canais_ampliada": len(ctx.canais),
+        "total_canais_lista": len(ctx.canais),
         "canais_com_epg": len(escolhidos),
         "canais_sem_epg": len(ctx.canais) - len(escolhidos),
         "total_programas": total_programas,
@@ -779,7 +784,7 @@ def main() -> int:
         inicio=agora - JANELA_PASSADO,
         fim=agora + JANELA_FUTURO,
     )
-    print(f"  Entradas na Ampliada: {total_entradas} ({len(canais)} tvg-ids únicos)")
+    print(f"  Entradas de TV na Lista Completa: {total_entradas} ({len(canais)} tvg-ids únicos; rádios fora do EPG)")
 
     fontes = [
         ("ebc", lambda: fonte_ebc(ctx)),
@@ -820,8 +825,8 @@ def main() -> int:
               + (f" (+{len(ignorados) - 8})" if len(ignorados) > 8 else ""))
     cobertura = escrever_saidas(ctx, escolhidos, total_entradas)
     print(
-        f"  EPG: {cobertura['canais_com_epg']}/{cobertura['total_canais_ampliada']} tvg-ids "
-        f"({cobertura['entradas_com_epg']}/{cobertura['total_entradas_ampliada']} entradas), "
+        f"  EPG: {cobertura['canais_com_epg']}/{cobertura['total_canais_lista']} tvg-ids "
+        f"({cobertura['entradas_com_epg']}/{cobertura['total_entradas_lista']} entradas de TV), "
         f"{cobertura['total_programas']} programas"
     )
     print(f"  Fontes: {cobertura['fontes']}")

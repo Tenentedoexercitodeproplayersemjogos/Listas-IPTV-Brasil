@@ -6,7 +6,7 @@
 
 - **Brasil-PT-BR-Oficial-Publico.m3u**: 32 entradas
 - **Brasil-PT-BR-Portais-Oficiais.m3u**: 84 entradas
-- **Brasil-PT-BR-Ampliada.m3u**: 362 entradas
+- **Brasil-PT-BR-Completa.m3u**: 364 entradas
 - **Radios-PT-BR.m3u**: 5 entradas
 
 ## Fontes Processadas (apenas Brasil)
@@ -33,7 +33,8 @@
 - Gerado por `scripts/gerar_epg_br.py` no workflow do GitHub Pages (sem dependências externas).
 - XMLTV público: https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/brasil.xml (gzip: https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/brasil.xml.gz).
 - Cobertura real e lista de canais sem grade: https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/cobertura.json.
-- Cabeçalho das M3U de TV: `#EXTM3U url-tvg="..." x-tvg-url="..."`; os IDs do XMLTV coincidem com os `tvg-id` das listas.
+- Listas padrão (raiz de `listas-prontas/` e `por-categoria/`): cabeçalho `#EXTM3U` sem EPG embutido, para o usuário configurar o guia que preferir.
+- Versões com EPG (`listas-prontas/com-epg/`): cabeçalho `#EXTM3U url-tvg="..." x-tvg-url="..."`; os IDs do XMLTV coincidem com os `tvg-id` das listas.
 - O EPG não altera as listas nem inclui canais: apenas gera grade para os `tvg-id` já existentes.
 
 ## Critérios de Filtragem
@@ -45,7 +46,7 @@
 - **Credenciais**: detecta URLs com `username=.../password=...` ou paths Xtream.
 - **Conteúdo adulto**: detecta por palavras-chave no nome/grupo.
 - **Fontes estritas preservadas**: bitinfinitus, iptv-com, Free-TV, EzeBRdev — mantêm suas entradas originais. A curadoria própria também é tratada como estrita, mas passa por uma checagem de sanidade com os filtros de fontes mistas.
-- **Curadoria própria (streams oficiais verificados)**: TVE Bahia (IRDEB), TVE RS (Procergs), TCM 10 HD (Mossoró/RN), SIC TV (Rondônia), Canal Rural, Canal do Boi e AgroCanal (SBA/Equipea), além do stream oficial da AgroBrasil TV (com `#EXTVLCOPT:http-referrer`). URLs conferidas em 31/12/2026. Na Oficial, a AgroBrasil TV (já listada via Free-TV) tem a URL fora do ar substituída por esse stream oficial; os demais canais regionais/agro entram apenas na Ampliada.
+- **Curadoria própria (streams oficiais verificados)**: TVE Bahia (IRDEB), TVE RS (Procergs), TCM 10 HD (Mossoró/RN), SIC TV (Rondônia), Canal Rural, Canal do Boi e AgroCanal (SBA/Equipea), além do stream oficial da AgroBrasil TV (com `#EXTVLCOPT:http-referrer`). URLs conferidas em 31/12/2026. Na Oficial, a AgroBrasil TV (já listada via Free-TV) tem a URL fora do ar substituída por esse stream oficial; os demais canais regionais/agro entram apenas na Lista Completa.
 - **Exceções de filtro**: `TCM 10 HD` não é o canal pago TCM/Turner; `SIC TV` é a emissora de Rondônia, não a SIC de Portugal.
 
 ## Deduplicação

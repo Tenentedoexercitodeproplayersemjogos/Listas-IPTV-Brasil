@@ -1,0 +1,11 @@
+#EXTM3U url-tvg="https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/brasil.xml" x-tvg-url="https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/brasil.xml"
+#EXTINF:-1 tvg-id="alpha-fm-goi-nia" tvg-name="Alpha FM | Goiânia" tvg-logo="https://i.imgur.com/XKDj8Qh.png" group-title="Rádios" tvg-language="Portuguese" tvg-country="BR" fonte="helenfernanda-radios" grupo-original="Brasil: rádios" tipo="radio",Alpha FM | Goiânia
+https://ice.fabricahost.com.br/alphafm1021
+#EXTINF:-1 tvg-id="cultura-do-par" tvg-name="Cultura do Pará" tvg-logo="https://i.imgur.com/vfYMS0k.png" group-title="Rádios" tvg-language="Portuguese" tvg-country="BR" fonte="helenfernanda-radios" grupo-original="Brasil: rádios" tipo="radio",Cultura do Pará
+https://www.portalcultura.com.br/playerhtml/funtelpa/radio_funtelpa/playlist.m3u8
+#EXTINF:-1 tvg-id="r-dio-ufrgs-rs-brasil" tvg-name="Rádio UFRGS | RS Brasil" tvg-logo="https://i.imgur.com/DPsqixB.png" group-title="Rádios" tvg-language="Portuguese" tvg-country="BR" fonte="helenfernanda-radios" grupo-original="Brasil: rádios" tipo="radio",Rádio UFRGS | RS Brasil
+http://radioaovivo.ufrgs.br:8000/stream.mp3
+#EXTINF:-1 tvg-id="CatveFM.br" tvg-name="Catve FM" tvg-logo="https://i.imgur.com/w89yw36.png" group-title="Rádios" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="radio",Catve FM
+https://5b33b873179a2.streamlock.net:1443/radiocamera/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="TikTokRadioBrasil.br" tvg-name="TikTok Radio Brasil" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/f4/TikTok_Radio.svg" group-title="Rádios" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Música" tipo="radio",TikTok Radio Brasil
+https://jmp2.uk/plu-63dac32bda711800088a2ba3.m3u8

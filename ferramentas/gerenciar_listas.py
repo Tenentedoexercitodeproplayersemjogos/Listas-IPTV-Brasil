@@ -17,7 +17,7 @@ def cmd_resumo(_):
         print(f"{f.name:45}  total={len(es):4}  streams={streams:4}  portals={portals:4}")
 
 def cmd_validar(args):
-    f = LISTAS_DIR / args[0] if args else LISTAS_DIR / "Brasil-PT-BR-Ampliada.m3u"
+    f = LISTAS_DIR / args[0] if args else LISTAS_DIR / "Brasil-PT-BR-Completa.m3u"
     es = parse_m3u_file(f)
     print(f"Validando {f.name} ({len(es)} entradas)...")
     seen = {}

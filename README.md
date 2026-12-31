@@ -8,9 +8,9 @@ separadas por origem e com listas prontas para uso direto.
 <!-- LISTAS:INICIO -->
 ## 🔗 Links prontos para copiar
 
-Copie o link da lista e cole no campo **M3U URL / Playlist URL** do seu player.
+Copie o link da lista e cole no campo **M3U URL / Playlist URL** do seu player. Os links abaixo são a versão **padrão (sem EPG no cabeçalho)** — assim você usa o guia que preferir, sem ficar preso ao guia do projeto.
 
-🌐 **Página com todos os links e botões de copiar:** https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/
+🌐 **Página com todos os links, botões de copiar e a opção “Com EPG embutido”:** https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/
 
 ### Brasil — Canais Públicos/Oficiais (32 canais)
 
@@ -24,10 +24,10 @@ https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IP
 https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Brasil-PT-BR-Portais-Oficiais.m3u
 ```
 
-### Brasil — Lista Ampliada (362 canais)
+### Brasil — Lista Completa (364 canais)
 
 ```text
-https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Brasil-PT-BR-Ampliada.m3u
+https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Brasil-PT-BR-Completa.m3u
 ```
 
 ### Rádios PT-BR (5 canais)
@@ -36,9 +36,9 @@ https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IP
 https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Radios-PT-BR.m3u
 ```
 
-### Por categoria (12 listas)
+### Por categoria (13 listas)
 
-As versões por categoria e as versões sem EPG no cabeçalho estão na página acima e no índice JSON:
+As versões por categoria (também sem EPG no cabeçalho) e as versões com EPG embutido estão na página acima e no índice JSON:
 
 ```text
 https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas.json
@@ -56,10 +56,10 @@ Listas-IPTV-Brasil/
 ├── listas-prontas/
 │   ├── Brasil-PT-BR-Oficial-Publico.m3u        # 32 canais públicos/oficiais (streams diretos)
 │   ├── Brasil-PT-BR-Portais-Oficiais.m3u       # 84 portais/YouTube oficiais (EzeBRdev + Free-TV)
-│   ├── Brasil-PT-BR-Ampliada.m3u               # Oficial + comunitárias/regionais filtradas (362 streams)
-│   ├── Radios-PT-BR.m3u                        # Rádios PT-BR
-│   ├── por-categoria/                          # Listas por gênero (Filmes, Esportes, Notícias, etc.)
-│   └── sem-epg/                                # Cópias das listas de TV sem EPG no cabeçalho (para usar EPG próprio)
+│   ├── Brasil-PT-BR-Completa.m3u               # Lista completa: TV (Oficial + comunitárias/regionais filtradas) + rádios (364 entradas)
+│   ├── Radios-PT-BR.m3u                        # Apenas rádios PT-BR (5 entradas)
+│   ├── por-categoria/                          # Lista Completa por gênero (Filmes, Esportes, Notícias, Rádios, etc.) — padrão sem EPG
+│   └── com-epg/                                # Versões opcionais das listas de TV com o EPG do projeto embutido no cabeçalho
 ├── scripts/              # Pipeline das listas e gerador do EPG (gerar_epg_br.py)
 ├── epg/                  # EPG gerado no deploy (não versionado): brasil.xml(.gz) e cobertura.json
 ├── ferramentas/          # Catálogo de ferramentas de gestão/validação (NÃO players)
@@ -74,8 +74,12 @@ Listas-IPTV-Brasil/
 
 - **Brasil-PT-BR-Oficial-Publico.m3u**: 32 entradas
 - **Brasil-PT-BR-Portais-Oficiais.m3u**: 84 entradas
-- **Brasil-PT-BR-Ampliada.m3u**: 362 entradas
+- **Brasil-PT-BR-Completa.m3u**: 364 entradas
 - **Radios-PT-BR.m3u**: 5 entradas
+
+A **Lista Completa** reúne os canais de TV da Oficial, os comunitários/regionais filtrados e as rádios; as listas por categoria saem dela. Os **Portais Oficiais** ficam separados porque são páginas/YouTube, não streams diretos.
+
+> **EPG:** os links padrão vêm **sem EPG no cabeçalho** para você usar o guia que preferir (assim o player não fica preso ao guia do projeto). As versões com o EPG do projeto embutido ficam em `listas-prontas/com-epg/` e também aparecem como “Com EPG embutido” na página.
 
 ## 📺 EPG (Guia de Programação)
 
@@ -100,9 +104,10 @@ https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/co
 ```
 
 - **Fontes e detalhes técnicos:** `ferramentas/EPG-E-RECURSOS.md`
-- **Sem EPG no cabeçalho (para usar o seu próprio guia):** `listas-prontas/sem-epg/`
+- **Padrão sem EPG no cabeçalho:** todas as listas em `listas-prontas/` e `listas-prontas/por-categoria/` vêm com `#EXTM3U` simples, para você usar o guia que preferir.
+- **Com o EPG do projeto embutido (opcional):** `listas-prontas/com-epg/` traz as mesmas listas de TV com `url-tvg` e `x-tvg-url` no cabeçalho apontando para o XMLTV.
 
-As listas de TV já trazem `url-tvg` e `x-tvg-url` no cabeçalho `#EXTM3U` apontando para o XMLTV, e os `<channel id>` do EPG são exatamente os `tvg-id` das listas. Só são usadas fontes públicas, gratuitas e legais (EBC/TV Brasil, Rede Século 21, TV UFOP, mi.tv, Pluto TV BR, Samsung TV Plus BR e Plex), filtradas pelos canais já presentes nas listas. Canais sem grade pública ficam de fora e aparecem em `cobertura.json`; entradas com o mesmo `tvg-id` compartilham a mesma grade.
+As versões em `listas-prontas/com-epg/` trazem `url-tvg` e `x-tvg-url` no cabeçalho `#EXTM3U` apontando para o XMLTV, e os `<channel id>` do EPG são exatamente os `tvg-id` das listas. Só são usadas fontes públicas, gratuitas e legais (EBC/TV Brasil, Rede Século 21, TV UFOP, mi.tv, Pluto TV BR, Samsung TV Plus BR e Plex), filtradas pelos canais já presentes nas listas. Canais sem grade pública ficam de fora e aparecem em `cobertura.json`; entradas com o mesmo `tvg-id` compartilham a mesma grade.
 
 ## ⏰ Atualização
 
@@ -111,7 +116,7 @@ As listas e o EPG são atualizados automaticamente **todos os dias às 23:59 e �
 ## Fontes Principais
 
 ### Estritas / Curadas
-- **Curadoria própria (streams oficiais verificados)**: TVE Bahia (IRDEB), TVE RS (Procergs), TCM 10 HD (Mossoró/RN), SIC TV (Rondônia), Canal Rural, Canal do Boi e AgroCanal (SBA/Equipea), além do stream oficial da AgroBrasil TV. TVE Bahia e TVE RS entram na Oficial e na Ampliada; a AgroBrasil TV também aparece na Oficial (substituindo a URL fora do ar vinda da Free-TV), e os demais canais regionais/agro entram apenas na Ampliada.
+- **Curadoria própria (streams oficiais verificados)**: TVE Bahia (IRDEB), TVE RS (Procergs), TCM 10 HD (Mossoró/RN), SIC TV (Rondônia), Canal Rural, Canal do Boi e AgroCanal (SBA/Equipea), além do stream oficial da AgroBrasil TV. TVE Bahia e TVE RS entram na Oficial e na Lista Completa; a AgroBrasil TV também aparece na Oficial (substituindo a URL fora do ar vinda da Free-TV), e os demais canais regionais/agro entram apenas na Lista Completa.
 - **bitinfinitus/public-domain-catalog**: 10 canais públicos (TV Brasil, Canal Gov, TV Cultura, TV Senado, TV Câmara, TV Justiça, Canal Educação, Futura, TVE RS — original rotulado como TVE Bahia/IRDEB — e TV Cultura Pará).
 - **iptv-com/iptv**: 16 canais comunitários/regionais (Canal Sete, Canal UOL, Chroma TV, Cinturão Verde, Conexão TV, Fala Litoral, Fonte TV, MBC Brasil TV, Nova Era TV, TV Clube, TV Comunitária, TV Mais Maricá, TV Passo Fundo, TV Terceiro Anjo, TV Viçosa, Unisul TV).
 - **Free-TV/IPTV**: 8 streams diretos BR usados (COM Brasil, Futura, Record News, ISTV, Rede Brasil, TV Câmara, TVE RS, TV Cultura; a AgroBrasil TV da fonte é substituída pelo stream oficial da curadoria) + 2 YouTube (SBT, RBC).
@@ -127,13 +132,14 @@ As listas e o EPG são atualizados automaticamente **todos os dias às 23:59 e �
 
 ## ⚠️ Avisos Importantes
 
+- **EPG padrão:** as listas padrão vêm sem EPG no cabeçalho para não prender o guia do player; para usar o EPG do projeto automaticamente, pegue a versão “Com EPG embutido” em `listas-prontas/com-epg/`; para o seu próprio guia, use a lista padrão e configure o XMLTV no app.
 - **EzeBRdev = Portais/YouTube**: não são streams M3U diretos; abrem no navegador/app YouTube.
 - **Free-TV YouTube**: SBT e RBC existem apenas como links YouTube.
 - **Curadoria própria**: os canais TVE Bahia, TVE RS, TCM 10 HD, SIC TV, Canal Rural, Canal do Boi, AgroCanal e AgroBrasil TV usam URLs oficiais das emissoras/plataformas (IRDEB, Procergs, TCM, Parecis/Stream, Cloudecast/Canal Rural, Equipea/SBA, live.agrobrasiltv.com.br), conferidas em 31/12/2026. Disponibilidade pode mudar sem aviso.
 - **AgroBrasil TV exige Referer**: o stream oficial só responde com `Referer: https://live.agrobrasiltv.com.br/ao-vivo.html`; a lista traz `#EXTVLCOPT:http-referrer=...` antes da URL. Funciona em VLC, Kodi, OTT Navigator e players que respeitam `#EXTVLCOPT`; em apps que ignoram essa diretiva, use o link oficial `https://live.agrobrasiltv.com.br/ao-vivo.html` (ou o YouTube oficial).
 - **Listas mistas**: canais comunitários/regionais podem ser retransmissões não oficiais; curadoria remove marcas pagas/hosts conhecidos, mas **não garante autorização nem disponibilidade contínua**.
 - **Legalidade**: listas excluem canais de TV paga, VOD, adulto e credenciais conhecidos. Fontes mistas filtradas; fontes estritas declaradas como abertas/legais pelos autores; curadoria própria usa os streams oficiais divulgados pelas emissoras. Responsabilidade de uso é do usuário.
-- **Atributos M3U**: `tvg-id`, `tvg-name`, `tvg-logo`, `group-title` (PT-BR), `tvg-language`, `tvg-country`, `fonte`, `grupo-original`, `tipo` (`stream` ou `portal`).
+- **Atributos M3U**: `tvg-id`, `tvg-name`, `tvg-logo`, `group-title` (PT-BR), `tvg-language`, `tvg-country`, `fonte`, `grupo-original`, `tipo` (`stream`, `portal` ou `radio`).
 
 ## Ferramentas de Apoio
 

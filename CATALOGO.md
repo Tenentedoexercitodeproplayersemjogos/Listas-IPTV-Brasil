@@ -256,10 +256,10 @@
 - **Por fonte**: {'ezebrdev-portais': 82, 'free-tv-brasil': 2}
 - **Por categoria**: {'TV Pública, Educativa e Cultura': 8, 'Outros': 12, 'TV Legislativa e Justiça': 35, 'TV Aberta, Regional e Comunitária': 25, 'Entretenimento e Variedades': 4}
 
-### Brasil-PT-BR-Ampliada.m3u (362 entradas)
-- **Por fonte**: {'curadoria-publicos-br': 2, 'curadoria-regionais-br': 6, 'bitinfinitus-br': 9, 'iptv-com-brasil': 16, 'free-tv-brasil': 4, 'helenfernanda-brasil': 85, 'samuelsantos-brasil': 86, 'barretospti-brasil': 40, '0uand-brasil': 107, 'nexonic-brasil': 1, 'iptv-org-brasil': 6}
-- **Por categoria**: {'TV Pública, Educativa e Cultura': 16, 'TV Aberta, Regional e Comunitária': 14, 'TV Legislativa e Justiça': 7, 'Entretenimento e Variedades': 159, 'Religioso': 27, 'Notícias': 18, 'Filmes e Séries': 61, 'Documentários e Natureza': 12, 'Esportes': 11, 'Infantil e Animação': 23, 'Música': 6, 'Outros': 8}
+### Brasil-PT-BR-Completa.m3u (364 entradas)
+- **Por fonte**: {'curadoria-publicos-br': 2, 'curadoria-regionais-br': 6, 'bitinfinitus-br': 9, 'iptv-com-brasil': 16, 'free-tv-brasil': 4, 'helenfernanda-brasil': 84, 'samuelsantos-brasil': 86, 'barretospti-brasil': 40, '0uand-brasil': 107, 'nexonic-brasil': 1, 'iptv-org-brasil': 6, 'helenfernanda-radios': 3}
+- **Por categoria**: {'TV Pública, Educativa e Cultura': 15, 'TV Aberta, Regional e Comunitária': 14, 'TV Legislativa e Justiça': 7, 'Entretenimento e Variedades': 159, 'Religioso': 27, 'Notícias': 18, 'Filmes e Séries': 61, 'Documentários e Natureza': 12, 'Esportes': 11, 'Infantil e Animação': 23, 'Música': 4, 'Outros': 8, 'Rádios': 5}
 
 ### Radios-PT-BR.m3u (5 entradas)
 - **Por fonte**: {'helenfernanda-radios': 3, 'samuelsantos-brasil': 2}
-- **Por categoria**: {'Música': 4, 'TV Pública, Educativa e Cultura': 1}
+- **Por categoria**: {'Rádios': 5}
