@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/brasil.xml" x-tvg-url="https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/brasil.xml"
+#EXTM3U
 #EXTINF:-1 tvg-id="TraceBrazuca.fr" tvg-name="Trace Brazuca" tvg-logo="https://i.imgur.com/453JQfl.png" group-title="Brasil: lifestyle e realities" tvg-language="Portuguese" tvg-country="BR" fonte="helenfernanda-brasil" grupo-original="Brasil: lifestyle e realities" tipo="stream",Trace Brazuca
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-xiaomi/playlist.m3u8
 #EXTINF:-1 tvg-id="KpopTVPlay.br" tvg-name="KpopTV Play" tvg-logo="https://i.imgur.com/Tf0vweF.png" group-title="Música" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Música" tipo="stream",KpopTV Play

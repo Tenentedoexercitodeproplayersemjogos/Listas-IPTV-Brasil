@@ -3,9 +3,9 @@
 """Valida as listas geradas antes de commitar/publicar.
 
 Estrutura validada:
-- Padrão (raiz de listas-prontas/ e por-categoria/): #EXTM3U sem EPG no cabeçalho.
-- com-epg/ (espelhando a raiz e por-categoria/): mesmas entradas, cabeçalho com URL do EPG.
-- Radios-PT-BR.m3u: apenas versão padrão (rádios não têm EPG).
+- Padrão (raiz de listas-prontas/ e por-categoria/): cabeçalho com a URL do EPG do projeto.
+- sem-epg/ (espelhando a raiz e por-categoria/): mesmas entradas, cabeçalho #EXTM3U puro.
+- Radios-PT-BR.m3u: apenas versão padrão, sem EPG (rádios não têm grade).
 
 Uso:
     python3 scripts/validar_saida.py
@@ -22,8 +22,8 @@ import m3u_core as m  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 LISTAS = ROOT / "listas-prontas"
 POR_CATEGORIA = LISTAS / "por-categoria"
-COM_EPG = LISTAS / "com-epg"
-COM_EPG_CATEGORIA = COM_EPG / "por-categoria"
+SEM_EPG = LISTAS / "sem-epg"
+SEM_EPG_CATEGORIA = SEM_EPG / "por-categoria"
 
 MINIMOS = {
     "Brasil-PT-BR-Oficial-Publico.m3u": 20,
@@ -51,7 +51,7 @@ def validar_lista(caminho: Path, minimo: int = 1, exigir_epg: bool = False,
         if f'x-tvg-url="{m.EPG_URL}"' not in primeira:
             erros.append(f"{caminho.name}: cabeçalho sem x-tvg-url apontando para o EPG")
     if proibir_epg and primeira != "#EXTM3U":
-        erros.append(f"{caminho.name}: versão padrão deveria ter cabeçalho #EXTM3U puro (sem EPG)")
+        erros.append(f"{caminho.name}: versão sem EPG deveria ter cabeçalho #EXTM3U puro")
     entradas = m.parse_m3u_file(caminho)
     if len(entradas) < minimo:
         erros.append(f"{caminho.name}: apenas {len(entradas)} entradas (mínimo {minimo})")
@@ -74,18 +74,18 @@ def validar_lista(caminho: Path, minimo: int = 1, exigir_epg: bool = False,
     return erros
 
 
-def validar_par(padrao: Path, com_epg: Path, minimo: int = 1) -> list[str]:
-    """Valida a versão padrão (sem EPG) e a com EPG, conferindo que só o cabeçalho muda."""
-    erros = validar_lista(padrao, minimo, proibir_epg=True)
-    if not com_epg.is_file():
-        return erros + [f"{com_epg.relative_to(ROOT)} não existe"]
-    erros += validar_lista(com_epg, minimo, exigir_epg=True)
+def validar_par(padrao: Path, sem_epg: Path, minimo: int = 1) -> list[str]:
+    """Valida a versão padrão (com EPG) e a sem EPG, conferindo que só o cabeçalho muda."""
+    erros = validar_lista(padrao, minimo, exigir_epg=True)
+    if not sem_epg.is_file():
+        return erros + [f"{sem_epg.relative_to(ROOT)} não existe"]
+    erros += validar_lista(sem_epg, minimo, proibir_epg=True)
     if erros:
         return erros
     corpo_padrao = padrao.read_text(encoding="utf-8").split("\n", 1)[1]
-    corpo_epg = com_epg.read_text(encoding="utf-8").split("\n", 1)[1]
-    if corpo_padrao != corpo_epg:
-        erros.append(f"{com_epg.relative_to(ROOT)}: conteúdo difere da versão padrão")
+    corpo_sem = sem_epg.read_text(encoding="utf-8").split("\n", 1)[1]
+    if corpo_padrao != corpo_sem:
+        erros.append(f"{sem_epg.relative_to(ROOT)}: conteúdo difere da versão padrão")
     return erros
 
 
@@ -95,7 +95,7 @@ def main() -> int:
     for nome, minimo in MINIMOS.items():
         caminho = LISTAS / nome
         if nome in PRINCIPAIS_TV:
-            erros += validar_par(caminho, COM_EPG / nome, minimo)
+            erros += validar_par(caminho, SEM_EPG / nome, minimo)
         else:
             erros += validar_lista(caminho, minimo, proibir_epg=True)
 
@@ -103,22 +103,22 @@ def main() -> int:
     if not categorias:
         erros.append("nenhuma lista por categoria encontrada")
     for cat in categorias:
-        erros += validar_par(cat, COM_EPG_CATEGORIA / cat.name, 1)
+        erros += validar_par(cat, SEM_EPG_CATEGORIA / cat.name, 1)
 
-    # Garante que não há versões com EPG órfãs nas pastas.
-    if COM_EPG.is_dir():
+    # Garante que não há versões sem EPG órfãs nas pastas.
+    if SEM_EPG.is_dir():
         esperados_principais = set(PRINCIPAIS_TV)
-        for arq in COM_EPG.glob("*.m3u"):
+        for arq in SEM_EPG.glob("*.m3u"):
             if arq.name not in esperados_principais:
-                erros.append(f"com-epg/{arq.name}: versão com EPG sem lista principal correspondente")
-    if COM_EPG_CATEGORIA.is_dir():
+                erros.append(f"sem-epg/{arq.name}: versão sem EPG sem lista principal correspondente")
+    if SEM_EPG_CATEGORIA.is_dir():
         nomes_cat = {c.name for c in categorias}
-        for arq in COM_EPG_CATEGORIA.glob("*.m3u"):
+        for arq in SEM_EPG_CATEGORIA.glob("*.m3u"):
             if arq.name not in nomes_cat:
-                erros.append(f"com-epg/por-categoria/{arq.name}: versão com EPG sem categoria correspondente")
+                erros.append(f"sem-epg/por-categoria/{arq.name}: versão sem EPG sem categoria correspondente")
 
-    if (LISTAS / "sem-epg").exists():
-        erros.append("listas-prontas/sem-epg/ é estrutura antiga e não deve existir (o padrão agora é sem EPG)")
+    if (LISTAS / "com-epg").exists():
+        erros.append("listas-prontas/com-epg/ é estrutura antiga e não deve existir (o padrão agora é com EPG)")
 
     try:
         dados = json.loads((ROOT / "listas.json").read_text(encoding="utf-8"))
@@ -127,8 +127,8 @@ def main() -> int:
                 erros.append(f"listas.json: campo {chave!r} ausente")
         for item in dados.get("listas_principais", []):
             if item.get("arquivo") in PRINCIPAIS_TV:
-                if not item.get("url_com_epg_raw"):
-                    erros.append(f"listas.json: {item.get('arquivo')} sem url_com_epg_raw")
+                if not item.get("url_sem_epg_raw"):
+                    erros.append(f"listas.json: {item.get('arquivo')} sem url_sem_epg_raw")
                 if not item.get("url_raw"):
                     erros.append(f"listas.json: {item.get('arquivo')} sem url_raw")
     except (OSError, ValueError) as exc:
@@ -152,7 +152,7 @@ def main() -> int:
             print(f"  ... e mais {len(erros) - 50} erro(s)")
         return 1
     total = sum(len(m.parse_m3u_file(LISTAS / n)) for n in MINIMOS)
-    print(f"OK: validação passou ({len(MINIMOS)} listas principais, {len(categorias)} categorias, {total} entradas principais; padrão sem EPG + com-epg conferem)")
+    print(f"OK: validação passou ({len(MINIMOS)} listas principais, {len(categorias)} categorias, {total} entradas principais; padrão com EPG + sem-epg conferem)")
     return 0
 
 

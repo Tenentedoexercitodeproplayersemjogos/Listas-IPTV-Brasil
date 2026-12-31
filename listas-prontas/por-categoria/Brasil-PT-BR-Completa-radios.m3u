@@ -1,4 +1,4 @@
-#EXTM3U
+#EXTM3U url-tvg="https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/brasil.xml" x-tvg-url="https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/brasil.xml"
 #EXTINF:-1 tvg-id="alpha-fm-goi-nia" tvg-name="Alpha FM | Goiânia" tvg-logo="https://i.imgur.com/XKDj8Qh.png" group-title="Rádios" tvg-language="Portuguese" tvg-country="BR" fonte="helenfernanda-radios" grupo-original="Brasil: rádios" tipo="radio",Alpha FM | Goiânia
 https://ice.fabricahost.com.br/alphafm1021
 #EXTINF:-1 tvg-id="cultura-do-par" tvg-name="Cultura do Pará" tvg-logo="https://i.imgur.com/vfYMS0k.png" group-title="Rádios" tvg-language="Portuguese" tvg-country="BR" fonte="helenfernanda-radios" grupo-original="Brasil: rádios" tipo="radio",Cultura do Pará
