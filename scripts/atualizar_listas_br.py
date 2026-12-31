@@ -18,7 +18,7 @@ from m3u_core import (
     normalize_url, url_dedup_key, is_direct_stream, is_youtube, sanitize_attr, url_host
 )
 from filtros import br_mixed_reason
-from fontes_manifesto import ARQUIVOS, REPOS, FONTES_EXCLUIDAS, FERRAMENTAS, EPG_RECURSOS, DATA_COLETA
+from fontes_manifesto import ARQUIVOS, REPOS, FONTES_EXCLUIDAS, FERRAMENTAS, EPG_RECURSOS, EPG_ENDPOINTS, DATA_COLETA
 
 ROOT = Path(__file__).resolve().parent.parent
 CACHE = ROOT / "dados" / "cache"
@@ -639,9 +639,9 @@ def generate_fontes_nao_incluidas():
         "# Fontes Avaliadas e Não Incluídas",
         f"**Data:** {DATA_COLETA}",
         "",
-        "Repositórios GitHub avaliados durante a coleta e **excluídos** das listas finais, com motivos.",
+        "Fontes (repositórios, listas e EPGs) avaliadas durante a coleta e **excluídas** das listas finais, com motivos.",
         "",
-        "| Repositório | Estrelas | Motivo |",
+        "| Fonte | Estrelas | Motivo |",
         "|-------------|----------|--------|",
     ]
     for f in FONTES_EXCLUIDAS:
@@ -734,7 +734,8 @@ def generate_ferramentas():
     ferr_json = {
         "data_coleta": DATA_COLETA,
         "ferramentas": FERRAMENTAS,
-        "epg_recursos": EPG_RECURSOS
+        "epg_recursos": EPG_RECURSOS,
+        "epg_endpoints": EPG_ENDPOINTS
     }
     (FERR_DIR / "catalogo-ferramentas.json").write_text(
         json.dumps(ferr_json, ensure_ascii=False, indent=2), encoding="utf-8")
@@ -751,16 +752,29 @@ def generate_ferramentas():
         lines.append(f"- **URL**: {r['url']} | ★{r['estrelas']} | {r['licenca']}")
         lines.append(f"- **Descrição**: {r['descricao']}")
         lines.append("")
-    
+
     lines += [
+        "## Endpoints XMLTV verificados (31/12/2026)",
+        "",
+        "| Fonte | URL | Status | Observação |",
+        "|---|---|---|---|",
+    ]
+    for ep in EPG_ENDPOINTS:
+        lines.append(f"| {ep['nome']} | {ep['url']} | {ep['status']} | {ep['observacao']} |")
+
+    lines += [
+        "",
+        "> Estes endpoints são guias XMLTV (não são playlists). Vários são multi-país; use apenas os ids correspondentes aos canais da sua lista.",
+        "",
         "## Como usar EPG com as listas",
         "",
-        "1. Gere o XMLTV com `iptv-org/epg` ou `iptv-com/epg` apontando para os `tvg-id` das listas.",
+        "1. Gere o XMLTV com `iptv-org/epg` apontando para os `tvg-id` das listas, ou use um dos endpoints verificados acima (ex.: PlutoTV/br.xml, SamsungTVPlus/br.xml).",
         "2. No player (TiviMate, IPTV Smarters, etc.), configure a URL do XMLTV junto com a M3U.",
         "3. Para `iptv-org/epg`: `npm run grab --- --sites=br --channels=...` (filtre pelos ids das nossas listas).",
+        "4. O `iptv-com/epg` ainda não publicou o guia `guides/brazil.xml` (404 em 31/12/2026); acompanhe o repositório antes de configurar.",
         "",
         "## Sites de programação brasileiros conhecidos",
-        "- RTP (rtp.pt), Canal Gov, TV Brasil, TV Cultura, TV Senado, TV Câmara,",
+        "- Canal Gov, TV Brasil, TV Cultura, TV Senado, TV Câmara,",
         "- Pluto TV Brasil (guias FAST), Guia TV (guia.tv.br), Zap (zap.com.br),",
         "- Canais legislativos (camara.leg.br, senado.leg.br, almg.gov.br, etc.).",
     ]

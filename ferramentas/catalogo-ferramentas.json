@@ -158,8 +158,15 @@
       "nome": "iptv-com/epg",
       "url": "https://github.com/iptv-com/epg",
       "estrelas": 10,
-      "descricao": "Projeto brasileiro de EPG/listas curadas para canais abertos, regionais e legislativos.",
+      "descricao": "Projeto brasileiro de EPG (Unlicense), porém o guia guides/brazil.xml ainda não está publicado (404 em 31/12/2026); o repositório contém apenas EPG1.xml de exemplo.",
       "licenca": "Unlicense"
+    },
+    {
+      "nome": "matthuisman/i.mjh.nz",
+      "url": "https://github.com/matthuisman/i.mjh.nz",
+      "estrelas": 502,
+      "descricao": "Mirror do i.mjh.nz com EPG XMLTV para Pluto TV, Plex, Samsung TV Plus, Singtel e outros; tem endpoints por país (ex.: PlutoTV/br.xml, SamsungTVPlus/br.xml).",
+      "licenca": "Sem licença declarada"
     },
     {
       "nome": "Gabriel-A-Gama/GamaTV-EPG",
@@ -174,6 +181,62 @@
       "estrelas": 37,
       "descricao": "Guia de TV portuguesa para IPTV; parado desde 2021.",
       "licenca": "Sem licença declarada no cache"
+    }
+  ],
+  "epg_endpoints": [
+    {
+      "nome": "Pluto TV (todos os países)",
+      "url": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/PlutoTV/all.xml",
+      "status": "HTTP 200",
+      "observacao": "Arquivo grande (~67 MB)."
+    },
+    {
+      "nome": "Pluto TV Brasil",
+      "url": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/PlutoTV/br.xml",
+      "status": "HTTP 200",
+      "observacao": "~4 MB; recomendado para canais Pluto TV Brasil."
+    },
+    {
+      "nome": "Plex (todos os países)",
+      "url": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Plex/all.xml",
+      "status": "HTTP 200",
+      "observacao": "~24 MB; não há Plex/br.xml."
+    },
+    {
+      "nome": "Samsung TV Plus Brasil",
+      "url": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SamsungTVPlus/br.xml",
+      "status": "HTTP 200",
+      "observacao": "~6 MB; all.xml retorna 404 (usar all.xml.gz)."
+    },
+    {
+      "nome": "Samsung TV Plus (todos, gzip)",
+      "url": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SamsungTVPlus/all.xml.gz",
+      "status": "HTTP 200",
+      "observacao": "~25 MB compactado."
+    },
+    {
+      "nome": "Singtel",
+      "url": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Singtel/epg.xml",
+      "status": "HTTP 200",
+      "observacao": "~9,4 MB."
+    },
+    {
+      "nome": "Stirr",
+      "url": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Stirr/all.xml",
+      "status": "HTTP 404",
+      "observacao": "Diretório removido do mirror."
+    },
+    {
+      "nome": "iptv-com/epg Brasil",
+      "url": "https://raw.githubusercontent.com/iptv-com/epg/main/guides/brazil.xml",
+      "status": "HTTP 404",
+      "observacao": "Guia ainda não publicado pelo projeto."
+    },
+    {
+      "nome": "Bevy.be Brasil",
+      "url": "https://www.bevy.be/bevyfiles/brazil.xml",
+      "status": "HTTP 404",
+      "observacao": "Endpoint não disponível em 31/12/2026."
     }
   ]
 }

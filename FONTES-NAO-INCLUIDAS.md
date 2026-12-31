@@ -1,11 +1,17 @@
 # Fontes Avaliadas e Não Incluídas
 **Data:** 2026-12-31
 
-Repositórios GitHub avaliados durante a coleta e **excluídos** das listas finais, com motivos.
+Fontes (repositórios, listas e EPGs) avaliadas durante a coleta e **excluídas** das listas finais, com motivos.
 
-| Repositório | Estrelas | Motivo |
+| Fonte | Estrelas | Motivo |
 |-------------|----------|--------|
-| [Ramys/Iptv-Brasil-2027](https://github.com/Ramys/Iptv-Brasil-2027) | 1581 | Sem playlist M3U no repositório; README com credenciais/listas de terceiros e forte indício de conteúdo pirata (canais pagos, filmes e séries). |
+| [Ramys/Iptv-Brasil-2027](https://github.com/Ramys/Iptv-Brasil-2027) | 1585 | Playlists gigantes (Canais*.m3u8 com dezenas de milhares de entradas, ~76 MB) com credenciais Xtream embutidas, canais pagos (A&E, Globo etc.) e VOD; conteúdo pirata/retransmissão não autorizada. |
+| [LITUATUI/M3UPT](https://github.com/LITUATUI/M3UPT) | 710 | Lista legal de Portugal (m3upt.com/iptv) focada em canais portugueses/PALOP; das 16 entradas brasileiras identificadas, todas já estavam cobertas ou bloqueadas pela política (ex.: CNN Brasil é marca paga; Rádio Comercial Brasil é rádio portuguesa). |
+| [HerbertHe/iptv-sources](https://github.com/HerbertHe/iptv-sources) | 9127 | Agregador/mirror de fontes globais (epg.pw, iptv-org, projetos chineses) sem playlist própria focada no Brasil; fora do escopo Brazil-only. |
+| [romaxa55/world_ip_tv](https://github.com/romaxa55/world_ip_tv) | 184 | Lista global agregada (13,4 mil canais); o grupo Brazil mistura canais pagos, hosts bloqueados e feeds estrangeiros. Dos 29 candidatos novos, nenhum se confirmou legal/aberto. |
+| [matthuisman/i.mjh.nz](https://github.com/matthuisman/i.mjh.nz) | 502 | Apenas EPG XMLTV (Pluto TV, Plex, Samsung TV Plus, Singtel), não é playlist. Endpoints verificados em 31/12/2026; Samsung all.xml e Stirr all.xml retornam 404 (usar br.xml / all.xml.gz). |
+| [Bevy.be (EPG Brasil)](https://www.bevy.be/bevyfiles/brazil.xml) | ? | Apenas EPG XMLTV brasileiro, não é playlist; URL retorna 404 em 31/12/2026. |
+| [iptv-com/epg](https://github.com/iptv-com/epg) | 10 | Apenas EPG (em desenvolvimento); guides/brazil.xml ainda não foi publicado (404 em 31/12/2026) e o repositório contém só EPG1.xml de exemplo. |
 | [Maurovsky/IPTV_BR](https://github.com/Maurovsky/IPTV_BR) | 15 | Listas com credenciais Xtream e canais da Globo (TV paga/retransmissão não autorizada). |
 | [xKzin/IPTV-Brazuka](https://github.com/xKzin/IPTV-Brazuka) | 95 | Lista de canais pagos/piratas e VOD; sem declaração de legalidade. |
 | [pedrofracassi/lista-iptv](https://github.com/pedrofracassi/lista-iptv) | 42 | Lista antiga com canais pagos/retransmissões sem comprovação de origem; não passou no critério de legalidade. |
