@@ -5,6 +5,12 @@ https://jmp2.uk/plu-633dc392e0282400071b0d39.m3u8
 https://jmp2.uk/plu-656f389c3944b60008e5bdab.m3u8
 #EXTINF:-1 tvg-id="625464a945b6a200079257d1" tvg-name="Death Note" tvg-logo="https://images.pluto.tv/channels/625464a945b6a200079257d1/colorLogoPNG.png" group-title="Infantil" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Infantil" tipo="stream",Death Note
 https://jmp2.uk/plu-625464a945b6a200079257d1.m3u8
+#EXTINF:-1 tvg-id="65d9167818036500080e8780" tvg-name="Hunter x Hunter" tvg-logo="https://images.pluto.tv/channels/65d9167818036500080e8780/colorLogoPNG.png" group-title="Infantil" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Infantil" tipo="stream",Hunter x Hunter
+https://jmp2.uk/plu-65d9167818036500080e8780.m3u8
+#EXTINF:-1 tvg-id="66b26681d2d50d00083abe8b" tvg-name="Inuyasha" tvg-logo="https://images.pluto.tv/channels/66b26681d2d50d00083abe8b/colorLogoPNG.png" group-title="Infantil" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Infantil" tipo="stream",Inuyasha
+https://jmp2.uk/plu-66b26681d2d50d00083abe8b.m3u8
+#EXTINF:-1 tvg-id="66c7982f6838ee00085f0d24" tvg-name="JoJo’s Bizarre Adventure" tvg-logo="https://images.pluto.tv/channels/66c7982f6838ee00085f0d24/colorLogoPNG.png" group-title="Infantil" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Infantil" tipo="stream",JoJo’s Bizarre Adventure
+https://jmp2.uk/plu-66c7982f6838ee00085f0d24.m3u8
 #EXTINF:-1 tvg-id="AWTV.br" tvg-name="AWTV" tvg-logo="https://i.imgur.com/2tdMyef.png" group-title="TV ao vivo" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="TV ao vivo" tipo="stream",AWTV
 https://awtv.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="1001Noites.br" tvg-name="1001 Noites" tvg-logo="https://i.imgur.com/dWA9y2J.png" group-title="TV ao vivo" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="TV ao vivo" tipo="stream",1001 Noites
@@ -63,6 +69,8 @@ https://jmp2.uk/plu-61b790b985706b00072cb797.m3u8
 https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8
 #EXTINF:-1 tvg-id="ClassiqueTV.br" tvg-name="Classique TV" tvg-logo="https://i.imgur.com/rHxcraT.png" group-title="Canais de filmes" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Canais de filmes" tipo="stream",Classique TV
 https://stmv1.srvif.com/classique/classique/playlist.m3u8
+#EXTINF:-1 tvg-id="633dcebd80386500074a2461" tvg-name="Filmelier TV" tvg-logo="https://images.pluto.tv/channels/633dcebd80386500074a2461/colorLogoPNG.png" group-title="Canais de filmes" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Canais de filmes" tipo="stream",Filmelier TV
+https://jmp2.uk/plu-633dcebd80386500074a2461.m3u8
 #EXTINF:-1 tvg-id="5f171d3442a0500007362f22" tvg-name="Filmes Suspense" tvg-logo="https://images.pluto.tv/channels/5f171d3442a0500007362f22/colorLogoPNG.png" group-title="Canais de filmes" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Canais de filmes" tipo="stream",Filmes Suspense
 https://jmp2.uk/plu-5f171d3442a0500007362f22.m3u8
 #EXTINF:-1 tvg-id="MyTimeMovieNetwork.br" tvg-name="MyTime Movie Network" tvg-logo="https://i.imgur.com/aiGQtzI.png" group-title="Canais de filmes" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Canais de filmes" tipo="stream",MyTime Movie Network
@@ -81,18 +89,20 @@ https://5b33b873179a2.streamlock.net:1443/radiocamera/livestream/playlist.m3u8
 https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="Catve2.br@SD" tvg-name="Catve2" tvg-logo="https://i.imgur.com/qiVfsfB.png" group-title="TV ao vivo" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="TV ao vivo" tipo="stream",Catve2
 https://5b33b873179a2.streamlock.net:1443/catve2/catve2/playlist.m3u8
-#EXTINF:-1 tvg-id="COMBrasil.br@SD" tvg-name="COM Brasil" tvg-logo="https://i.imgur.com/GrjGwKM.png" group-title="TV ao vivo" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="TV ao vivo" tipo="stream",COM Brasil
-https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/NewCo/New_Brasil_BR/New_Brasil.m3u8
 #EXTINF:-1 tvg-id="ConexaoTV.br@SD" tvg-name="Conexão TV" tvg-logo="https://i.imgur.com/CJ9SPsZ.png" group-title="TV ao vivo" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="TV ao vivo" tipo="stream",Conexão TV
 https://5ffab78b24f94.streamlock.net/conexaotv/conexaotv/playlist.m3u8
 #EXTINF:-1 tvg-id="FalaLitoral.br@SD" tvg-name="Fala Litoral" tvg-logo="https://i.imgur.com/NF6PL8O.png" group-title="TV ao vivo" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="TV ao vivo" tipo="stream",Fala Litoral
 https://5c483b9d1019c.streamlock.net/falalitoraltv/falalitoraltv/playlist.m3u8
 #EXTINF:-1 tvg-id="RecordTVInteriorSP.br" tvg-name="RecordTV Interior SP" tvg-logo="https://i.imgur.com/VcHy0fu.png" group-title="TV ao vivo" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="TV ao vivo" tipo="stream",RecordTV Interior SP
 http://200.77.176.130:8000/udp/224.0.0.4:49152
+#EXTINF:-1 tvg-id="TVArapuan.br@SD" tvg-name="TV Arapuan" tvg-logo="https://i.imgur.com/3395A2h.png" group-title="TV ao vivo" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="TV ao vivo" tipo="stream",TV Arapuan
+https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8
 #EXTINF:-1 tvg-id="TVBrasilOeste.br@SD" tvg-name="TV Brasil Oeste" tvg-logo="https://i.imgur.com/noqGfuy.png" group-title="TV ao vivo" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="TV ao vivo" tipo="stream",TV Brasil Oeste
 https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8
 #EXTINF:-1 tvg-id="nx-tv-cajui-web.br" tvg-name="TV CAJUI WEB" group-title="TV ao vivo" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="TV ao vivo" tipo="stream",TV CAJUI WEB
 https://stmv2.srvif.com/tvcajui/tvcajui/playlist.m3u8
+#EXTINF:-1 tvg-id="TVMaisMarica.br@SD" tvg-name="TV Mais Maricá" tvg-logo="https://i.imgur.com/lgCRX7q.png" group-title="TV ao vivo" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="TV ao vivo" tipo="stream",TV Mais Maricá
+https://5cf4a2c2512a2.streamlock.net/tvmaismarica/tvmaismarica/playlist.m3u8
 #EXTINF:-1 tvg-id="TVPassoFundo.br@SD" tvg-name="TV Passo Fundo" tvg-logo="https://i.imgur.com/QFE6TiV.png" group-title="TV ao vivo" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="TV ao vivo" tipo="stream",TV Passo Fundo
 https://5a57bda70564a.streamlock.net/tvpasso/tvpasso.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="TVLatinaSat.br@HD" tvg-name="TVLatinaSat" tvg-logo="https://latinasat.com.br/logo.png" group-title="TV ao vivo" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="TV ao vivo" tipo="stream",TVLatinaSat
@@ -111,6 +121,8 @@ https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8
 https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8
 #EXTINF:-1 tvg-id="CanalFDR.br" tvg-name="Canal FDR" tvg-logo="https://i.imgur.com/7SE4CkE.png" group-title="TV ao vivo" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="TV ao vivo" tipo="stream",Canal FDR
 https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8
+#EXTINF:-1 tvg-id="COMBrasil.br" tvg-name="COM Brasil" tvg-logo="https://i.imgur.com/GrjGwKM.png" group-title="TV ao vivo" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="TV ao vivo" tipo="stream",COM Brasil
+https://br5093.streamingdevideo.com.br/abc/abc/playlist.m3u8
 #EXTINF:-1 tvg-id="ConecTVBrasil.br" tvg-name="ConecTV Brasil" tvg-logo="https://i.imgur.com/XN6jjMR.png" group-title="TV ao vivo" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="TV ao vivo" tipo="stream",ConecTV Brasil
 https://stream01.msolutionbrasil.com.br/hls/conectv/live.m3u8
 #EXTINF:-1 tvg-id="CulturaFast.br" tvg-name="Cultura Fast" tvg-logo="https://eitv6.cdn.broadpeak.io/account351-i1438/channel/53/quadrada_-3-_pequeno-1723832301.png" group-title="TV ao vivo" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="TV ao vivo" tipo="stream",Cultura Fast
@@ -163,8 +175,6 @@ https://stmv1.samcast.com.br/giovane7843/giovane7843/playlist.m3u8
 https://video01.logicahost.com.br/tvalianca/tvalianca/playlist.m3u8
 #EXTINF:-1 tvg-id="TVAlternativa.br" tvg-name="TV Alternativa" tvg-logo="https://i.imgur.com/wM9xXhc.png" group-title="TV ao vivo" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="TV ao vivo" tipo="stream",TV Alternativa
 https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8
-#EXTINF:-1 tvg-id="TVArapuan.br" tvg-name="TV Arapuan" tvg-logo="https://i.imgur.com/3395A2h.png" group-title="TV ao vivo" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="TV ao vivo" tipo="stream",TV Arapuan
-https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8
 #EXTINF:-1 tvg-id="TVBRICSPortuguese.br" tvg-name="TV BRICS Portuguese" tvg-logo="https://i.imgur.com/vLpm8tN.png" group-title="TV ao vivo" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="TV ao vivo" tipo="stream",TV BRICS Portuguese
 https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8
 #EXTINF:-1 tvg-id="TVCaravelas.br" tvg-name="TV Caravelas" tvg-logo="https://i.imgur.com/naVyW1Z.png" group-title="TV ao vivo" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="TV ao vivo" tipo="stream",TV Caravelas
@@ -201,6 +211,10 @@ https://stream01.msolutionbrasil.com.br/hls/tvitape/live.m3u8
 https://cdn.jmvstream.com/w/LVW-8410/LVW8410_uiZOVm6vz1/playlist.m3u8
 #EXTINF:-1 tvg-id="63da6bcd60bc8f0008a5d364" tvg-name="Baby Shark TV" tvg-logo="https://images.pluto.tv/channels/63da6bcd60bc8f0008a5d364/colorLogoPNG.png" group-title="Infantil" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Infantil" tipo="stream",Baby Shark TV
 https://jmp2.uk/plu-63da6bcd60bc8f0008a5d364.m3u8
+#EXTINF:-1 tvg-id="62d969fd8451a30007f0fd94" tvg-name="Cocoricó" tvg-logo="https://images.pluto.tv/channels/62d969fd8451a30007f0fd94/colorLogoPNG.png" group-title="Infantil" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Infantil" tipo="stream",Cocoricó
+https://jmp2.uk/plu-62d969fd8451a30007f0fd94.m3u8
+#EXTINF:-1 tvg-id="638df93ae2f2a3000737c168" tvg-name="Detetives Médicos" tvg-logo="https://images.pluto.tv/channels/638df93ae2f2a3000737c168/colorLogoPNG.png" group-title="Canais de séries" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Canais de séries" tipo="stream",Detetives Médicos
+https://jmp2.uk/plu-638df93ae2f2a3000737c168.m3u8
 #EXTINF:-1 tvg-id="CanalGov.br@SD" tvg-name="Canal Gov" tvg-logo="https://i.imgur.com/rHPY0Yv.png" group-title="TV ao vivo" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="TV ao vivo" tipo="stream",Canal Gov
 https://canalgov-stream.ebc.com.br/index.m3u8
 #EXTINF:-1 tvg-id="TVCamara.br" tvg-name="TV Câmara" tvg-logo="https://i.imgur.com/Sdou1Ab.png" group-title="TV ao vivo" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="TV ao vivo" tipo="stream",TV Câmara
@@ -225,6 +239,8 @@ https://jmp2.uk/plu-63dd5c904e83e700088fb68a.m3u8
 https://jmp2.uk/plu-62545c0b002f4b0007688b61.m3u8
 #EXTINF:-1 tvg-id="656e28dd57fe4a0008819c3d" tvg-name="Dora A Aventureira" tvg-logo="https://images.pluto.tv/channels/656e28dd57fe4a0008819c3d/colorLogoPNG.png" group-title="Infantil" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Infantil" tipo="stream",Dora A Aventureira
 https://jmp2.uk/plu-656e28dd57fe4a0008819c3d.m3u8
+#EXTINF:-1 tvg-id="66b4e477d512590008ca6849" tvg-name="Hey Arnold!" tvg-logo="https://images.pluto.tv/channels/66b4e477d512590008ca6849/colorLogoPNG.png" group-title="Canais de séries" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Canais de séries" tipo="stream",Hey Arnold!
+https://jmp2.uk/plu-66b4e477d512590008ca6849.m3u8
 #EXTINF:-1 tvg-id="AratuOn.br" tvg-name="Aratu On" tvg-logo="https://i.imgur.com/Ht4jCab.png" group-title="TV ao vivo" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="TV ao vivo" tipo="stream",Aratu On
 https://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/playlist.m3u8
 #EXTINF:-1 tvg-id="666c9c60a7efd40008f552f0" tvg-name="BM&C News" tvg-logo="https://images.pluto.tv/channels/666c9c60a7efd40008f552f0/colorLogoPNG.png" group-title="TV ao vivo" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="TV ao vivo" tipo="stream",BM&C News
@@ -235,6 +251,8 @@ https://cdn.jmvstream.com/w/LVW-8503/LVW8503_d0V5oduFlK/playlist.m3u8
 https://stmv5.samcast.com.br/claudio8701/claudio8701/playlist.m3u8
 #EXTINF:-1 tvg-id="J3NEWSTV.br" tvg-name="J3NEWS TV" tvg-logo="https://i.imgur.com/lezIQyL.png" group-title="TV ao vivo" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="TV ao vivo" tipo="stream",J3NEWS TV
 https://video01.brascast.com/d92ebb4f/d92ebb4f/playlist.m3u8
+#EXTINF:-1 tvg-id="NERYTV.br" tvg-name="NERY TV" tvg-logo="https://nerytv.pages.dev/logo.png" group-title="TV ao vivo" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="TV ao vivo" tipo="stream",NERY TV
+https://stmv8.samcast.com.br/neryfm/neryfm/playlist.m3u8
 #EXTINF:-1 tvg-id="PlenaTV.br" tvg-name="Plena TV" tvg-logo="https://i.imgur.com/lH4RT7b.png" group-title="TV ao vivo" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="TV ao vivo" tipo="stream",Plena TV
 https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8
 #EXTINF:-1 tvg-id="SBTNews.br" tvg-name="SBT News" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/42/SBT_News_2025.svg" group-title="TV ao vivo" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="TV ao vivo" tipo="stream",SBT News
@@ -255,8 +273,6 @@ https://jmp2.uk/plu-69c716efeac9a2720ebcaaff.m3u8
 https://app.tvufop.com.br/hls/tvufop.m3u8
 #EXTINF:-1 tvg-id="DespertarTV.br" tvg-name="Despertar TV" tvg-logo="https://res.cloudinary.com/dpkehkbpv/image/upload/v1721839192/logo/mixtv/despertar_tv_ieb2l3.png" group-title="TV ao vivo" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="TV ao vivo" tipo="stream",Despertar TV
 https://br.conectmy.com.br/DespertarTV/index.m3u8
-#EXTINF:-1 tvg-id="FonteTV.br" tvg-name="Fonte TV" tvg-logo="https://i.imgur.com/7q2BmNc.png" group-title="TV ao vivo" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="TV ao vivo" tipo="stream",Fonte TV
-http://flash.softhost.com.br:1935/fonte/fontetv/live.m3u8
 #EXTINF:-1 tvg-id="GospelCartoon.br" tvg-name="Gospel Cartoon" tvg-logo="https://i.imgur.com/yxjPno5.png" group-title="TV ao vivo" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="TV ao vivo" tipo="stream",Gospel Cartoon
 https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8
 #EXTINF:-1 tvg-id="GospelMovieTV.br" tvg-name="Gospel Movie TV" tvg-logo="https://i.imgur.com/cQN3nWt.png" group-title="TV ao vivo" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="TV ao vivo" tipo="stream",Gospel Movie TV
@@ -273,32 +289,18 @@ https://radiosnet.site/hls/redeimpactogospeltv/redeimpactogospeltv.m3u8
 https://acesso.ecast.site:3648/live/ritlive.m3u8
 #EXTINF:-1 tvg-id="TVAparecida.br" tvg-name="TV Aparecida" tvg-logo="https://i.imgur.com/kxrja0X.png" group-title="TV ao vivo" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="TV ao vivo" tipo="stream",TV Aparecida
 https://cdn.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/playlist.m3u8
+#EXTINF:-1 tvg-id="TVMaanaim.br" tvg-name="TV Maanaim" tvg-logo="https://i.imgur.com/PZhdHvf.png" group-title="TV ao vivo" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="TV ao vivo" tipo="stream",TV Maanaim
+https://cpbr.appflux.com.br:2000/hls/maranatalive1/maranatalive1.m3u8
 #EXTINF:-1 tvg-id="TVPadreCicero.br" tvg-name="TV Padre Cicero" tvg-logo="https://i.imgur.com/Y7b29VG.png" group-title="TV ao vivo" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="TV ao vivo" tipo="stream",TV Padre Cicero
 https://video01.logicahost.com.br/tvpadrecicero/tvpadrecicero/playlist.m3u8
 #EXTINF:-1 tvg-id="TVTerceiroAnjo.br" tvg-name="TV Terceiro Anjo" tvg-logo="https://i.imgur.com/PExKWNv.png" group-title="TV ao vivo" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="TV ao vivo" tipo="stream",TV Terceiro Anjo
 https://streamer1.streamhost.org/salive/GMI3anjoh/playlist.m3u8
+#EXTINF:-1 tvg-id="FonteTV.br" tvg-name="Fonte TV" tvg-logo="https://i.imgur.com/7q2BmNc.png" group-title="TV ao vivo" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="TV ao vivo" tipo="stream",Fonte TV
+http://flash.softhost.com.br:1935/fonte/fontetv/live.m3u8
 #EXTINF:-1 tvg-id="631fa8dd7f25240007099a40" tvg-name="A Feiticeira" tvg-logo="https://images.pluto.tv/channels/631fa8dd7f25240007099a40/colorLogoPNG.png" group-title="Canais de séries" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Canais de séries" tipo="stream",A Feiticeira
 https://jmp2.uk/plu-631fa8dd7f25240007099a40.m3u8
-#EXTINF:-1 tvg-id="6801" tvg-name="CinEspanto" tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_cinespanto_16x9_1.jpg" group-title="Canais de filmes" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Canais de filmes" tipo="stream",CinEspanto
-https://stream.ads.ottera.tv/cl/261230dcq9ivjb8qpc73amp4g0/1280x720_3071200_0_f.m3u8?i=728_4865
-#EXTINF:-1 tvg-id="12049" tvg-name="Moviesphere Brazil" tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/logo_0.jpg" group-title="Canais de filmes" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Canais de filmes" tipo="stream",Moviesphere Brazil
-https://stream.ads.ottera.tv/cl/261230dcq9ivc2db8c738c4ma0/1920x1080_6046040_3_f.m3u8?i=728_6178
-#EXTINF:-1 tvg-id="2968" tvg-name="Runtime" tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_br_1920x1080_0.jpg" group-title="Canais de filmes" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Canais de filmes" tipo="stream",Runtime
-https://stream.ads.ottera.tv/cl/261230dcq9ivumvi0s738q00bg/1280x720_3071200_0_f.m3u8?i=728_2153
-#EXTINF:-1 tvg-id="4676" tvg-name="Runtime Ação" tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_br_action_bg.jpg" group-title="Canais de filmes" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Canais de filmes" tipo="stream",Runtime Ação
-https://stream.ads.ottera.tv/cl/261230dcq9iv1icv5c73avcuig/1280x720_3071200_0_f.m3u8?i=728_6128
-#EXTINF:-1 tvg-id="4678" tvg-name="Runtime Comédia" tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/br_comedy_bg.jpg" group-title="Canais de filmes" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Canais de filmes" tipo="stream",Runtime Comédia
-https://stream.ads.ottera.tv/cl/261230dcq9ivnfrs3c73enscvg/1280x720_3071200_0_f.m3u8?i=728_2553
-#EXTINF:-1 tvg-id="6803" tvg-name="Runtime Crime" tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_crime_16x9_1.jpg" group-title="Canais de filmes" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Canais de filmes" tipo="stream",Runtime Crime
-https://stream.ads.ottera.tv/cl/261230dcq9iv23gdas738ggksg/1280x720_3071200_0_f.m3u8?i=728_4864
-#EXTINF:-1 tvg-id="6807" tvg-name="Runtime Familia" tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_familia_16x9_3_0.jpg" group-title="Canais de filmes" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Canais de filmes" tipo="stream",Runtime Familia
-https://stream.ads.ottera.tv/cl/261230dcq9iv05s9ec7386b6q0/1280x720_3071200_0_f.m3u8?i=728_5589
-#EXTINF:-1 tvg-id="6805" tvg-name="Runtime Romance" tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_romance_16x9_2.jpg" group-title="Canais de filmes" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Canais de filmes" tipo="stream",Runtime Romance
-https://stream.ads.ottera.tv/cl/261230dcq9ivki1i0c73cda9jg/1280x720_3071200_0_f.m3u8?i=728_6133
-#EXTINF:-1 tvg-id="6582" tvg-name="Runtime Series" tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_series_16x9_0.jpg" group-title="Canais de séries" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Canais de séries" tipo="stream",Runtime Series
-https://stream.ads.ottera.tv/cl/261230dcq9ivtf6qpc73b4rceg/1280x720_3071200_0_f.m3u8?i=728_6132
-#EXTINF:-1 tvg-id="11808" tvg-name="Toon Goggles em português" tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/uLDVczoJETxKCu1UvzcUeCk5yNN8c-Dm2UuMf7ybPQw.jpg" group-title="Infantil" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Infantil" tipo="stream",Toon Goggles em português
-https://stream.ads.ottera.tv/cl/261230dcq9ivbutg1s73e88hi0/1280x720_3071200_0_f.m3u8?i=728_5442
+#EXTINF:-1 tvg-id="69162648d03565d6c8c8df97" tvg-name="Inspetor Bugiganga" tvg-logo="https://images.pluto.tv/channels/69162648d03565d6c8c8df97/colorLogoPNG_1769479138027.png" group-title="Canais de séries" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Canais de séries" tipo="stream",Inspetor Bugiganga
+https://jmp2.uk/plu-69162648d03565d6c8c8df97.m3u8
 #EXTINF:-1 tvg-id="67e59a6557487a8b7fe73e23" tvg-name="A Caçadora de Relíquias" tvg-logo="https://images.pluto.tv/channels/67e59a6557487a8b7fe73e23/colorLogoPNG_1745618050777.png" group-title="Canais de séries" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Canais de séries" tipo="stream",A Caçadora de Relíquias
 https://jmp2.uk/plu-67e59a6557487a8b7fe73e23.m3u8
 #EXTINF:-1 tvg-id="67f9602ee173fa5664fafae8" tvg-name="Charmed: Jovens Bruxas" tvg-logo="https://images.pluto.tv/channels/67f9602ee173fa5664fafae8/colorLogoPNG_1747333127716.png" group-title="Canais de séries" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Canais de séries" tipo="stream",Charmed: Jovens Bruxas
@@ -329,8 +331,6 @@ https://jmp2.uk/plu-64f6180130ab3300083d896b.m3u8
 https://jmp2.uk/plu-6660b636cb3ea10008429c6a.m3u8
 #EXTINF:-1 tvg-id="68ee7a1c177d2e7dd453b5fa" tvg-name="SportyNet" tvg-logo="https://images.pluto.tv/channels/68ee7a1c177d2e7dd453b5fa/colorLogoPNG_1792165420295.png" group-title="Esportes" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Esportes" tipo="stream",SportyNet
 https://jmp2.uk/plu-68ee7a1c177d2e7dd453b5fa.m3u8
-#EXTINF:-1 tvg-id="633dcebd80386500074a2461" tvg-name="Filmelier TV" tvg-logo="https://images.pluto.tv/channels/633dcebd80386500074a2461/colorLogoPNG.png" group-title="Canais de filmes" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Canais de filmes" tipo="stream",Filmelier TV
-https://jmp2.uk/plu-633dcebd80386500074a2461.m3u8
 #EXTINF:-1 tvg-id="6a281c0302b6c1c00a1fe570" tvg-name="MovieSphere by Lionsgate" tvg-logo="https://images.pluto.tv/channels/6a281c0302b6c1c00a1fe570/colorLogoPNG_1784227728470.png" group-title="Canais de filmes" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Canais de filmes" tipo="stream",MovieSphere by Lionsgate
 https://jmp2.uk/plu-6a281c0302b6c1c00a1fe570.m3u8
 #EXTINF:-1 tvg-id="5ff609de50ab210008025c1b" tvg-name="Tokusato" tvg-logo="https://images.pluto.tv/channels/5ff609de50ab210008025c1b/colorLogoPNG.png" group-title="Canais de filmes" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Canais de filmes" tipo="stream",Tokusato

@@ -26,19 +26,19 @@
 - **Repositório**: barretospti/iptv-unified-br (https://github.com/barretospti/iptv-unified-br)
 - **Estrelas**: 0 | **Licença**: Sem licença declarada
 - **Commit**: 58d857a (2026-12-30)
-- **Entradas**: 208 → mantidas: 166 | rejeitadas: 42
-- **Motivos rejeição**: {'host-bloqueado': 27, 'marca-paga': 8, 'idioma/estrangeiro': 7}
+- **Entradas**: 215 → mantidas: 166 | rejeitadas: 49
+- **Motivos rejeição**: {'host-bloqueado': 27, 'marca-paga': 10, 'idioma/estrangeiro': 12}
 - **Canais (amostra)**:
   - Beyblade [Infantil] (jmp2.uk)
   - Boruto: Naruto Next Generations [Infantil] (jmp2.uk)
   - Death Note [Infantil] (jmp2.uk)
+  - Hunter x Hunter [Infantil] (jmp2.uk)
+  - Inuyasha [Infantil] (jmp2.uk)
+  - JoJo’s Bizarre Adventure [Infantil] (jmp2.uk)
   - AWTV [TV ao vivo] (awtv.nuvemplay.live)
   - 1001 Noites [TV ao vivo] (cpbr.appflux.com.br)
   - Bem Mais TV [TV ao vivo] (video09.logicahost.com.br)
   - TV Life America [TV ao vivo] (streaming.cloudecast.com)
-  - TVE RS [TV ao vivo] (streaming.procergs.com.br)
-  - Acumuladores Obsessivos [TV ao vivo] (jmp2.uk)
-  - Canal Educação [TV ao vivo] (canaleducacao-stream.ebc.com.br)
   - ... e mais 156
 
 ### bitinfinitus-br (estrita)
@@ -256,9 +256,9 @@
 - **Por fonte**: {'ezebrdev-portais': 82, 'free-tv-brasil': 2}
 - **Por categoria**: {'TV Pública, Educativa e Cultura': 8, 'Outros': 12, 'TV Legislativa e Justiça': 35, 'TV Aberta, Regional e Comunitária': 25, 'Entretenimento e Variedades': 4}
 
-### Brasil-PT-BR-Ampliada.m3u (364 entradas)
-- **Por fonte**: {'curadoria-publicos-br': 2, 'curadoria-regionais-br': 6, 'bitinfinitus-br': 9, 'iptv-com-brasil': 16, 'free-tv-brasil': 4, 'helenfernanda-brasil': 85, 'samuelsantos-brasil': 86, 'barretospti-brasil': 36, '0uand-brasil': 113, 'nexonic-brasil': 1, 'iptv-org-brasil': 6}
-- **Por categoria**: {'TV Pública, Educativa e Cultura': 16, 'TV Aberta, Regional e Comunitária': 14, 'TV Legislativa e Justiça': 7, 'Entretenimento e Variedades': 164, 'Religioso': 27, 'Notícias': 18, 'Filmes e Séries': 62, 'Documentários e Natureza': 12, 'Esportes': 11, 'Infantil e Animação': 19, 'Música': 6, 'Outros': 8}
+### Brasil-PT-BR-Ampliada.m3u (362 entradas)
+- **Por fonte**: {'curadoria-publicos-br': 2, 'curadoria-regionais-br': 6, 'bitinfinitus-br': 9, 'iptv-com-brasil': 16, 'free-tv-brasil': 4, 'helenfernanda-brasil': 85, 'samuelsantos-brasil': 86, 'barretospti-brasil': 40, '0uand-brasil': 107, 'nexonic-brasil': 1, 'iptv-org-brasil': 6}
+- **Por categoria**: {'TV Pública, Educativa e Cultura': 16, 'TV Aberta, Regional e Comunitária': 14, 'TV Legislativa e Justiça': 7, 'Entretenimento e Variedades': 159, 'Religioso': 27, 'Notícias': 18, 'Filmes e Séries': 61, 'Documentários e Natureza': 12, 'Esportes': 11, 'Infantil e Animação': 23, 'Música': 6, 'Outros': 8}
 
 ### Radios-PT-BR.m3u (5 entradas)
 - **Por fonte**: {'helenfernanda-radios': 3, 'samuelsantos-brasil': 2}

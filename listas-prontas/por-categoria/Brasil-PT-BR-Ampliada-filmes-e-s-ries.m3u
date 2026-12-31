@@ -33,12 +33,16 @@ https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8
 https://stmv1.srvif.com/classique/classique/playlist.m3u8
 #EXTINF:-1 tvg-id="61b790b985706b00072cb797" tvg-name="Adrenalina Pura TV" tvg-logo="https://images.pluto.tv/channels/61b790b985706b00072cb797/colorLogoPNG.png" group-title="Canais de filmes" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Canais de filmes" tipo="stream",Adrenalina Pura TV
 https://jmp2.uk/plu-61b790b985706b00072cb797.m3u8
+#EXTINF:-1 tvg-id="633dcebd80386500074a2461" tvg-name="Filmelier TV" tvg-logo="https://images.pluto.tv/channels/633dcebd80386500074a2461/colorLogoPNG.png" group-title="Canais de filmes" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Canais de filmes" tipo="stream",Filmelier TV
+https://jmp2.uk/plu-633dcebd80386500074a2461.m3u8
 #EXTINF:-1 tvg-id="5f171d3442a0500007362f22" tvg-name="Filmes Suspense" tvg-logo="https://images.pluto.tv/channels/5f171d3442a0500007362f22/colorLogoPNG.png" group-title="Canais de filmes" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Canais de filmes" tipo="stream",Filmes Suspense
 https://jmp2.uk/plu-5f171d3442a0500007362f22.m3u8
 #EXTINF:-1 tvg-id="5f12111c9e6c2c00078ef3bb" tvg-name="Pluto TV Cine Terror" tvg-logo="https://images.pluto.tv/channels/5f12111c9e6c2c00078ef3bb/colorLogoPNG.png" group-title="Canais de filmes" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Canais de filmes" tipo="stream",Pluto TV Cine Terror
 https://jmp2.uk/plu-5f12111c9e6c2c00078ef3bb.m3u8
 #EXTINF:-1 tvg-id="663b9de4f999220008230fa8" tvg-name="Pluto TV Netmovies" tvg-logo="https://images.pluto.tv/channels/663b9de4f999220008230fa8/colorLogoPNG.png" group-title="Canais de filmes" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Canais de filmes" tipo="stream",Pluto TV Netmovies
 https://jmp2.uk/plu-663b9de4f999220008230fa8.m3u8
+#EXTINF:-1 tvg-id="638df93ae2f2a3000737c168" tvg-name="Detetives Médicos" tvg-logo="https://images.pluto.tv/channels/638df93ae2f2a3000737c168/colorLogoPNG.png" group-title="Canais de séries" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Canais de séries" tipo="stream",Detetives Médicos
+https://jmp2.uk/plu-638df93ae2f2a3000737c168.m3u8
 #EXTINF:-1 tvg-id="620d1512c7986a0007220213" tvg-name="Assombrações" tvg-logo="https://images.pluto.tv/channels/620d1512c7986a0007220213/colorLogoPNG.png" group-title="Canais de séries" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Canais de séries" tipo="stream",Assombrações
 https://jmp2.uk/plu-620d1512c7986a0007220213.m3u8
 #EXTINF:-1 tvg-id="656e2a10954b020008ed167c" tvg-name="Caçadores de Óvnis" tvg-logo="https://images.pluto.tv/channels/656e2a10954b020008ed167c/colorLogoPNG_1732041732595.png" group-title="Canais de séries" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Canais de séries" tipo="stream",Caçadores de Óvnis
@@ -47,34 +51,28 @@ https://jmp2.uk/plu-656e2a10954b020008ed167c.m3u8
 https://jmp2.uk/plu-656e2a81954b020008ed17a4.m3u8
 #EXTINF:-1 tvg-id="63dd5c904e83e700088fb68a" tvg-name="As Tartarugas Ninja" tvg-logo="https://images.pluto.tv/channels/63dd5c904e83e700088fb68a/colorLogoPNG_1768926936698.png" group-title="Canais de séries" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Canais de séries" tipo="stream",As Tartarugas Ninja
 https://jmp2.uk/plu-63dd5c904e83e700088fb68a.m3u8
+#EXTINF:-1 tvg-id="66b4e477d512590008ca6849" tvg-name="Hey Arnold!" tvg-logo="https://images.pluto.tv/channels/66b4e477d512590008ca6849/colorLogoPNG.png" group-title="Canais de séries" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Canais de séries" tipo="stream",Hey Arnold!
+https://jmp2.uk/plu-66b4e477d512590008ca6849.m3u8
 #EXTINF:-1 tvg-id="6a565d9022790c74de2e98f6" tvg-name="Amor de Aluguel by Noverama TV" tvg-logo="https://images.pluto.tv/channels/6a565d9022790c74de2e98f6/colorLogoPNG_1784045368402.png" group-title="Canais de séries" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Canais de séries" tipo="stream",Amor de Aluguel by Noverama TV
 https://jmp2.uk/plu-6a565d9022790c74de2e98f6.m3u8
 #EXTINF:-1 tvg-id="69c716efeac9a2720ebcaaff" tvg-name="Grachi" tvg-logo="https://images.pluto.tv/channels/69c716efeac9a2720ebcaaff/colorLogoPNG_1781797595430.png" group-title="Canais de séries" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Canais de séries" tipo="stream",Grachi
 https://jmp2.uk/plu-69c716efeac9a2720ebcaaff.m3u8
 #EXTINF:-1 tvg-id="631fa8dd7f25240007099a40" tvg-name="A Feiticeira" tvg-logo="https://images.pluto.tv/channels/631fa8dd7f25240007099a40/colorLogoPNG.png" group-title="Canais de séries" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Canais de séries" tipo="stream",A Feiticeira
 https://jmp2.uk/plu-631fa8dd7f25240007099a40.m3u8
-#EXTINF:-1 tvg-id="6801" tvg-name="CinEspanto" tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_cinespanto_16x9_1.jpg" group-title="Canais de filmes" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Canais de filmes" tipo="stream",CinEspanto
-https://stream.ads.ottera.tv/cl/261230dcq9ivjb8qpc73amp4g0/1280x720_3071200_0_f.m3u8?i=728_4865
-#EXTINF:-1 tvg-id="6805" tvg-name="Runtime Romance" tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_romance_16x9_2.jpg" group-title="Canais de filmes" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Canais de filmes" tipo="stream",Runtime Romance
-https://stream.ads.ottera.tv/cl/261230dcq9ivki1i0c73cda9jg/1280x720_3071200_0_f.m3u8?i=728_6133
-#EXTINF:-1 tvg-id="6582" tvg-name="Runtime Series" tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_series_16x9_0.jpg" group-title="Canais de séries" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Canais de séries" tipo="stream",Runtime Series
-https://stream.ads.ottera.tv/cl/261230dcq9ivtf6qpc73b4rceg/1280x720_3071200_0_f.m3u8?i=728_6132
+#EXTINF:-1 tvg-id="69162648d03565d6c8c8df97" tvg-name="Inspetor Bugiganga" tvg-logo="https://images.pluto.tv/channels/69162648d03565d6c8c8df97/colorLogoPNG_1769479138027.png" group-title="Canais de séries" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Canais de séries" tipo="stream",Inspetor Bugiganga
+https://jmp2.uk/plu-69162648d03565d6c8c8df97.m3u8
 #EXTINF:-1 tvg-id="67e59a6557487a8b7fe73e23" tvg-name="A Caçadora de Relíquias" tvg-logo="https://images.pluto.tv/channels/67e59a6557487a8b7fe73e23/colorLogoPNG_1745618050777.png" group-title="Canais de séries" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Canais de séries" tipo="stream",A Caçadora de Relíquias
 https://jmp2.uk/plu-67e59a6557487a8b7fe73e23.m3u8
 #EXTINF:-1 tvg-id="67f9602ee173fa5664fafae8" tvg-name="Charmed: Jovens Bruxas" tvg-logo="https://images.pluto.tv/channels/67f9602ee173fa5664fafae8/colorLogoPNG_1747333127716.png" group-title="Canais de séries" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Canais de séries" tipo="stream",Charmed: Jovens Bruxas
 https://jmp2.uk/plu-67f9602ee173fa5664fafae8.m3u8
 #EXTINF:-1 tvg-id="64e501eec630a900088ed0f8" tvg-name="Clube do Terror" tvg-logo="https://images.pluto.tv/channels/64e501eec630a900088ed0f8/colorLogoPNG.png" group-title="Canais de séries" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Canais de séries" tipo="stream",Clube do Terror
 https://jmp2.uk/plu-64e501eec630a900088ed0f8.m3u8
-#EXTINF:-1 tvg-id="633dcebd80386500074a2461" tvg-name="Filmelier TV" tvg-logo="https://images.pluto.tv/channels/633dcebd80386500074a2461/colorLogoPNG.png" group-title="Canais de filmes" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Canais de filmes" tipo="stream",Filmelier TV
-https://jmp2.uk/plu-633dcebd80386500074a2461.m3u8
 #EXTINF:-1 tvg-id="5ff609de50ab210008025c1b" tvg-name="Tokusato" tvg-logo="https://images.pluto.tv/channels/5ff609de50ab210008025c1b/colorLogoPNG.png" group-title="Canais de filmes" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Canais de filmes" tipo="stream",Tokusato
 https://jmp2.uk/plu-5ff609de50ab210008025c1b.m3u8
 #EXTINF:-1 tvg-id="PlutoTVAnime.us@BR" tvg-name="Pluto TV Anime" tvg-logo="https://images.pluto.tv/channels/5f12136385bccc00070142ed/colorLogoPNG_1777595293242.png" group-title="🇧🇷 Brasil | Animação" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="🇧🇷 Brasil | Animação" tipo="stream",Pluto TV Anime
 https://jmp2.uk/plu-5f12136385bccc00070142ed.m3u8
 #EXTINF:-1 tvg-id="PlutoTVAnimeAcao.us@BR" tvg-name="Pluto TV Anime Ação" tvg-logo="https://i.imgur.com/d8PpfB3.png" group-title="🇧🇷 Brasil | Animação" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="🇧🇷 Brasil | Animação" tipo="stream",Pluto TV Anime Ação
 https://jmp2.uk/plu-604b79c558393100078faeef.m3u8
-#EXTINF:-1 tvg-id="DetetivesMedicos.us@BR" tvg-name="Detetives Médicos" tvg-logo="https://images.pluto.tv/channels/638df93ae2f2a3000737c168/colorLogoPNG.png" group-title="🇧🇷 Brasil | Documentários" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="🇧🇷 Brasil | Documentários" tipo="stream",Detetives Médicos
-https://jmp2.uk/plu-638df93ae2f2a3000737c168.m3u8
 #EXTINF:-1 tvg-id="PlutoTVInvestigacao.us@BR" tvg-name="Pluto TV Investigação" tvg-logo="https://i.imgur.com/JlQq0YJ.png" group-title="🇧🇷 Brasil | Documentários" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="🇧🇷 Brasil | Documentários" tipo="stream",Pluto TV Investigação
 https://jmp2.uk/plu-5f32cf37c9ff2b00082adbc8.m3u8
 #EXTINF:-1 tvg-id="PlutoTVPolicial.us@BR" tvg-name="Pluto TV Policial" tvg-logo="https://images.pluto.tv/channels/678fdf9e3de7c8cf948e8824/colorLogoPNG.png" group-title="🇧🇷 Brasil | Documentários" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="🇧🇷 Brasil | Documentários" tipo="stream",Pluto TV Policial

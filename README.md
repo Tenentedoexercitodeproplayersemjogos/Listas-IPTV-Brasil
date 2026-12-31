@@ -14,7 +14,7 @@ separadas por origem e com listas prontas para uso direto.
 |---|---:|---|
 | Brasil — Canais Públicos/Oficiais | 32 | [abrir](https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Brasil-PT-BR-Oficial-Publico.m3u) |
 | Brasil — Portais Oficiais | 84 | [abrir](https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Brasil-PT-BR-Portais-Oficiais.m3u) |
-| Brasil — Lista Ampliada | 364 | [abrir](https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Brasil-PT-BR-Ampliada.m3u) |
+| Brasil — Lista Ampliada | 362 | [abrir](https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Brasil-PT-BR-Ampliada.m3u) |
 | Rádios PT-BR | 5 | [abrir](https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Radios-PT-BR.m3u) |
 
 - **Por categoria** (12 listas): veja na [página](https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/) ou em [`listas.json`](listas.json).
@@ -32,7 +32,7 @@ Listas-IPTV-Brasil/
 ├── listas-prontas/
 │   ├── Brasil-PT-BR-Oficial-Publico.m3u        # 32 canais públicos/oficiais (streams diretos)
 │   ├── Brasil-PT-BR-Portais-Oficiais.m3u       # 84 portais/YouTube oficiais (EzeBRdev + Free-TV)
-│   ├── Brasil-PT-BR-Ampliada.m3u               # Oficial + comunitárias/regionais filtradas (364 streams)
+│   ├── Brasil-PT-BR-Ampliada.m3u               # Oficial + comunitárias/regionais filtradas (362 streams)
 │   ├── Radios-PT-BR.m3u                        # Rádios PT-BR
 │   ├── por-categoria/                          # Listas por gênero (Filmes, Esportes, Notícias, etc.)
 │   └── sem-epg/                                # Cópias das listas de TV sem EPG no cabeçalho (para usar EPG próprio)
@@ -50,7 +50,7 @@ Listas-IPTV-Brasil/
 
 - **Brasil-PT-BR-Oficial-Publico.m3u**: 32 entradas
 - **Brasil-PT-BR-Portais-Oficiais.m3u**: 84 entradas
-- **Brasil-PT-BR-Ampliada.m3u**: 364 entradas
+- **Brasil-PT-BR-Ampliada.m3u**: 362 entradas
 - **Radios-PT-BR.m3u**: 5 entradas
 
 ## 📺 EPG (Guia de Programação)

@@ -8,16 +8,16 @@
     "url_gzip": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/brasil.xml.gz",
     "url_cobertura": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/cobertura.json",
     "documentacao": "https://github.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/blob/main/ferramentas/EPG-E-RECURSOS.md",
-    "atualizado_em": "2026-12-31T05:21:45Z",
-    "canais_com_epg": 149,
-    "entradas_com_epg": 156,
-    "total_entradas_ampliada": 364,
-    "total_programas": 8192,
+    "atualizado_em": "2026-12-31T06:02:40Z",
+    "canais_com_epg": 147,
+    "entradas_com_epg": 154,
+    "total_entradas_ampliada": 362,
+    "total_programas": 8109,
     "fontes": {
-      "pluto": 74,
+      "pluto": 75,
       "mi.tv": 42,
       "samsung": 22,
-      "plex": 8,
+      "plex": 5,
       "ebc": 1,
       "seculo21": 1,
       "tvufop": 1
@@ -65,8 +65,8 @@
       "url_sem_epg_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada.m3u",
       "url_sem_epg_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada.m3u",
       "caminho_sem_epg": "listas-prontas/sem-epg/Brasil-PT-BR-Ampliada.m3u",
-      "canais": 364,
-      "bytes": 126984,
+      "canais": 362,
+      "bytes": 126497,
       "playlist": ""
     },
     {
@@ -112,8 +112,8 @@
       "url_sem_epg_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-entretenimento-e-variedades.m3u",
       "url_sem_epg_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-entretenimento-e-variedades.m3u",
       "caminho_sem_epg": "listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-entretenimento-e-variedades.m3u",
-      "canais": 164,
-      "bytes": 54502,
+      "canais": 159,
+      "bytes": 53073,
       "playlist": ""
     },
     {
@@ -142,8 +142,8 @@
       "url_sem_epg_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-filmes-e-s-ries.m3u",
       "url_sem_epg_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-filmes-e-s-ries.m3u",
       "caminho_sem_epg": "listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-filmes-e-s-ries.m3u",
-      "canais": 62,
-      "bytes": 23111,
+      "canais": 61,
+      "bytes": 22629,
       "playlist": ""
     },
     {
@@ -157,8 +157,8 @@
       "url_sem_epg_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-infantil-e-anima-o.m3u",
       "url_sem_epg_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-infantil-e-anima-o.m3u",
       "caminho_sem_epg": "listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-infantil-e-anima-o.m3u",
-      "canais": 19,
-      "bytes": 7111,
+      "canais": 23,
+      "bytes": 8535,
       "playlist": ""
     },
     {

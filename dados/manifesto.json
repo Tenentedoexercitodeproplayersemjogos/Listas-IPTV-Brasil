@@ -45,9 +45,9 @@
     },
     "barretospti-brasil": {
       "tipo": "mista",
-      "originais": 208,
+      "originais": 215,
       "mantidas": 166,
-      "rejeitadas": 42
+      "rejeitadas": 49
     },
     "0uand-brasil": {
       "tipo": "mista",
@@ -95,7 +95,7 @@
   "listas_geradas": {
     "Brasil-PT-BR-Oficial-Publico": 32,
     "Brasil-PT-BR-Portais-Oficiais": 84,
-    "Brasil-PT-BR-Ampliada": 364,
+    "Brasil-PT-BR-Ampliada": 362,
     "Radios-PT-BR": 5
   }
 }
