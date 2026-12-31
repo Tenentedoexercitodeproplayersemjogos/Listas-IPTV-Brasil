@@ -58,6 +58,8 @@ PAID_EXCEPTIONS = [
     r"pluto tv record news",
     r"space today",
     r"tv max",
+    # TCM 10 HD é uma emissora regional brasileira (Mossoró/RN), não o canal pago TCM/Turner.
+    r"tcm 10(?:\s+(?:hd|fhd|sd))?",
 ]
 PAID_EXCEPTION_RE = _rx(PAID_EXCEPTIONS)
 
@@ -78,6 +80,11 @@ FOREIGN_RE = _rx(FOREIGN_BR_PATTERNS)
 
 # Canais de Portugal que não devem entrar em lista brasileira
 PT_NAME_RE = re.compile(r"\b(?:rtp|sic|tvi|cmtv|sport tv|benfica tv|artv|portugal)\b", re.I)
+# Exceções brasileiras que usam siglas parecidas com canais de Portugal (SIC TV é emissora de Rondônia).
+PT_NAME_EXCEPTIONS = [
+    r"sic tv(?:\s+(?:hd|fhd|sd))?",
+]
+PT_NAME_EXCEPTION_RE = _rx(PT_NAME_EXCEPTIONS)
 
 # Remoções manuais em fontes mistas BR (metadados errados, credenciais etc.)
 BR_MANUAL_BLOCK = [
@@ -133,7 +140,10 @@ def foreign_hit(e: Entry) -> str | None:
 
 
 def pt_name_hit(e: Entry) -> str | None:
-    m = PT_NAME_RE.search(_clean(e))
+    name = _clean(e)
+    if PT_NAME_EXCEPTION_RE.fullmatch(name):
+        return None
+    m = PT_NAME_RE.search(name)
     return m.group(0) if m else None
 
 

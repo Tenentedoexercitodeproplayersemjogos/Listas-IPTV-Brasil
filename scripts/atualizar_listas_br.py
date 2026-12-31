@@ -146,7 +146,7 @@ def process_br_sources() -> dict[str, ProcessedSource]:
     sources = {}
     
     # Apenas arquivos do Brasil
-    br_arquivos = [a for a in ARQUIVOS if a["chave"].startswith(("bitinfinitus-br", "iptv-com-brasil",
+    br_arquivos = [a for a in ARQUIVOS if a["chave"].startswith(("curadoria-", "bitinfinitus-br", "iptv-com-brasil",
                                                                    "free-tv-brasil", "ezebrdev-",
                                                                    "helenfernanda-", "samuelsantos-",
                                                                    "barretospti-", "0uand-brasil",
@@ -159,12 +159,17 @@ def process_br_sources() -> dict[str, ProcessedSource]:
         print(f"Loaded {arq['chave']}: {len(ps.entries)} entries")
     
     # Fontes estritas BR
-    for k in ["bitinfinitus-br", "iptv-com-brasil", "free-tv-brasil"]:
+    for k in ["curadoria-publicos-br", "curadoria-regionais-br",
+              "bitinfinitus-br", "iptv-com-brasil", "free-tv-brasil"]:
         ps = sources[k]
         ps.tipo = "estrita"
         ps.entries = apply_tve_rs_override(ps.entries)
         ps.kept = ps.entries[:]
         ps.rejected = []
+
+    # Curadoria própria: valida as entradas com os mesmos filtros das fontes mistas
+    for k in ["curadoria-publicos-br", "curadoria-regionais-br"]:
+        sources[k].filter_br_mixed()
     
     # EzeBRdev (portais)
     ps = sources["ezebrdev-portais"]
@@ -214,20 +219,22 @@ def write_fontes_br(sources: dict[str, ProcessedSource]):
 def build_lista_oficial_br(sources: dict) -> list[dict]:
     pool = []
     src_map = {}
-    for k in ["bitinfinitus-br", "iptv-com-brasil", "free-tv-brasil"]:
+    src_obj = {}
+    for k in ["curadoria-publicos-br", "bitinfinitus-br", "iptv-com-brasil", "free-tv-brasil"]:
         ps = sources[k]
         for e in ps.kept:
             if is_youtube(e.url):
                 continue
             pool.append((e, k))
             src_map[url_dedup_key(e.url)] = k
+            src_obj[id(e)] = k
     
-    priority = {"bitinfinitus-br": 1, "iptv-com-brasil": 2, "free-tv-brasil": 3}
+    priority = {"curadoria-publicos-br": 1, "bitinfinitus-br": 2, "iptv-com-brasil": 3, "free-tv-brasil": 4}
     dedup = deduplicate([e for e, _ in pool], priority)
     
     rows = []
     for e in dedup:
-        src = src_map.get(url_dedup_key(e.url), "desconhecido")
+        src = src_obj.get(id(e)) or src_map.get(url_dedup_key(e.url), "desconhecido")
         rows.append(enrich_entry(e, src, e.get("group-title", "Geral"), tipo="stream"))
     return rows
 
@@ -245,12 +252,15 @@ def build_lista_portais_br(sources: dict) -> list[dict]:
 def build_lista_ampliada_br(sources: dict) -> list[dict]:
     pool = []
     src_map = {}
-    for k in ["bitinfinitus-br", "iptv-com-brasil", "free-tv-brasil"]:
+    src_obj = {}
+    for k in ["curadoria-publicos-br", "curadoria-regionais-br",
+              "bitinfinitus-br", "iptv-com-brasil", "free-tv-brasil"]:
         ps = sources[k]
         for e in ps.kept:
             if not is_youtube(e.url):
                 pool.append((e, k))
                 src_map[url_dedup_key(e.url)] = k
+                src_obj[id(e)] = k
     
     for k in ["helenfernanda-brasil", "samuelsantos-brasil", "barretospti-brasil",
               "0uand-brasil", "nexonic-brasil", "iptv-org-brasil"]:
@@ -259,17 +269,19 @@ def build_lista_ampliada_br(sources: dict) -> list[dict]:
             if is_direct_stream(e.url) and not is_youtube(e.url):
                 pool.append((e, k))
                 src_map[url_dedup_key(e.url)] = k
+                src_obj[id(e)] = k
     
     priority = {
-        "bitinfinitus-br": 1, "iptv-com-brasil": 2, "free-tv-brasil": 3,
-        "helenfernanda-brasil": 4, "samuelsantos-brasil": 5, "barretospti-brasil": 6,
-        "0uand-brasil": 7, "nexonic-brasil": 8, "iptv-org-brasil": 9
+        "curadoria-publicos-br": 0, "curadoria-regionais-br": 1,
+        "bitinfinitus-br": 2, "iptv-com-brasil": 3, "free-tv-brasil": 4,
+        "helenfernanda-brasil": 5, "samuelsantos-brasil": 6, "barretospti-brasil": 7,
+        "0uand-brasil": 8, "nexonic-brasil": 9, "iptv-org-brasil": 10
     }
     dedup = deduplicate([e for e, _ in pool], priority)
     
     rows = []
     for e in dedup:
-        src = src_map.get(url_dedup_key(e.url), "desconhecido")
+        src = src_obj.get(id(e)) or src_map.get(url_dedup_key(e.url), "desconhecido")
         rows.append(enrich_entry(e, src, e.get("group-title", "Geral"), tipo="stream"))
     return rows
 
@@ -277,11 +289,13 @@ def build_lista_ampliada_br(sources: dict) -> list[dict]:
 def build_lista_radios_br(sources: dict) -> list[dict]:
     pool = []
     src_map = {}
+    src_obj = {}
     # Rádios do Helen
     for e in sources["helenfernanda-brasil"].kept:
         if "rádio" in e.get("group-title", "").lower() or "radio" in e.get("group-title", "").lower():
             pool.append((e, "helenfernanda-radios"))
             src_map[url_dedup_key(e.url)] = "helenfernanda-radios"
+            src_obj[id(e)] = "helenfernanda-radios"
     # Catve FM / TikTok Radio das mistas
     for k in ["samuelsantos-brasil", "0uand-brasil", "barretospti-brasil", "nexonic-brasil", "iptv-org-brasil"]:
         ps = sources[k]
@@ -291,6 +305,7 @@ def build_lista_radios_br(sources: dict) -> list[dict]:
                 if is_direct_stream(e.url):
                     pool.append((e, k))
                     src_map[url_dedup_key(e.url)] = k
+                    src_obj[id(e)] = k
     
     priority = {"helenfernanda-radios": 1, "samuelsantos-brasil": 2, "0uand-brasil": 3,
                 "barretospti-brasil": 4, "nexonic-brasil": 5, "iptv-org-brasil": 6}
@@ -298,7 +313,7 @@ def build_lista_radios_br(sources: dict) -> list[dict]:
     
     rows = []
     for e in dedup:
-        src = src_map.get(url_dedup_key(e.url), "desconhecido")
+        src = src_obj.get(id(e)) or src_map.get(url_dedup_key(e.url), "desconhecido")
         rows.append(enrich_entry(e, src, e.get("group-title", "Rádios"), tipo="radio"))
     return rows
 
@@ -312,6 +327,9 @@ def categorize_br(name: str, group: str, url: str) -> str:
     if any(x in n for x in ["tv brasil", "canal gov", "radiobrás", "ebc"]):
         return "TV Pública, Educativa e Cultura"
     
+    if any(x in n for x in ["tcm 10", "sic tv", "canal rural", "canal do boi", "agrocanal", "agrobrasil tv"]):
+        return "TV Aberta, Regional e Comunitária"
+
     if any(x in n for x in ["tv câmara", "tv camara", "tv senado", "tv justiça", "tv justica",
                             "assembleia", "câmara", "camara", "legislativo"]):
         return "TV Legislativa e Justiça"
@@ -456,14 +474,16 @@ def generate_relatorio_br(sources: dict, listas: dict):
         "- **Canais de Portugal**: remove entradas com nomes RTP/SIC/TVI/CMTV/Sport TV/Benfica TV ou tvg-id `.pt@`.",
         "- **Credenciais**: detecta URLs com `username=.../password=...` ou paths Xtream.",
         "- **Conteúdo adulto**: detecta por palavras-chave no nome/grupo.",
-        "- **Fontes estritas preservadas**: bitinfinitus, iptv-com, Free-TV, EzeBRdev — mantêm suas entradas originais.",
+        "- **Fontes estritas preservadas**: bitinfinitus, iptv-com, Free-TV, EzeBRdev — mantêm suas entradas originais. A curadoria própria também é tratada como estrita, mas passa por uma checagem de sanidade com os filtros de fontes mistas.",
+        "- **Curadoria própria (streams oficiais verificados)**: TVE Bahia (IRDEB), TVE RS (Procergs), TCM 10 HD (Mossoró/RN), SIC TV (Rondônia), Canal Rural, Canal do Boi e AgroCanal (SBA/Equipea). URLs conferidas em 31/12/2026; canais regionais/agro entram apenas na Ampliada.",
+        "- **Exceções de filtro**: `TCM 10 HD` não é o canal pago TCM/Turner; `SIC TV` é a emissora de Rondônia, não a SIC de Portugal.",
         "",
         "## Deduplicação",
         "",
-        "- Prioridade de fonte: bitinfinitus > iptv-com > Free-TV > fontes mistas (helen > samuel > barretos > 0uand > nexonic > iptv-org).",
+        "- Prioridade de fonte: curadoria pública > curadoria regional > bitinfinitus > iptv-com > Free-TV > fontes mistas (helen > samuel > barretos > 0uand > nexonic > iptv-org).",
         "- Chave primária: URL normalizada (ignora http/https, www., barra final).",
         "- Chave secundária: identidade de nome limpo (aliases para TV Brasil/TVE RS/Canal Gov/Futura/TV Cultura/Euronews/ARTV/etc.).",
-        "- **Override TVE RS**: URL `streaming.procergs.com.br:1935/tve/stve/playlist.m3u8` rotulada como 'TVE Bahia' no bitinfinitus prevalece como 'TVE RS' (Free-TV).",
+        "- **Override TVE RS**: URL `streaming.procergs.com.br:1935/tve/stve/playlist.m3u8` rotulada como 'TVE Bahia' no bitinfinitus prevalece como 'TVE RS' (Free-TV). A curadoria própria usa a URL oficial HTTPS de TVE RS e o stream oficial distinto de TVE Bahia (IRDEB).",
         "",
         "## Categorias PT-BR",
         "",
@@ -482,6 +502,9 @@ def generate_relatorio_br(sources: dict, listas: dict):
 
 
 def generate_readme_br(listas: dict):
+    n_oficial = len(listas["Brasil-PT-BR-Oficial-Publico"])
+    n_portais = len(listas["Brasil-PT-BR-Portais-Oficiais"])
+    n_ampliada = len(listas["Brasil-PT-BR-Ampliada"])
     lines = [
         "# Listas IPTV - Brasil (PT-BR apenas)",
         "",
@@ -498,9 +521,9 @@ def generate_readme_br(listas: dict):
         "│   ├── brasil/           # Recortes por projeto (estritas, mistas, portais)",
         "│   └── brasil/legado/    # Projetos antigos/arquivados",
         "├── listas-prontas/",
-        "│   ├── Brasil-PT-BR-Oficial-Publico.m3u        # 31 canais públicos/oficiais (streams diretos)",
-        "│   ├── Brasil-PT-BR-Portais-Oficiais.m3u       # 84 portais/YouTube oficiais (EzeBRdev + Free-TV)",
-        "│   ├── Brasil-PT-BR-Ampliada.m3u               # Oficial + comunitárias filtradas (~360+ streams)",
+        f"│   ├── Brasil-PT-BR-Oficial-Publico.m3u        # {n_oficial} canais públicos/oficiais (streams diretos)",
+        f"│   ├── Brasil-PT-BR-Portais-Oficiais.m3u       # {n_portais} portais/YouTube oficiais (EzeBRdev + Free-TV)",
+        f"│   ├── Brasil-PT-BR-Ampliada.m3u               # Oficial + comunitárias/regionais filtradas ({n_ampliada} streams)",
         "│   ├── Radios-PT-BR.m3u                        # Rádios PT-BR",
         "│   └── por-categoria/                          # Listas por gênero (Filmes, Esportes, Notícias, etc.)",
         "├── ferramentas/          # Catálogo de ferramentas de gestão/validação (NÃO players)",
@@ -522,7 +545,8 @@ def generate_readme_br(listas: dict):
         "## Fontes Principais",
         "",
         "### Estritas / Curadas",
-        "- **bitinfinitus/public-domain-catalog**: 10 canais públicos (TV Brasil, Canal Gov, TV Cultura, TV Senado, TV Câmara, TV Justiça, Canal Educação, Futura, TVE Bahia/RS, TV Cultura Pará).",
+        "- **Curadoria própria (streams oficiais verificados)**: TVE Bahia (IRDEB), TVE RS (Procergs), TCM 10 HD (Mossoró/RN), SIC TV (Rondônia), Canal Rural, Canal do Boi e AgroCanal (SBA/Equipea). TVE Bahia e TVE RS entram na Oficial e na Ampliada; os canais regionais/agro entram apenas na Ampliada.",
+        "- **bitinfinitus/public-domain-catalog**: 10 canais públicos (TV Brasil, Canal Gov, TV Cultura, TV Senado, TV Câmara, TV Justiça, Canal Educação, Futura, TVE RS — original rotulado como TVE Bahia/IRDEB — e TV Cultura Pará).",
         "- **iptv-com/iptv**: 16 canais comunitários/regionais (Canal Sete, Canal UOL, Chroma TV, Cinturão Verde, Conexão TV, Fala Litoral, Fonte TV, MBC Brasil TV, Nova Era TV, TV Clube, TV Comunitária, TV Mais Maricá, TV Passo Fundo, TV Terceiro Anjo, TV Viçosa, Unisul TV).",
         "- **Free-TV/IPTV**: 9 streams diretos BR (COM Brasil, AgroBrasil TV, Futura, Record News, ISTV, Rede Brasil, TV Câmara, TVE RS, TV Cultura) + 2 YouTube (SBT, RBC).",
         "- **EzeBRdev/tv-aberta-legal**: 82 portais oficiais (páginas WebTV/YouTube) — **não são streams diretos**.",
@@ -539,8 +563,9 @@ def generate_readme_br(listas: dict):
         "",
         "- **EzeBRdev = Portais/YouTube**: não são streams M3U diretos; abrem no navegador/app YouTube.",
         "- **Free-TV YouTube**: SBT e RBC existem apenas como links YouTube.",
+        "- **Curadoria própria**: os canais TVE Bahia, TVE RS, TCM 10 HD, SIC TV, Canal Rural, Canal do Boi e AgroCanal usam URLs oficiais das emissoras/plataformas (IRDEB, Procergs, TCM, Parecis/Stream, Cloudecast/Canal Rural, Equipea/SBA), conferidas em 31/12/2026. Disponibilidade pode mudar sem aviso.",
         "- **Listas mistas**: canais comunitários/regionais podem ser retransmissões não oficiais; curadoria remove marcas pagas/hosts conhecidos, mas **não garante autorização nem disponibilidade contínua**.",
-        "- **Legalidade**: listas excluem canais de TV paga, VOD, adulto e credenciais conhecidos. Fontes mistas filtradas; fontes estritas declaradas como abertas/legais pelos autores. Responsabilidade de uso é do usuário.",
+        "- **Legalidade**: listas excluem canais de TV paga, VOD, adulto e credenciais conhecidos. Fontes mistas filtradas; fontes estritas declaradas como abertas/legais pelos autores; curadoria própria usa os streams oficiais divulgados pelas emissoras. Responsabilidade de uso é do usuário.",
         "- **Atributos M3U**: `tvg-id`, `tvg-name`, `tvg-logo`, `group-title` (PT-BR), `tvg-language`, `tvg-country`, `fonte`, `grupo-original`, `tipo` (`stream` ou `portal`).",
         "",
         "## Ferramentas de Apoio",
@@ -558,6 +583,7 @@ def generate_readme_br(listas: dict):
         "- nexonic: MIT",
         "- iptv-org: Unlicense",
         "- bitinfinitus: sem licença",
+        "- curadoria própria: dados do próprio projeto (Listas-IPTV-Brasil)",
         "",
         "---",
         f"Gerado em {DATA_COLETA} pelo pipeline `scripts/atualizar_listas_br.py`.",

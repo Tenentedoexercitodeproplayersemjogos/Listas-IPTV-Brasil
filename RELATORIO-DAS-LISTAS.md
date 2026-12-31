@@ -1,30 +1,32 @@
 # Relatório das Listas IPTV - Brasil (PT-BR apenas)
-**Data de geração:** 2026-12-30
+**Data de geração:** 2026-12-31
 **Diretório base:** `/data/data/com.termux/files/home/Listas-IPTV-Brasil`
 
 ## Resumo das Listas Prontas
 
-- **Brasil-PT-BR-Oficial-Publico.m3u**: 31 entradas
+- **Brasil-PT-BR-Oficial-Publico.m3u**: 32 entradas
 - **Brasil-PT-BR-Portais-Oficiais.m3u**: 84 entradas
-- **Brasil-PT-BR-Ampliada.m3u**: 359 entradas
+- **Brasil-PT-BR-Ampliada.m3u**: 364 entradas
 - **Radios-PT-BR.m3u**: 5 entradas
 
 ## Fontes Processadas (apenas Brasil)
 
 | Fonte | Tipo | Entradas originais | Mantidas | Rejeitadas |
 |-------|------|-------------------|----------|------------|
-| 0uand-brasil | mista | 456 | 278 | 178 |
-| barretospti-brasil | mista | 208 | 165 | 43 |
+| 0uand-brasil | mista | 456 | 280 | 176 |
+| barretospti-brasil | mista | 208 | 166 | 42 |
 | bitinfinitus-br | estrita | 10 | 10 | 0 |
+| curadoria-publicos-br | estrita | 2 | 2 | 0 |
+| curadoria-regionais-br | estrita | 5 | 5 | 0 |
 | ezebrdev-portais | portais | 82 | 82 | 0 |
 | free-tv-brasil | estrita | 11 | 11 | 0 |
 | helenfernanda-brasil | mista | 114 | 100 | 14 |
 | iptv-com-brasil | estrita | 16 | 16 | 0 |
-| iptv-org-brasil | mista | 331 | 197 | 134 |
+| iptv-org-brasil | mista | 331 | 199 | 132 |
 | legado-joaoguidugli | legado | 101 | 101 | 0 |
 | legado-jrgmayo-pluto | legado | 58 | 58 | 0 |
-| nexonic-brasil | mista | 119 | 106 | 13 |
-| samuelsantos-brasil | mista | 168 | 120 | 48 |
+| nexonic-brasil | mista | 119 | 108 | 11 |
+| samuelsantos-brasil | mista | 168 | 121 | 47 |
 
 ## Critérios de Filtragem
 
@@ -34,14 +36,16 @@
 - **Canais de Portugal**: remove entradas com nomes RTP/SIC/TVI/CMTV/Sport TV/Benfica TV ou tvg-id `.pt@`.
 - **Credenciais**: detecta URLs com `username=.../password=...` ou paths Xtream.
 - **Conteúdo adulto**: detecta por palavras-chave no nome/grupo.
-- **Fontes estritas preservadas**: bitinfinitus, iptv-com, Free-TV, EzeBRdev — mantêm suas entradas originais.
+- **Fontes estritas preservadas**: bitinfinitus, iptv-com, Free-TV, EzeBRdev — mantêm suas entradas originais. A curadoria própria também é tratada como estrita, mas passa por uma checagem de sanidade com os filtros de fontes mistas.
+- **Curadoria própria (streams oficiais verificados)**: TVE Bahia (IRDEB), TVE RS (Procergs), TCM 10 HD (Mossoró/RN), SIC TV (Rondônia), Canal Rural, Canal do Boi e AgroCanal (SBA/Equipea). URLs conferidas em 31/12/2026; canais regionais/agro entram apenas na Ampliada.
+- **Exceções de filtro**: `TCM 10 HD` não é o canal pago TCM/Turner; `SIC TV` é a emissora de Rondônia, não a SIC de Portugal.
 
 ## Deduplicação
 
-- Prioridade de fonte: bitinfinitus > iptv-com > Free-TV > fontes mistas (helen > samuel > barretos > 0uand > nexonic > iptv-org).
+- Prioridade de fonte: curadoria pública > curadoria regional > bitinfinitus > iptv-com > Free-TV > fontes mistas (helen > samuel > barretos > 0uand > nexonic > iptv-org).
 - Chave primária: URL normalizada (ignora http/https, www., barra final).
 - Chave secundária: identidade de nome limpo (aliases para TV Brasil/TVE RS/Canal Gov/Futura/TV Cultura/Euronews/ARTV/etc.).
-- **Override TVE RS**: URL `streaming.procergs.com.br:1935/tve/stve/playlist.m3u8` rotulada como 'TVE Bahia' no bitinfinitus prevalece como 'TVE RS' (Free-TV).
+- **Override TVE RS**: URL `streaming.procergs.com.br:1935/tve/stve/playlist.m3u8` rotulada como 'TVE Bahia' no bitinfinitus prevalece como 'TVE RS' (Free-TV). A curadoria própria usa a URL oficial HTTPS de TVE RS e o stream oficial distinto de TVE Bahia (IRDEB).
 
 ## Categorias PT-BR
 

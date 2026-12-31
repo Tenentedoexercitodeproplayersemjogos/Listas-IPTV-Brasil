@@ -221,12 +221,16 @@ http://wz4.dnip.com.br/sertaotv/sertaotv.sdp/playlist.m3u8
 https://slbps-ml-sambatech.akamaized.net/samba-live/2472/7424/8a00fe7cc36ac263b2c3e9324497d5ff/video/93a9920d-1b24-4c5e-a7d2-63d5489f59b5_index.m3u8
 #EXTINF:-1 tvg-id="ShowdoMilhao.br@SD" tvg-name="Show do Milhao" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Show do Milhao
 https://d38s7rrdbnh4oy.cloudfront.net/v1/master/215c0da80606fed29372070168106400a6ca7e1a/SSAI-Saudades/index.m3u8
+#EXTINF:-1 tvg-id="SICTV.br@SD" tvg-name="SIC TV" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",SIC TV
+https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8
 #EXTINF:-1 tvg-id="slime" tvg-name="Slime" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Slime
 https://slime.x1co.com.br/hls/stream.m3u8
 #EXTINF:-1 tvg-id="SOUTV.br@SD" tvg-name="SOU TV" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",SOU TV
 https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8
 #EXTINF:-1 tvg-id="STZTV.br@SD" tvg-name="STZ TV" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",STZ TV
 https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist.m3u8
+#EXTINF:-1 tvg-id="TCM10HD.br@SD" tvg-name="TCM 10 HD" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TCM 10 HD
+https://live.tcm10.com.br/tcm10hd/stream.m3u8
 #EXTINF:-1 tvg-id="TikTokRadioBrasil.br@HD" tvg-name="TikTok Radio Brasil" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TikTok Radio Brasil
 https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992529
 #EXTINF:-1 tvg-id="TimesBrasil.br@SD" tvg-name="Times Brasil" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Times Brasil

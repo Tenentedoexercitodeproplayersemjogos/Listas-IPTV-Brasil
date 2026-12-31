@@ -2,7 +2,7 @@
   "repositorio": "https://github.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil",
   "pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/",
   "branch": "main",
-  "atualizado_em": "2026-12-30",
+  "atualizado_em": "2026-12-31",
   "listas_principais": [
     {
       "nome": "Brasil — Canais Públicos/Oficiais",
@@ -11,8 +11,8 @@
       "caminho": "listas-prontas/Brasil-PT-BR-Oficial-Publico.m3u",
       "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Brasil-PT-BR-Oficial-Publico.m3u",
       "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/Brasil-PT-BR-Oficial-Publico.m3u",
-      "canais": 31,
-      "bytes": 10887,
+      "canais": 32,
+      "bytes": 11214,
       "playlist": ""
     },
     {
@@ -33,8 +33,8 @@
       "caminho": "listas-prontas/Brasil-PT-BR-Ampliada.m3u",
       "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Brasil-PT-BR-Ampliada.m3u",
       "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/Brasil-PT-BR-Ampliada.m3u",
-      "canais": 359,
-      "bytes": 124317,
+      "canais": 364,
+      "bytes": 126297,
       "playlist": ""
     },
     {
@@ -45,7 +45,7 @@
       "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Radios-PT-BR.m3u",
       "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/Radios-PT-BR.m3u",
       "canais": 5,
-      "bytes": 1676,
+      "bytes": 1687,
       "playlist": ""
     }
   ],
@@ -58,7 +58,7 @@
       "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-document-rios-e-natureza.m3u",
       "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-document-rios-e-natureza.m3u",
       "canais": 12,
-      "bytes": 4700,
+      "bytes": 4710,
       "playlist": ""
     },
     {
@@ -69,7 +69,7 @@
       "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-entretenimento-e-variedades.m3u",
       "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-entretenimento-e-variedades.m3u",
       "canais": 164,
-      "bytes": 53982,
+      "bytes": 54151,
       "playlist": ""
     },
     {
@@ -80,7 +80,7 @@
       "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-esportes.m3u",
       "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-esportes.m3u",
       "canais": 11,
-      "bytes": 4005,
+      "bytes": 4020,
       "playlist": ""
     },
     {
@@ -91,7 +91,7 @@
       "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-filmes-e-s-ries.m3u",
       "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-filmes-e-s-ries.m3u",
       "canais": 62,
-      "bytes": 22822,
+      "bytes": 22911,
       "playlist": ""
     },
     {
@@ -102,7 +102,7 @@
       "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-infantil-e-anima-o.m3u",
       "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-infantil-e-anima-o.m3u",
       "canais": 19,
-      "bytes": 6881,
+      "bytes": 6911,
       "playlist": ""
     },
     {
@@ -113,7 +113,7 @@
       "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-m-sica.m3u",
       "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-m-sica.m3u",
       "canais": 6,
-      "bytes": 2133,
+      "bytes": 2148,
       "playlist": ""
     },
     {
@@ -124,7 +124,7 @@
       "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-not-cias.m3u",
       "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-not-cias.m3u",
       "canais": 18,
-      "bytes": 5946,
+      "bytes": 6000,
       "playlist": ""
     },
     {
@@ -134,8 +134,8 @@
       "caminho": "listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-outros.m3u",
       "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-outros.m3u",
       "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-outros.m3u",
-      "canais": 10,
-      "bytes": 3542,
+      "canais": 8,
+      "bytes": 2835,
       "playlist": ""
     },
     {
@@ -146,7 +146,7 @@
       "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-religioso.m3u",
       "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-religioso.m3u",
       "canais": 27,
-      "bytes": 9073,
+      "bytes": 9113,
       "playlist": ""
     },
     {
@@ -156,8 +156,8 @@
       "caminho": "listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-tv-aberta-regional-e-comunit-ria.m3u",
       "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-tv-aberta-regional-e-comunit-ria.m3u",
       "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-tv-aberta-regional-e-comunit-ria.m3u",
-      "canais": 8,
-      "bytes": 2942,
+      "canais": 14,
+      "bytes": 4882,
       "playlist": ""
     },
     {
@@ -168,7 +168,7 @@
       "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-tv-legislativa-e-justi-a.m3u",
       "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-tv-legislativa-e-justi-a.m3u",
       "canais": 7,
-      "bytes": 2629,
+      "bytes": 2620,
       "playlist": ""
     },
     {
@@ -178,8 +178,8 @@
       "caminho": "listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-tv-p-blica-educativa-e-cultura.m3u",
       "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-tv-p-blica-educativa-e-cultura.m3u",
       "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-tv-p-blica-educativa-e-cultura.m3u",
-      "canais": 15,
-      "bytes": 5750,
+      "canais": 16,
+      "bytes": 6084,
       "playlist": ""
     }
   ]

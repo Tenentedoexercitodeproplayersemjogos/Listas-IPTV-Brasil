@@ -1,5 +1,5 @@
 # EPG e Recursos Adicionais
-**Data:** 2026-12-30
+**Data:** 2026-12-31
 
 ## Projetos de EPG (XMLTV)
 

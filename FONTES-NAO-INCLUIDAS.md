@@ -1,5 +1,5 @@
 # Fontes Avaliadas e Não Incluídas
-**Data:** 2026-12-30
+**Data:** 2026-12-31
 
 Repositórios GitHub avaliados durante a coleta e **excluídos** das listas finais, com motivos.
 

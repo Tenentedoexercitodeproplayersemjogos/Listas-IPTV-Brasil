@@ -1,5 +1,5 @@
 {
-  "data_coleta": "2026-12-30",
+  "data_coleta": "2026-12-31",
   "fontes_processadas": {
     "bitinfinitus-br": {
       "tipo": "estrita",
@@ -40,32 +40,44 @@
     "samuelsantos-brasil": {
       "tipo": "mista",
       "originais": 168,
-      "mantidas": 120,
-      "rejeitadas": 48
+      "mantidas": 121,
+      "rejeitadas": 47
     },
     "barretospti-brasil": {
       "tipo": "mista",
       "originais": 208,
-      "mantidas": 165,
-      "rejeitadas": 43
+      "mantidas": 166,
+      "rejeitadas": 42
     },
     "0uand-brasil": {
       "tipo": "mista",
       "originais": 456,
-      "mantidas": 278,
-      "rejeitadas": 178
+      "mantidas": 280,
+      "rejeitadas": 176
     },
     "nexonic-brasil": {
       "tipo": "mista",
       "originais": 119,
-      "mantidas": 106,
-      "rejeitadas": 13
+      "mantidas": 108,
+      "rejeitadas": 11
     },
     "iptv-org-brasil": {
       "tipo": "mista",
       "originais": 331,
-      "mantidas": 197,
-      "rejeitadas": 134
+      "mantidas": 199,
+      "rejeitadas": 132
+    },
+    "curadoria-publicos-br": {
+      "tipo": "estrita",
+      "originais": 2,
+      "mantidas": 2,
+      "rejeitadas": 0
+    },
+    "curadoria-regionais-br": {
+      "tipo": "estrita",
+      "originais": 5,
+      "mantidas": 5,
+      "rejeitadas": 0
     },
     "legado-joaoguidugli": {
       "tipo": "legado",
@@ -81,9 +93,9 @@
     }
   },
   "listas_geradas": {
-    "Brasil-PT-BR-Oficial-Publico": 31,
+    "Brasil-PT-BR-Oficial-Publico": 32,
     "Brasil-PT-BR-Portais-Oficiais": 84,
-    "Brasil-PT-BR-Ampliada": 359,
+    "Brasil-PT-BR-Ampliada": 364,
     "Radios-PT-BR": 5
   }
 }

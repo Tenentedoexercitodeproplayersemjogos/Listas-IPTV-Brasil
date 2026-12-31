@@ -9,15 +9,15 @@ https://video01.soultv.com.br/pontepreta/pontepreta/playlist.m3u8
 https://video05.logicahost.com.br/uniquetvsports/uniquetvsports/playlist.m3u8
 #EXTINF:-1 tvg-id="VitrineEsportiva.br" tvg-name="Vitrine Esporte" tvg-logo="https://i.imgur.com/zKi4iBj.png" group-title="Brasil: esportes e e-sports" tvg-language="Portuguese" tvg-country="BR" fonte="helenfernanda-brasil" grupo-original="Brasil: esportes e e-sports" tipo="stream",Vitrine Esporte
 https://cdn.live.br1.jmvstream.com/w/AVJ-12930/playlist/chunklist.m3u8
-#EXTINF:-1 tvg-id="6888ee858f4a4aa11feb9430" tvg-name="Barça 24H" tvg-logo="https://images.pluto.tv/channels/6888ee858f4a4aa11feb9430/colorLogoPNG_1793619761624.png" group-title="Esportes" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="Esportes" tipo="stream",Barça 24H
+#EXTINF:-1 tvg-id="6888ee858f4a4aa11feb9430" tvg-name="Barça 24H" tvg-logo="https://images.pluto.tv/channels/6888ee858f4a4aa11feb9430/colorLogoPNG_1793619761624.png" group-title="Esportes" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Esportes" tipo="stream",Barça 24H
 https://jmp2.uk/plu-6888ee858f4a4aa11feb9430.m3u8
-#EXTINF:-1 tvg-id="64f6180130ab3300083d896b" tvg-name="PFL MMA" tvg-logo="https://images.pluto.tv/channels/64f6180130ab3300083d896b/colorLogoPNG.png" group-title="Esportes" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="Esportes" tipo="stream",PFL MMA
+#EXTINF:-1 tvg-id="64f6180130ab3300083d896b" tvg-name="PFL MMA" tvg-logo="https://images.pluto.tv/channels/64f6180130ab3300083d896b/colorLogoPNG.png" group-title="Esportes" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Esportes" tipo="stream",PFL MMA
 https://jmp2.uk/plu-64f6180130ab3300083d896b.m3u8
-#EXTINF:-1 tvg-id="6660b636cb3ea10008429c6a" tvg-name="SFT Combat" tvg-logo="https://images.pluto.tv/channels/6660b636cb3ea10008429c6a/colorLogoPNG.png" group-title="Esportes" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="Esportes" tipo="stream",SFT Combat
+#EXTINF:-1 tvg-id="6660b636cb3ea10008429c6a" tvg-name="SFT Combat" tvg-logo="https://images.pluto.tv/channels/6660b636cb3ea10008429c6a/colorLogoPNG.png" group-title="Esportes" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Esportes" tipo="stream",SFT Combat
 https://jmp2.uk/plu-6660b636cb3ea10008429c6a.m3u8
 #EXTINF:-1 tvg-id="68ee7a1c177d2e7dd453b5fa" tvg-name="SportyNet" tvg-logo="https://images.pluto.tv/channels/68ee7a1c177d2e7dd453b5fa/colorLogoPNG_1792165420295.png" group-title="Esportes" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Esportes" tipo="stream",SportyNet
 https://jmp2.uk/plu-68ee7a1c177d2e7dd453b5fa.m3u8
 #EXTINF:-1 tvg-id="PlutoTVEsportes.us@BR" tvg-name="Pluto TV Esportes" tvg-logo="https://images.pluto.tv/channels/5f32d2db0af67400077f29c4/colorLogoSVG_1780355759776.svg" group-title="🇧🇷 Brasil | Esportes" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="🇧🇷 Brasil | Esportes" tipo="stream",Pluto TV Esportes
 https://jmp2.uk/plu-5f32d2db0af67400077f29c4.m3u8
-#EXTINF:-1 tvg-id="TVMaticFight.br@SD" tvg-name="TVMatic Fight" tvg-logo="https://i.imgur.com/l5PBcKN.png" group-title="🇧🇷 Brasil | Esportes" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" grupo-original="🇧🇷 Brasil | Esportes" tipo="stream",TVMatic Fight
+#EXTINF:-1 tvg-id="TVMaticFight.br@SD" tvg-name="TVMatic Fight" tvg-logo="https://i.imgur.com/l5PBcKN.png" group-title="🇧🇷 Brasil | Esportes" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="🇧🇷 Brasil | Esportes" tipo="stream",TVMatic Fight
 http://cdn.tvmatic.net/fight.m3u8

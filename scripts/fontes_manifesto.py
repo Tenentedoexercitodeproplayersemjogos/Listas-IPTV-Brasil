@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """Manifesto das fontes, metadados dos repositórios e catálogo de ferramentas."""
 
-DATA_COLETA = "2026-12-30"
+DATA_COLETA = "2026-12-31"
 
 # ---------------------------------------------------------------------------
 # Repositórios usados nas listas (metadados conferidos em 2026-12-30)
@@ -98,6 +98,15 @@ REPOS = {
         "descricao": "Coleção comunitária de canais IPTV públicos de todo o mundo, organizada por país, idioma e categoria.",
         "tipo": "mista",
     },
+    "curadoria-oficial-br": {
+        "url": "https://github.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/tree/main/dados/cache",
+        "estrelas": 0,
+        "licenca": "Curadoria própria (repositório do projeto)",
+        "commit": "local",
+        "data_commit": "2026-12-31",
+        "descricao": "Curadoria própria de streams oficiais verificados manualmente: emissoras públicas/educativas (TVE Bahia/IRDEB, TVE RS) e canais regionais/agro (TCM 10, SIC TV, Canal Rural, Canal do Boi, AgroCanal).",
+        "tipo": "estrita",
+    },
     "joaoguidugli/FTA-IPTV-Brasil": {
         "url": "https://github.com/joaoguidugli/FTA-IPTV-Brasil",
         "estrelas": 69,
@@ -146,6 +155,11 @@ ARQUIVOS = [
      "arquivo": "playlists/countries/br.m3u", "cache": "nexonic-br.m3u"},
     {"chave": "iptv-org-brasil", "repo": "iptv-org/iptv", "branch": "master",
      "arquivo": "streams/br.m3u", "cache": "iptv-org-br.m3u"},
+    # Curadoria própria (streams oficiais verificados manualmente)
+    {"chave": "curadoria-publicos-br", "repo": "curadoria-oficial-br", "branch": "main",
+     "arquivo": "dados/cache/curadoria-publicos-br.m3u", "cache": "curadoria-publicos-br.m3u"},
+    {"chave": "curadoria-regionais-br", "repo": "curadoria-oficial-br", "branch": "main",
+     "arquivo": "dados/cache/curadoria-regionais-br.m3u", "cache": "curadoria-regionais-br.m3u"},
     # Legado
     {"chave": "legado-joaoguidugli", "repo": "joaoguidugli/FTA-IPTV-Brasil", "branch": "master",
      "arquivo": "playlist.m3u8", "cache": "legado-joaoguidugli-fta-2021.m3u8"},

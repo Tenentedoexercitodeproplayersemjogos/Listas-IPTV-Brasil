@@ -1,17 +1,29 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="TCM10HD.br" tvg-name="TCM 10 HD" tvg-logo="https://i.imgur.com/aMuMVvB.png" group-title="Regional" tvg-language="Portuguese" tvg-country="BR" fonte="curadoria-regionais-br" grupo-original="Regional" tipo="stream",TCM 10 HD
+https://live.tcm10.com.br/tcm10hd/stream.m3u8
+#EXTINF:-1 tvg-id="SICTV.br" tvg-name="SIC TV" tvg-logo="https://i.imgur.com/mHxQyB2.png" group-title="Regional" tvg-language="Portuguese" tvg-country="BR" fonte="curadoria-regionais-br" grupo-original="Regional" tipo="stream",SIC TV
+https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8
+#EXTINF:-1 tvg-id="CanalRural.br" tvg-name="Canal Rural" tvg-logo="https://i.imgur.com/w9R9IIX.png" group-title="Agronegócio" tvg-language="Portuguese" tvg-country="BR" fonte="curadoria-regionais-br" grupo-original="Agronegócio" tipo="stream",Canal Rural
+https://isaocorp.cloudecast.com/canalrural/index.m3u8
+#EXTINF:-1 tvg-id="CanaldoBoi.br" tvg-name="Canal do Boi" tvg-logo="https://i.imgur.com/pVM5MhS.png" group-title="Agronegócio" tvg-language="Portuguese" tvg-country="BR" fonte="curadoria-regionais-br" grupo-original="Agronegócio" tipo="stream",Canal do Boi
+https://aovivo3.equipea.com.br:5443/aovivort/streams/FGPjVZA1EidEnBCn5502382962900440.m3u8
+#EXTINF:-1 tvg-id="AgroCanal.br" tvg-name="AgroCanal" tvg-logo="https://i.imgur.com/5XyopHf.png" group-title="Agronegócio" tvg-language="Portuguese" tvg-country="BR" fonte="curadoria-regionais-br" grupo-original="Agronegócio" tipo="stream",AgroCanal
+https://aovivo.equipea.com.br:5443/aovivort/streams/XT6hlO589zFW5BUy24694603645904969.m3u8
+#EXTINF:-1 tvg-id="AgroBrasilTV.br" tvg-name="AgroBrasil TV" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/6/60/Logo_AgroBrasilTV.jpg" group-title="Brazil" tvg-language="Portuguese" tvg-country="BR" fonte="free-tv-brasil" grupo-original="Brazil" tipo="stream",AgroBrasil TV
+http://45.162.230.234:1935/agrobrasiltv/agrobrasiltv/playlist.m3u8
 #EXTINF:-1 tvg-id="TVR.br" tvg-name="TV R" tvg-logo="https://d14vd6r4ppsx57.cloudfront.net/media/brand/logo_CERTP_PNG__MOAFOfq.png" group-title="Brasil: infanto-juvenis" tvg-language="Portuguese" tvg-country="BR" fonte="helenfernanda-brasil" grupo-original="Brasil: infanto-juvenis" tipo="stream",TV R
 https://video01.soultv.com.br/tvr/tvr/playlist.m3u8
-#EXTINF:-1 tvg-id="TVLifeAmerica.br" tvg-name="TV Life America" tvg-logo="https://i.imgur.com/HZI0ilU.png" group-title="Cultura" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" grupo-original="Cultura" tipo="stream",TV Life America
+#EXTINF:-1 tvg-id="TVLifeAmerica.br" tvg-name="TV Life America" tvg-logo="https://i.imgur.com/HZI0ilU.png" group-title="Cultura" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Cultura" tipo="stream",TV Life America
 https://streaming.cloudecast.com/hls/tvlifeamerica/index.m3u8
-#EXTINF:-1 tvg-id="TVUFOP.br" tvg-name="TV UFOP" tvg-logo="https://raw.githubusercontent.com/daniloroxette/tvufop/refs/heads/main/images/tvufop_logo.png" group-title="Público" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" grupo-original="Público" tipo="stream",TV UFOP
+#EXTINF:-1 tvg-id="TVUFOP.br" tvg-name="TV UFOP" tvg-logo="https://raw.githubusercontent.com/daniloroxette/tvufop/refs/heads/main/images/tvufop_logo.png" group-title="Público" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Público" tipo="stream",TV UFOP
 https://app.tvufop.com.br/hls/tvufop.m3u8
 #EXTINF:-1 tvg-id="PlutoTVTurbo.us@BR" tvg-name="Pluto TV Turbo" tvg-logo="https://images.pluto.tv/channels/6014761dfb91870008ea6463/colorLogoPNG.png" group-title="🇧🇷 Brasil | Automotivo" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="🇧🇷 Brasil | Automotivo" tipo="stream",Pluto TV Turbo
 https://jmp2.uk/plu-6014761dfb91870008ea6463.m3u8
-#EXTINF:-1 tvg-id="TVdasArtes.br@SD" tvg-name="TV das Artes" tvg-logo="https://i.imgur.com/fSWaiKt.png" group-title="🇧🇷 Brasil | Cultura" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" grupo-original="🇧🇷 Brasil | Cultura" tipo="stream",TV das Artes
+#EXTINF:-1 tvg-id="TVdasArtes.br@SD" tvg-name="TV das Artes" tvg-logo="https://i.imgur.com/fSWaiKt.png" group-title="🇧🇷 Brasil | Cultura" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="🇧🇷 Brasil | Cultura" tipo="stream",TV das Artes
 http://tv02.logicahost.com.br:1935/tvdasartes/tvdasartes/playlist.m3u8
-#EXTINF:-1 tvg-id="CanalSaude.br@SD" tvg-name="Canal Saúde" tvg-logo="https://i.imgur.com/ht4tUOc.png" group-title="🇧🇷 Brasil | Educação" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" grupo-original="🇧🇷 Brasil | Educação" tipo="stream",Canal Saúde
+#EXTINF:-1 tvg-id="CanalSaude.br@SD" tvg-name="Canal Saúde" tvg-logo="https://i.imgur.com/ht4tUOc.png" group-title="🇧🇷 Brasil | Educação" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="🇧🇷 Brasil | Educação" tipo="stream",Canal Saúde
 https://eitv7.cdn.broadpeak.io/account351-i1495/event/canalsaude/format720p.m3u8
-#EXTINF:-1 tvg-id="TVMackenzie.br@SD" tvg-name="TV Mackenzie" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/TV_Mackenzie_logo.svg/960px-TV_Mackenzie_logo.svg.png" group-title="🇧🇷 Brasil | Educação" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" grupo-original="🇧🇷 Brasil | Educação" tipo="stream",TV Mackenzie
+#EXTINF:-1 tvg-id="TVMackenzie.br@SD" tvg-name="TV Mackenzie" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/TV_Mackenzie_logo.svg/960px-TV_Mackenzie_logo.svg.png" group-title="🇧🇷 Brasil | Educação" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="🇧🇷 Brasil | Educação" tipo="stream",TV Mackenzie
 https://player.internetaovivo.com:8443/live_tvmackenzieabr/tvmackenzieabr/playlist.m3u8
-#EXTINF:-1 tvg-id="CanaldoCriador.br@SD" tvg-name="Canal do Criador" tvg-logo="https://i.imgur.com/k29So6X.png" group-title="🇧🇷 Brasil | Outdoor" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" grupo-original="🇧🇷 Brasil | Outdoor" tipo="stream",Canal do Criador
+#EXTINF:-1 tvg-id="CanaldoCriador.br@SD" tvg-name="Canal do Criador" tvg-logo="https://i.imgur.com/k29So6X.png" group-title="🇧🇷 Brasil | Outdoor" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="🇧🇷 Brasil | Outdoor" tipo="stream",Canal do Criador
 https://607d2a1a47b1f.streamlock.net/crur/smil:canaldocriador.smil/playlist.m3u8
