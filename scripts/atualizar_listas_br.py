@@ -15,7 +15,8 @@ sys.path.insert(0, str(Path(__file__).parent))
 
 from m3u_core import (
     Entry, parse_m3u_file, write_m3u, clean_channel_name, channel_identity,
-    normalize_url, url_dedup_key, is_direct_stream, is_youtube, sanitize_attr, url_host
+    normalize_url, url_dedup_key, is_direct_stream, is_youtube, sanitize_attr, url_host,
+    EPG_HEADER, EPG_URL, EPG_GZ_URL, EPG_COBERTURA_URL, PAGES_URL
 )
 from filtros import br_mixed_reason
 from fontes_manifesto import ARQUIVOS, REPOS, FONTES_EXCLUIDAS, FERRAMENTAS, EPG_RECURSOS, EPG_ENDPOINTS, DATA_COLETA
@@ -25,6 +26,7 @@ CACHE = ROOT / "dados" / "cache"
 FONTES_DIR = ROOT / "fontes"
 LISTAS_DIR = ROOT / "listas-prontas"
 CAT_DIR = LISTAS_DIR / "por-categoria"
+SEM_EPG_DIR = LISTAS_DIR / "sem-epg"
 DADOS_DIR = ROOT / "dados"
 FERR_DIR = ROOT / "ferramentas"
 
@@ -437,7 +439,9 @@ def write_categorized_lists(rows: list[dict], base_name: str):
             continue
         safe = slugify(cat)
         out = CAT_DIR / f"{base_name}-{safe}.m3u"
-        write_m3u(out, cat_rows)
+        write_m3u(out, cat_rows, header=EPG_HEADER)
+        # Versão sem EPG no cabeçalho, para quem usa o próprio guia.
+        write_m3u(SEM_EPG_DIR / out.name, cat_rows)
         print(f"  Categoria: {cat} -> {len(cat_rows)}")
 
 
@@ -465,6 +469,14 @@ def generate_relatorio_br(sources: dict, listas: dict):
             lines.append(f"| {k} | {ps.tipo} | {len(ps.entries)} | {len(ps.kept)} | {len(ps.rejected)} |")
     
     lines += [
+        "",
+        "## EPG (Guia de Programação)",
+        "",
+        f"- Gerado por `scripts/gerar_epg_br.py` no workflow do GitHub Pages (sem dependências externas).",
+        f"- XMLTV público: {EPG_URL} (gzip: {EPG_GZ_URL}).",
+        f"- Cobertura real e lista de canais sem grade: {EPG_COBERTURA_URL}.",
+        "- Cabeçalho das M3U de TV: `#EXTM3U url-tvg=\"...\" x-tvg-url=\"...\"`; os IDs do XMLTV coincidem com os `tvg-id` das listas.",
+        "- O EPG não altera as listas nem inclui canais: apenas gera grade para os `tvg-id` já existentes.",
         "",
         "## Critérios de Filtragem",
         "",
@@ -525,7 +537,10 @@ def generate_readme_br(listas: dict):
         f"│   ├── Brasil-PT-BR-Portais-Oficiais.m3u       # {n_portais} portais/YouTube oficiais (EzeBRdev + Free-TV)",
         f"│   ├── Brasil-PT-BR-Ampliada.m3u               # Oficial + comunitárias/regionais filtradas ({n_ampliada} streams)",
         "│   ├── Radios-PT-BR.m3u                        # Rádios PT-BR",
-        "│   └── por-categoria/                          # Listas por gênero (Filmes, Esportes, Notícias, etc.)",
+        "│   ├── por-categoria/                          # Listas por gênero (Filmes, Esportes, Notícias, etc.)",
+        "│   └── sem-epg/                                # Cópias das listas de TV sem EPG no cabeçalho (para usar EPG próprio)",
+        "├── scripts/              # Pipeline das listas e gerador do EPG (gerar_epg_br.py)",
+        "├── epg/                  # EPG gerado no deploy (não versionado): brasil.xml(.gz) e cobertura.json",
         "├── ferramentas/          # Catálogo de ferramentas de gestão/validação (NÃO players)",
         "├── dados/                # Cache, manifestos, relatórios",
         "├── README.md             # Este arquivo",
@@ -541,6 +556,18 @@ def generate_readme_br(listas: dict):
         lines.append(f"- **{nome}.m3u**: {len(rows)} entradas")
     
     lines += [
+        "",
+        "## 📺 EPG (Guia de Programação)",
+        "",
+        "O projeto gera um EPG XMLTV próprio no deploy do GitHub Pages (e localmente com `python3 scripts/gerar_epg_br.py`):",
+        "",
+        f"- **XMLTV completo:** {EPG_URL}",
+        f"- **XMLTV compactado (gzip):** {EPG_GZ_URL}",
+        f"- **Cobertura (canais com/sem grade):** {EPG_COBERTURA_URL}",
+        "- **Fontes e detalhes técnicos:** `ferramentas/EPG-E-RECURSOS.md`",
+        "- **Sem EPG no cabeçalho (para usar o seu próprio guia):** `listas-prontas/sem-epg/`",
+        "",
+        "As listas de TV já trazem `url-tvg` e `x-tvg-url` no cabeçalho `#EXTM3U` apontando para o XMLTV, e os `<channel id>` do EPG são exatamente os `tvg-id` das listas. Só são usadas fontes públicas, gratuitas e legais (EBC/TV Brasil, Rede Século 21, TV UFOP, mi.tv, Pluto TV BR, Samsung TV Plus BR e Plex), filtradas pelos canais já presentes nas listas. Canais sem grade pública ficam de fora e aparecem em `cobertura.json`; entradas com o mesmo `tvg-id` compartilham a mesma grade.",
         "",
         "## Fontes Principais",
         "",
@@ -744,6 +771,16 @@ def generate_ferramentas():
         "# EPG e Recursos Adicionais",
         f"**Data:** {DATA_COLETA}",
         "",
+        "## EPG próprio do projeto (pronto para usar)",
+        "",
+        f"- **XMLTV completo:** {EPG_URL}",
+        f"- **XMLTV compactado (gzip):** {EPG_GZ_URL}",
+        f"- **Cobertura e canais sem grade:** {EPG_COBERTURA_URL}",
+        "- **Gerador:** `scripts/gerar_epg_br.py` (Python padrão, sem dependências externas), executado no workflow do GitHub Pages e regenerado a cada push e periodicamente.",
+        "- **Uso nas listas:** as M3U de TV já incluem `url-tvg` e `x-tvg-url` apontando para o XMLTV; os `<channel id>` do XMLTV são exatamente os `tvg-id` das listas.",
+        "- **Fontes combinadas (por prioridade):** EBC/TV Brasil (site oficial), Rede Século 21 (API oficial), TV UFOP (XMLTV oficial), mi.tv (guia público filtrado) e i.mjh.nz (Pluto TV BR, Samsung TV Plus BR e Plex, filtrados).",
+        "- **Política:** somente canais presentes nas listas; sem TV paga, sem canais estrangeiros e sem fontes de procedência duvidosa. Canais sem grade pública ficam fora do XML e são listados em `cobertura.json`; nomes normalizados e aliases manuais remapeiam os IDs das fontes para os nossos `tvg-id`.",
+        "",
         "## Projetos de EPG (XMLTV)",
         "",
     ]
@@ -768,10 +805,11 @@ def generate_ferramentas():
         "",
         "## Como usar EPG com as listas",
         "",
-        "1. Gere o XMLTV com `iptv-org/epg` apontando para os `tvg-id` das listas, ou use um dos endpoints verificados acima (ex.: PlutoTV/br.xml, SamsungTVPlus/br.xml).",
-        "2. No player (TiviMate, IPTV Smarters, etc.), configure a URL do XMLTV junto com a M3U.",
-        "3. Para `iptv-org/epg`: `npm run grab --- --sites=br --channels=...` (filtre pelos ids das nossas listas).",
-        "4. O `iptv-com/epg` ainda não publicou o guia `guides/brazil.xml` (404 em 31/12/2026); acompanhe o repositório antes de configurar.",
+        f"1. O caminho recomendado é usar o EPG próprio já pronto: `{EPG_URL}`. As listas de TV carregam essa URL no cabeçalho, então players compatíveis com `url-tvg`/`x-tvg-url` configuram o guia automaticamente.",
+        "2. Se o player (TiviMate, IPTV Smarters, OTT Navigator etc.) pedir a URL do XMLTV manualmente, cole a mesma URL acima ou a versão gzip.",
+        "3. Para regenerar localmente: `python3 scripts/gerar_epg_br.py` (requer apenas Python 3 e acesso à internet).",
+        "4. Para gerar do zero com `iptv-org/epg`: `npm run grab --- --sites=br --channels=...` (filtre pelos ids das nossas listas) ou use um dos endpoints verificados acima (ex.: PlutoTV/br.xml, SamsungTVPlus/br.xml).",
+        "5. O `iptv-com/epg` ainda não publicou o guia `guides/brazil.xml` (404 em 31/12/2026); acompanhe o repositório antes de configurar.",
         "",
         "## Sites de programação brasileiros conhecidos",
         "- Canal Gov, TV Brasil, TV Cultura, TV Senado, TV Câmara,",
@@ -873,15 +911,24 @@ def main():
     listas = {}
     
     listas["Brasil-PT-BR-Oficial-Publico"] = build_lista_oficial_br(sources)
-    write_m3u(LISTAS_DIR / "Brasil-PT-BR-Oficial-Publico.m3u", listas["Brasil-PT-BR-Oficial-Publico"])
+    write_m3u(LISTAS_DIR / "Brasil-PT-BR-Oficial-Publico.m3u",
+              listas["Brasil-PT-BR-Oficial-Publico"], header=EPG_HEADER)
+    write_m3u(SEM_EPG_DIR / "Brasil-PT-BR-Oficial-Publico.m3u",
+              listas["Brasil-PT-BR-Oficial-Publico"])
     print(f"  Oficial: {len(listas['Brasil-PT-BR-Oficial-Publico'])}")
     
     listas["Brasil-PT-BR-Portais-Oficiais"] = build_lista_portais_br(sources)
-    write_m3u(LISTAS_DIR / "Brasil-PT-BR-Portais-Oficiais.m3u", listas["Brasil-PT-BR-Portais-Oficiais"])
+    write_m3u(LISTAS_DIR / "Brasil-PT-BR-Portais-Oficiais.m3u",
+              listas["Brasil-PT-BR-Portais-Oficiais"], header=EPG_HEADER)
+    write_m3u(SEM_EPG_DIR / "Brasil-PT-BR-Portais-Oficiais.m3u",
+              listas["Brasil-PT-BR-Portais-Oficiais"])
     print(f"  Portais: {len(listas['Brasil-PT-BR-Portais-Oficiais'])}")
     
     listas["Brasil-PT-BR-Ampliada"] = build_lista_ampliada_br(sources)
-    write_m3u(LISTAS_DIR / "Brasil-PT-BR-Ampliada.m3u", listas["Brasil-PT-BR-Ampliada"])
+    write_m3u(LISTAS_DIR / "Brasil-PT-BR-Ampliada.m3u",
+              listas["Brasil-PT-BR-Ampliada"], header=EPG_HEADER)
+    write_m3u(SEM_EPG_DIR / "Brasil-PT-BR-Ampliada.m3u",
+              listas["Brasil-PT-BR-Ampliada"])
     print(f"  Ampliada: {len(listas['Brasil-PT-BR-Ampliada'])}")
     
     listas["Radios-PT-BR"] = build_lista_radios_br(sources)

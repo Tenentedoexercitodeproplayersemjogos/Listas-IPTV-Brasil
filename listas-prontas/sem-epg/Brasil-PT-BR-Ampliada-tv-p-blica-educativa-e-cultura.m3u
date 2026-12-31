@@ -1,0 +1,33 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="TVEBahia.br" tvg-name="TVE Bahia" tvg-logo="https://raw.githubusercontent.com/bitinfinitus/public-domain-catalog/refs/heads/main/logos/tve_bahia.svg" group-title="TV Pública" tvg-language="Portuguese" tvg-country="BR" fonte="curadoria-publicos-br" grupo-original="TV Pública" tipo="stream",TVE Bahia
+https://rtmp.irdeb.ba.gov.br/stream/hls/tvehd.m3u8
+#EXTINF:-1 tvg-id="tve-rs" tvg-name="TVE RS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c2/Logotipo_da_TVE_RS.png" group-title="TV Pública" tvg-language="Portuguese" tvg-country="BR" fonte="curadoria-publicos-br" grupo-original="TV Pública" tipo="stream",TVE RS
+https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8
+#EXTINF:-1 tvg-id="TVBrasil.br" tvg-name="TV Brasil" tvg-logo="https://raw.githubusercontent.com/bitinfinitus/public-domain-catalog/refs/heads/main/logos/tv_brasil.svg" group-title="Canais ao Vivo - Brasil" tvg-language="Portuguese" tvg-country="BR" fonte="bitinfinitus-br" grupo-original="Canais ao Vivo - Brasil" tipo="stream",TV Brasil
+https://tvbrasil-stream.ebc.com.br/index.m3u8
+#EXTINF:-1 tvg-id="CanalGov.br" tvg-name="Canal Gov" tvg-logo="https://raw.githubusercontent.com/bitinfinitus/public-domain-catalog/refs/heads/main/logos/canal_gov.svg" group-title="Canais ao Vivo - Brasil" tvg-language="Portuguese" tvg-country="BR" fonte="bitinfinitus-br" grupo-original="Canais ao Vivo - Brasil" tipo="stream",Canal Gov
+https://canalgov-stream.ebc.com.br/index.m3u8
+#EXTINF:-1 tvg-id="CulturaFast.br" tvg-name="TV Cultura" tvg-logo="https://raw.githubusercontent.com/bitinfinitus/public-domain-catalog/refs/heads/main/logos/tv_cultura.svg" group-title="Canais ao Vivo - Brasil" tvg-language="Portuguese" tvg-country="BR" fonte="bitinfinitus-br" grupo-original="Canais ao Vivo - Brasil" tipo="stream",TV Cultura
+https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8
+#EXTINF:-1 tvg-id="CanalEducacao.br" tvg-name="Canal Educação" tvg-logo="https://raw.githubusercontent.com/bitinfinitus/public-domain-catalog/refs/heads/main/logos/canal_educacao.svg" group-title="Canais ao Vivo - Brasil" tvg-language="Portuguese" tvg-country="BR" fonte="bitinfinitus-br" grupo-original="Canais ao Vivo - Brasil" tipo="stream",Canal Educação
+https://canaleducacao-stream.ebc.com.br/index.m3u8
+#EXTINF:-1 tvg-id="CanalFutura.br" tvg-name="Canal Futura" tvg-logo="https://raw.githubusercontent.com/bitinfinitus/public-domain-catalog/refs/heads/main/logos/canal_futura.svg" group-title="Canais ao Vivo - Brasil" tvg-language="Portuguese" tvg-country="BR" fonte="bitinfinitus-br" grupo-original="Canais ao Vivo - Brasil" tipo="stream",Canal Futura
+http://170.83.16.50/FUTURA/index.m3u8
+#EXTINF:-1 tvg-id="CulturaPara.br" tvg-name="TV Cultura do Pará" tvg-logo="https://raw.githubusercontent.com/bitinfinitus/public-domain-catalog/refs/heads/main/logos/cultura_para.svg" group-title="Canais ao Vivo - Brasil" tvg-language="Portuguese" tvg-country="BR" fonte="bitinfinitus-br" grupo-original="Canais ao Vivo - Brasil" tipo="stream",TV Cultura do Pará
+http://www.portalcultura.com.br/playerhtml/funtelpa/tv_funtelpa/playlist.m3u8
+#EXTINF:-1 tvg-id="TVCulturaNacional.br" tvg-name="TV Cultura | Catve | PR" tvg-logo="https://i.imgur.com/r18rHyH.png" group-title="Brasil: educativos e documentários" tvg-language="Portuguese" tvg-country="BR" fonte="helenfernanda-brasil" grupo-original="Brasil: educativos e documentários" tipo="stream",TV Cultura | Catve | PR
+https://5b33b873179a2.streamlock.net:1443/live/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="TVCulturaNacional.br" tvg-name="TV Cultura | TV Futuro | RN" tvg-logo="https://i.imgur.com/zmheeSl.png" group-title="Brasil: educativos e documentários" tvg-language="Portuguese" tvg-country="BR" fonte="helenfernanda-brasil" grupo-original="Brasil: educativos e documentários" tipo="stream",TV Cultura | TV Futuro | RN
+https://tv02.zas.media:1936/tvfuturo/tvfuturo/playlist.m3u8
+#EXTINF:-1 tvg-id="CentralTVBrasil" tvg-name="Central TV Brasil" tvg-logo="https://i.imgur.com/LNLVIwF.png" group-title="Brasil: variedades" tvg-language="Portuguese" tvg-country="BR" fonte="helenfernanda-brasil" grupo-original="Brasil: variedades" tipo="stream",Central TV Brasil
+https://tv01.zas.media:1936/centraltvweb/centraltvweb/chunklist.m3u8
+#EXTINF:-1 tvg-id="CatveFM.br" tvg-name="Catve FM" tvg-logo="https://i.imgur.com/w89yw36.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",Catve FM
+https://5b33b873179a2.streamlock.net:1443/radiocamera/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="CatveMasterTV.br" tvg-name="Catve Master TV" tvg-logo="https://i.imgur.com/4m7Iazm.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",Catve Master TV
+https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="ConecTVBrasil.br" tvg-name="ConecTV Brasil" tvg-logo="https://i.imgur.com/XN6jjMR.png" group-title="Geral" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Geral" tipo="stream",ConecTV Brasil
+https://stream01.msolutionbrasil.com.br/hls/conectv/live.m3u8
+#EXTINF:-1 tvg-id="TVBrasilInternacional.br" tvg-name="TV Brasil Internacional" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TVBrasilInternacional.br.png" group-title="TV ao vivo" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="TV ao vivo" tipo="stream",TV Brasil Internacional
+https://tvbrasilinternacional-stream.ebc.com.br/index.m3u8
+#EXTINF:-1 tvg-id="RCTVBrasil.br@SD" tvg-name="RCTV Brasil" tvg-logo="https://eswqkrogupaisirwcsys.supabase.co/storage/v1/object/public/mbc-media/canais/1776378749826-jef0fj1ekwq.png" group-title="🇧🇷 Brasil | Geral" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="🇧🇷 Brasil | Geral" tipo="stream",RCTV Brasil
+https://stmv.webtvninjas.com.br/rctv/rctv/playlist.m3u8

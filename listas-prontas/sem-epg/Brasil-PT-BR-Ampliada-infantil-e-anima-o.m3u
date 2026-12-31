@@ -1,0 +1,39 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="toon-googles-tg-brasil" tvg-name="Toon Googles TG Brasil" tvg-logo="https://i.imgur.com/QyAPwBx.png" group-title="Brasil: infanto-juvenis" tvg-language="Portuguese" tvg-country="BR" fonte="helenfernanda-brasil" grupo-original="Brasil: infanto-juvenis" tipo="stream",Toon Googles TG Brasil
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=274
+#EXTINF:-1 tvg-id="toon-googles-tg-brasil-2" tvg-name="Toon Googles TG Brasil 2" tvg-logo="https://i.imgur.com/QyAPwBx.png" group-title="Brasil: infanto-juvenis" tvg-language="Portuguese" tvg-country="BR" fonte="helenfernanda-brasil" grupo-original="Brasil: infanto-juvenis" tipo="stream",Toon Googles TG Brasil 2
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=465
+#EXTINF:-1 tvg-id="toon-googles-tg-brasil-3" tvg-name="Toon Googles TG Brasil 3" tvg-logo="https://i.imgur.com/QyAPwBx.png" group-title="Brasil: infanto-juvenis" tvg-language="Portuguese" tvg-country="BR" fonte="helenfernanda-brasil" grupo-original="Brasil: infanto-juvenis" tipo="stream",Toon Googles TG Brasil 3
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=1296
+#EXTINF:-1 tvg-id="633dc392e0282400071b0d39" tvg-name="Beyblade" tvg-logo="https://images.pluto.tv/channels/633dc392e0282400071b0d39/colorLogoPNG.png" group-title="Infantil" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Infantil" tipo="stream",Beyblade
+https://jmp2.uk/plu-633dc392e0282400071b0d39.m3u8
+#EXTINF:-1 tvg-id="656f389c3944b60008e5bdab" tvg-name="Boruto: Naruto Next Generations" tvg-logo="https://images.pluto.tv/channels/656f389c3944b60008e5bdab/colorLogoPNG.png" group-title="Infantil" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Infantil" tipo="stream",Boruto: Naruto Next Generations
+https://jmp2.uk/plu-656f389c3944b60008e5bdab.m3u8
+#EXTINF:-1 tvg-id="625464a945b6a200079257d1" tvg-name="Death Note" tvg-logo="https://images.pluto.tv/channels/625464a945b6a200079257d1/colorLogoPNG.png" group-title="Infantil" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Infantil" tipo="stream",Death Note
+https://jmp2.uk/plu-625464a945b6a200079257d1.m3u8
+#EXTINF:-1 tvg-id="63da6bcd60bc8f0008a5d364" tvg-name="Baby Shark TV" tvg-logo="https://images.pluto.tv/channels/63da6bcd60bc8f0008a5d364/colorLogoPNG.png" group-title="Infantil" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Infantil" tipo="stream",Baby Shark TV
+https://jmp2.uk/plu-63da6bcd60bc8f0008a5d364.m3u8
+#EXTINF:-1 tvg-id="62545c0b002f4b0007688b61" tvg-name="Bob Esponja Calça Quadrada" tvg-logo="https://images.pluto.tv/channels/62545c0b002f4b0007688b61/colorLogoPNG_1797373259073.png" group-title="Infantil" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Infantil" tipo="stream",Bob Esponja Calça Quadrada
+https://jmp2.uk/plu-62545c0b002f4b0007688b61.m3u8
+#EXTINF:-1 tvg-id="656e28dd57fe4a0008819c3d" tvg-name="Dora A Aventureira" tvg-logo="https://images.pluto.tv/channels/656e28dd57fe4a0008819c3d/colorLogoPNG.png" group-title="Infantil" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Infantil" tipo="stream",Dora A Aventureira
+https://jmp2.uk/plu-656e28dd57fe4a0008819c3d.m3u8
+#EXTINF:-1 tvg-id="Naruto.us@Brazil" tvg-name="Naruto" tvg-logo="https://i.imgur.com/M8X3Kvc.png" group-title="🇧🇷 Brasil | Animação" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="🇧🇷 Brasil | Animação" tipo="stream",Naruto
+https://jmp2.uk/plu-5f6df5a173d7340007c559f7.m3u8
+#EXTINF:-1 tvg-id="NarutoShippuden.us@LatAm" tvg-name="Naruto Shippuden" tvg-logo="https://images.pluto.tv/channels/64c92fea3c3344000869e8a9/colorLogoPNG.png" group-title="🇧🇷 Brasil | Animação" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="🇧🇷 Brasil | Animação" tipo="stream",Naruto Shippuden
+https://jmp2.uk/plu-64c92f965580090008084968.m3u8
+#EXTINF:-1 tvg-id="OnePiece.us@BR" tvg-name="One Piece" tvg-logo="https://i.imgur.com/XsvbAWR.png" group-title="🇧🇷 Brasil | Animação" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="🇧🇷 Brasil | Animação" tipo="stream",One Piece
+https://jmp2.uk/plu-624b1c8d4321e200073ee421.m3u8
+#EXTINF:-1 tvg-id="YuGiOh.us@SD" tvg-name="Yu-Gi-Oh" tvg-logo="https://i.imgur.com/Tl6aW2u.png" group-title="🇧🇷 Brasil | Animação" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="🇧🇷 Brasil | Animação" tipo="stream",Yu-Gi-Oh
+https://jmp2.uk/plu-63988a50be012600070f5db3.m3u8
+#EXTINF:-1 tvg-id="PlutoTVDesenhosClassicos.us@BR" tvg-name="Pluto TV Desenhos Clássicos" tvg-logo="https://images.pluto.tv/channels/655e5c4d2c46f3000877a54b/colorLogoPNG.png" group-title="🇧🇷 Brasil | Clássicos" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="🇧🇷 Brasil | Clássicos" tipo="stream",Pluto TV Desenhos Clássicos
+https://jmp2.uk/plu-655e5c4d2c46f3000877a54b.m3u8
+#EXTINF:-1 tvg-id="OggyeasBaratasTontas.us@BR" tvg-name="Oggy e as Baratas Tontas" tvg-logo="https://images.pluto.tv/channels/63221bafdc6e110007b50270/colorLogoPNG.png" group-title="🇧🇷 Brasil | Infantil" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="🇧🇷 Brasil | Infantil" tipo="stream",Oggy e as Baratas Tontas
+https://jmp2.uk/plu-63221bafdc6e110007b50270.m3u8
+#EXTINF:-1 tvg-id="PlutoTVJunior.us@BR" tvg-name="Pluto TV Júnior" tvg-logo="https://i.imgur.com/7sApMZS.png" group-title="🇧🇷 Brasil | Infantil" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="🇧🇷 Brasil | Infantil" tipo="stream",Pluto TV Júnior
+https://jmp2.uk/plu-5f12141b146d760007934ea7.m3u8
+#EXTINF:-1 tvg-id="PlutoTVKids.us@BR" tvg-name="Pluto TV Kids" tvg-logo="https://i.imgur.com/yVSLWy5.png" group-title="🇧🇷 Brasil | Infantil" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="🇧🇷 Brasil | Infantil" tipo="stream",Pluto TV Kids
+https://jmp2.uk/plu-5f1214a637c6fd00079c652f.m3u8
+#EXTINF:-1 tvg-id="PlutoTVKidsClub.us@BR" tvg-name="Pluto TV Kids Club" tvg-logo="https://images.pluto.tv/channels/66c8cae7fed35b0008580ec0/colorLogoPNG.png" group-title="🇧🇷 Brasil | Infantil" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="🇧🇷 Brasil | Infantil" tipo="stream",Pluto TV Kids Club
+https://jmp2.uk/plu-66c8cae7fed35b0008580ec0.m3u8
+#EXTINF:-1 tvg-id="TurmadaMonica.us@Brazil" tvg-name="Turma da Mônica" tvg-logo="https://i.imgur.com/nrvPPrW.png" group-title="🇧🇷 Brasil | Infantil" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="🇧🇷 Brasil | Infantil" tipo="stream",Turma da Mônica
+https://jmp2.uk/plu-5f997e44949bc70007a6941e.m3u8

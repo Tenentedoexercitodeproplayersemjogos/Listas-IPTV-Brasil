@@ -18,6 +18,10 @@ REPO = "Listas-IPTV-Brasil"
 BRANCH = "main"
 RAW_BASE = f"https://raw.githubusercontent.com/{OWNER}/{REPO}/{BRANCH}/"
 PAGES_URL = f"https://{OWNER.lower()}.github.io/{REPO}/"
+EPG_URL = PAGES_URL + "epg/brasil.xml"
+EPG_GZ_URL = PAGES_URL + "epg/brasil.xml.gz"
+EPG_COBERTURA_URL = PAGES_URL + "epg/cobertura.json"
+EPG_DOC_URL = f"https://github.com/{OWNER}/{REPO}/blob/main/ferramentas/EPG-E-RECURSOS.md"
 
 ROOT = Path(__file__).resolve().parent.parent
 LISTAS_DIR = ROOT / "listas-prontas"
@@ -60,6 +64,18 @@ def info_arquivo(caminho: Path, categoria: str | None = None) -> dict:
         titulo = TITULOS_CATEGORIA.get(categoria, categoria.replace("-", " ").title())
     else:
         titulo = TITULOS_PRINCIPAIS.get(caminho.name, caminho.stem)
+
+    # Versão sem EPG no cabeçalho (existe para as listas de TV; rádios não têm).
+    rel_sem_epg = None
+    url_sem_epg = None
+    url_pagina_sem_epg = None
+    if caminho.parent in (LISTAS_DIR, LISTAS_DIR / "por-categoria"):
+        candidato = LISTAS_DIR / "sem-epg" / caminho.name
+        if candidato.is_file():
+            rel_sem_epg = candidato.relative_to(ROOT).as_posix()
+            url_sem_epg = RAW_BASE + quote(rel_sem_epg)
+            url_pagina_sem_epg = PAGES_URL + quote(rel_sem_epg)
+
     return {
         "nome": titulo,
         "arquivo": caminho.name,
@@ -67,6 +83,10 @@ def info_arquivo(caminho: Path, categoria: str | None = None) -> dict:
         "caminho": rel,
         "url_raw": RAW_BASE + quote(rel),
         "url_pagina": PAGES_URL + quote(rel),
+        "url_com_epg_raw": RAW_BASE + quote(rel) if url_sem_epg else None,
+        "url_sem_epg_raw": url_sem_epg,
+        "url_sem_epg_pagina": url_pagina_sem_epg,
+        "caminho_sem_epg": rel_sem_epg,
         "canais": canais,
         "bytes": len(bruto),
         "playlist": playlist,
@@ -94,12 +114,41 @@ def coletar() -> tuple[list[dict], list[dict]]:
     return principais, categorias
 
 
-def gerar_json(principais: list[dict], categorias: list[dict]) -> None:
+def info_epg() -> dict:
+    info = {
+        "url_xml": EPG_URL,
+        "url_gzip": EPG_GZ_URL,
+        "url_cobertura": EPG_COBERTURA_URL,
+        "documentacao": EPG_DOC_URL,
+        "atualizado_em": None,
+        "canais_com_epg": None,
+        "entradas_com_epg": None,
+        "total_entradas_ampliada": None,
+        "total_programas": None,
+        "fontes": {},
+    }
+    cobertura = ROOT / "epg" / "cobertura.json"
+    if cobertura.is_file():
+        try:
+            dados = json.loads(cobertura.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            dados = {}
+        if dados.get("gerado_em"):
+            info["atualizado_em"] = dados["gerado_em"]
+        for chave in ("canais_com_epg", "entradas_com_epg", "total_entradas_ampliada",
+                      "total_programas", "fontes"):
+            if chave in dados:
+                info[chave] = dados[chave]
+    return info
+
+
+def gerar_json(principais: list[dict], categorias: list[dict], epg: dict) -> None:
     dados = {
         "repositorio": f"https://github.com/{OWNER}/{REPO}",
         "pagina": PAGES_URL,
         "branch": BRANCH,
         "atualizado_em": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
+        "epg": epg,
         "listas_principais": principais,
         "listas_por_categoria": categorias,
     }
@@ -114,24 +163,54 @@ def kb(n: int) -> str:
 
 def card_html(item: dict) -> str:
     e = html.escape
+    if item.get("url_sem_epg_raw"):
+        acoes = f"""        <div class="actions">
+          <button class="btn primary" data-copy="{e(item["url_raw"])}">Copiar M3U com EPG</button>
+          <a class="btn" href="{e(item["url_raw"])}" target="_blank" rel="noopener">Abrir .m3u</a>
+        </div>
+        <div class="actions" style="margin-top:8px">
+          <button class="btn" data-copy="{e(item["url_sem_epg_raw"])}">Copiar M3U sem EPG</button>
+          <a class="btn" href="{e(item["url_sem_epg_raw"])}" target="_blank" rel="noopener">Abrir sem EPG</a>
+        </div>"""
+    else:
+        acoes = f"""        <div class="actions">
+          <button class="btn primary" data-copy="{e(item["url_raw"])}">Copiar link M3U</button>
+          <a class="btn" href="{e(item["url_raw"])}" target="_blank" rel="noopener">Abrir .m3u</a>
+        </div>"""
     return f"""      <article class="card">
         <div class="card-top">
           <h3>{e(item["nome"])}</h3>
           <span class="badge">{item["canais"]} canais</span>
         </div>
         <p class="file">{e(item["arquivo"])} · {kb(item["bytes"])}</p>
-        <div class="actions">
-          <button class="btn primary" data-copy="{e(item["url_raw"])}">Copiar link M3U</button>
-          <a class="btn" href="{e(item["url_raw"])}" target="_blank" rel="noopener">Abrir .m3u</a>
-        </div>
+{acoes}
       </article>"""
 
 
-def gerar_html(principais: list[dict], categorias: list[dict]) -> None:
+def gerar_html(principais: list[dict], categorias: list[dict], epg: dict) -> None:
     total_canais = sum(i["canais"] for i in principais)
     atualizado = datetime.now(timezone.utc).strftime("%d/%m/%Y")
     cards_p = "\n".join(card_html(i) for i in principais)
     cards_c = "\n".join(card_html(i) for i in categorias)
+    if epg.get("canais_com_epg"):
+        fontes_txt = ", ".join(
+            f"{nome} ({qtd})" for nome, qtd in (epg.get("fontes") or {}).items()
+        )
+        cobertura_html = (
+            f'<p style="margin-top:0;color:#cbd5e1"><strong>{epg["entradas_com_epg"]}'
+            f'/{epg["total_entradas_ampliada"]}</strong> entradas da Lista Ampliada '
+            f'({epg["canais_com_epg"]} IDs únicos) têm grade pública, com '
+            f'<strong>{epg["total_programas"]}</strong> programas. '
+            f'Fontes: {html.escape(fontes_txt)}. Atualizado em '
+            f'<code>{html.escape(str(epg.get("atualizado_em") or ""))}</code>.</p>'
+        )
+    else:
+        cobertura_html = (
+            '<p style="margin-top:0;color:#cbd5e1">O XMLTV é gerado automaticamente '
+            'no deploy do GitHub Pages com fontes públicas/legais, filtradas pelos canais '
+            'das listas. A cobertura real fica disponível no arquivo '
+            '<a href="' + EPG_COBERTURA_URL + '">cobertura.json</a>.</p>'
+        )
     pagina = f"""<!doctype html>
 <html lang="pt-BR">
 <head>
@@ -205,12 +284,24 @@ def gerar_html(principais: list[dict], categorias: list[dict]) -> None:
 {cards_c}
   </section>
 
+  <h2>📺 EPG (guia de programação)</h2>
+  <section class="como">
+    {cobertura_html}
+    <div class="actions">
+      <a class="btn primary" href="{EPG_URL}" target="_blank" rel="noopener">Abrir XMLTV</a>
+      <button class="btn" data-copy="{EPG_URL}">Copiar URL do EPG</button>
+      <a class="btn" href="{EPG_GZ_URL}" target="_blank" rel="noopener">XMLTV .gz</a>
+      <a class="btn" href="{EPG_COBERTURA_URL}" target="_blank" rel="noopener">Cobertura JSON</a>
+    </div>
+    <p style="margin:12px 0 0;color:var(--muted);font-size:.88rem">As listas de TV já trazem <code>url-tvg</code> e <code>x-tvg-url</code> no cabeçalho <code>#EXTM3U</code> apontando para esse XMLTV; os IDs do guia são exatamente os <code>tvg-id</code> das listas. Se o seu player pedir a URL do EPG manualmente, cole a mesma URL. Detalhes e fontes em <a href="{EPG_DOC_URL}" target="_blank" rel="noopener">EPG-E-RECURSOS.md</a>.</p>
+  </section>
+
   <section class="como">
     <strong>Como usar</strong>
     <ol>
-      <li>Toque em <em>Copiar link M3U</em> na lista desejada.</li>
-      <li>No seu player (IPTV Smarters, TiviMate, xCloudTv, VLC etc.), escolha <em>Adicionar playlist</em> → <em>M3U URL / Link</em>.</li>
-      <li>Cole o link e aguarde carregar os canais.</li>
+      <li>Escolha a versão: <em>Copiar M3U com EPG</em> usa o guia do projeto já embutido no cabeçalho; <em>Copiar M3U sem EPG</em> deixa o guia em branco para você configurar o seu próprio.</li>
+      <li>No seu player (IPTV Smarters, TiviMate, xCloudTv, VLC etc.), escolha <em>Adicionar playlist</em> → <em>M3U URL / Link</em> e cole o link.</li>
+      <li>Aguarde carregar os canais. Se o app pedir a URL do EPG, use a URL do XMLTV mostrada na seção de EPG acima.</li>
       <li>Para listas completas de IPTV, confira as <a href="#tb">listas da comunidade</a> abaixo.</li>
     </ol>
   </section>
@@ -298,11 +389,14 @@ def gerar_readme(principais: list[dict], categorias: list[dict]) -> None:
 
 def main() -> None:
     principais, categorias = coletar()
-    gerar_json(principais, categorias)
-    gerar_html(principais, categorias)
+    epg = info_epg()
+    gerar_json(principais, categorias, epg)
+    gerar_html(principais, categorias, epg)
     gerar_readme(principais, categorias)
     print(f"OK: {len(principais)} listas principais + {len(categorias)} categorias")
     print(f"Página: {PAGES_URL}")
+    if epg.get("canais_com_epg"):
+        print(f"EPG: {epg['entradas_com_epg']}/{epg['total_entradas_ampliada']} entradas, {epg['total_programas']} programas")
 
 
 if __name__ == "__main__":

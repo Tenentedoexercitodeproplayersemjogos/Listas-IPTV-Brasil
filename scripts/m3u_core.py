@@ -10,6 +10,16 @@ from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit
 
 
+OWNER = "Tenentedoexercitodeproplayersemjogos"
+REPO = "Listas-IPTV-Brasil"
+BRANCH = "main"
+PAGES_URL = f"https://{OWNER.lower()}.github.io/{REPO}/"
+EPG_URL = PAGES_URL + "epg/brasil.xml"
+EPG_GZ_URL = PAGES_URL + "epg/brasil.xml.gz"
+EPG_COBERTURA_URL = PAGES_URL + "epg/cobertura.json"
+EPG_HEADER = f'#EXTM3U url-tvg="{EPG_URL}" x-tvg-url="{EPG_URL}"'
+
+
 ATTR_RE = re.compile(r'([A-Za-z0-9_\-]+)="([^"]*)"')
 
 

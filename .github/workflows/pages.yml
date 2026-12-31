@@ -3,6 +3,9 @@ name: Publicar site no GitHub Pages
 on:
   push:
     branches: [main]
+  schedule:
+    # Regenera o EPG duas vezes ao dia (UTC). Brasil = UTC-3.
+    - cron: "23 5,17 * * *"
   workflow_dispatch:
 
 permissions:
@@ -17,12 +20,37 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Gerar EPG XMLTV Brasil
+        id: epg
+        continue-on-error: true
+        env:
+          PYTHONUNBUFFERED: "1"
+        run: python3 scripts/gerar_epg_br.py
+
+      - name: Manter último EPG publicado (fallback)
+        if: steps.epg.outcome == 'failure'
+        run: |
+          mkdir -p epg
+          base="https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg"
+          curl -fsSL "$base/brasil.xml" -o epg/brasil.xml || true
+          curl -fsSL "$base/brasil.xml.gz" -o epg/brasil.xml.gz || true
+          curl -fsSL "$base/cobertura.json" -o epg/cobertura.json || true
+
+      - name: Atualizar site com a cobertura do EPG
+        run: python3 scripts/gerar_site.py
 
       - name: Configurar Pages
         uses: actions/configure-pages@v5

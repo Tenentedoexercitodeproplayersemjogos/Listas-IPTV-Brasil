@@ -28,6 +28,14 @@
 | nexonic-brasil | mista | 119 | 108 | 11 |
 | samuelsantos-brasil | mista | 168 | 121 | 47 |
 
+## EPG (Guia de Programação)
+
+- Gerado por `scripts/gerar_epg_br.py` no workflow do GitHub Pages (sem dependências externas).
+- XMLTV público: https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/brasil.xml (gzip: https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/brasil.xml.gz).
+- Cobertura real e lista de canais sem grade: https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/cobertura.json.
+- Cabeçalho das M3U de TV: `#EXTM3U url-tvg="..." x-tvg-url="..."`; os IDs do XMLTV coincidem com os `tvg-id` das listas.
+- O EPG não altera as listas nem inclui canais: apenas gera grade para os `tvg-id` já existentes.
+
 ## Critérios de Filtragem
 
 - **Blocklist de TV paga**: marcas conhecidas (Globo/Globoplay/Globosat, SporTV, Premiere, Telecine, ESPN, Fox/Star, Disney, Cartoon Network, Nickelodeon, HBO/Max, Warner/TNT/TBS, Discovery, Paramount, AMC, Universal/Syfy, History/A&E, etc.) aplicada **somente a fontes mistas**.

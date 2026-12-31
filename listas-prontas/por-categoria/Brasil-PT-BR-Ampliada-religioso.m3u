@@ -1,4 +1,4 @@
-#EXTM3U
+#EXTM3U url-tvg="https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/brasil.xml" x-tvg-url="https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/brasil.xml"
 #EXTINF:-1 tvg-id="FonteTV.br@SD" tvg-name="Fonte TV" tvg-logo="https://i.imgur.com/7q2BmNc.png" group-title="Religious" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-com-brasil" grupo-original="Religious" tipo="stream",Fonte TV
 https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/chunklist_w1224511652.m3u8
 #EXTINF:-1 tvg-id="TVTerceiroAnjo.br@SD" tvg-name="TV Terceiro Anjo" tvg-logo="https://i.imgur.com/PExKWNv.png" group-title="Religious" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-com-brasil" grupo-original="Religious" tipo="stream",TV Terceiro Anjo

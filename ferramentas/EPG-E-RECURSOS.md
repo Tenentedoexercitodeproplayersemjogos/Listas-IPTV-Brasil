@@ -1,6 +1,16 @@
 # EPG e Recursos Adicionais
 **Data:** 2026-12-31
 
+## EPG próprio do projeto (pronto para usar)
+
+- **XMLTV completo:** https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/brasil.xml
+- **XMLTV compactado (gzip):** https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/brasil.xml.gz
+- **Cobertura e canais sem grade:** https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/cobertura.json
+- **Gerador:** `scripts/gerar_epg_br.py` (Python padrão, sem dependências externas), executado no workflow do GitHub Pages e regenerado a cada push e periodicamente.
+- **Uso nas listas:** as M3U de TV já incluem `url-tvg` e `x-tvg-url` apontando para o XMLTV; os `<channel id>` do XMLTV são exatamente os `tvg-id` das listas.
+- **Fontes combinadas (por prioridade):** EBC/TV Brasil (site oficial), Rede Século 21 (API oficial), TV UFOP (XMLTV oficial), mi.tv (guia público filtrado) e i.mjh.nz (Pluto TV BR, Samsung TV Plus BR e Plex, filtrados).
+- **Política:** somente canais presentes nas listas; sem TV paga, sem canais estrangeiros e sem fontes de procedência duvidosa. Canais sem grade pública ficam fora do XML e são listados em `cobertura.json`; nomes normalizados e aliases manuais remapeiam os IDs das fontes para os nossos `tvg-id`.
+
 ## Projetos de EPG (XMLTV)
 
 ### iptv-org/epg
@@ -41,10 +51,11 @@
 
 ## Como usar EPG com as listas
 
-1. Gere o XMLTV com `iptv-org/epg` apontando para os `tvg-id` das listas, ou use um dos endpoints verificados acima (ex.: PlutoTV/br.xml, SamsungTVPlus/br.xml).
-2. No player (TiviMate, IPTV Smarters, etc.), configure a URL do XMLTV junto com a M3U.
-3. Para `iptv-org/epg`: `npm run grab --- --sites=br --channels=...` (filtre pelos ids das nossas listas).
-4. O `iptv-com/epg` ainda não publicou o guia `guides/brazil.xml` (404 em 31/12/2026); acompanhe o repositório antes de configurar.
+1. O caminho recomendado é usar o EPG próprio já pronto: `https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/brasil.xml`. As listas de TV carregam essa URL no cabeçalho, então players compatíveis com `url-tvg`/`x-tvg-url` configuram o guia automaticamente.
+2. Se o player (TiviMate, IPTV Smarters, OTT Navigator etc.) pedir a URL do XMLTV manualmente, cole a mesma URL acima ou a versão gzip.
+3. Para regenerar localmente: `python3 scripts/gerar_epg_br.py` (requer apenas Python 3 e acesso à internet).
+4. Para gerar do zero com `iptv-org/epg`: `npm run grab --- --sites=br --channels=...` (filtre pelos ids das nossas listas) ou use um dos endpoints verificados acima (ex.: PlutoTV/br.xml, SamsungTVPlus/br.xml).
+5. O `iptv-com/epg` ainda não publicou o guia `guides/brazil.xml` (404 em 31/12/2026); acompanhe o repositório antes de configurar.
 
 ## Sites de programação brasileiros conhecidos
 - Canal Gov, TV Brasil, TV Cultura, TV Senado, TV Câmara,

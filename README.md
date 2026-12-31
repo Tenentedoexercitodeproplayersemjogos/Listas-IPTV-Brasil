@@ -34,7 +34,10 @@ Listas-IPTV-Brasil/
 │   ├── Brasil-PT-BR-Portais-Oficiais.m3u       # 84 portais/YouTube oficiais (EzeBRdev + Free-TV)
 │   ├── Brasil-PT-BR-Ampliada.m3u               # Oficial + comunitárias/regionais filtradas (364 streams)
 │   ├── Radios-PT-BR.m3u                        # Rádios PT-BR
-│   └── por-categoria/                          # Listas por gênero (Filmes, Esportes, Notícias, etc.)
+│   ├── por-categoria/                          # Listas por gênero (Filmes, Esportes, Notícias, etc.)
+│   └── sem-epg/                                # Cópias das listas de TV sem EPG no cabeçalho (para usar EPG próprio)
+├── scripts/              # Pipeline das listas e gerador do EPG (gerar_epg_br.py)
+├── epg/                  # EPG gerado no deploy (não versionado): brasil.xml(.gz) e cobertura.json
 ├── ferramentas/          # Catálogo de ferramentas de gestão/validação (NÃO players)
 ├── dados/                # Cache, manifestos, relatórios
 ├── README.md             # Este arquivo
@@ -49,6 +52,18 @@ Listas-IPTV-Brasil/
 - **Brasil-PT-BR-Portais-Oficiais.m3u**: 84 entradas
 - **Brasil-PT-BR-Ampliada.m3u**: 364 entradas
 - **Radios-PT-BR.m3u**: 5 entradas
+
+## 📺 EPG (Guia de Programação)
+
+O projeto gera um EPG XMLTV próprio no deploy do GitHub Pages (e localmente com `python3 scripts/gerar_epg_br.py`):
+
+- **XMLTV completo:** https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/brasil.xml
+- **XMLTV compactado (gzip):** https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/brasil.xml.gz
+- **Cobertura (canais com/sem grade):** https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/cobertura.json
+- **Fontes e detalhes técnicos:** `ferramentas/EPG-E-RECURSOS.md`
+- **Sem EPG no cabeçalho (para usar o seu próprio guia):** `listas-prontas/sem-epg/`
+
+As listas de TV já trazem `url-tvg` e `x-tvg-url` no cabeçalho `#EXTM3U` apontando para o XMLTV, e os `<channel id>` do EPG são exatamente os `tvg-id` das listas. Só são usadas fontes públicas, gratuitas e legais (EBC/TV Brasil, Rede Século 21, TV UFOP, mi.tv, Pluto TV BR, Samsung TV Plus BR e Plex), filtradas pelos canais já presentes nas listas. Canais sem grade pública ficam de fora e aparecem em `cobertura.json`; entradas com o mesmo `tvg-id` compartilham a mesma grade.
 
 ## Fontes Principais
 
