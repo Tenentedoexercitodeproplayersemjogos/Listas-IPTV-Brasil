@@ -66,17 +66,17 @@ def info_arquivo(caminho: Path, categoria: str | None = None) -> dict:
     else:
         titulo = TITULOS_PRINCIPAIS.get(caminho.name, caminho.stem)
 
-    # O arquivo padrão (raiz e por-categoria) já vem COM o EPG do projeto no cabeçalho.
-    # A versão sem EPG, opcional, fica em listas-prontas/sem-epg/.
-    rel_sem_epg = None
-    url_sem_epg = None
-    url_sem_epg_pagina = None
+    # O arquivo padrão (raiz e por-categoria) vem SEM EPG no cabeçalho.
+    # A versão com o EPG do projeto embutido fica em listas-prontas/com-epg/.
+    rel_com_epg = None
+    url_com_epg = None
+    url_com_epg_pagina = None
     if caminho.parent in (LISTAS_DIR, LISTAS_DIR / "por-categoria"):
-        candidato = LISTAS_DIR / "sem-epg" / caminho.relative_to(LISTAS_DIR)
+        candidato = LISTAS_DIR / "com-epg" / caminho.relative_to(LISTAS_DIR)
         if candidato.is_file():
-            rel_sem_epg = candidato.relative_to(ROOT).as_posix()
-            url_sem_epg = RAW_BASE + quote(rel_sem_epg)
-            url_sem_epg_pagina = PAGES_URL + quote(rel_sem_epg)
+            rel_com_epg = candidato.relative_to(ROOT).as_posix()
+            url_com_epg = RAW_BASE + quote(rel_com_epg)
+            url_com_epg_pagina = PAGES_URL + quote(rel_com_epg)
 
     return {
         "nome": titulo,
@@ -85,9 +85,9 @@ def info_arquivo(caminho: Path, categoria: str | None = None) -> dict:
         "caminho": rel,
         "url_raw": RAW_BASE + quote(rel),
         "url_pagina": PAGES_URL + quote(rel),
-        "url_sem_epg_raw": url_sem_epg,
-        "url_sem_epg_pagina": url_sem_epg_pagina,
-        "caminho_sem_epg": rel_sem_epg,
+        "url_com_epg_raw": url_com_epg,
+        "url_com_epg_pagina": url_com_epg_pagina,
+        "caminho_com_epg": rel_com_epg,
         "canais": canais,
         "bytes": len(bruto),
         "playlist": playlist,
@@ -156,7 +156,7 @@ def gerar_json(principais: list[dict], categorias: list[dict], epg: dict) -> Non
         "pagina": PAGES_URL,
         "branch": BRANCH,
         "atualizado_em": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
-        "observacao": "url_raw é a versão padrão (com o EPG do projeto embutido no cabeçalho); url_sem_epg_raw é a versão opcional sem EPG, para quem prefere configurar outro guia.",
+        "observacao": "url_raw é a versão padrão (sem EPG no cabeçalho); url_com_epg_raw é a versão com o EPG do projeto embutido.",
         "epg": epg,
         "listas_principais": principais,
         "listas_por_categoria": categorias,
@@ -183,10 +183,10 @@ def card_html(item: dict) -> str:
             '        </div>'
         )
 
-    if item.get("url_sem_epg_raw"):
+    if item.get("url_com_epg_raw"):
         caixas = "\n".join([
-            urlbox("Com EPG (padrão)", item["url_raw"], primary=True),
-            urlbox("Sem EPG", item["url_sem_epg_raw"]),
+            urlbox("Sem EPG (padrão)", item["url_raw"], primary=True),
+            urlbox("Com EPG embutido", item["url_com_epg_raw"]),
         ])
     else:
         caixas = urlbox("", item["url_raw"], primary=True)
@@ -290,7 +290,7 @@ def gerar_html(principais: list[dict], categorias: list[dict], epg: dict) -> Non
 <main>
   <header>
     <h1>📺 Listas IPTV Brasil <span aria-hidden="true">🇧🇷</span></h1>
-    <p>Listas M3U prontas com canais e rádios em português do Brasil. Os links padrão já vêm <strong>com o EPG do projeto embutido</strong> no cabeçalho; se preferir usar outro guia, cada lista de TV também tem a opção <strong>Sem EPG</strong>. Use o botão <strong>Copiar</strong> (ou selecione o link na caixa) e cole no campo <strong>M3U URL / Playlist URL</strong> do seu app de IPTV.</p>
+    <p>Listas M3U prontas com canais e rádios em português do Brasil. Os links padrão vêm <strong>sem EPG no cabeçalho</strong> para você usar o guia que preferir; cada lista de TV também tem a opção <strong>Com EPG embutido</strong>. Use o botão <strong>Copiar</strong> (ou selecione o link na caixa) e cole no campo <strong>M3U URL / Playlist URL</strong> do seu app de IPTV.</p>
     <div class="pill">
       <span>📡 {n_completa} entradas na Lista Completa (TV + rádios)</span>
       <span>🗂️ {len(principais)} listas principais</span>
@@ -321,13 +321,13 @@ def gerar_html(principais: list[dict], categorias: list[dict], epg: dict) -> Non
       <a class="btn" href="{EPG_GZ_URL}" target="_blank" rel="noopener">XMLTV .gz</a>
       <a class="btn" href="{EPG_COBERTURA_URL}" target="_blank" rel="noopener">Cobertura JSON</a>
     </div>
-    <p style="margin:12px 0 0;color:var(--muted);font-size:.88rem">As listas padrão já trazem <code>url-tvg</code> e <code>x-tvg-url</code> no cabeçalho apontando para o XMLTV. Para usar o seu próprio guia, copie a opção <strong>Sem EPG</strong> no cartão da lista (as versões em <code>listas-prontas/sem-epg/</code>) e configure a URL do XMLTV no app. Os IDs do guia são exatamente os <code>tvg-id</code> das listas. Detalhes e fontes em <a href="{EPG_DOC_URL}" target="_blank" rel="noopener">EPG-E-RECURSOS.md</a>.</p>
+    <p style="margin:12px 0 0;color:var(--muted);font-size:.88rem">As listas padrão vêm sem EPG no cabeçalho para o player não ficar preso a um guia. Para usar o EPG do projeto automaticamente, copie a opção <strong>Com EPG embutido</strong> no cartão da lista (as versões em <code>listas-prontas/com-epg/</code> trazem <code>url-tvg</code> e <code>x-tvg-url</code>); para usar o seu próprio guia, use o link padrão e configure a URL do XMLTV no app. Os IDs do guia são exatamente os <code>tvg-id</code> das listas. Detalhes e fontes em <a href="{EPG_DOC_URL}" target="_blank" rel="noopener">EPG-E-RECURSOS.md</a>.</p>
   </section>
 
   <section class="como">
     <strong>Como usar</strong>
     <ol>
-      <li>Os links padrão já vêm <em>com o EPG do projeto</em> no cabeçalho. Se preferir o seu próprio guia, use a opção <em>Sem EPG</em> no cartão da lista e informe a URL do XMLTV no app.</li>
+      <li>Os links padrão vêm <em>sem EPG</em> no cabeçalho. Se quiser o EPG do projeto já embutido, use a opção <em>Com EPG embutido</em> no cartão da lista; se preferir o seu próprio guia, use o link padrão e informe a URL do XMLTV no app.</li>
       <li>No seu player (IPTV Smarters, TiviMate, xCloudTv, VLC etc.), escolha <em>Adicionar playlist</em> → <em>M3U URL / Link</em> e cole o link.</li>
       <li>Aguarde carregar os canais. Se o app pedir a URL do EPG, use a URL do XMLTV mostrada na seção de EPG acima (ou a URL do seu guia).</li>
       <li>Para mais listas da comunidade, confira as <a href="#tb">fontes recomendadas</a> abaixo.</li>
@@ -385,9 +385,9 @@ def gerar_readme(principais: list[dict], categorias: list[dict]) -> None:
         "<!-- LISTAS:INICIO -->",
         "## 🔗 Links prontos para copiar",
         "",
-        "Copie o link da lista e cole no campo **M3U URL / Playlist URL** do seu player. Os links abaixo são a versão **padrão (com o EPG do projeto embutido no cabeçalho)**; para usar outro guia, pegue a versão sem EPG na página.",
+        "Copie o link da lista e cole no campo **M3U URL / Playlist URL** do seu player. Os links abaixo são a versão **padrão (sem EPG no cabeçalho)** — assim você usa o guia que preferir, sem ficar preso ao guia do projeto.",
         "",
-        f"🌐 **Página com todos os links, botões de copiar e a opção “Sem EPG”:** {PAGES_URL}",
+        f"🌐 **Página com todos os links, botões de copiar e a opção “Com EPG embutido”:** {PAGES_URL}",
         "",
     ]
     for item in principais:
@@ -402,7 +402,7 @@ def gerar_readme(principais: list[dict], categorias: list[dict]) -> None:
     linhas += [
         f"### Por categoria ({len(categorias)} listas)",
         "",
-        "As versões por categoria (padrão com EPG no cabeçalho) e as versões sem EPG estão na página acima e no índice JSON:",
+        "As versões por categoria (também sem EPG no cabeçalho) e as versões com EPG embutido estão na página acima e no índice JSON:",
         "",
         "```text",
         f"{PAGES_URL}listas.json",

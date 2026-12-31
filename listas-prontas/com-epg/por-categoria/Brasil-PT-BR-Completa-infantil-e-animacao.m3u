@@ -1,4 +1,4 @@
-#EXTM3U
+#EXTM3U url-tvg="https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/brasil.xml" x-tvg-url="https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/brasil.xml"
 #EXTINF:-1 tvg-id="toon-googles-tg-brasil" tvg-name="Toon Googles TG Brasil" tvg-logo="https://i.imgur.com/QyAPwBx.png" group-title="Brasil: infanto-juvenis" tvg-language="Portuguese" tvg-country="BR" fonte="helenfernanda-brasil" grupo-original="Brasil: infanto-juvenis" tipo="stream",Toon Googles TG Brasil
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=274
 #EXTINF:-1 tvg-id="toon-googles-tg-brasil-2" tvg-name="Toon Googles TG Brasil 2" tvg-logo="https://i.imgur.com/QyAPwBx.png" group-title="Brasil: infanto-juvenis" tvg-language="Portuguese" tvg-country="BR" fonte="helenfernanda-brasil" grupo-original="Brasil: infanto-juvenis" tipo="stream",Toon Googles TG Brasil 2

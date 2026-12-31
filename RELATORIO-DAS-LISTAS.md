@@ -1,6 +1,6 @@
 # Relatório das Listas IPTV - Brasil (PT-BR apenas)
 **Data de geração:** 2026-12-31
-**Diretório base:** `/data/data/com.termux/files/home/Listas-IPTV-Brasil`
+**Diretório base:** `/home/runner/work/Listas-IPTV-Brasil/Listas-IPTV-Brasil`
 
 ## Resumo das Listas Prontas
 
@@ -33,8 +33,8 @@
 - Gerado por `scripts/gerar_epg_br.py` no workflow do GitHub Pages (sem dependências externas).
 - XMLTV público: https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/brasil.xml (gzip: https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/brasil.xml.gz).
 - Cobertura real e lista de canais sem grade: https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/cobertura.json.
-- Listas padrão (raiz de `listas-prontas/` e `por-categoria/`): cabeçalho `#EXTM3U url-tvg="..." x-tvg-url="..."` com o EPG do projeto embutido; os IDs do XMLTV coincidem com os `tvg-id` das listas.
-- Versões sem EPG (`listas-prontas/sem-epg/`): mesmas listas de TV com cabeçalho `#EXTM3U` simples, para quem prefere configurar outro guia no player. A lista de rádios não tem EPG.
+- Listas padrão (raiz de `listas-prontas/` e `por-categoria/`): cabeçalho `#EXTM3U` sem EPG embutido, para o usuário configurar o guia que preferir.
+- Versões com EPG (`listas-prontas/com-epg/`): cabeçalho `#EXTM3U url-tvg="..." x-tvg-url="..."`; os IDs do XMLTV coincidem com os `tvg-id` das listas.
 - O EPG não altera as listas nem inclui canais: apenas gera grade para os `tvg-id` já existentes.
 
 ## Critérios de Filtragem

@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/brasil.xml" x-tvg-url="https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/brasil.xml"
+#EXTM3U
 #EXTINF:-1 tvg-id="tv-brasil" tvg-name="TV Brasil" group-title="público" tvg-language="Portuguese" tvg-country="BR" fonte="ezebrdev-portais" grupo-original="público" tipo="portal",TV Brasil
 https://tvbrasil.ebc.com.br/webtv
 #EXTINF:-1 tvg-id="canalgov" tvg-name="CanalGov" group-title="público" tvg-language="Portuguese" tvg-country="BR" fonte="ezebrdev-portais" grupo-original="público" tipo="portal",CanalGov

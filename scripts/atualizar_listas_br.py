@@ -27,14 +27,13 @@ CACHE = ROOT / "dados" / "cache"
 FONTES_DIR = ROOT / "fontes"
 LISTAS_DIR = ROOT / "listas-prontas"
 CAT_DIR = LISTAS_DIR / "por-categoria"
-SEM_EPG_DIR = LISTAS_DIR / "sem-epg"
-SEM_EPG_CAT_DIR = SEM_EPG_DIR / "por-categoria"
-LEGACY_COM_EPG_DIR = LISTAS_DIR / "com-epg"
+COM_EPG_DIR = LISTAS_DIR / "com-epg"
+COM_EPG_CAT_DIR = COM_EPG_DIR / "por-categoria"
 DADOS_DIR = ROOT / "dados"
 FERR_DIR = ROOT / "ferramentas"
 
 for d in [FONTES_DIR / "brasil", FONTES_DIR / "brasil" / "legado",
-          LISTAS_DIR, CAT_DIR, SEM_EPG_DIR, SEM_EPG_CAT_DIR, DADOS_DIR, FERR_DIR]:
+          LISTAS_DIR, CAT_DIR, COM_EPG_DIR, COM_EPG_CAT_DIR, DADOS_DIR, FERR_DIR]:
     d.mkdir(parents=True, exist_ok=True)
 
 
@@ -482,15 +481,15 @@ def write_categorized_lists(rows: list[dict], base_name: str):
             continue
         safe = slug_categoria(cat)
         out = CAT_DIR / f"{base_name}-{safe}.m3u"
-        # Padrão: com o EPG do projeto embutido no cabeçalho.
-        write_m3u(out, cat_rows, header=EPG_HEADER)
-        # Versão opcional sem EPG no cabeçalho (para quem configura outro guia).
-        write_m3u(SEM_EPG_CAT_DIR / out.name, cat_rows)
+        # Padrão: sem EPG no cabeçalho (o usuário escolhe o guia no player).
+        write_m3u(out, cat_rows)
+        # Versão opcional com o EPG do projeto embutido no cabeçalho.
+        write_m3u(COM_EPG_CAT_DIR / out.name, cat_rows, header=EPG_HEADER)
         gerados.add(out.name)
         print(f"  Categoria: {cat} -> {len(cat_rows)}")
 
     # Remove listas de categoria antigas (ex.: sobras de renomeações/remoções).
-    for diretorio in (CAT_DIR, SEM_EPG_CAT_DIR):
+    for diretorio in (CAT_DIR, COM_EPG_CAT_DIR):
         for antigo in sorted(diretorio.glob("*.m3u")):
             if antigo.name not in gerados:
                 antigo.unlink()
@@ -498,25 +497,19 @@ def write_categorized_lists(rows: list[dict], base_name: str):
 
 
 def remover_legado():
-    """Remove estruturas antigas e limpa as versões opcionais antes de regravar."""
+    """Remove a estrutura antiga (sem-epg/ e arquivos 'Ampliada')."""
+    sem_epg = LISTAS_DIR / "sem-epg"
+    if sem_epg.is_dir():
+        for arq in sem_epg.glob("*.m3u"):
+            arq.unlink()
+        try:
+            sem_epg.rmdir()
+        except OSError:
+            pass
     for antigo in (LISTAS_DIR / "Brasil-PT-BR-Ampliada.m3u",
-                   LEGACY_COM_EPG_DIR / "Brasil-PT-BR-Ampliada.m3u"):
+                   COM_EPG_DIR / "Brasil-PT-BR-Ampliada.m3u"):
         if antigo.exists():
             antigo.unlink()
-    # com-epg/ foi substituída por sem-epg/ (o padrão agora é com EPG).
-    for diretorio in (LEGACY_COM_EPG_DIR / "por-categoria", LEGACY_COM_EPG_DIR):
-        if diretorio.is_dir():
-            for arq in diretorio.glob("*.m3u"):
-                arq.unlink()
-            try:
-                diretorio.rmdir()
-            except OSError:
-                pass
-    # Limpa versões opcionais sem EPG (serão regravadas).
-    for diretorio in (SEM_EPG_CAT_DIR, SEM_EPG_DIR):
-        if diretorio.is_dir():
-            for arq in diretorio.glob("*.m3u"):
-                arq.unlink()
 
 
 def generate_relatorio_br(sources: dict, listas: dict):
@@ -549,8 +542,8 @@ def generate_relatorio_br(sources: dict, listas: dict):
         f"- Gerado por `scripts/gerar_epg_br.py` no workflow do GitHub Pages (sem dependências externas).",
         f"- XMLTV público: {EPG_URL} (gzip: {EPG_GZ_URL}).",
         f"- Cobertura real e lista de canais sem grade: {EPG_COBERTURA_URL}.",
-        "- Listas padrão (raiz de `listas-prontas/` e `por-categoria/`): cabeçalho `#EXTM3U url-tvg=\"...\" x-tvg-url=\"...\"` com o EPG do projeto embutido; os IDs do XMLTV coincidem com os `tvg-id` das listas.",
-        "- Versões sem EPG (`listas-prontas/sem-epg/`): mesmas listas de TV com cabeçalho `#EXTM3U` simples, para quem prefere configurar outro guia no player. A lista de rádios não tem EPG.",
+        "- Listas padrão (raiz de `listas-prontas/` e `por-categoria/`): cabeçalho `#EXTM3U` sem EPG embutido, para o usuário configurar o guia que preferir.",
+        "- Versões com EPG (`listas-prontas/com-epg/`): cabeçalho `#EXTM3U url-tvg=\"...\" x-tvg-url=\"...\"`; os IDs do XMLTV coincidem com os `tvg-id` das listas.",
         "- O EPG não altera as listas nem inclui canais: apenas gera grade para os `tvg-id` já existentes.",
         "",
         "## Critérios de Filtragem",
@@ -614,8 +607,8 @@ def generate_readme_br(listas: dict):
         f"│   ├── Brasil-PT-BR-Portais-Oficiais.m3u       # {n_portais} portais/YouTube oficiais (EzeBRdev + Free-TV)",
         f"│   ├── Brasil-PT-BR-Completa.m3u               # Lista completa: TV (Oficial + comunitárias/regionais filtradas) + rádios ({n_completa} entradas)",
         f"│   ├── Radios-PT-BR.m3u                        # Apenas rádios PT-BR ({n_radios} entradas)",
-        "│   ├── por-categoria/                          # Lista Completa por gênero (Filmes, Esportes, Notícias, Rádios, etc.) — padrão com EPG",
-        "│   └── sem-epg/                                # Versões opcionais das listas de TV sem EPG no cabeçalho",
+        "│   ├── por-categoria/                          # Lista Completa por gênero (Filmes, Esportes, Notícias, Rádios, etc.) — padrão sem EPG",
+        "│   └── com-epg/                                # Versões opcionais das listas de TV com o EPG do projeto embutido no cabeçalho",
         "├── scripts/              # Pipeline das listas e gerador do EPG (gerar_epg_br.py)",
         "├── epg/                  # EPG gerado no deploy (não versionado): brasil.xml(.gz) e cobertura.json",
         "├── ferramentas/          # Catálogo de ferramentas de gestão/validação (NÃO players)",
@@ -636,7 +629,7 @@ def generate_readme_br(listas: dict):
         "",
         "A **Lista Completa** reúne os canais de TV da Oficial, os comunitários/regionais filtrados e as rádios; as listas por categoria saem dela. Os **Portais Oficiais** ficam separados porque são páginas/YouTube, não streams diretos.",
         "",
-        "> **EPG:** os links padrão já vêm **com o EPG do projeto no cabeçalho** (players compatíveis configuram o guia automaticamente). Se preferir usar outro guia, pegue a versão sem EPG em `listas-prontas/sem-epg/` ou a opção “Sem EPG” na página.",
+        "> **EPG:** os links padrão vêm **sem EPG no cabeçalho** para você usar o guia que preferir (assim o player não fica preso ao guia do projeto). As versões com o EPG do projeto embutido ficam em `listas-prontas/com-epg/` e também aparecem como “Com EPG embutido” na página.",
         "",
         "## 📺 EPG (Guia de Programação)",
         "",
@@ -661,10 +654,10 @@ def generate_readme_br(listas: dict):
         "```",
         "",
         "- **Fontes e detalhes técnicos:** `ferramentas/EPG-E-RECURSOS.md`",
-        "- **Padrão com EPG no cabeçalho:** todas as listas de TV em `listas-prontas/` e `listas-prontas/por-categoria/` vêm com `#EXTM3U url-tvg=\"...\" x-tvg-url=\"...\"` apontando para o XMLTV.",
-        "- **Sem EPG (opcional):** `listas-prontas/sem-epg/` traz as mesmas listas de TV com `#EXTM3U` simples, para você usar o guia que preferir. A lista de rádios não tem EPG.",
+        "- **Padrão sem EPG no cabeçalho:** todas as listas em `listas-prontas/` e `listas-prontas/por-categoria/` vêm com `#EXTM3U` simples, para você usar o guia que preferir.",
+        "- **Com o EPG do projeto embutido (opcional):** `listas-prontas/com-epg/` traz as mesmas listas de TV com `url-tvg` e `x-tvg-url` no cabeçalho apontando para o XMLTV.",
         "",
-        "As listas padrão trazem `url-tvg` e `x-tvg-url` no cabeçalho `#EXTM3U` apontando para o XMLTV, e os `<channel id>` do EPG são exatamente os `tvg-id` das listas. Só são usadas fontes públicas, gratuitas e legais (EBC/TV Brasil, Rede Século 21, TV UFOP, mi.tv, Pluto TV BR, Samsung TV Plus BR e Plex), filtradas pelos canais já presentes nas listas. Canais sem grade pública ficam de fora e aparecem em `cobertura.json`; entradas com o mesmo `tvg-id` compartilham a mesma grade.",
+        "As versões em `listas-prontas/com-epg/` trazem `url-tvg` e `x-tvg-url` no cabeçalho `#EXTM3U` apontando para o XMLTV, e os `<channel id>` do EPG são exatamente os `tvg-id` das listas. Só são usadas fontes públicas, gratuitas e legais (EBC/TV Brasil, Rede Século 21, TV UFOP, mi.tv, Pluto TV BR, Samsung TV Plus BR e Plex), filtradas pelos canais já presentes nas listas. Canais sem grade pública ficam de fora e aparecem em `cobertura.json`; entradas com o mesmo `tvg-id` compartilham a mesma grade.",
         "",
         "## ⏰ Atualização",
         "",
@@ -689,7 +682,7 @@ def generate_readme_br(listas: dict):
         "",
         "## ⚠️ Avisos Importantes",
         "",
-        "- **EPG padrão:** as listas padrão já vêm com o EPG do projeto embutido no cabeçalho (`url-tvg`/`x-tvg-url`); para usar o seu próprio guia, pegue a versão “Sem EPG” em `listas-prontas/sem-epg/` e configure o XMLTV no app.",
+        "- **EPG padrão:** as listas padrão vêm sem EPG no cabeçalho para não prender o guia do player; para usar o EPG do projeto automaticamente, pegue a versão “Com EPG embutido” em `listas-prontas/com-epg/`; para o seu próprio guia, use a lista padrão e configure o XMLTV no app.",
         "- **EzeBRdev = Portais/YouTube**: não são streams M3U diretos; abrem no navegador/app YouTube.",
         "- **Free-TV YouTube**: SBT e RBC existem apenas como links YouTube.",
         "- **Curadoria própria**: os canais TVE Bahia, TVE RS, TCM 10 HD, SIC TV, Canal Rural, Canal do Boi, AgroCanal e AgroBrasil TV usam URLs oficiais das emissoras/plataformas (IRDEB, Procergs, TCM, Parecis/Stream, Cloudecast/Canal Rural, Equipea/SBA, live.agrobrasiltv.com.br), conferidas em 31/12/2026. Disponibilidade pode mudar sem aviso.",
@@ -880,7 +873,7 @@ def generate_ferramentas():
         f"- **XMLTV compactado (gzip):** {EPG_GZ_URL}",
         f"- **Cobertura e canais sem grade:** {EPG_COBERTURA_URL}",
         "- **Gerador:** `scripts/gerar_epg_br.py` (Python padrão, sem dependências externas), executado no workflow do GitHub Pages e regenerado a cada push e periodicamente.",
-        "- **Uso nas listas:** as listas padrão incluem `url-tvg` e `x-tvg-url` apontando para o XMLTV; as versões em `listas-prontas/sem-epg/` trazem o cabeçalho simples para quem prefere configurar outro guia. Os `<channel id>` do XMLTV são exatamente os `tvg-id` das listas.",
+        "- **Uso nas listas:** as listas padrão vêm sem EPG no cabeçalho (para você usar o guia que preferir); as versões em `listas-prontas/com-epg/` incluem `url-tvg` e `x-tvg-url` apontando para o XMLTV. Os `<channel id>` do XMLTV são exatamente os `tvg-id` das listas.",
         "- **Fontes combinadas (por prioridade):** EBC/TV Brasil (site oficial), Rede Século 21 (API oficial), TV UFOP (XMLTV oficial), mi.tv (guia público filtrado) e i.mjh.nz (Pluto TV BR, Samsung TV Plus BR e Plex, filtrados).",
         "- **Política:** somente canais presentes nas listas; sem TV paga, sem canais estrangeiros e sem fontes de procedência duvidosa. Canais sem grade pública ficam fora do XML e são listados em `cobertura.json`; nomes normalizados e aliases manuais remapeiam os IDs das fontes para os nossos `tvg-id`.",
         "",
@@ -908,7 +901,7 @@ def generate_ferramentas():
         "",
         "## Como usar EPG com as listas",
         "",
-        f"1. O caminho recomendado é usar o EPG próprio já pronto: `{EPG_URL}`. As listas padrão já vêm com o EPG embutido no cabeçalho (`url-tvg`/`x-tvg-url`), então players compatíveis configuram o guia automaticamente; para usar outro guia, pegue a versão em `listas-prontas/sem-epg/`.",
+        f"1. O caminho recomendado é usar o EPG próprio já pronto: `{EPG_URL}`. As listas padrão vêm sem EPG no cabeçalho para você configurar o guia que preferir; se quiser o EPG do projeto já embutido, use a versão em `listas-prontas/com-epg/` (players compatíveis com `url-tvg`/`x-tvg-url` configuram o guia automaticamente).",
         "2. Se o player (TiviMate, IPTV Smarters, OTT Navigator etc.) pedir a URL do XMLTV manualmente, cole a mesma URL acima ou a versão gzip.",
         "3. Para regenerar localmente: `python3 scripts/gerar_epg_br.py` (requer apenas Python 3 e acesso à internet).",
         "4. Para gerar do zero com `iptv-org/epg`: `npm run grab --- --sites=br --channels=...` (filtre pelos ids das nossas listas) ou use um dos endpoints verificados acima (ex.: PlutoTV/br.xml, SamsungTVPlus/br.xml).",
@@ -1015,10 +1008,10 @@ def main():
     listas = {}
 
     def gravar_tv(nome: str, rows: list[dict]):
-        # Padrão: com o EPG do projeto embutido no cabeçalho.
-        write_m3u(LISTAS_DIR / f"{nome}.m3u", rows, header=EPG_HEADER)
-        # Versão opcional sem EPG no cabeçalho (para quem configura outro guia).
-        write_m3u(SEM_EPG_DIR / f"{nome}.m3u", rows)
+        # Padrão: sem EPG no cabeçalho (o usuário escolhe o guia no player).
+        write_m3u(LISTAS_DIR / f"{nome}.m3u", rows)
+        # Versão opcional com o EPG do projeto embutido no cabeçalho.
+        write_m3u(COM_EPG_DIR / f"{nome}.m3u", rows, header=EPG_HEADER)
 
     listas["Brasil-PT-BR-Oficial-Publico"] = build_lista_oficial_br(sources)
     gravar_tv("Brasil-PT-BR-Oficial-Publico", listas["Brasil-PT-BR-Oficial-Publico"])
