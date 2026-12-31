@@ -265,6 +265,8 @@ https://video01.logicahost.com.br/tvideonews/tvideonews/playlist.m3u8
 https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8
 #EXTINF:-1 tvg-id="6a565d9022790c74de2e98f6" tvg-name="Amor de Aluguel by Noverama TV" tvg-logo="https://images.pluto.tv/channels/6a565d9022790c74de2e98f6/colorLogoPNG_1784045368402.png" group-title="Canais de séries" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="Canais de séries" tipo="stream",Amor de Aluguel by Noverama TV
 https://jmp2.uk/plu-6a565d9022790c74de2e98f6.m3u8
+#EXTINF:-1 tvg-id="TerraViva.br@SD" tvg-name="Terra Viva" tvg-logo="https://i.imgur.com/wnYsE3O.png" group-title="TV ao vivo" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="TV ao vivo" tipo="stream",Terra Viva
+https://9ada494d.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfVXBseW5rLU5ld2NvX0hMUw/playlist.m3u8
 #EXTINF:-1 tvg-id="TVUFOP.br" tvg-name="TV UFOP" tvg-logo="https://raw.githubusercontent.com/daniloroxette/tvufop/refs/heads/main/images/tvufop_logo.png" group-title="TV ao vivo" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="TV ao vivo" tipo="stream",TV UFOP
 https://app.tvufop.com.br/hls/tvufop.m3u8
 #EXTINF:-1 tvg-id="DespertarTV.br" tvg-name="Despertar TV" tvg-logo="https://res.cloudinary.com/dpkehkbpv/image/upload/v1721839192/logo/mixtv/despertar_tv_ieb2l3.png" group-title="TV ao vivo" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="TV ao vivo" tipo="stream",Despertar TV

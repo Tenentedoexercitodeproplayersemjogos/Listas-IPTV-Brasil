@@ -1,20 +1,20 @@
 # Relatório das Listas IPTV - Brasil (PT-BR apenas)
 **Data de geração:** 2026-12-31
-**Diretório base:** `/home/runner/work/Listas-IPTV-Brasil/Listas-IPTV-Brasil`
+**Diretório base:** `/data/data/com.termux/files/home/Listas-IPTV-Brasil`
 
 ## Resumo das Listas Prontas
 
 - **Brasil-PT-BR-Oficial-Publico.m3u**: 32 entradas
 - **Brasil-PT-BR-Portais-Oficiais.m3u**: 84 entradas
-- **Brasil-PT-BR-Completa.m3u**: 366 entradas
-- **Radios-PT-BR.m3u**: 5 entradas
+- **Brasil-PT-BR-Completa.m3u**: 2949 entradas
+- **Radios-PT-BR.m3u**: 1777 entradas
 
 ## Fontes Processadas (apenas Brasil)
 
 | Fonte | Tipo | Entradas originais | Mantidas | Rejeitadas |
 |-------|------|-------------------|----------|------------|
-| 0uand-brasil | mista | 456 | 280 | 176 |
-| barretospti-brasil | mista | 224 | 174 | 50 |
+| 0uand-brasil | mista | 456 | 282 | 174 |
+| barretospti-brasil | mista | 224 | 175 | 49 |
 | bitinfinitus-br | estrita | 10 | 10 | 0 |
 | curadoria-publicos-br | estrita | 2 | 2 | 0 |
 | curadoria-regionais-br | estrita | 6 | 6 | 0 |
@@ -22,10 +22,11 @@
 | free-tv-brasil | estrita | 11 | 11 | 0 |
 | helenfernanda-brasil | mista | 114 | 100 | 14 |
 | iptv-com-brasil | estrita | 16 | 16 | 0 |
-| iptv-org-brasil | mista | 324 | 199 | 125 |
+| iptv-org-brasil | mista | 324 | 201 | 123 |
 | legado-joaoguidugli | legado | 101 | 101 | 0 |
 | legado-jrgmayo-pluto | legado | 58 | 58 | 0 |
-| nexonic-brasil | mista | 114 | 108 | 6 |
+| nexonic-brasil | mista | 114 | 109 | 5 |
+| portais-web-br | mista | 2850 | 2818 | 32 |
 | samuelsantos-brasil | mista | 168 | 121 | 47 |
 
 ## EPG (Guia de Programação)
@@ -33,8 +34,8 @@
 - Gerado por `scripts/gerar_epg_br.py` no workflow do GitHub Pages (sem dependências externas).
 - XMLTV público: https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/brasil.xml (gzip: https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/brasil.xml.gz).
 - Cobertura real e lista de canais sem grade: https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/cobertura.json.
-- Listas padrão (raiz de `listas-prontas/` e `por-categoria/`): cabeçalho `#EXTM3U` sem EPG embutido, para o usuário configurar o guia que preferir.
-- Versões com EPG (`listas-prontas/com-epg/`): cabeçalho `#EXTM3U url-tvg="..." x-tvg-url="..."`; os IDs do XMLTV coincidem com os `tvg-id` das listas.
+- Lista Completa (`listas-prontas/Brasil-PT-BR-Completa.m3u`): já vem com o EPG embutido no cabeçalho `#EXTM3U url-tvg="..." x-tvg-url="..."` (link principal do README/site).
+- Demais listas padrão (Oficial, Portais, `por-categoria/`): cabeçalho `#EXTM3U` sem EPG embutido, para o usuário configurar o guia que preferir; versões com EPG ficam em `listas-prontas/com-epg/`. Os IDs do XMLTV coincidem com os `tvg-id` das listas.
 - O EPG não altera as listas nem inclui canais: apenas gera grade para os `tvg-id` já existentes.
 
 ## Critérios de Filtragem
@@ -46,8 +47,9 @@
 - **Credenciais**: detecta URLs com `username=.../password=...` ou paths Xtream.
 - **Conteúdo adulto**: detecta por palavras-chave no nome/grupo.
 - **Fontes estritas preservadas**: bitinfinitus, iptv-com, Free-TV, EzeBRdev — mantêm suas entradas originais. A curadoria própria também é tratada como estrita, mas passa por uma checagem de sanidade com os filtros de fontes mistas.
+- **Portais extraídos (`portais-web-br`)**: streams de TV e rádios extraídos dos 22 portais entram como fonte mista normal (Lista Completa, categorias e rádios). Links de página (`tipo=portal`, 424 entradas) são descartados; adulto, credenciais, hosts bloqueados, marcas pagas e idioma estrangeiro são filtrados. Rádios são isentas do filtro de marcas pagas.
 - **Curadoria própria (streams oficiais verificados)**: TVE Bahia (IRDEB), TVE RS (Procergs), TCM 10 HD (Mossoró/RN), SIC TV (Rondônia), Canal Rural, Canal do Boi e AgroCanal (SBA/Equipea), além do stream oficial da AgroBrasil TV (com `#EXTVLCOPT:http-referrer`). URLs conferidas em 31/12/2026. Na Oficial, a AgroBrasil TV (já listada via Free-TV) tem a URL fora do ar substituída por esse stream oficial; os demais canais regionais/agro entram apenas na Lista Completa.
-- **Exceções de filtro**: `TCM 10 HD` não é o canal pago TCM/Turner; `SIC TV` é a emissora de Rondônia, não a SIC de Portugal.
+- **Exceções de filtro**: canais locais gratuitos com nomes parecidos com marcas pagas — TCM Canal 10 / TCM 10 HD (não é o TCM/Turner), PUC TV (Bahia/Goiás etc.), Viva Web TV, Viva e Eduque, TV Terra Viva, Classique TV Séries, TV Diário (Sertão, Macapá, Santa Maria, do Brasil) e TV Sudoeste (Rede TV PR); `SIC TV` é emissora de Rondônia, não a SIC de Portugal. Rádios não passam pelo filtro de marcas pagas.
 
 ## Deduplicação
 

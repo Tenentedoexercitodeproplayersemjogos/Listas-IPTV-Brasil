@@ -7,8 +7,8 @@
 - **Repositório**: 0uand/iptv-mundial (https://github.com/0uand/iptv-mundial)
 - **Estrelas**: 1 | **Licença**: NOASSERTION (sem licença explícita)
 - **Commit**: cf0baea (2026-12-30)
-- **Entradas**: 456 → mantidas: 280 | rejeitadas: 176
-- **Motivos rejeição**: {'marca-paga': 43, 'host-bloqueado': 99, 'id-portugal': 2, 'idioma/estrangeiro': 31, 'credenciais': 1}
+- **Entradas**: 456 → mantidas: 282 | rejeitadas: 174
+- **Motivos rejeição**: {'marca-paga': 41, 'host-bloqueado': 99, 'id-portugal': 2, 'idioma/estrangeiro': 31, 'credenciais': 1}
 - **Canais (amostra)**:
   - Catve FM [🇧🇷 Brasil | Música] (5b33b873179a2.streamlock.net)
   - KpopTV Play [🇧🇷 Brasil | Música] (giatv.bozztv.com)
@@ -20,14 +20,14 @@
   - Trace Brasil [🇧🇷 Brasil | Música] (cdn-uw2-prod.tsv2.amagi.tv)
   - Blitstv [🇧🇷 Brasil | Entretenimento] (stmv1.transmissaodigital.com)
   - Cabo Frio TV [🇧🇷 Brasil | Entretenimento] (59f2354c05961.streamlock.net)
-  - ... e mais 270
+  - ... e mais 272
 
 ### barretospti-brasil (mista)
 - **Repositório**: barretospti/iptv-unified-br (https://github.com/barretospti/iptv-unified-br)
 - **Estrelas**: 0 | **Licença**: Sem licença declarada
 - **Commit**: 58d857a (2026-12-30)
-- **Entradas**: 224 → mantidas: 174 | rejeitadas: 50
-- **Motivos rejeição**: {'host-bloqueado': 28, 'marca-paga': 10, 'idioma/estrangeiro': 12}
+- **Entradas**: 224 → mantidas: 175 | rejeitadas: 49
+- **Motivos rejeição**: {'host-bloqueado': 28, 'marca-paga': 9, 'idioma/estrangeiro': 12}
 - **Canais (amostra)**:
   - Beyblade [Infantil] (jmp2.uk)
   - Boruto: Naruto Next Generations [Infantil] (jmp2.uk)
@@ -39,7 +39,7 @@
   - 1001 Noites [TV ao vivo] (cpbr.appflux.com.br)
   - Bem Mais TV [TV ao vivo] (video09.logicahost.com.br)
   - TV Life America [TV ao vivo] (streaming.cloudecast.com)
-  - ... e mais 164
+  - ... e mais 165
 
 ### bitinfinitus-br (estrita)
 - **Repositório**: bitinfinitus/public-domain-catalog (https://github.com/bitinfinitus/public-domain-catalog)
@@ -157,8 +157,8 @@
 - **Repositório**: iptv-org/iptv (https://github.com/iptv-org/iptv)
 - **Estrelas**: 148033 | **Licença**: Unlicense
 - **Commit**: a25cca45 (2026-12-30)
-- **Entradas**: 324 → mantidas: 199 | rejeitadas: 125
-- **Motivos rejeição**: {'host-bloqueado': 107, 'marca-paga': 14, 'id-portugal': 2, 'idioma/estrangeiro': 1, 'credenciais': 1}
+- **Entradas**: 324 → mantidas: 201 | rejeitadas: 123
+- **Motivos rejeição**: {'host-bloqueado': 107, 'marca-paga': 12, 'id-portugal': 2, 'idioma/estrangeiro': 1, 'credenciais': 1}
 - **Canais (amostra)**:
   - 1001 Noites [] (cpbr.appflux.com.br)
   - 1001 Noites [] (cdn.jmvstream.com)
@@ -170,7 +170,7 @@
   - Amazon Sat [] (amazonsat.brasilstream.com.br)
   - Araruna TV (614p) [] (video05.logicahost.com.br)
   - Aratu On [] (cdn.live.br1.jmvstream.com)
-  - ... e mais 189
+  - ... e mais 191
 
 ### legado-joaoguidugli (legado)
 - **Repositório**: joaoguidugli/FTA-IPTV-Brasil (https://github.com/joaoguidugli/FTA-IPTV-Brasil)
@@ -212,8 +212,8 @@
 - **Repositório**: nexonic-technologies/nexonic-iptv (https://github.com/nexonic-technologies/nexonic-iptv)
 - **Estrelas**: 35 | **Licença**: MIT
 - **Commit**: 4b203f1 (2026-12-30)
-- **Entradas**: 114 → mantidas: 108 | rejeitadas: 6
-- **Motivos rejeição**: {'marca-paga': 5, 'idioma/estrangeiro': 1}
+- **Entradas**: 114 → mantidas: 109 | rejeitadas: 5
+- **Motivos rejeição**: {'marca-paga': 4, 'idioma/estrangeiro': 1}
 - **Canais (amostra)**:
   - Canal Gov [Legislative] (canalgov-stream.ebc.com.br)
   - Canal UOL [General] (video24.mais.uol.com.br)
@@ -225,7 +225,26 @@
   - TV UFOP [Education] (app.tvufop.com.br)
   - TVE RS [Culture] (streaming.procergs.com.br)
   - TVLatinaSat [General] (www.latinasat.com.br)
-  - ... e mais 98
+  - ... e mais 99
+
+### portais-web-br (mista)
+- **Repositório**: local ()
+- **Estrelas**: ? | **Licença**: ?
+- **Commit**: ? (?)
+- **Entradas**: 2850 → mantidas: 2818 | rejeitadas: 32
+- **Motivos rejeição**: {'idioma/estrangeiro': 22, 'canal-portugal': 7, 'remocao-manual': 1, 'marca-paga': 2}
+- **Canais (amostra)**:
+  - +MaisUm [TV aberta, local e WebTV] (stream.ichibansys.com)
+  - 24H Dragon Ball Z na KE TV Kids [Infantil, desenhos e animação] (59c48d8f9cdacabb9c6897fc507b6970.sv-nl-07-cloudfront-net.lat)
+  - 24H Naruto na KE TV Kids [Infantil, desenhos e animação] (59c48d8f9cdacabb9c6897fc507b6970.sv-nl-07-cloudfront-net.lat)
+  - 24H Os Simpsons [Infantil, desenhos e animação] (59c48d8f9cdacabb9c6897fc507b6970.sv-nl-07-cloudfront-net.lat)
+  - 24H Pica Pau [Infantil, desenhos e animação] (59c48d8f9cdacabb9c6897fc507b6970.sv-nl-07-cloudfront-net.lat)
+  - 24H Todo Mundo Odeia o Cris [Infantil, desenhos e animação] (59c48d8f9cdacabb9c6897fc507b6970.sv-nl-07-cloudfront-net.lat)
+  - 3 Palavrinhas [Infantil, desenhos e animação] (www.youtube.com)
+  - 3ABN Kids Network [Infantil, desenhos e animação] (3abn.bozztv.com)
+  - 40 Graus TV ao vivo — turismo, cultura e destinos brasileiros [Notícias e jornalismo] (40gtv-aovivo.nuvemplay.live)
+  - 7 TVs [TV aberta, local e WebTV] (stmv1.samcast.com.br)
+  - ... e mais 2808
 
 ### samuelsantos-brasil (mista)
 - **Repositório**: SamuelSantos-R/cattv-playlist (https://github.com/SamuelSantos-R/cattv-playlist)
@@ -256,10 +275,10 @@
 - **Por fonte**: {'ezebrdev-portais': 82, 'free-tv-brasil': 2}
 - **Por categoria**: {'TV Pública, Educativa e Cultura': 8, 'Outros': 12, 'TV Legislativa e Justiça': 35, 'TV Aberta, Regional e Comunitária': 25, 'Entretenimento e Variedades': 4}
 
-### Brasil-PT-BR-Completa.m3u (366 entradas)
-- **Por fonte**: {'curadoria-publicos-br': 2, 'curadoria-regionais-br': 6, 'bitinfinitus-br': 9, 'iptv-com-brasil': 16, 'free-tv-brasil': 4, 'helenfernanda-brasil': 84, 'samuelsantos-brasil': 86, 'barretospti-brasil': 40, '0uand-brasil': 109, 'nexonic-brasil': 1, 'iptv-org-brasil': 6, 'helenfernanda-radios': 3}
-- **Por categoria**: {'TV Pública, Educativa e Cultura': 15, 'TV Aberta, Regional e Comunitária': 14, 'TV Legislativa e Justiça': 7, 'Entretenimento e Variedades': 160, 'Religioso': 27, 'Notícias': 18, 'Filmes e Séries': 62, 'Documentários e Natureza': 12, 'Esportes': 11, 'Infantil e Animação': 23, 'Música': 4, 'Outros': 8, 'Rádios': 5}
+### Brasil-PT-BR-Completa.m3u (2949 entradas)
+- **Por fonte**: {'curadoria-publicos-br': 2, 'curadoria-regionais-br': 6, 'bitinfinitus-br': 9, 'iptv-com-brasil': 16, 'free-tv-brasil': 4, 'helenfernanda-brasil': 84, 'samuelsantos-brasil': 86, 'barretospti-brasil': 41, '0uand-brasil': 110, 'nexonic-brasil': 1, 'iptv-org-brasil': 6, 'portais-web-br': 2581, 'helenfernanda-radios': 3}
+- **Por categoria**: {'TV Pública, Educativa e Cultura': 49, 'TV Aberta, Regional e Comunitária': 96, 'TV Legislativa e Justiça': 11, 'Entretenimento e Variedades': 434, 'Religioso': 104, 'Notícias': 34, 'Filmes e Séries': 184, 'Documentários e Natureza': 17, 'Esportes': 51, 'Infantil e Animação': 59, 'Música': 74, 'Outros': 59, 'Rádios': 1777}
 
-### Radios-PT-BR.m3u (5 entradas)
-- **Por fonte**: {'helenfernanda-radios': 3, 'samuelsantos-brasil': 2}
-- **Por categoria**: {'Rádios': 5}
+### Radios-PT-BR.m3u (1777 entradas)
+- **Por fonte**: {'helenfernanda-radios': 3, 'samuelsantos-brasil': 2, 'portais-web-br': 1772}
+- **Por categoria**: {'Rádios': 1777}

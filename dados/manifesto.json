@@ -46,26 +46,26 @@
     "barretospti-brasil": {
       "tipo": "mista",
       "originais": 224,
-      "mantidas": 174,
-      "rejeitadas": 50
+      "mantidas": 175,
+      "rejeitadas": 49
     },
     "0uand-brasil": {
       "tipo": "mista",
       "originais": 456,
-      "mantidas": 280,
-      "rejeitadas": 176
+      "mantidas": 282,
+      "rejeitadas": 174
     },
     "nexonic-brasil": {
       "tipo": "mista",
       "originais": 114,
-      "mantidas": 108,
-      "rejeitadas": 6
+      "mantidas": 109,
+      "rejeitadas": 5
     },
     "iptv-org-brasil": {
       "tipo": "mista",
       "originais": 324,
-      "mantidas": 199,
-      "rejeitadas": 125
+      "mantidas": 201,
+      "rejeitadas": 123
     },
     "curadoria-publicos-br": {
       "tipo": "estrita",
@@ -78,6 +78,12 @@
       "originais": 6,
       "mantidas": 6,
       "rejeitadas": 0
+    },
+    "portais-web-br": {
+      "tipo": "mista",
+      "originais": 2850,
+      "mantidas": 2818,
+      "rejeitadas": 32
     },
     "legado-joaoguidugli": {
       "tipo": "legado",
@@ -95,7 +101,7 @@
   "listas_geradas": {
     "Brasil-PT-BR-Oficial-Publico": 32,
     "Brasil-PT-BR-Portais-Oficiais": 84,
-    "Brasil-PT-BR-Completa": 366,
-    "Radios-PT-BR": 5
+    "Brasil-PT-BR-Completa": 2949,
+    "Radios-PT-BR": 1777
   }
 }

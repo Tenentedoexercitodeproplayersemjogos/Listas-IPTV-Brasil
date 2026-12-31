@@ -30,7 +30,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CACHE = ROOT / "dados" / "cache"
 TIMEOUT = 30
 TENTATIVAS = 3
-FONTES_LOCAIS = {"curadoria-oficial-br"}
+FONTES_LOCAIS = {"curadoria-oficial-br", "portais-web-br"}
 
 
 def baixar(url: str, timeout: int = TIMEOUT, tentativas: int = TENTATIVAS) -> bytes:

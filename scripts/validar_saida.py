@@ -3,7 +3,9 @@
 """Valida as listas geradas antes de commitar/publicar.
 
 Estrutura validada:
-- Padrão (raiz de listas-prontas/ e por-categoria/): #EXTM3U sem EPG no cabeçalho.
+- Lista Completa (listas-prontas/Brasil-PT-BR-Completa.m3u): #EXTM3U com EPG embutido
+  no cabeçalho (url-tvg/x-tvg-url), pois é o link principal do README/site.
+- Demais listas padrão (raiz e por-categoria/): #EXTM3U sem EPG no cabeçalho.
 - com-epg/ (espelhando a raiz e por-categoria/): mesmas entradas, cabeçalho com URL do EPG.
 - Radios-PT-BR.m3u: apenas versão padrão (rádios não têm EPG).
 - internacional/: área separada de outras línguas, por idioma/país, sem EPG,
@@ -79,9 +81,13 @@ def validar_lista(caminho: Path, minimo: int = 1, exigir_epg: bool = False,
     return erros
 
 
-def validar_par(padrao: Path, com_epg: Path, minimo: int = 1) -> list[str]:
-    """Valida a versão padrão (sem EPG) e a com EPG, conferindo que só o cabeçalho muda."""
-    erros = validar_lista(padrao, minimo, proibir_epg=True)
+def validar_par(padrao: Path, com_epg: Path, minimo: int = 1,
+                epg_no_padrao: bool = False) -> list[str]:
+    """Valida o arquivo principal e a versão em com-epg/, conferindo que só o cabeçalho muda."""
+    if epg_no_padrao:
+        erros = validar_lista(padrao, minimo, exigir_epg=True)
+    else:
+        erros = validar_lista(padrao, minimo, proibir_epg=True)
     if not com_epg.is_file():
         return erros + [f"{com_epg.relative_to(ROOT)} não existe"]
     erros += validar_lista(com_epg, minimo, exigir_epg=True)
@@ -253,7 +259,9 @@ def main() -> int:
     for nome, minimo in MINIMOS.items():
         caminho = LISTAS / nome
         if nome in PRINCIPAIS_TV:
-            erros += validar_par(caminho, COM_EPG / nome, minimo)
+            # A Lista Completa é o link principal e precisa ter o EPG embutido no cabeçalho.
+            erros += validar_par(caminho, COM_EPG / nome, minimo,
+                                 epg_no_padrao=(nome == "Brasil-PT-BR-Completa.m3u"))
         else:
             erros += validar_lista(caminho, minimo, proibir_epg=True)
 
@@ -276,7 +284,7 @@ def main() -> int:
                 erros.append(f"com-epg/por-categoria/{arq.name}: versão com EPG sem categoria correspondente")
 
     if (LISTAS / "sem-epg").exists():
-        erros.append("listas-prontas/sem-epg/ é estrutura antiga e não deve existir (o padrão agora é sem EPG)")
+        erros.append("listas-prontas/sem-epg/ é estrutura antiga e não deve existir (use listas-prontas/com-epg/)")
 
     try:
         dados = json.loads((ROOT / "listas.json").read_text(encoding="utf-8"))
@@ -289,6 +297,11 @@ def main() -> int:
                     erros.append(f"listas.json: {item.get('arquivo')} sem url_com_epg_raw")
                 if not item.get("url_raw"):
                     erros.append(f"listas.json: {item.get('arquivo')} sem url_raw")
+            if item.get("arquivo") == "Brasil-PT-BR-Completa.m3u":
+                if not item.get("tem_epg_embutido"):
+                    erros.append("listas.json: Brasil-PT-BR-Completa.m3u sem tem_epg_embutido=true")
+                if not item.get("url_raw", "").endswith("/listas-prontas/Brasil-PT-BR-Completa.m3u"):
+                    erros.append("listas.json: link principal da Lista Completa deveria apontar para listas-prontas/Brasil-PT-BR-Completa.m3u")
         intl = dados.get("listas_internacionais")
         if not intl or not intl.get("idiomas"):
             erros.append("listas.json: campo listas_internacionais ausente/vazio")
@@ -336,7 +349,7 @@ def main() -> int:
             print(f"  ... e mais {len(erros) - 50} erro(s)")
         return 1
     total = sum(len(m.parse_m3u_file(LISTAS / n)) for n in MINIMOS)
-    print(f"OK: validação passou ({len(MINIMOS)} listas principais, {len(categorias)} categorias, {total} entradas principais; padrão sem EPG + com-epg conferem)")
+    print(f"OK: validação passou ({len(MINIMOS)} listas principais, {len(categorias)} categorias, {total} entradas principais; Lista Completa com EPG embutido, demais padrão sem EPG + com-epg conferem)")
     print(f"OK: área internacional validada ({n_intl_listas} listas, {n_intl_canais} canais; sem EPG, classificadas por idioma/país/tipo)")
     return 0
 

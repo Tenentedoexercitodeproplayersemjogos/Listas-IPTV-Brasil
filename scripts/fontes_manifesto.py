@@ -160,6 +160,9 @@ ARQUIVOS = [
      "arquivo": "dados/cache/curadoria-publicos-br.m3u", "cache": "curadoria-publicos-br.m3u"},
     {"chave": "curadoria-regionais-br", "repo": "curadoria-oficial-br", "branch": "main",
      "arquivo": "dados/cache/curadoria-regionais-br.m3u", "cache": "curadoria-regionais-br.m3u"},
+    # Fontes extraídas de portais (TV + rádios apenas; links/tipo=portal descartados)
+    {"chave": "portais-web-br", "repo": "local", "branch": "n/a",
+     "arquivo": "dados/cache/portais-web-br.m3u", "cache": "portais-web-br.m3u"},
     # Legado
     {"chave": "legado-joaoguidugli", "repo": "joaoguidugli/FTA-IPTV-Brasil", "branch": "master",
      "arquivo": "playlist.m3u8", "cache": "legado-joaoguidugli-fta-2021.m3u8"},

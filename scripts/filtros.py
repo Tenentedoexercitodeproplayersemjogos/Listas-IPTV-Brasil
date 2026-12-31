@@ -53,13 +53,26 @@ PAID_PATTERNS = [
 ]
 PAID_RE = _rx(PAID_PATTERNS)
 
-# Exceções explícitas: canais abertos/FAST legítimos que contêm palavras da blocklist
+# Exceções explícitas: canais abertos/FAST legítimos que contêm palavras da blocklist.
+# Os padrões são comparados com o nome sem acentos (_clean), por isso não usam acentos.
 PAID_EXCEPTIONS = [
     r"pluto tv record news",
     r"space today",
     r"tv max",
-    # TCM 10 HD é uma emissora regional brasileira (Mossoró/RN), não o canal pago TCM/Turner.
-    r"tcm 10(?:\s+(?:hd|fhd|sd))?",
+    # TCM Canal 10 / TCM 10 HD é emissora regional aberta (Mossoró/RN), não o canal pago TCM/Turner.
+    r"tcm\s+(?:canal\s+)?10(?:\s+(?:hd|fhd|sd))?",
+    # PUC TV (Bahia, Goiás etc.) é emissora universitária/aberta.
+    r"puc tv [a-z]+(?:\s+(?:hd|fhd|sd))?",
+    # Viva Web TV / Viva e Eduque / TV Terra Viva são canais locais gratuitos, não o Canal Viva pago.
+    r"viva web tv(?:\s+ao vivo)?(?:\s+(?:hd|fhd|sd))?",
+    r"viva e eduque(?:\s+(?:hd|fhd|sd))?",
+    r"(?:tv )?terra viva(?:\s+(?:hd|fhd|sd)|\s*\([^)]*\))?",
+    # Classique TV Séries é canal local gratuito (não confundir com "tv series" da blocklist).
+    r"classique tv series?(?:\s+\d+)?(?:\s+ao vivo)?(?:\s+(?:hd|fhd|sd))?",
+    # TV Diário (Sertão, Macapá, Santa Maria, do Brasil) são emissoras locais/afiliadas gratuitas.
+    r"tv diario (?:do sertao|do brasil|de macapa|macapa|de santa maria|santa maria)(?:\s+(?:hd|fhd|sd))?",
+    # TV Sudoeste (Rede TV PR) é retransmissora local aberta.
+    r"tv sudoeste\s*\(\s*rede ?tv!?\s*pr\s*\)(?:\s+(?:hd|fhd|sd))?",
 ]
 PAID_EXCEPTION_RE = _rx(PAID_EXCEPTIONS)
 
@@ -124,7 +137,17 @@ def _clean(e: Entry) -> str:
     return strip_acc(clean_channel_name(e.name))
 
 
+def is_radio(e: Entry) -> bool:
+    """Identifica entradas de rádio (tipo=radio ou grupo de rádios)."""
+    if (e.get("tipo") or "").strip().lower() == "radio":
+        return True
+    return "radio" in strip_acc(e.get("group-title"))
+
+
 def paid_hit(e: Entry) -> str | None:
+    # Rádios ficam fora do filtro de marcas pagas (BandNews FM, Jovem Pan News, Rádio Globo etc.).
+    if is_radio(e):
+        return None
     name = _clean(e)
     if PAID_EXCEPTION_RE.search(name):
         return None

@@ -538,7 +538,8 @@ def _parse_mi_pagina(texto: str, dia: date) -> list[Programa]:
         titulo = _clean_mi(mh.group(1))
         if not titulo:
             continue
-        inicio = datetime(dia.year, dia.month, dia.day, int(m.group(1)), int(m.group(2)), tzinfo=TZ_UTC)
+        # Os horários do mi.tv já estão no horário de Brasília (o site exibe em BRT).
+        inicio = datetime(dia.year, dia.month, dia.day, int(m.group(1)), int(m.group(2)), tzinfo=TZ_BR)
         inicio += timedelta(days=offset_dias)
         if anterior_inicio and inicio < anterior_inicio:
             offset_dias += 1

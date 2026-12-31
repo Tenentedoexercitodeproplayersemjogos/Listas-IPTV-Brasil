@@ -159,7 +159,7 @@ def process_br_sources() -> dict[str, ProcessedSource]:
                                                                    "helenfernanda-", "samuelsantos-",
                                                                    "barretospti-", "0uand-brasil",
                                                                    "nexonic-brasil", "iptv-org-brasil",
-                                                                   "legado-"))]
+                                                                   "portais-web-br", "legado-"))]
     
     for arq in br_arquivos:
         ps = load_source(arq["chave"], arq)
@@ -184,6 +184,12 @@ def process_br_sources() -> dict[str, ProcessedSource]:
     ps.tipo = "portais"
     ps.kept = ps.entries[:]
     ps.rejected = []
+    # Portais extraídos: entram como fonte mista normal (TV + rádios; links tipo=portal descartados)
+    # e passam pelos mesmos filtros das fontes comunitárias/agregadoras.
+    ps = sources["portais-web-br"]
+    ps.tipo = "mista"
+    ps.entries = [e for e in ps.entries if (e.get("tipo") or "").lower() in ("tv", "radio")]
+    ps.filter_br_mixed()
     
     # Fontes mistas BR
     for k in ["helenfernanda-brasil", "samuelsantos-brasil", "barretospti-brasil",
@@ -283,9 +289,11 @@ def build_lista_completa_br(sources: dict) -> list[dict]:
                 src_obj[id(e)] = k
     
     for k in ["helenfernanda-brasil", "samuelsantos-brasil", "barretospti-brasil",
-              "0uand-brasil", "nexonic-brasil", "iptv-org-brasil"]:
+              "0uand-brasil", "nexonic-brasil", "iptv-org-brasil", "portais-web-br"]:
         ps = sources[k]
         for e in ps.kept:
+            if k == "portais-web-br" and (e.get("tipo") or "").lower() != "tv":
+                continue
             if is_direct_stream(e.url) and not is_youtube(e.url):
                 pool.append((e, k))
                 src_map[url_dedup_key(e.url)] = k
@@ -295,7 +303,7 @@ def build_lista_completa_br(sources: dict) -> list[dict]:
         "curadoria-publicos-br": 0, "curadoria-regionais-br": 1,
         "bitinfinitus-br": 2, "iptv-com-brasil": 3, "free-tv-brasil": 4,
         "helenfernanda-brasil": 5, "samuelsantos-brasil": 6, "barretospti-brasil": 7,
-        "0uand-brasil": 8, "nexonic-brasil": 9, "iptv-org-brasil": 10
+        "0uand-brasil": 8, "nexonic-brasil": 9, "iptv-org-brasil": 10, "portais-web-br": 11
     }
     dedup = deduplicate(pool, priority)
 
@@ -335,9 +343,15 @@ def build_lista_radios_br(sources: dict) -> list[dict]:
                     pool.append((e, k))
                     src_map[url_dedup_key(e.url)] = k
                     src_obj[id(e)] = k
+    # Rádios do portais-web-br
+    for e in sources["portais-web-br"].kept:
+        if e.get("tipo") == "radio":
+            pool.append((e, "portais-web-br"))
+            src_map[url_dedup_key(e.url)] = "portais-web-br"
+            src_obj[id(e)] = "portais-web-br"
     
     priority = {"helenfernanda-radios": 1, "samuelsantos-brasil": 2, "0uand-brasil": 3,
-                "barretospti-brasil": 4, "nexonic-brasil": 5, "iptv-org-brasil": 6}
+                "barretospti-brasil": 4, "nexonic-brasil": 5, "iptv-org-brasil": 6, "portais-web-br": 7}
     dedup = deduplicate(pool, priority)
     
     rows = []
@@ -542,8 +556,8 @@ def generate_relatorio_br(sources: dict, listas: dict):
         f"- Gerado por `scripts/gerar_epg_br.py` no workflow do GitHub Pages (sem dependências externas).",
         f"- XMLTV público: {EPG_URL} (gzip: {EPG_GZ_URL}).",
         f"- Cobertura real e lista de canais sem grade: {EPG_COBERTURA_URL}.",
-        "- Listas padrão (raiz de `listas-prontas/` e `por-categoria/`): cabeçalho `#EXTM3U` sem EPG embutido, para o usuário configurar o guia que preferir.",
-        "- Versões com EPG (`listas-prontas/com-epg/`): cabeçalho `#EXTM3U url-tvg=\"...\" x-tvg-url=\"...\"`; os IDs do XMLTV coincidem com os `tvg-id` das listas.",
+        "- Lista Completa (`listas-prontas/Brasil-PT-BR-Completa.m3u`): já vem com o EPG embutido no cabeçalho `#EXTM3U url-tvg=\"...\" x-tvg-url=\"...\"` (link principal do README/site).",
+        "- Demais listas padrão (Oficial, Portais, `por-categoria/`): cabeçalho `#EXTM3U` sem EPG embutido, para o usuário configurar o guia que preferir; versões com EPG ficam em `listas-prontas/com-epg/`. Os IDs do XMLTV coincidem com os `tvg-id` das listas.",
         "- O EPG não altera as listas nem inclui canais: apenas gera grade para os `tvg-id` já existentes.",
         "",
         "## Critérios de Filtragem",
@@ -555,8 +569,9 @@ def generate_relatorio_br(sources: dict, listas: dict):
         "- **Credenciais**: detecta URLs com `username=.../password=...` ou paths Xtream.",
         "- **Conteúdo adulto**: detecta por palavras-chave no nome/grupo.",
         "- **Fontes estritas preservadas**: bitinfinitus, iptv-com, Free-TV, EzeBRdev — mantêm suas entradas originais. A curadoria própria também é tratada como estrita, mas passa por uma checagem de sanidade com os filtros de fontes mistas.",
+        "- **Portais extraídos (`portais-web-br`)**: streams de TV e rádios extraídos dos 22 portais entram como fonte mista normal (Lista Completa, categorias e rádios). Links de página (`tipo=portal`, 424 entradas) são descartados; adulto, credenciais, hosts bloqueados, marcas pagas e idioma estrangeiro são filtrados. Rádios são isentas do filtro de marcas pagas.",
         "- **Curadoria própria (streams oficiais verificados)**: TVE Bahia (IRDEB), TVE RS (Procergs), TCM 10 HD (Mossoró/RN), SIC TV (Rondônia), Canal Rural, Canal do Boi e AgroCanal (SBA/Equipea), além do stream oficial da AgroBrasil TV (com `#EXTVLCOPT:http-referrer`). URLs conferidas em 31/12/2026. Na Oficial, a AgroBrasil TV (já listada via Free-TV) tem a URL fora do ar substituída por esse stream oficial; os demais canais regionais/agro entram apenas na Lista Completa.",
-        "- **Exceções de filtro**: `TCM 10 HD` não é o canal pago TCM/Turner; `SIC TV` é a emissora de Rondônia, não a SIC de Portugal.",
+        "- **Exceções de filtro**: canais locais gratuitos com nomes parecidos com marcas pagas — TCM Canal 10 / TCM 10 HD (não é o TCM/Turner), PUC TV (Bahia/Goiás etc.), Viva Web TV, Viva e Eduque, TV Terra Viva, Classique TV Séries, TV Diário (Sertão, Macapá, Santa Maria, do Brasil) e TV Sudoeste (Rede TV PR); `SIC TV` é emissora de Rondônia, não a SIC de Portugal. Rádios não passam pelo filtro de marcas pagas.",
         "",
         "## Deduplicação",
         "",
@@ -606,10 +621,10 @@ def generate_readme_br(listas: dict):
         "├── listas-prontas/",
         f"│   ├── Brasil-PT-BR-Oficial-Publico.m3u        # {n_oficial} canais públicos/oficiais (streams diretos)",
         f"│   ├── Brasil-PT-BR-Portais-Oficiais.m3u       # {n_portais} portais/YouTube oficiais (EzeBRdev + Free-TV)",
-        f"│   ├── Brasil-PT-BR-Completa.m3u               # Lista completa: TV (Oficial + comunitárias/regionais filtradas) + rádios ({n_completa} entradas)",
+        f"│   ├── Brasil-PT-BR-Completa.m3u               # Lista completa: TV (Oficial + comunitárias/regionais/portais filtrados) + rádios, com EPG embutido ({n_completa} entradas)",
         f"│   ├── Radios-PT-BR.m3u                        # Apenas rádios PT-BR ({n_radios} entradas)",
         "│   ├── por-categoria/                          # Lista Completa por gênero (Filmes, Esportes, Notícias, Rádios, etc.) — padrão sem EPG",
-        "│   ├── com-epg/                                # Versões opcionais das listas de TV com o EPG do projeto embutido no cabeçalho",
+        "│   ├── com-epg/                                # Versões com o EPG do projeto embutido no cabeçalho (Completa, Oficial, Portais e categorias)",
         "│   └── internacional/                          # Área separada de outras línguas: <idioma>/<idioma>-<pais>.m3u (sem EPG)",
         "├── scripts/              # Pipeline das listas (atualizar_listas_br.py, atualizar_internacional.py) e do EPG (gerar_epg_br.py)",
         "├── epg/                  # EPG gerado no deploy (não versionado): brasil.xml(.gz) e cobertura.json",
@@ -629,9 +644,9 @@ def generate_readme_br(listas: dict):
     
     lines += [
         "",
-        "A **Lista Completa** reúne os canais de TV da Oficial, os comunitários/regionais filtrados e as rádios; as listas por categoria saem dela. Os **Portais Oficiais** ficam separados porque são páginas/YouTube, não streams diretos.",
+        "A **Lista Completa** reúne os canais de TV da Oficial, os comunitários/regionais filtrados, os streams de TV extraídos dos portais e as rádios; as listas por categoria saem dela. Os **Portais Oficiais** ficam separados porque são páginas/YouTube, não streams diretos.",
         "",
-        "> **EPG:** os links padrão vêm **sem EPG no cabeçalho** para você usar o guia que preferir (assim o player não fica preso ao guia do projeto). As versões com o EPG do projeto embutido ficam em `listas-prontas/com-epg/` e também aparecem como “Com EPG embutido” na página.",
+        "> **EPG:** a **Lista Completa** já vem com o EPG do projeto embutido no cabeçalho (`url-tvg`/`x-tvg-url`), então o player carrega a grade automaticamente. As demais listas de TV têm versão padrão sem EPG e versão com EPG embutido em `listas-prontas/com-epg/`.",
         "",
         "## 📺 EPG (Guia de Programação)",
         "",
@@ -656,8 +671,8 @@ def generate_readme_br(listas: dict):
         "```",
         "",
         "- **Fontes e detalhes técnicos:** `ferramentas/EPG-E-RECURSOS.md`",
-        "- **Padrão sem EPG no cabeçalho:** todas as listas em `listas-prontas/` e `listas-prontas/por-categoria/` vêm com `#EXTM3U` simples, para você usar o guia que preferir.",
-        "- **Com o EPG do projeto embutido (opcional):** `listas-prontas/com-epg/` traz as mesmas listas de TV com `url-tvg` e `x-tvg-url` no cabeçalho apontando para o XMLTV.",
+        "- **Lista Completa com EPG embutido:** `listas-prontas/Brasil-PT-BR-Completa.m3u` traz `url-tvg` e `x-tvg-url` no cabeçalho apontando para o XMLTV.",
+        "- **Demais listas:** as versões padrão (Oficial, Portais, `por-categoria/` e rádios) vêm com `#EXTM3U` simples; as versões com o EPG do projeto embutido ficam em `listas-prontas/com-epg/` com `url-tvg` e `x-tvg-url` no cabeçalho.",
         "",
         "As versões em `listas-prontas/com-epg/` trazem `url-tvg` e `x-tvg-url` no cabeçalho `#EXTM3U` apontando para o XMLTV, e os `<channel id>` do EPG são exatamente os `tvg-id` das listas. Só são usadas fontes públicas, gratuitas e legais (EBC/TV Brasil, Rede Século 21, TV UFOP, mi.tv, Pluto TV BR, Samsung TV Plus BR e Plex), filtradas pelos canais já presentes nas listas. Canais sem grade pública ficam de fora e aparecem em `cobertura.json`; entradas com o mesmo `tvg-id` compartilham a mesma grade.",
         "",
@@ -676,7 +691,8 @@ def generate_readme_br(listas: dict):
         "",
         "### Comunitárias / Mistas (filtradas)",
         "- helenfernanda/gratis, SamuelSantos-R/cattv-playlist, barretospti/iptv-unified-br, 0uand/iptv-mundial, nexonic-technologies/nexonic-iptv, iptv-org/iptv.",
-        "- Filtros aplicados: blocklist TV paga, hosts suspeitos, idioma estrangeiro, canais Portugal, credenciais, adulto, remoções manuais.",
+        "- **Portais extraídos (portais-web-br)**: streams de TV e rádios extraídos de 22 portais públicos (grupos de TV aberta/local/WebTV, categorias e rádios), com links de página descartados; entram na Lista Completa, nas categorias e nas rádios como qualquer fonte mista.",
+        "- Filtros aplicados: blocklist TV paga (rádios isentas), hosts suspeitos, idioma estrangeiro, canais Portugal, credenciais, adulto, remoções manuais; exceções para canais locais gratuitos (TCM Canal 10, PUC TV, Viva Web TV, Viva e Eduque, TV Terra Viva, Classique TV Séries, TV Diário e TV Sudoeste/Rede TV PR).",
         "",
         "### Legado",
         "- `joaoguidugli/FTA-IPTV-Brasil` (2021, arquivado) — 101 canais FTA.",
@@ -684,7 +700,7 @@ def generate_readme_br(listas: dict):
         "",
         "## ⚠️ Avisos Importantes",
         "",
-        "- **EPG padrão:** as listas padrão vêm sem EPG no cabeçalho para não prender o guia do player; para usar o EPG do projeto automaticamente, pegue a versão “Com EPG embutido” em `listas-prontas/com-epg/`; para o seu próprio guia, use a lista padrão e configure o XMLTV no app.",
+        "- **EPG:** a **Lista Completa** já vem com o EPG do projeto embutido no cabeçalho (funciona direto em players que leem `url-tvg`/`x-tvg-url`). As demais listas padrão vêm sem EPG no cabeçalho; para usar o EPG do projeto automaticamente nelas, pegue a versão “Com EPG embutido” em `listas-prontas/com-epg/`; para o seu próprio guia, use a lista padrão e configure o XMLTV no app.",
         "- **EzeBRdev = Portais/YouTube**: não são streams M3U diretos; abrem no navegador/app YouTube.",
         "- **Free-TV YouTube**: SBT e RBC existem apenas como links YouTube.",
         "- **Curadoria própria**: os canais TVE Bahia, TVE RS, TCM 10 HD, SIC TV, Canal Rural, Canal do Boi, AgroCanal e AgroBrasil TV usam URLs oficiais das emissoras/plataformas (IRDEB, Procergs, TCM, Parecis/Stream, Cloudecast/Canal Rural, Equipea/SBA, live.agrobrasiltv.com.br), conferidas em 31/12/2026. Disponibilidade pode mudar sem aviso.",
@@ -708,6 +724,7 @@ def generate_readme_br(listas: dict):
         "- nexonic: MIT",
         "- iptv-org: Unlicense",
         "- bitinfinitus: sem licença",
+        "- portais-web-br: streams públicos extraídos dos 22 portais (links de página descartados; filtragem de fonte mista)",
         "- curadoria própria: dados do próprio projeto (Listas-IPTV-Brasil)",
         "",
         "---",
@@ -875,7 +892,7 @@ def generate_ferramentas():
         f"- **XMLTV compactado (gzip):** {EPG_GZ_URL}",
         f"- **Cobertura e canais sem grade:** {EPG_COBERTURA_URL}",
         "- **Gerador:** `scripts/gerar_epg_br.py` (Python padrão, sem dependências externas), executado no workflow do GitHub Pages e regenerado a cada push e periodicamente.",
-        "- **Uso nas listas:** as listas padrão vêm sem EPG no cabeçalho (para você usar o guia que preferir); as versões em `listas-prontas/com-epg/` incluem `url-tvg` e `x-tvg-url` apontando para o XMLTV. Os `<channel id>` do XMLTV são exatamente os `tvg-id` das listas.",
+        "- **Uso nas listas:** a Lista Completa (`listas-prontas/Brasil-PT-BR-Completa.m3u`) já vem com `url-tvg` e `x-tvg-url` no cabeçalho apontando para o XMLTV; as demais listas padrão ficam sem EPG e as versões com EPG ficam em `listas-prontas/com-epg/`. Os `<channel id>` do XMLTV são exatamente os `tvg-id` das listas.",
         "- **Fontes combinadas (por prioridade):** EBC/TV Brasil (site oficial), Rede Século 21 (API oficial), TV UFOP (XMLTV oficial), mi.tv (guia público filtrado) e i.mjh.nz (Pluto TV BR, Samsung TV Plus BR e Plex, filtrados).",
         "- **Política:** somente canais presentes nas listas; sem TV paga, sem canais estrangeiros e sem fontes de procedência duvidosa. Canais sem grade pública ficam fora do XML e são listados em `cobertura.json`; nomes normalizados e aliases manuais remapeiam os IDs das fontes para os nossos `tvg-id`.",
         "",
@@ -903,7 +920,7 @@ def generate_ferramentas():
         "",
         "## Como usar EPG com as listas",
         "",
-        f"1. O caminho recomendado é usar o EPG próprio já pronto: `{EPG_URL}`. As listas padrão vêm sem EPG no cabeçalho para você configurar o guia que preferir; se quiser o EPG do projeto já embutido, use a versão em `listas-prontas/com-epg/` (players compatíveis com `url-tvg`/`x-tvg-url` configuram o guia automaticamente).",
+        f"1. O caminho recomendado é usar o EPG próprio já pronto: `{EPG_URL}`. A Lista Completa já vem com o EPG embutido no cabeçalho (`url-tvg`/`x-tvg-url`); nas demais listas, use a versão em `listas-prontas/com-epg/` para embutir o guia ou configure a URL do XMLTV manualmente no app.",
         "2. Se o player (TiviMate, IPTV Smarters, OTT Navigator etc.) pedir a URL do XMLTV manualmente, cole a mesma URL acima ou a versão gzip.",
         "3. Para regenerar localmente: `python3 scripts/gerar_epg_br.py` (requer apenas Python 3 e acesso à internet).",
         "4. Para gerar do zero com `iptv-org/epg`: `npm run grab --- --sites=br --channels=...` (filtre pelos ids das nossas listas) ou use um dos endpoints verificados acima (ex.: PlutoTV/br.xml, SamsungTVPlus/br.xml).",
@@ -1009,10 +1026,11 @@ def main():
     remover_legado()
     listas = {}
 
-    def gravar_tv(nome: str, rows: list[dict]):
-        # Padrão: sem EPG no cabeçalho (o usuário escolhe o guia no player).
-        write_m3u(LISTAS_DIR / f"{nome}.m3u", rows)
-        # Versão opcional com o EPG do projeto embutido no cabeçalho.
+    def gravar_tv(nome: str, rows: list[dict], epg_no_padrao: bool = False):
+        # A Lista Completa vai com o EPG do projeto embutido no cabeçalho (link principal do README/site).
+        # As demais listas padrão ficam sem EPG; as versões com EPG ficam em com-epg/.
+        header = EPG_HEADER if epg_no_padrao else "#EXTM3U"
+        write_m3u(LISTAS_DIR / f"{nome}.m3u", rows, header=header)
         write_m3u(COM_EPG_DIR / f"{nome}.m3u", rows, header=EPG_HEADER)
 
     listas["Brasil-PT-BR-Oficial-Publico"] = build_lista_oficial_br(sources)
@@ -1024,7 +1042,7 @@ def main():
     print(f"  Portais: {len(listas['Brasil-PT-BR-Portais-Oficiais'])}")
 
     listas["Brasil-PT-BR-Completa"] = build_lista_completa_br(sources)
-    gravar_tv("Brasil-PT-BR-Completa", listas["Brasil-PT-BR-Completa"])
+    gravar_tv("Brasil-PT-BR-Completa", listas["Brasil-PT-BR-Completa"], epg_no_padrao=True)
     print(f"  Lista Completa: {len(listas['Brasil-PT-BR-Completa'])}")
 
     listas["Radios-PT-BR"] = build_lista_radios_br(sources)

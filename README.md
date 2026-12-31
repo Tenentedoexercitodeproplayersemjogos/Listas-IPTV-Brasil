@@ -9,7 +9,7 @@ há também uma área separada com listas de **outras línguas**, organizadas po
 <!-- LISTAS:INICIO -->
 ## 🔗 Links prontos para copiar
 
-Copie o link da lista e cole no campo **M3U URL / Playlist URL** do seu player. Os links abaixo são a versão **padrão (sem EPG no cabeçalho)** — assim você usa o guia que preferir, sem ficar preso ao guia do projeto.
+Copie o link da lista e cole no campo **M3U URL / Playlist URL** do seu player. A **Lista Completa** já vem com o **EPG do projeto embutido no cabeçalho** (`url-tvg`/`x-tvg-url`) — funciona direto no player. As demais listas de TV têm a versão padrão sem EPG (para usar o guia que preferir) e a versão com EPG embutido na página e em `listas-prontas/com-epg/`.
 
 🌐 **Página com todos os links, botões de copiar e a opção “Com EPG embutido”:** https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/
 
@@ -25,13 +25,13 @@ https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IP
 https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Brasil-PT-BR-Portais-Oficiais.m3u
 ```
 
-### Brasil — Lista Completa (366 canais)
+### Brasil — Lista Completa (2949 canais)
 
 ```text
 https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Brasil-PT-BR-Completa.m3u
 ```
 
-### Rádios PT-BR (5 canais)
+### Rádios PT-BR (1777 canais)
 
 ```text
 https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Radios-PT-BR.m3u
@@ -73,10 +73,10 @@ Listas-IPTV-Brasil/
 ├── listas-prontas/
 │   ├── Brasil-PT-BR-Oficial-Publico.m3u        # 32 canais públicos/oficiais (streams diretos)
 │   ├── Brasil-PT-BR-Portais-Oficiais.m3u       # 84 portais/YouTube oficiais (EzeBRdev + Free-TV)
-│   ├── Brasil-PT-BR-Completa.m3u               # Lista completa: TV (Oficial + comunitárias/regionais filtradas) + rádios (366 entradas)
-│   ├── Radios-PT-BR.m3u                        # Apenas rádios PT-BR (5 entradas)
+│   ├── Brasil-PT-BR-Completa.m3u               # Lista completa: TV (Oficial + comunitárias/regionais/portais filtrados) + rádios, com EPG embutido (2949 entradas)
+│   ├── Radios-PT-BR.m3u                        # Apenas rádios PT-BR (1777 entradas)
 │   ├── por-categoria/                          # Lista Completa por gênero (Filmes, Esportes, Notícias, Rádios, etc.) — padrão sem EPG
-│   ├── com-epg/                                # Versões opcionais das listas de TV com o EPG do projeto embutido no cabeçalho
+│   ├── com-epg/                                # Versões com o EPG do projeto embutido no cabeçalho (Completa, Oficial, Portais e categorias)
 │   └── internacional/                          # Área separada de outras línguas: <idioma>/<idioma>-<pais>.m3u (sem EPG)
 ├── scripts/              # Pipeline das listas (atualizar_listas_br.py, atualizar_internacional.py) e do EPG (gerar_epg_br.py)
 ├── epg/                  # EPG gerado no deploy (não versionado): brasil.xml(.gz) e cobertura.json
@@ -92,12 +92,12 @@ Listas-IPTV-Brasil/
 
 - **Brasil-PT-BR-Oficial-Publico.m3u**: 32 entradas
 - **Brasil-PT-BR-Portais-Oficiais.m3u**: 84 entradas
-- **Brasil-PT-BR-Completa.m3u**: 366 entradas
-- **Radios-PT-BR.m3u**: 5 entradas
+- **Brasil-PT-BR-Completa.m3u**: 2949 entradas
+- **Radios-PT-BR.m3u**: 1777 entradas
 
-A **Lista Completa** reúne os canais de TV da Oficial, os comunitários/regionais filtrados e as rádios; as listas por categoria saem dela. Os **Portais Oficiais** ficam separados porque são páginas/YouTube, não streams diretos.
+A **Lista Completa** reúne os canais de TV da Oficial, os comunitários/regionais filtrados, os streams de TV extraídos dos portais e as rádios; as listas por categoria saem dela. Os **Portais Oficiais** ficam separados porque são páginas/YouTube, não streams diretos.
 
-> **EPG:** os links padrão vêm **sem EPG no cabeçalho** para você usar o guia que preferir (assim o player não fica preso ao guia do projeto). As versões com o EPG do projeto embutido ficam em `listas-prontas/com-epg/` e também aparecem como “Com EPG embutido” na página.
+> **EPG:** a **Lista Completa** já vem com o EPG do projeto embutido no cabeçalho (`url-tvg`/`x-tvg-url`), então o player carrega a grade automaticamente. As demais listas de TV têm versão padrão sem EPG e versão com EPG embutido em `listas-prontas/com-epg/`.
 
 ## 📺 EPG (Guia de Programação)
 
@@ -122,8 +122,8 @@ https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/co
 ```
 
 - **Fontes e detalhes técnicos:** `ferramentas/EPG-E-RECURSOS.md`
-- **Padrão sem EPG no cabeçalho:** todas as listas em `listas-prontas/` e `listas-prontas/por-categoria/` vêm com `#EXTM3U` simples, para você usar o guia que preferir.
-- **Com o EPG do projeto embutido (opcional):** `listas-prontas/com-epg/` traz as mesmas listas de TV com `url-tvg` e `x-tvg-url` no cabeçalho apontando para o XMLTV.
+- **Lista Completa com EPG embutido:** `listas-prontas/Brasil-PT-BR-Completa.m3u` traz `url-tvg` e `x-tvg-url` no cabeçalho apontando para o XMLTV.
+- **Demais listas:** as versões padrão (Oficial, Portais, `por-categoria/` e rádios) vêm com `#EXTM3U` simples; as versões com o EPG do projeto embutido ficam em `listas-prontas/com-epg/` com `url-tvg` e `x-tvg-url` no cabeçalho.
 
 As versões em `listas-prontas/com-epg/` trazem `url-tvg` e `x-tvg-url` no cabeçalho `#EXTM3U` apontando para o XMLTV, e os `<channel id>` do EPG são exatamente os `tvg-id` das listas. Só são usadas fontes públicas, gratuitas e legais (EBC/TV Brasil, Rede Século 21, TV UFOP, mi.tv, Pluto TV BR, Samsung TV Plus BR e Plex), filtradas pelos canais já presentes nas listas. Canais sem grade pública ficam de fora e aparecem em `cobertura.json`; entradas com o mesmo `tvg-id` compartilham a mesma grade.
 
@@ -142,7 +142,8 @@ As listas e o EPG são atualizados automaticamente **todos os dias às 23:59 e �
 
 ### Comunitárias / Mistas (filtradas)
 - helenfernanda/gratis, SamuelSantos-R/cattv-playlist, barretospti/iptv-unified-br, 0uand/iptv-mundial, nexonic-technologies/nexonic-iptv, iptv-org/iptv.
-- Filtros aplicados: blocklist TV paga, hosts suspeitos, idioma estrangeiro, canais Portugal, credenciais, adulto, remoções manuais.
+- **Portais extraídos (portais-web-br)**: streams de TV e rádios extraídos de 22 portais públicos (grupos de TV aberta/local/WebTV, categorias e rádios), com links de página descartados; entram na Lista Completa, nas categorias e nas rádios como qualquer fonte mista.
+- Filtros aplicados: blocklist TV paga (rádios isentas), hosts suspeitos, idioma estrangeiro, canais Portugal, credenciais, adulto, remoções manuais; exceções para canais locais gratuitos (TCM Canal 10, PUC TV, Viva Web TV, Viva e Eduque, TV Terra Viva, Classique TV Séries, TV Diário e TV Sudoeste/Rede TV PR).
 
 ### Legado
 - `joaoguidugli/FTA-IPTV-Brasil` (2021, arquivado) — 101 canais FTA.
@@ -150,7 +151,7 @@ As listas e o EPG são atualizados automaticamente **todos os dias às 23:59 e �
 
 ## ⚠️ Avisos Importantes
 
-- **EPG padrão:** as listas padrão vêm sem EPG no cabeçalho para não prender o guia do player; para usar o EPG do projeto automaticamente, pegue a versão “Com EPG embutido” em `listas-prontas/com-epg/`; para o seu próprio guia, use a lista padrão e configure o XMLTV no app.
+- **EPG:** a **Lista Completa** já vem com o EPG do projeto embutido no cabeçalho (funciona direto em players que leem `url-tvg`/`x-tvg-url`). As demais listas padrão vêm sem EPG no cabeçalho; para usar o EPG do projeto automaticamente nelas, pegue a versão “Com EPG embutido” em `listas-prontas/com-epg/`; para o seu próprio guia, use a lista padrão e configure o XMLTV no app.
 - **EzeBRdev = Portais/YouTube**: não são streams M3U diretos; abrem no navegador/app YouTube.
 - **Free-TV YouTube**: SBT e RBC existem apenas como links YouTube.
 - **Curadoria própria**: os canais TVE Bahia, TVE RS, TCM 10 HD, SIC TV, Canal Rural, Canal do Boi, AgroCanal e AgroBrasil TV usam URLs oficiais das emissoras/plataformas (IRDEB, Procergs, TCM, Parecis/Stream, Cloudecast/Canal Rural, Equipea/SBA, live.agrobrasiltv.com.br), conferidas em 31/12/2026. Disponibilidade pode mudar sem aviso.
@@ -174,6 +175,7 @@ Ver `ferramentas/CATALOGO-FERRAMENTAS.md` para ferramentas de validação, ediç
 - nexonic: MIT
 - iptv-org: Unlicense
 - bitinfinitus: sem licença
+- portais-web-br: streams públicos extraídos dos 22 portais (links de página descartados; filtragem de fonte mista)
 - curadoria própria: dados do próprio projeto (Listas-IPTV-Brasil)
 
 ---

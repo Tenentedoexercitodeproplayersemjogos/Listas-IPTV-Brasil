@@ -235,6 +235,8 @@ https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8
 https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist.m3u8
 #EXTINF:-1 tvg-id="TCM10HD.br@SD" tvg-name="TCM 10 HD" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TCM 10 HD
 https://live.tcm10.com.br/tcm10hd/stream.m3u8
+#EXTINF:-1 tvg-id="TerraViva.br@SD" tvg-name="Terra Viva" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Terra Viva
+https://9ada494d.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfVXBseW5rLU5ld2NvX0hMUw/playlist.m3u8
 #EXTINF:-1 tvg-id="TikTokRadioBrasil.br@HD" tvg-name="TikTok Radio Brasil" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TikTok Radio Brasil
 https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992529
 #EXTINF:-1 tvg-id="TimesBrasil.br@SD" tvg-name="Times Brasil" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Times Brasil
@@ -294,6 +296,8 @@ http://tv02.logicahost.com.br:1935/pascoal/pascoal/live.m3u8
 https://59f2354c05961.streamlock.net:1443/pascoal/_definst_/pascoal/playlist.m3u8
 #EXTINF:-1 tvg-id="TVDestak.br@SD" tvg-name="TV Destak (320p)" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV Destak (320p)
 https://59f2354c05961.streamlock.net:1443/pascoal/pascoal/playlist.m3u8
+#EXTINF:-1 tvg-id="TVDiarioMacapa.br@SD" tvg-name="TV Diário Macapá" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV Diário Macapá
+https://5ad482a77183d.streamlock.net/marliomelohotmail.com/marliomelohotmail.com/playlist.m3u8
 #EXTINF:-1 tvg-id="TVDifusao.br@SD" tvg-name="TV Difusao" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV Difusao
 https://tvdsoultv.acessaradios.com.br/tvdsoultv/tvdsoultv.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="TVDigitalBirigui.br@SD" tvg-name="TV Digital Biriguí (640p)" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV Digital Biriguí (640p)
