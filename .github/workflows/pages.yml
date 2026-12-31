@@ -102,6 +102,21 @@ jobs:
         with:
           path: .
 
+      - name: Aguardar artefato do Pages ficar disponível
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for i in $(seq 1 12); do
+            count=$(gh api "repos/${{ github.repository }}/actions/runs/${{ github.run_id }}/artifacts?name=github-pages" --jq '.artifacts | length' 2>/dev/null || echo 0)
+            if [ "${count:-0}" -gt 0 ] 2>/dev/null; then
+              echo "Artefato github-pages disponível (tentativa $i)."
+              sleep 5
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "Aviso: artefato não confirmado na API; tentando publicar mesmo assim." >&2
+
       - name: Publicar no GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
