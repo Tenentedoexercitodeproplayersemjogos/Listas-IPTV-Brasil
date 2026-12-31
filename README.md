@@ -3,7 +3,7 @@
 **Última atualização:** 2026-12-31
 
 Coleção organizada de listas M3U com canais em **português do Brasil (PT-BR)**, 
-separadas por origem e com listas prontas para uso direto. O foco é o Brasil;
+separadas por origem e com listas prontas para uso direto. O foco é o Brasil; 
 há também uma área separada com listas de **outras línguas**, organizadas por idioma e país.
 
 <!-- LISTAS:INICIO -->
@@ -25,7 +25,7 @@ https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IP
 https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Brasil-PT-BR-Portais-Oficiais.m3u
 ```
 
-### Brasil — Lista Completa (364 canais)
+### Brasil — Lista Completa (366 canais)
 
 ```text
 https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Brasil-PT-BR-Completa.m3u
@@ -70,7 +70,7 @@ Listas-IPTV-Brasil/
 ├── listas-prontas/
 │   ├── Brasil-PT-BR-Oficial-Publico.m3u        # 32 canais públicos/oficiais (streams diretos)
 │   ├── Brasil-PT-BR-Portais-Oficiais.m3u       # 84 portais/YouTube oficiais (EzeBRdev + Free-TV)
-│   ├── Brasil-PT-BR-Completa.m3u               # Lista completa: TV (Oficial + comunitárias/regionais filtradas) + rádios (364 entradas)
+│   ├── Brasil-PT-BR-Completa.m3u               # Lista completa: TV (Oficial + comunitárias/regionais filtradas) + rádios (366 entradas)
 │   ├── Radios-PT-BR.m3u                        # Apenas rádios PT-BR (5 entradas)
 │   ├── por-categoria/                          # Lista Completa por gênero (Filmes, Esportes, Notícias, Rádios, etc.) — padrão sem EPG
 │   ├── com-epg/                                # Versões opcionais das listas de TV com o EPG do projeto embutido no cabeçalho
@@ -89,7 +89,7 @@ Listas-IPTV-Brasil/
 
 - **Brasil-PT-BR-Oficial-Publico.m3u**: 32 entradas
 - **Brasil-PT-BR-Portais-Oficiais.m3u**: 84 entradas
-- **Brasil-PT-BR-Completa.m3u**: 364 entradas
+- **Brasil-PT-BR-Completa.m3u**: 366 entradas
 - **Radios-PT-BR.m3u**: 5 entradas
 
 A **Lista Completa** reúne os canais de TV da Oficial, os comunitários/regionais filtrados e as rádios; as listas por categoria saem dela. Os **Portais Oficiais** ficam separados porque são páginas/YouTube, não streams diretos.

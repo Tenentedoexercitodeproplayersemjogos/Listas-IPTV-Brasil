@@ -6,7 +6,7 @@
 
 - **Brasil-PT-BR-Oficial-Publico.m3u**: 32 entradas
 - **Brasil-PT-BR-Portais-Oficiais.m3u**: 84 entradas
-- **Brasil-PT-BR-Completa.m3u**: 364 entradas
+- **Brasil-PT-BR-Completa.m3u**: 366 entradas
 - **Radios-PT-BR.m3u**: 5 entradas
 
 ## Fontes Processadas (apenas Brasil)
@@ -14,7 +14,7 @@
 | Fonte | Tipo | Entradas originais | Mantidas | Rejeitadas |
 |-------|------|-------------------|----------|------------|
 | 0uand-brasil | mista | 456 | 280 | 176 |
-| barretospti-brasil | mista | 215 | 166 | 49 |
+| barretospti-brasil | mista | 224 | 174 | 50 |
 | bitinfinitus-br | estrita | 10 | 10 | 0 |
 | curadoria-publicos-br | estrita | 2 | 2 | 0 |
 | curadoria-regionais-br | estrita | 6 | 6 | 0 |
@@ -22,10 +22,10 @@
 | free-tv-brasil | estrita | 11 | 11 | 0 |
 | helenfernanda-brasil | mista | 114 | 100 | 14 |
 | iptv-com-brasil | estrita | 16 | 16 | 0 |
-| iptv-org-brasil | mista | 331 | 199 | 132 |
+| iptv-org-brasil | mista | 324 | 199 | 125 |
 | legado-joaoguidugli | legado | 101 | 101 | 0 |
 | legado-jrgmayo-pluto | legado | 58 | 58 | 0 |
-| nexonic-brasil | mista | 119 | 108 | 11 |
+| nexonic-brasil | mista | 114 | 108 | 6 |
 | samuelsantos-brasil | mista | 168 | 121 | 47 |
 
 ## EPG (Guia de Programação)

@@ -45,9 +45,9 @@
     },
     "barretospti-brasil": {
       "tipo": "mista",
-      "originais": 215,
-      "mantidas": 166,
-      "rejeitadas": 49
+      "originais": 224,
+      "mantidas": 174,
+      "rejeitadas": 50
     },
     "0uand-brasil": {
       "tipo": "mista",
@@ -57,15 +57,15 @@
     },
     "nexonic-brasil": {
       "tipo": "mista",
-      "originais": 119,
+      "originais": 114,
       "mantidas": 108,
-      "rejeitadas": 11
+      "rejeitadas": 6
     },
     "iptv-org-brasil": {
       "tipo": "mista",
-      "originais": 331,
+      "originais": 324,
       "mantidas": 199,
-      "rejeitadas": 132
+      "rejeitadas": 125
     },
     "curadoria-publicos-br": {
       "tipo": "estrita",
@@ -95,7 +95,7 @@
   "listas_geradas": {
     "Brasil-PT-BR-Oficial-Publico": 32,
     "Brasil-PT-BR-Portais-Oficiais": 84,
-    "Brasil-PT-BR-Completa": 364,
+    "Brasil-PT-BR-Completa": 366,
     "Radios-PT-BR": 5
   }
 }
