@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import json
 import sys
+import zipfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -108,6 +109,7 @@ def validar_internacional() -> tuple[list[str], int, int]:
     if not idiomas:
         erros.append("dados/internacional.json: nenhum idioma")
     vistos: set[Path] = set()
+    extras: set[Path] = set()
     for lang in idiomas:
         lang_nome = lang.get("nome", "")
         lang_slug = lang.get("slug", "")
@@ -161,22 +163,87 @@ def validar_internacional() -> tuple[list[str], int, int]:
             total_canais += len(entradas)
         if lang.get("total_canais") != soma_lang:
             erros.append(f"dados/internacional.json: total_canais inconsistente em {lang_nome}")
+        rel_completo = lang.get("caminho_completo", "")
+        if not rel_completo:
+            erros.append(f"dados/internacional.json: {lang_nome} sem caminho_completo")
+        else:
+            caminho_completo = ROOT / rel_completo
+            extras.add(caminho_completo)
+            if caminho_completo.parent != INTERNACIONAL / lang_slug:
+                erros.append(f"{rel_completo}: fora da pasta do idioma {lang_slug}")
+            erros += validar_lista(caminho_completo, 1, proibir_epg=True)
+            if caminho_completo.is_file():
+                entradas_lang = m.parse_m3u_file(caminho_completo)
+                esperado_lang = lang.get("total_canais_completo", soma_lang)
+                if len(entradas_lang) != esperado_lang:
+                    erros.append(f"{rel_completo}: {len(entradas_lang)} entradas (esperado {esperado_lang})")
+                esperado_grupo = f"{lang_nome} · "
+                for e in entradas_lang:
+                    if not e.get("group-title", "").startswith(esperado_grupo):
+                        erros.append(f"{rel_completo}: group-title fora do idioma em {e.name}")
+                        break
 
     if indice.get("total_listas") != total_listas:
         erros.append("dados/internacional.json: total_listas geral inconsistente")
     if indice.get("total_canais") != total_canais:
         erros.append("dados/internacional.json: total_canais geral inconsistente")
 
+    rel_todas = indice.get("caminho_todas", "")
+    todas = ROOT / rel_todas
+    if not rel_todas:
+        erros.append("dados/internacional.json: caminho_todas ausente")
+    else:
+        extras.add(todas)
+        erros += validar_lista(todas, 1, proibir_epg=True)
+        if todas.is_file():
+            entradas_todas = m.parse_m3u_file(todas)
+            if indice.get("total_canais_todas") != len(entradas_todas):
+                erros.append(f"{rel_todas}: total_canais_todas inconsistente com o arquivo ({len(entradas_todas)})")
+
     if INTERNACIONAL.is_dir():
         no_disco = {p.resolve() for p in INTERNACIONAL.rglob("*.m3u")}
-        esperados = {p.resolve() for p in vistos if p.is_file()}
+        esperados = ({p.resolve() for p in vistos if p.is_file()}
+                     | {p.resolve() for p in extras if p.is_file()})
         for p in sorted(no_disco - esperados):
             erros.append(f"{p.relative_to(ROOT)}: lista internacional sem registro no índice")
         for p in sorted(esperados - no_disco):
             erros.append(f"{p.relative_to(ROOT)}: lista do índice ausente no disco")
-        for p in list(INTERNACIONAL.iterdir()) if INTERNACIONAL.is_dir() else []:
-            if not p.is_dir():
+        arquivo_todas = indice.get("arquivo_todas", "todas-as-linguas.m3u")
+        for p in sorted(INTERNACIONAL.iterdir()):
+            if p.is_dir():
+                continue
+            if p.name != arquivo_todas:
                 erros.append(f"listas-prontas/internacional/{p.name}: arquivo inesperado na raiz")
+
+    rel_zip = indice.get("caminho_zip", "")
+    if not rel_zip:
+        erros.append("dados/internacional.json: caminho_zip ausente")
+    else:
+        caminho_zip = ROOT / rel_zip
+        if not caminho_zip.is_file():
+            erros.append(f"{rel_zip} não existe")
+        else:
+            if indice.get("tamanho_zip_bytes") != caminho_zip.stat().st_size:
+                erros.append(f"{rel_zip}: tamanho diverge do índice")
+            try:
+                with zipfile.ZipFile(caminho_zip) as zf:
+                    nomes = set(zf.namelist())
+                    if "LEIA-ME.txt" not in nomes:
+                        erros.append(f"{rel_zip}: sem LEIA-ME.txt")
+                    if "internacional.json" not in nomes:
+                        erros.append(f"{rel_zip}: sem internacional.json")
+                    no_zip = {n for n in nomes if n.endswith(".m3u")}
+                    esperado_zip = {
+                        "internacional/" + p.relative_to(INTERNACIONAL).as_posix()
+                        for p in INTERNACIONAL.rglob("*.m3u")
+                    }
+                    if no_zip != esperado_zip:
+                        erros.append(f"{rel_zip}: conteúdo de M3Us diverge das listas geradas")
+                    ruims = [n for n in nomes if n.endswith(".m3u") and zf.read(n).splitlines()[:1] != [b"#EXTM3U"]]
+                    if ruims:
+                        erros.append(f"{rel_zip}: {len(ruims)} M3U(s) sem cabeçalho #EXTM3U puro")
+            except zipfile.BadZipFile as exc:
+                erros.append(f"{rel_zip}: ZIP inválido ({exc})")
     return erros, total_listas, total_canais
 
 
@@ -233,6 +300,12 @@ def main() -> int:
                         faltando_url += 1
             if faltando_url:
                 erros.append(f"listas.json: {faltando_url} listas internacionais sem url_raw")
+            for campo in ("url_zip_pagina", "url_zip_raw", "url_todas_raw"):
+                if not intl.get(campo):
+                    erros.append(f"listas.json: listas_internacionais sem {campo}")
+            for lang in intl.get("idiomas", []):
+                if not lang.get("url_completo_raw"):
+                    erros.append(f"listas.json: idioma {lang.get('nome')} sem url_completo_raw")
     except (OSError, ValueError) as exc:
         erros.append(f"listas.json inválido: {exc}")
 
@@ -247,6 +320,10 @@ def main() -> int:
             erros.append("index.html não menciona a Lista Completa")
         if "Outras línguas" not in html or 'id="internacional"' not in html:
             erros.append("index.html não tem a seção de outras línguas")
+        for trecho in ("Baixar tudo (.zip)", "downloads/internacional-completo.zip",
+                       "todas-as-linguas.m3u", "Baixar M3U do idioma"):
+            if trecho not in html:
+                erros.append(f"index.html não contém o atalho de download: {trecho}")
 
     erros_intl, n_intl_listas, n_intl_canais = validar_internacional()
     erros += erros_intl

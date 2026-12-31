@@ -1,0 +1,971 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="ARTEFrench.fr" tvg-name="Arte" tvg-logo="https://api-cdn.arte.tv/img/v2/image/j4EoSJjX26uySVWdmt3EmS/1920x1080" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="publico" fonte="free-tv",Arte
+https://artesimulcast.akamaized.net/hls/live/2031003/artelive_fr/index.m3u8
+#EXTINF:-1 tvg-id="CGTNFrench.cn" tvg-name="CGTN Français" tvg-logo="https://i.imgur.com/fMsJYzl.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="publico" fonte="free-tv",CGTN Français
+https://news.cgtn.com/resource/live/french/cgtn-f.m3u8
+#EXTINF:-1 tvg-id="TVMulhouse.fr" tvg-name="TV Mulhouse" tvg-logo="https://i.imgur.com/4esQG8H.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="publico" fonte="free-tv",TV Mulhouse
+https://tvs.kasumay.international/hls/radiomulhouse.m3u8
+#EXTINF:-1 tvg-id="TVAlsace.fr" tvg-name="TV Alsace" tvg-logo="https://i.imgur.com/zaJDEOv.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="publico" fonte="free-tv",TV Alsace
+https://tvs.kasumay.international/hls/radioalsace.m3u8
+#EXTINF:-1 tvg-id="TVAlsaceInternational.fr" tvg-name="TV Alsace International" tvg-logo="https://i.imgur.com/Xk7g2bW.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="publico" fonte="free-tv",TV Alsace International
+https://tvs.kasumay.international/hls/radioalsaceintl.m3u8
+#EXTINF:-1 tvg-id="HandicapTV.fr" tvg-name="Handicap TV" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="publico" fonte="free-tv",Handicap TV
+https://srv.webtvmanager.fr:3697/stream/play.m3u8
+#EXTINF:-1 tvg-id="air-connect-tv.fr" tvg-name="Air Connect TV" tvg-logo="onnectTV.f" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="publico" fonte="free-tv",Air Connect TV
+https://tv.airconnectradio.com/live.m3u8
+#EXTINF:-1 tvg-id="France3.fr" tvg-name="France 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/France_3_2018.svg/960px-France_3_2018.svg.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="publico" fonte="free-tv",France 3
+http://89.187.185.76:8080/France3/index.m3u8
+#EXTINF:-1 tvg-id="France4.fr" tvg-name="France 4" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/France_4_2018.svg/960px-France_4_2018.svg.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="publico" fonte="free-tv",France 4
+http://176.65.146.100:8047/play/a074/index.m3u8
+#EXTINF:-1 tvg-id="France5.fr" tvg-name="France 5" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/France_5_2018.svg/960px-France_5_2018.svg.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="publico" fonte="free-tv",France 5
+http://145.239.5.177/305/index.m3u8
+#EXTINF:-1 tvg-id="TFX.fr" tvg-name="TFX" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/8/83/TFX_logo_2018.svg/500px-TFX_logo_2018.svg.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="publico" fonte="free-tv",TFX
+http://145.239.5.177/315/index.m3u8
+#EXTINF:-1 tvg-id="TV5MondeInfo.fr" tvg-name="TV5 Monde Info" tvg-logo="https://i.imgur.com/NcysrWH.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="publico" fonte="free-tv",TV5 Monde Info
+https://ott.tv5monde.com/Content/HLS/Live/channel(info)/index.m3u8
+#EXTINF:-1 tvg-id="TV5MondeFranceBelgiumSwitzerland.fr" tvg-name="TV5 Monde FBS" tvg-logo="https://i.imgur.com/uPmwTo9.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="publico" fonte="free-tv",TV5 Monde FBS
+https://ott.tv5monde.com/Content/HLS/Live/channel(fbs)/index.m3u8
+#EXTINF:-1 tvg-id="TV5MondeEurope.fr" tvg-name="TV5 Monde Europe" tvg-logo="https://i.imgur.com/uPmwTo9.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="publico" fonte="free-tv",TV5 Monde Europe
+https://ott.tv5monde.com/Content/HLS/Live/channel(europe)/index.m3u8
+#EXTINF:-1 tvg-id="BFMTV.fr" tvg-name="BFM TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Logo_BFM_TV_%282019%29.png/60px-Logo_BFM_TV_%282019%29.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="publico" fonte="free-tv",BFM TV
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TV/index.m3u8?end=END&start=LIVE
+#EXTINF:-1 tvg-id="Gulli.fr" tvg-name="Gulli" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/4/43/18._Gulli.png/60px-18._Gulli.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="publico" fonte="free-tv",Gulli
+http://99.27.51.147:8080/Gulli/index.m3u8
+#EXTINF:-1 tvg-id="6ter.fr" tvg-name="6ter" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Logo_6ter_2016.svg/500px-Logo_6ter_2016.svg.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="publico" fonte="free-tv",6ter
+http://145.239.5.177/314/index.m3u8
+#EXTINF:-1 tvg-id="LCI.fr" tvg-name="LCI" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="publico" fonte="free-tv",LCI
+http://145.239.5.177/368/index.m3u8
+#EXTINF:-1 tvg-id="M6.fr" tvg-name="M6" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Logo_M6_%282020%2C_fond_clair%29.svg/40px-Logo_M6_%282020%2C_fond_clair%29.svg.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="publico" fonte="free-tv",M6
+http://99.27.51.147:8080/M6/index.m3u8
+#EXTINF:-1 tvg-id="W9.fr" tvg-name="W9" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/W9_2018.svg/60px-W9_2018.svg.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="publico" fonte="free-tv",W9
+http://145.239.5.177/331a/index.m3u8
+#EXTINF:-1 tvg-id="CStar.fr" tvg-name="CStar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Logo_CStar_2016.svg/500px-Logo_CStar_2016.svg.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="publico" fonte="free-tv",CStar
+http://145.239.5.177/361/index.m3u8
+#EXTINF:-1 tvg-id="RMCLife.fr" tvg-name="RMC Life (ex-Chérie 25)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Ch%C3%A9rie_25_2015_logo.svg/500px-Ch%C3%A9rie_25_2015_logo.svg.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="publico" fonte="free-tv",RMC Life (ex-Chérie 25)
+http://145.239.5.177/333/index.m3u8
+#EXTINF:-1 tvg-id="AfricanewsFrench.fr@SD" tvg-name="Africanews Français" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="nexonic",Africanews Français
+https://cdn-euronews.akamaized.net/live/eds/africanews-fr/25050/index.m3u8
+#EXTINF:-1 tvg-id="AnimationVideoPhotoWebTV.fr@HD" tvg-name="AnimationVideoPhoto WebTV" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="nexonic",AnimationVideoPhoto WebTV
+https://direct.animationvideophoto.fr/avptv/auto/index.m3u8
+#EXTINF:-1 tvg-id="Canal32.fr@SD" tvg-name="Canal 32" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="nexonic",Canal 32
+https://canal32-lineaire.b-cdn.net/master.m3u8
+#EXTINF:-1 tvg-id="EuronewsFrench.fr@SD" tvg-name="Euronews Français" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="nexonic",Euronews Français
+https://cdn-euronews.akamaized.net/live/eds/euronews-fr/25026/index.m3u8
+#EXTINF:-1 tvg-id="France24.fr@French" tvg-name="France 24 Français" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="nexonic",France 24 Français
+https://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_5000.m3u8
+#EXTINF:-1 tvg-id="LeFigaroTVIledeFrance.fr@SD" tvg-name="Le Figaro TV Ile-de-France" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="nexonic",Le Figaro TV Ile-de-France
+https://static.lefigaro.fr/secom/tnt.m3u8
+#EXTINF:-1 tvg-id="TV5MondeStyle.fr@SD" tvg-name="TV5Monde Style" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="nexonic",TV5Monde Style
+https://ott.tv5monde.com/Content/HLS/Live/channel(style1)/variant.m3u8
+#EXTINF:-1 tvg-id="ZikaTV.fr@HD" tvg-name="ZikaTV" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="nexonic",ZikaTV
+https://tv.zikamansle.fr/flux-direct/live.m3u8
+#EXTINF:-1 tvg-id="ADNTVPlus.fr@SD" tvg-name="ADN TV+" tvg-logo="https://i.imgur.com/HQZQyWt.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="nexonic",ADN TV+
+https://d3b73b34o7cvkq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/adn.m3u8
+#EXTINF:-1 tvg-id="Africa24.fr@SD" tvg-name="Africa 24" tvg-logo="https://africa24tv.com/wp-content/uploads/2021/09/logo.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="nexonic",Africa 24
+https://africa24.vedge.infomaniak.com/livecast/ik:africa24/manifest.m3u8
+#EXTINF:-1 tvg-id="AlpedHuezTV.fr@SD" tvg-name="Alpe d'Huez TV" tvg-logo="https://i.imgur.com/090tCQ5.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="nexonic",Alpe d'Huez TV
+https://edge13.vedge.infomaniak.com/livecast/ik:adhtv/manifest.m3u8
+#EXTINF:-1 tvg-id="AntenneReunion.fr@SD" tvg-name="Antenne Reunion" tvg-logo="https://i.imgur.com/EPIMMaB.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="nexonic",Antenne Reunion
+https://live-antenne-reunion.zeop.tv/live/c3eds/antreunihd/hls_fta/antreunihd.m3u8?location=ZEOP01
+#EXTINF:-1 tvg-id="BFMBusiness.fr@SD" tvg-name="BFM Business" tvg-logo="https://i.imgur.com/psqIHn4.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="nexonic",BFM Business
+https://live-cdn-stream-euw1.bfmb.bct.nextradiotv.com/master.m3u8
+#EXTINF:-1 tvg-id="BFMLyon.fr@SD" tvg-name="BFM Lyon" tvg-logo="https://i.imgur.com/0uiiZRo.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="nexonic",BFM Lyon
+https://live-cdn-bfmtvlyo-euw1.bfmtv.bct.nextradiotv.com/master.m3u8
+#EXTINF:-1 tvg-id="BFM2.fr@HD" tvg-name="BFM2" tvg-logo="https://alloforfait.fr/wp-content/uploads/2024/03/logo-bfm2-300x200.jpg" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="nexonic",BFM2
+https://d1ib1gsg71oarf.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-scp7wda722jph/BFM2_FR.m3u8
+#EXTINF:-1 tvg-id="BIPTV.fr@SD" tvg-name="BIP TV" tvg-logo="https://i.imgur.com/YQjm4U5.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="nexonic",BIP TV
+https://hls-biptv.archistream.live/hls/master.m3u8
+#EXTINF:-1 tvg-id="BrionnaisTV.fr@SD" tvg-name="Brionnais TV" tvg-logo="https://i.imgur.com/y94bhqX.jpg" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="nexonic",Brionnais TV
+https://stream2.mandarine.media/brionnaistv/brionnaistv/playlist.m3u8
+#EXTINF:-1 tvg-id="Caillou.fr@SD" tvg-name="Caillou" tvg-logo="https://i.imgur.com/RgKaoe4.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="nexonic",Caillou
+https://do7nccdsswstc.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-1aso0bc668saa/a5233c83-f772-4a81-959a-45ec7877ef61/5.m3u8
+#EXTINF:-1 tvg-id="CineNanar.fr@SD" tvg-name="Cine Nanar" tvg-logo="https://i.imgur.com/YnUZd3W.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="nexonic",Cine Nanar
+https://zylo-cinenanar-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="CineWestern.fr@SD" tvg-name="Cine Western" tvg-logo="https://i.imgur.com/tteOFkL.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="nexonic",Cine Western
+https://amg00711-zylo-amg00711c8-rakuten-uk-2686.playouts.now.amagi.tv/playlist/amg00711-zylofast-cinewestern-rakutenuk/playlist.m3u8
+#EXTINF:-1 tvg-id="DBMTV.fr@SD" tvg-name="DBM TV" tvg-logo="https://i.imgur.com/ab6p2SW.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="nexonic",DBM TV
+https://dbmtv.vedge.infomaniak.com/livecast/dbmtv/playlist.m3u8
+#EXTINF:-1 tvg-id="EmotionL.fr@SD" tvg-name="Emotion L" tvg-logo="https://i.imgur.com/MP34aaj.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="nexonic",Emotion L
+https://rakutenaa-zylo-emotional-rakuten-r1zkm.amagi.tv/playlist/rakutenAA-zylo-emotional-rakuten/playlist.m3u8
+#EXTINF:-1 tvg-id="EvandisGospelTV.fr@SD" tvg-name="Evandis Gospel TV" tvg-logo="https://i.imgur.com/v8TiqhH.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="nexonic",Evandis Gospel TV
+https://evandis.streamakaci.tv/str_evandis_evandis/str_evandis_multi/playlist.m3u8
+#EXTINF:-1 tvg-id="FashionTVParisLOriginal.fr@SD" tvg-name="FashionTV Paris L'Original" tvg-logo="https://i.imgur.com/GFTAN5Q.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="nexonic",FashionTV Paris L'Original
+https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8
+#EXTINF:-1 tvg-id="FrequenceNovelas.fr@SD" tvg-name="Frequence Novelas" tvg-logo="https://i.imgur.com/fEjNAps.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="nexonic",Frequence Novelas
+https://d20oth1416y9a1.cloudfront.net/playlist/amg00711-zylofast-frequencenovelas-rakutenus/playlist.m3u8
+#EXTINF:-1 tvg-id="GenerationsTV.fr@SD" tvg-name="Generations TV" tvg-logo="https://i.imgur.com/NgBrDMe.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="nexonic",Generations TV
+https://event.vedge.infomaniak.com/livecast/ik:generation-tv/manifest.m3u8
+#EXTINF:-1 tvg-id="Gong.fr@SD" tvg-name="Gong" tvg-logo="https://i.imgur.com/lA9UFMG.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="nexonic",Gong
+https://amg01596-gongnetworks-gong-ono-vh5f2.amagi.tv/1080p-vtt/index.m3u8
+#EXTINF:-1 tvg-id="IntoCrime.fr@SD" tvg-name="Into Crime" tvg-logo="https://i.imgur.com/43at4M2.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="nexonic",Into Crime
+https://amg00711-zylo-amg00711c10-rakuten-fr-6731.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="MDL.fr@SD" tvg-name="MDL" tvg-logo="https://i.imgur.com/REN30bx.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="nexonic",MDL
+http://tv.mondeduloisir.fr:1935/tixtv/smil:web.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="PuissanceTV.fr@SD" tvg-name="Puissance TV" tvg-logo="https://pbs.twimg.com/profile_images/1274572654016675842/A6v8Qo_X_400x400.jpg" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="nexonic",Puissance TV
+https://event.vedge.infomaniak.com/livecast/ik:puissancetelevision/manifest.m3u8
+#EXTINF:-1 tvg-id="RMCDecouverte.fr@SD" tvg-name="RMC Decouverte" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/b/b3/RMC_D%C3%A9couverte_logo_2017.svg/960px-RMC_D%C3%A9couverte_logo_2017.svg.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="nexonic",RMC Decouverte
+https://d16zzycxcd0m0r.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-hixvx5kymecr9/RMC_Decouverte_FR.m3u8
+#EXTINF:-1 tvg-id="RMCLife.fr@SD" tvg-name="RMC Life" tvg-logo="https://img1.dc2.oqee.net/channel_pictures/3606/w512" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="nexonic",RMC Life
+https://d3dcdjv6dx07iz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-eaaww2dyp3iih/RMC_Life_FR.m3u8
+#EXTINF:-1 tvg-id="RMCStory.fr@SD" tvg-name="RMC Story" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/4/43/Logo_RMC_Story_2025.png/960px-Logo_RMC_Story_2025.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="nexonic",RMC Story
+https://d15aro46bnpfm8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fqkqiax1078up/RMC_Story_FR.m3u8
+#EXTINF:-1 tvg-id="ScreamIN.fr@SD" tvg-name="ScreamIN" tvg-logo="https://i.imgur.com/tGmKbil.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="nexonic",ScreamIN
+https://rakutenaa-zylo-screamin-rakuten-p11ej.amagi.tv/playlist/rakutenAA-zylo-screamin-rakuten/playlist.m3u8
+#EXTINF:-1 tvg-id="Sud1ere.fr@SD" tvg-name="Sud1ere" tvg-logo="https://i.imgur.com/kBlGH1K.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="nexonic",Sud1ere
+https://edge20.vedge.infomaniak.com/livecast/ik:33dm08/manifest.m3u8
+#EXTINF:-1 tvg-id="TebeoTV.fr@SD" tvg-name="Tebeo TV" tvg-logo="https://i.imgur.com/WdZWBEd.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="nexonic",Tebeo TV
+https://tebeo.streamakaci.tv/tebeo/tebeo-multi/playlist.m3u8
+#EXTINF:-1 tvg-id="TraceLatina.fr@SD" tvg-name="Trace Latina" tvg-logo="https://i.imgur.com/CUVAi4u.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="nexonic",Trace Latina
+https://amg01131-tracetv-tracelatina-glewed-vtnk7.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="TraceSportStars.fr@HD" tvg-name="Trace Sport Stars" tvg-logo="https://i.imgur.com/FabFP5A.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="nexonic",Trace Sport Stars
+https://tracesportstars-klowdtv.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="TraceUrban.fr@SD" tvg-name="Trace Urban" tvg-logo="https://i.imgur.com/DLIbUMx.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="nexonic",Trace Urban
+https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="TV3V.fr@SD" tvg-name="TV3V" tvg-logo="https://i.ibb.co/X2yd0zL/logo-tv3v.jpg" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="nexonic",TV3V
+https://tv3v.live-kd.com/live/tv3v/livestream/index.m3u8
+#EXTINF:-1 tvg-id="TV5MONDEChefs.fr@SD" tvg-name="TV5MONDE Chefs" tvg-logo="https://provider-static.plex.tv/epg/cms/production/9adadebc-556e-4510-a632-ee532eb5863b/LOGO_PLEX_CHEFS_1500X1000_WHITE.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="nexonic",TV5MONDE Chefs
+https://tvf-tv5ch.otteravision.com/tvf/tv5ch/tv5ch.m3u8
+#EXTINF:-1 tvg-id="TV7Colmar.fr@SD" tvg-name="TV7 Colmar" tvg-logo="https://i.imgur.com/kSdGi43.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="nexonic",TV7 Colmar
+https://tv7.live-kd.com/live/tv7/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="VosgesTV.fr@SD" tvg-name="Vosges TV" tvg-logo="https://i.imgur.com/7y7ancc.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="nexonic",Vosges TV
+https://vosgestv.live-kd.com/live/vosgestv/vosgestv/playlist.m3u8
+#EXTINF:-1 tvg-id="zenith.fr@HD" tvg-name="zenith" tvg-logo="https://znth.tv/images/logo.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="nexonic",zenith
+https://live.azenagroup.com/zenith/index.m3u8
+#EXTINF:-1 tvg-id="AB1.fr@SD" tvg-name="AB1" tvg-logo="https://i.imgur.com/9C7UsOe.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",AB1
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ab1/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="Action.fr@SD" tvg-name="Action (540p)" tvg-logo="https://i.imgur.com/Zv9VsVq.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",Action (540p)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/action/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="Africa24Sport.fr@SD" tvg-name="Africa 24 Sport" tvg-logo="https://i0.wp.com/africa24tv.com/wp-content/uploads/2023/12/LOGO-AFRICASPORT-4-HD-sans-fond.png?fit=512%2C107&ssl=1" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",Africa 24 Sport
+https://africa24.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8
+#EXTINF:-1 tvg-id="Animaux.fr@SD" tvg-name="Animaux" tvg-logo="https://i.imgur.com/FM9FVAG.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",Animaux
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/animaux/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="Automotolachaine.fr@SD" tvg-name="Automoto la chaine" tvg-logo="https://i.imgur.com/ebf2uc7.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",Automoto la chaine
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/automoto/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="BFMAlsace.fr@SD" tvg-name="BFM Alsace" tvg-logo="https://i.imgur.com/iRsbEpg.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",BFM Alsace
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_ALSACE/index.m3u8?end=END&start=LIVE
+#EXTINF:-1 tvg-id="BFMCotedAzur.fr@SD" tvg-name="BFM Cote d'Azur" tvg-logo="https://i.imgur.com/iiVFvIw.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",BFM Cote d'Azur
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_NICECOTEDAZUR/index.m3u8?end=END&start=LIVE
+#EXTINF:-1 tvg-id="BFMDICIAlpesduSud.fr@SD" tvg-name="BFM DICI Alpes du Sud" tvg-logo="https://i.imgur.com/bV77l68.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",BFM DICI Alpes du Sud
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_DICI_ALPESDUSUD/index.m3u8?end=END&start=LIVE
+#EXTINF:-1 tvg-id="BFMDICIHauteProvence.fr@SD" tvg-name="BFM DICI Haute-Provence" tvg-logo="https://i.imgur.com/bV77l68.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",BFM DICI Haute-Provence
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_DICI_HAUTEPROVENCE/index.m3u8?end=END&start=LIVE
+#EXTINF:-1 tvg-id="BFMGrandLille.fr@SD" tvg-name="BFM Grand Lille" tvg-logo="https://i.imgur.com/HE5xP0r.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",BFM Grand Lille
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFMGRANDLILLE/index.m3u8?end=END&start=LIVE
+#EXTINF:-1 tvg-id="BFMGrandLittoral.fr@SD" tvg-name="BFM Grand Littoral" tvg-logo="https://i.imgur.com/j7F9MwH.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",BFM Grand Littoral
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFMGRANDLITTORAL/index.m3u8?end=END&start=LIVE
+#EXTINF:-1 tvg-id="BFMMarseille.fr@SD" tvg-name="BFM Marseille" tvg-logo="https://i.imgur.com/h7t0l6q.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",BFM Marseille
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_MARSEILLEPROV/index.m3u8?end=END&start=LIVE
+#EXTINF:-1 tvg-id="BFMNormandie.fr@SD" tvg-name="BFM Normandie" tvg-logo="https://i.imgur.com/WWWQ44G.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",BFM Normandie
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_NORMANDIE/index.m3u8?end=END&start=LIVE
+#EXTINF:-1 tvg-id="BFMTechCo.fr@SD" tvg-name="BFM Tech & Co" tvg-logo="https://i.imgur.com/FQ0FpXV.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",BFM Tech & Co
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TECHANDCO/index.m3u8?end=END&start=LIVE
+#EXTINF:-1 tvg-id="BFMVar.fr@SD" tvg-name="BFM Var" tvg-logo="https://i.imgur.com/vp1oVj3.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",BFM Var
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TOULONVAR/index.m3u8?end=END&start=LIVE
+#EXTINF:-1 tvg-id="CannesLerinsTV.fr@SD" tvg-name="Cannes Lerins TV" tvg-logo="https://i.imgur.com/atlgnum.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",Cannes Lerins TV
+https://vdo2.pro-fhi.net:3628/live/uppodsfqlive.m3u8
+#EXTINF:-1 tvg-id="ChassePeche.fr@SD" tvg-name="Chasse & Peche (540p)" tvg-logo="https://i.imgur.com/ZIS2ZQ1.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",Chasse & Peche (540p)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/chasse_et_peche/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="CNews.fr@SD" tvg-name="CNews" tvg-logo="https://i.imgur.com/sSNhk2g.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",CNews
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-dm.m3u8
+#EXTINF:-1 tvg-id="CNEWSPRIME.fr@HD" tvg-name="CNEWS PRIME" tvg-logo="https://www.cnews.fr/themes/cnews/img/cnews-prime.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",CNEWS PRIME
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-prime-dm.m3u8
+#EXTINF:-1 tvg-id="CrimeDistrict.fr@SD" tvg-name="Crime District (540p)" tvg-logo="https://i.imgur.com/WQJ6Lbk.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",Crime District (540p)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/crime_district/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="Equidia.fr@SD" tvg-name="Equidia" tvg-logo="https://i.imgur.com/QPpbRcZ.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",Equidia
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/live2.m3u8
+#EXTINF:-1 tvg-id="EuronewsFrench.fr@SD" tvg-name="Euronews French" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",Euronews French
+https://2f6c5bf4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0ZyYW5jYWlzX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-id="Europe1TV.fr@HD" tvg-name="Europe 1 TV" tvg-logo="https://i.ibb.co/rGqB5FcH/Europe1-TV.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",Europe 1 TV
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/misc/europe-1-tv-dm.m3u8
+#EXTINF:-1 tvg-id="France2.fr@SD" tvg-name="France 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/France_2_2018.svg/960px-France_2_2018.svg.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",France 2
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_2/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="France3.fr@CotedAzur" tvg-name="France 3 Cote d'Azur" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9c/France_3_Cote_d%27Azur_-_Logo_2018.svg" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",France 3 Cote d'Azur
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_3_nice/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="France3.fr@Lorraine" tvg-name="France 3 Lorraine" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/61/France_3_Lorraine_-_Logo_2018.svg" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",France 3 Lorraine
+http://5.180.164.197:8080/FRANCE3/index.m3u8
+#EXTINF:-1 tvg-id="France24.fr@French" tvg-name="France 24" tvg-logo="https://i.imgur.com/u8N6uoj.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",France 24
+https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8
+#EXTINF:-1 tvg-id="Franceinfo.fr@SD" tvg-name="Franceinfo" tvg-logo="https://i.imgur.com/eITXz6A.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",Franceinfo
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_info/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="Francophonie24.fr@SD" tvg-name="Francophonie24" tvg-logo="https://i.imgur.com/uM1v1sd.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",Francophonie24
+https://5421175365ea3.streamlock.net/live/smil:switch.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="HistoireTV.fr@SD" tvg-name="Histoire TV" tvg-logo="https://i.imgur.com/hxuJXll.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",Histoire TV
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/histoire/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="ILTV.fr@SD" tvg-name="ILTV" tvg-logo="https://i.imgur.com/fVhrJHK.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",ILTV
+https://live.creacast.com/iltv/smil:iltv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="KozoomTV.fr@SD" tvg-name="Kozoom TV" tvg-logo="https://i.imgur.com/M1Ee79b.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",Kozoom TV
+https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/fdd6f243-f971-4a1a-9510-97ac01d6b37f/manifest.m3u8
+#EXTINF:-1 tvg-id="KTO.fr@SD" tvg-name="KTO (404p)" tvg-logo="https://i.imgur.com/EY6TsdV.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",KTO (404p)
+https://live-kto.akamaized.net/hls/live/2033284/KTO/master.m3u8
+#EXTINF:-1 tvg-id="LEquipe.fr@SD" tvg-name="L'Equipe" tvg-logo="https://i.imgur.com/t35zhM9.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",L'Equipe
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/LEquipe_FR.m3u8
+#EXTINF:-1 tvg-id="LCP.fr@SD" tvg-name="LCP" tvg-logo="https://i.imgur.com/k7UImOJ.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",LCP
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/lcp/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="LittoralFMTV.fr@SD" tvg-name="Littoral FM TV" tvg-logo="https://i.imgur.com/DCZKAQ1.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",Littoral FM TV
+https://live.creacast.com/littoralfm-ch1/stream/playlist.m3u8
+#EXTINF:-1 tvg-id="M6.fr@SD" tvg-name="M6 SD" tvg-logo="https://i.imgur.com/7GVp3fW.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",M6 SD
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="M6Music.fr@SD" tvg-name="M6 Music" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/68/M6music-95cde0867d.svg/revision/latest?cb=20200412210630" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",M6 Music
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="Mangas.fr@SD" tvg-name="Mangas" tvg-logo="https://i.imgur.com/wmmEOza.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",Mangas
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mangas/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="MCMPop.fr@SD" tvg-name="MCM Pop" tvg-logo="https://i.imgur.com/j31lBL7.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",MCM Pop
+http://176.65.153.78:8201/play/a070/index.m3u8
+#EXTINF:-1 tvg-id="Melody.fr@SD" tvg-name="Melody" tvg-logo="https://i.imgur.com/9GVyQ6x.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",Melody
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/melody/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="MGGTV.fr@SD" tvg-name="MGG TV" tvg-logo="https://i.imgur.com/TFXXcIB.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",MGG TV
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mgg_tv/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="MoselleTV.fr@SD" tvg-name="Moselle TV" tvg-logo="https://i.imgur.com/hrm5QnU.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",Moselle TV
+https://live.creacast.com/mirabelletv/smil:mirabelletv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="MyZenTV.fr@SD" tvg-name="MyZen TV" tvg-logo="https://i.imgur.com/fIi8o0C.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",MyZen TV
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/myzen_tv/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="Nicktoons.fr@SD" tvg-name="Nicktoons" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/be/Nicktoons_Logo_2023.svg" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",Nicktoons
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nicktoons/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="NOVO19.fr@HD" tvg-name="NOVO19" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Logo_NOVO19_-_2025.svg/960px-Logo_NOVO19_-_2025.svg.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",NOVO19
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/novo_19/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="P2MTV.fr@SD" tvg-name="P2M TV" tvg-logo="https://i.imgur.com/TrecSeG.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",P2M TV
+https://vdo2.pro-fhi.net:3207/stream/play.m3u8
+#EXTINF:-1 tvg-id="RTFrance.fr@SD" tvg-name="RT France" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/RT-France-logo.svg/960px-RT-France-logo.svg.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",RT France
+https://rt-fra.rttv.com/dvr/rtfrance/playlist.m3u8
+#EXTINF:-1 tvg-id="ScienceVieTV.fr@SD" tvg-name="Science & Vie TV" tvg-logo="https://i.imgur.com/9ELsSMI.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",Science & Vie TV
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/science_et_vie/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="SciFi.fr@HD" tvg-name="SciFi" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d1/SciFi_2026.svg" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",SciFi
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/syfy/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="SerieClub.fr@SD" tvg-name="Serie Club" tvg-logo="https://i.imgur.com/V8wRRg5.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",Serie Club
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/serie_club/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="T18.fr@HD" tvg-name="T18" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Logo_de_la_chaine_T18.svg/500px-Logo_de_la_chaine_T18.svg.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",T18
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/t18/t18-dm.m3u8
+#EXTINF:-1 tvg-id="TeleGohelle.fr@SD" tvg-name="TeleGohelle" tvg-logo="https://i.imgur.com/Oa3Pwbf.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",TeleGohelle
+https://videas.agglo-lenslievin.fr/index.m3u8
+#EXTINF:-1 tvg-id="Teva.fr@SD" tvg-name="Teva" tvg-logo="https://i.imgur.com/kDW0hN5.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",Teva
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/teva/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="TF1.fr@SD" tvg-name="TF1" tvg-logo="https://i.imgur.com/QxHt9NC.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",TF1
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="TF1SeriesFilms.fr@SD" tvg-name="TF1 Series Films" tvg-logo="https://i.imgur.com/4CJIDKQ.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",TF1 Series Films
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1_series_films/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="TiVi5Monde.fr@SD" tvg-name="TiVi5 Monde" tvg-logo="https://i.imgur.com/fVVKpmk.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",TiVi5 Monde
+https://ott.tv5monde.com/Content/HLS/Live/channel(tivi5)/variant.m3u8
+#EXTINF:-1 tvg-id="TMC.fr@SD" tvg-name="TMC" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/5/54/TMC_logo.svg/960px-TMC_logo.svg.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",TMC
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tmc_fr/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="ToutelHistoire.fr@SD" tvg-name="Toute l'Histoire" tvg-logo="https://i.imgur.com/xRfyQYn.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",Toute l'Histoire
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/toute_lhistoire/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="TraceAfrica.fr@SD" tvg-name="Trace Africa" tvg-logo="https://i.imgur.com/kPUkoS7.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",Trace Africa
+#EXTVLCOPT:http-referrer=https://trace.plus
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://channels.trace.plus/Traceprod/AFRICA_FR_hd/index.m3u8
+#EXTINF:-1 tvg-id="TraceAfrikora.fr@SD" tvg-name="Trace Afrikora" tvg-logo="https://i.imgur.com/CQDdnhp.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",Trace Afrikora
+#EXTVLCOPT:http-referrer=https://trace.plus
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://channels.trace.plus/Traceprod/TERANGA_hd/index.m3u8
+#EXTINF:-1 tvg-id="TraceAyiti.fr@SD" tvg-name="Trace Ayiti" tvg-logo="https://i.imgur.com/KkJ6fet.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",Trace Ayiti
+#EXTVLCOPT:http-referrer=https://trace.plus
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://channels.trace.plus/Traceprod/AYITI_hd/index.m3u8
+#EXTINF:-1 tvg-id="TraceCaribbean.fr@SD" tvg-name="Trace Caribbean" tvg-logo="https://i.imgur.com/ZHD7Vxy.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",Trace Caribbean
+#EXTVLCOPT:http-referrer=https://trace.plus
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://channels.trace.plus/Traceprod/CARIBBEAN_hd/index.m3u8
+#EXTINF:-1 tvg-id="TraceGospel.fr@SD" tvg-name="Trace Gospel" tvg-logo="https://i.imgur.com/X0UmU3K.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",Trace Gospel
+#EXTVLCOPT:http-referrer=https://trace.plus
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://channels.trace.plus/Traceprod/GOSPEL_FR_hd/index.m3u8
+#EXTINF:-1 tvg-id="TraceGospel.fr@SouthernAfrica" tvg-name="Trace Gospel Southern Africa" tvg-logo="https://i.imgur.com/X0UmU3K.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",Trace Gospel Southern Africa
+#EXTVLCOPT:http-referrer=https://trace.plus
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://channels.trace.plus/Traceprod/GOSPEL_SA_hd/index.m3u8
+#EXTINF:-1 tvg-id="TraceIvoire.fr@SD" tvg-name="Trace Ivoire" tvg-logo="https://i.imgur.com/W2l3rVx.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",Trace Ivoire
+#EXTVLCOPT:http-referrer=https://trace.plus
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://channels.trace.plus/Traceprod/TRACE_IVOIRE_hd/index.m3u8
+#EXTINF:-1 tvg-id="TraceKitoko.fr@SD" tvg-name="Trace Kitoko" tvg-logo="https://i.imgur.com/q6vkMrU.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",Trace Kitoko
+#EXTVLCOPT:http-referrer=https://trace.plus
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://channels.trace.plus/Traceprod/KITOKO_hd/index.m3u8
+#EXTINF:-1 tvg-id="TraceMboa.fr@SD" tvg-name="Trace Mboa" tvg-logo="https://i.imgur.com/cYwkCj2.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",Trace Mboa
+#EXTVLCOPT:http-referrer=https://trace.plus
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://channels.trace.plus/Traceprod/MBOA_hd/index.m3u8
+#EXTINF:-1 tvg-id="TraceMuzika.fr@SD" tvg-name="Trace Muzika" tvg-logo="https://i.imgur.com/xsEGIXO.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",Trace Muzika
+#EXTVLCOPT:http-referrer=https://trace.plus
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://channels.trace.plus/Traceprod/MUZIKA_hd/index.m3u8
+#EXTINF:-1 tvg-id="TraceUrban.fr@AfricaFranco" tvg-name="Trace Urban Africa Franco" tvg-logo="https://i.imgur.com/DLIbUMx.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",Trace Urban Africa Franco
+#EXTVLCOPT:http-referrer=https://trace.plus
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://channels.trace.plus/Traceprod/URBAN_AFRIC_FR_hd/index.m3u8
+#EXTINF:-1 tvg-id="TraceUrban.fr@CaribbeanAndIndianOcean" tvg-name="Trace Urban Caribbean And Indian Ocean" tvg-logo="https://i.imgur.com/DLIbUMx.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",Trace Urban Caribbean And Indian Ocean
+#EXTVLCOPT:http-referrer=https://trace.plus
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://channels.trace.plus/Traceprod/URBAN_DOM_hd/index.m3u8
+#EXTINF:-1 tvg-id="TraceUrban.fr@HD" tvg-name="Trace Urban HD" tvg-logo="https://i.imgur.com/DLIbUMx.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",Trace Urban HD
+#EXTVLCOPT:http-referrer=https://trace.plus
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://channels.trace.plus/Traceprod/URBAN_FR_hd/index.m3u8
+#EXTINF:-1 tvg-id="TraceUrban.fr@SouthernAfrica" tvg-name="Trace Urban Southern Africa" tvg-logo="https://i.imgur.com/DLIbUMx.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",Trace Urban Southern Africa
+#EXTVLCOPT:http-referrer=https://trace.plus
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://channels.trace.plus/Traceprod/URBAN_SA_hd/index.m3u8
+#EXTINF:-1 tvg-id="TraceVanillaIslands.fr@SD" tvg-name="Trace Vanilla Islands" tvg-logo="https://i.imgur.com/ngF58fe.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",Trace Vanilla Islands
+#EXTVLCOPT:http-referrer=https://trace.plus
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://channels.trace.plus/Traceprod/VANILLA_hd/index.m3u8
+#EXTINF:-1 tvg-id="TV5MondeAfrica.fr@SD" tvg-name="TV5Monde Africa" tvg-logo="https://i.imgur.com/0N64Ddn.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",TV5Monde Africa
+http://5.9.121.178/tv5monde/index.m3u8
+#EXTINF:-1 tvg-id="TV5MondeAsia.fr@SD" tvg-name="TV5Monde Asia" tvg-logo="https://i.imgur.com/FRsRXRR.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",TV5Monde Asia
+http://54.37.19.157/TV5MONDE/index.m3u8
+#EXTINF:-1 tvg-id="TV5MondeFranceBelgiumSwitzerlandMonaco.fr@SD" tvg-name="TV5Monde France Belgium Switzerland Monaco" tvg-logo="https://i.imgur.com/WmRbudc.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",TV5Monde France Belgium Switzerland Monaco
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/tv5_monde_fbs/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="TV5MondeLatinAmerica.fr@SD" tvg-name="TV5Monde Latin America" tvg-logo="https://i.imgur.com/x8rjGhp.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",TV5Monde Latin America
+http://45.162.231.38:7779/TV5_Monde/index.m3u8
+#EXTINF:-1 tvg-id="TV5MondePacific.fr@SD" tvg-name="TV5Monde Pacific" tvg-logo="https://i.imgur.com/mfZOYZI.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",TV5Monde Pacific
+http://103.190.232.129/stream/tvb/pacifique/master.m3u8?p=967e33767f592e1aaf3d4019f38f380bf784e113b193d89c412d047059d6300d&u=Oleg
+#EXTINF:-1 tvg-id="TV78.fr@SD" tvg-name="TV78" tvg-logo="https://i.imgur.com/stzE1Ij.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",TV78
+https://streamtv.cdn.dvmr.fr/TV78/ngrp:tv78.stream_all/master.m3u8
+#EXTINF:-1 tvg-id="TVBreizh.fr@SD" tvg-name="TV Breizh" tvg-logo="https://i.imgur.com/O8W4yhn.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",TV Breizh
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tv_breizh/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="TVR.fr@SD" tvg-name="TVR" tvg-logo="https://www.tvr.bzh/favicon-1024.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",TVR
+https://streamtv.cdn.dvmr.fr/TVR/ngrp:tvr.stream_all/master.m3u8
+#EXTINF:-1 tvg-id="UshuaiaTV.fr@SD" tvg-name="Ushuaia TV" tvg-logo="https://i.imgur.com/WjjlqbP.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",Ushuaia TV
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ushuaia/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="ViaMatele.fr@SD" tvg-name="ViaMatele" tvg-logo="https://i.imgur.com/XVCV9rj.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",ViaMatele
+https://5dd226f8f01e8.streamlock.net/via-matele-live/matelelive_1080/playlist.m3u8
+#EXTINF:-1 tvg-id="ViaOccitanie.fr@SD" tvg-name="ViaOccitanie (540p)" tvg-logo="https://i.imgur.com/NzuKt1R.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",ViaOccitanie (540p)
+https://streamer01.myvideoplace.tv/streamer02/hls/MDS_VIA_PAD_301117.m3u8
+#EXTINF:-1 tvg-id="viaTelePaese.fr@SD" tvg-name="viaTelePaese" tvg-logo="https://i.imgur.com/TLZsAKK.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",viaTelePaese
+https://srv.webtvmanager.fr:3970/live/viatelepaeselive.m3u8
+#EXTINF:-1 tvg-id="SophiaTVFrancais.de@SD" tvg-name="Sophia TV Francais" tvg-logo="https://i.imgur.com/T2JPCq2.png" group-title="Francês · Alemanha" tvg-language="French" tvg-country="DE" idioma="Francês" pais="Alemanha" tipo="comunitario" fonte="nexonic",Sophia TV Francais
+https://bild-und-ton.stream/sophiatv-fr/smil:sophia-tv-fr.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Cine666byPlutoTV.de@FR" tvg-name="Cine 666 by Pluto TV" tvg-logo="https://images.pluto.tv/channels/6823648580b2665220d9e69a/colorLogoPNG-1757404141.png" group-title="Francês · Alemanha" tvg-language="French" tvg-country="DE" idioma="Francês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Cine 666 by Pluto TV
+https://jmp2.uk/plu-6823648580b2665220d9e69a.m3u8
+#EXTINF:-1 tvg-id="CineActionbyPlutoTV.de@FR" tvg-name="Cine Action by Pluto TV" tvg-logo="https://images.pluto.tv/channels/5f8ed1ff5c39700007e2204a/colorLogoPNG_1752228138963.png" group-title="Francês · Alemanha" tvg-language="French" tvg-country="DE" idioma="Francês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Cine Action by Pluto TV
+https://jmp2.uk/plu-5f8ed1ff5c39700007e2204a.m3u8
+#EXTINF:-1 tvg-id="CinebyPlutoTV.de@FR" tvg-name="Cine by Pluto TV" tvg-logo="https://images.pluto.tv/channels/5f8ed0f17564a300082b676a/colorLogoPNG_1775048900088.png" group-title="Francês · Alemanha" tvg-language="French" tvg-country="DE" idioma="Francês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Cine by Pluto TV
+https://jmp2.uk/plu-5f8ed0f17564a300082b676a.m3u8
+#EXTINF:-1 tvg-id="CineCatastrophebyPlutoTV.de@FR" tvg-name="Cine Catastrophe by Pluto TV" tvg-logo="https://images.pluto.tv/channels/65a69ef53af63d000825e0ee/colorLogoPNG_1751272916058.png" group-title="Francês · Alemanha" tvg-language="French" tvg-country="DE" idioma="Francês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Cine Catastrophe by Pluto TV
+https://jmp2.uk/plu-65a69ef53af63d000825e0ee.m3u8
+#EXTINF:-1 tvg-id="CinedAsiebyPlutoTV.de@FR" tvg-name="Cine d'Asie by Pluto TV" tvg-logo="https://images.pluto.tv/channels/62f3e2d000418d00070f7dbc/colorLogoPNG_1751272759694.png" group-title="Francês · Alemanha" tvg-language="French" tvg-country="DE" idioma="Francês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Cine d'Asie by Pluto TV
+https://jmp2.uk/plu-62f3e2d000418d00070f7dbc.m3u8
+#EXTINF:-1 tvg-id="CineHorreurbyPlutoTV.de@FR" tvg-name="Cine Horreur by Pluto TV" tvg-logo="https://images.pluto.tv/channels/66e1978babec540008ce41ac/colorLogoPNG_1751272165674.png" group-title="Francês · Alemanha" tvg-language="French" tvg-country="DE" idioma="Francês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Cine Horreur by Pluto TV
+https://jmp2.uk/plu-66e1978babec540008ce41ac.m3u8
+#EXTINF:-1 tvg-id="CineRetrobyPlutoTV.de@FR" tvg-name="Cine Retro by Pluto TV" tvg-logo="https://images.pluto.tv/channels/5f8ed168f72fcd0007e56269/colorLogoPNG_1751272859383.png" group-title="Francês · Alemanha" tvg-language="French" tvg-country="DE" idioma="Francês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Cine Retro by Pluto TV
+https://jmp2.uk/plu-5f8ed168f72fcd0007e56269.m3u8
+#EXTINF:-1 tvg-id="CineRomancebyPlutoTV.de@FR" tvg-name="Cine Romance by Pluto TV" tvg-logo="https://images.pluto.tv/channels/60812fc8539963000707d1e1/colorLogoPNG_1775048649580.png" group-title="Francês · Alemanha" tvg-language="French" tvg-country="DE" idioma="Francês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Cine Romance by Pluto TV
+https://jmp2.uk/plu-60812fc8539963000707d1e1.m3u8
+#EXTINF:-1 tvg-id="CineSciFibyPlutoTV.de@FR" tvg-name="Cine Sci-Fi by Pluto TV" tvg-logo="https://images.pluto.tv/channels/60c34592c911890007f29a73/colorLogoPNG.png" group-title="Francês · Alemanha" tvg-language="French" tvg-country="DE" idioma="Francês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Cine Sci-Fi by Pluto TV
+https://jmp2.uk/plu-60c34592c911890007f29a73.m3u8
+#EXTINF:-1 tvg-id="CineThrillersbyPlutoTV.de@FR" tvg-name="Cine Thrillers by Pluto TV" tvg-logo="https://images.pluto.tv/channels/60c3472a51a2050008dad272/colorLogoPNG_1751272093012.png" group-title="Francês · Alemanha" tvg-language="French" tvg-country="DE" idioma="Francês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Cine Thrillers by Pluto TV
+https://jmp2.uk/plu-60c3472a51a2050008dad272.m3u8
+#EXTINF:-1 tvg-id="CineWesternbyPlutoTV.de@FR" tvg-name="Cine Western by Pluto TV" tvg-logo="https://images.pluto.tv/channels/65cca3e2ec452d0008af3a65/colorLogoPNG_1751272826143.png" group-title="Francês · Alemanha" tvg-language="French" tvg-country="DE" idioma="Francês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Cine Western by Pluto TV
+https://jmp2.uk/plu-65cca3e2ec452d0008af3a65.m3u8
+#EXTINF:-1 tvg-id="InvestigationbyPlutoTV.de@FR" tvg-name="Investigation by Pluto TV" tvg-logo="https://images.pluto.tv/channels/6683cd2fca74680008772545/colorLogoPNG_1747399523793.png" group-title="Francês · Alemanha" tvg-language="French" tvg-country="DE" idioma="Francês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Investigation by Pluto TV
+https://jmp2.uk/plu-6683cd2fca74680008772545.m3u8
+#EXTINF:-1 tvg-id="PlutoTV90sClassics.de@FR" tvg-name="Pluto TV 90's Classics" tvg-logo="https://images.pluto.tv/channels/66b4990746762a00084c2f78/colorLogoPNG.png" group-title="Francês · Alemanha" tvg-language="French" tvg-country="DE" idioma="Francês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV 90's Classics
+https://jmp2.uk/plu-66b4990746762a00084c2f78.m3u8
+#EXTINF:-1 tvg-id="PlutoTVAnimaux.de@FR" tvg-name="Pluto TV Animaux" tvg-logo="https://images.pluto.tv/channels/60925a44f0350600075a1fdc/colorLogoPNG.png" group-title="Francês · Alemanha" tvg-language="French" tvg-country="DE" idioma="Francês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Animaux
+https://jmp2.uk/plu-60925a44f0350600075a1fdc.m3u8
+#EXTINF:-1 tvg-id="PlutoTVANIMEGO.de@FR" tvg-name="Pluto TV ANIME GO!" tvg-logo="https://images.pluto.tv/channels/691b3669c48674840c3b832a/colorLogoPNG_1778491402325.png" group-title="Francês · Alemanha" tvg-language="French" tvg-country="DE" idioma="Francês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV ANIME GO!
+https://jmp2.uk/plu-691b3669c48674840c3b832a.m3u8
+#EXTINF:-1 tvg-id="PlutoTVAventure.de@FR" tvg-name="Pluto TV Aventure" tvg-logo="https://images.pluto.tv/channels/611e7811eb9daf000764cbfd/colorLogoPNG.png" group-title="Francês · Alemanha" tvg-language="French" tvg-country="DE" idioma="Francês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Aventure
+https://jmp2.uk/plu-611e7811eb9daf000764cbfd.m3u8
+#EXTINF:-1 tvg-id="PlutoTVBrigadeCriminelle.de@FR" tvg-name="Pluto TV Brigade Criminelle" tvg-logo="https://images.pluto.tv/channels/684bf01df7d8b74b625b7dd1/colorLogoPNG_1753890939606.png" group-title="Francês · Alemanha" tvg-language="French" tvg-country="DE" idioma="Francês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Brigade Criminelle
+https://jmp2.uk/plu-684bf01df7d8b74b625b7dd1.m3u8
+#EXTINF:-1 tvg-id="PlutoTVComedie.de@FR" tvg-name="Pluto TV Comedie" tvg-logo="https://images.pluto.tv/channels/5f8eb91bb9b9e7000817e67f/colorLogoPNG.png" group-title="Francês · Alemanha" tvg-language="French" tvg-country="DE" idioma="Francês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Comedie
+https://jmp2.uk/plu-5f8eb91bb9b9e7000817e67f.m3u8
+#EXTINF:-1 tvg-id="PlutoTVComediesCultes.de@FR" tvg-name="Pluto TV Comedies Cultes" tvg-logo="https://images.pluto.tv/channels/67b4b2d976a934282e92d71c/colorLogoPNG.png" group-title="Francês · Alemanha" tvg-language="French" tvg-country="DE" idioma="Francês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Comedies Cultes
+https://jmp2.uk/plu-67b4b2d976a934282e92d71c.m3u8
+#EXTINF:-1 tvg-id="PlutoTVCuisine.de@FR" tvg-name="Pluto TV Cuisine" tvg-logo="https://images.pluto.tv/channels/5f8ed48146ba9e00078424b6/colorLogoPNG_1733440509319.png" group-title="Francês · Alemanha" tvg-language="French" tvg-country="DE" idioma="Francês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Cuisine
+https://jmp2.uk/plu-5f8ed48146ba9e00078424b6.m3u8
+#EXTINF:-1 tvg-id="PlutoTVDating.de@FR" tvg-name="Pluto TV Dating" tvg-logo="https://images.pluto.tv/channels/682318568e6c0f2f6c6e0038/colorLogoPNG_1750772750435.png" group-title="Francês · Alemanha" tvg-language="French" tvg-country="DE" idioma="Francês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Dating
+https://jmp2.uk/plu-682318568e6c0f2f6c6e0038.m3u8
+#EXTINF:-1 tvg-id="PlutoTVFrenchCollection.de@FR" tvg-name="Pluto TV French Collection" tvg-logo="https://images.pluto.tv/channels/62f3e0522443200008c567d7/colorLogoPNG.png" group-title="Francês · Alemanha" tvg-language="French" tvg-country="DE" idioma="Francês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV French Collection
+https://jmp2.uk/plu-62f3e0522443200008c567d7.m3u8
+#EXTINF:-1 tvg-id="PlutoTVHistoire.de@FR" tvg-name="Pluto TV Histoire" tvg-logo="https://images.pluto.tv/channels/611e771e2f5f180007002224/colorLogoPNG.png" group-title="Francês · Alemanha" tvg-language="French" tvg-country="DE" idioma="Francês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Histoire
+https://jmp2.uk/plu-611e771e2f5f180007002224.m3u8
+#EXTINF:-1 tvg-id="PlutoTVInside.de@FR" tvg-name="Pluto TV Inside" tvg-logo="https://images.pluto.tv/channels/5f8ed3892ed7bb000741a1d2/colorLogoPNG.png" group-title="Francês · Alemanha" tvg-language="French" tvg-country="DE" idioma="Francês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Inside
+https://jmp2.uk/plu-5f8ed3892ed7bb000741a1d2.m3u8
+#EXTINF:-1 tvg-id="PlutoTVKidsClassics.de@FR" tvg-name="Pluto TV Kids Classics FR" tvg-logo="https://images.pluto.tv/channels/609e7e423e9173000706a681/colorLogoPNG_1750147033956.png" group-title="Francês · Alemanha" tvg-language="French" tvg-country="DE" idioma="Francês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Kids Classics FR
+https://jmp2.uk/plu-654a58dbf9cc82000868f0fb.m3u8
+#EXTINF:-1 tvg-id="PlutoTVPolar.de@FR" tvg-name="Pluto TV Polar" tvg-logo="https://images.pluto.tv/channels/5f8ed4dbf6bb0800071ffbcb/colorLogoPNG.png" group-title="Francês · Alemanha" tvg-language="French" tvg-country="DE" idioma="Francês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Polar
+https://jmp2.uk/plu-5f8ed4dbf6bb0800071ffbcb.m3u8
+#EXTINF:-1 tvg-id="PlutoTVRetroToons.de@FR" tvg-name="Pluto TV Retro Toons" tvg-logo="https://images.pluto.tv/channels/611e6a9b4bb5790007a6f0f8/colorLogoPNG.png" group-title="Francês · Alemanha" tvg-language="French" tvg-country="DE" idioma="Francês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Retro Toons
+https://jmp2.uk/plu-611e6a9b4bb5790007a6f0f8.m3u8
+#EXTINF:-1 tvg-id="PlutoTVSuperKids.de@FR" tvg-name="Pluto TV Super Kids" tvg-logo="https://images.pluto.tv/channels/652557d93fd33c000802f995/colorLogoPNG_1733440546104.png" group-title="Francês · Alemanha" tvg-language="French" tvg-country="DE" idioma="Francês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Super Kids
+https://jmp2.uk/plu-652557d93fd33c000802f995.m3u8
+#EXTINF:-1 tvg-id="PlutoTVTeen.de@FR" tvg-name="Pluto TV Teen FR" tvg-logo="https://images.pluto.tv/channels/63eb944dc111bc0008fe7021/colorLogoPNG_1761820520562.png" group-title="Francês · Alemanha" tvg-language="French" tvg-country="DE" idioma="Francês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Teen FR
+https://jmp2.uk/plu-5f8eb99ff17815000784a3b0.m3u8
+#EXTINF:-1 tvg-id="PlutoTVTelerealiteFrance.de@FR" tvg-name="Pluto TV Telerealite France" tvg-logo="https://images.pluto.tv/channels/699865ccac36b147e74619fe/colorLogoPNG_1779788356699.png" group-title="Francês · Alemanha" tvg-language="French" tvg-country="DE" idioma="Francês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Telerealite France
+https://jmp2.uk/plu-699865ccac36b147e74619fe.m3u8
+#EXTINF:-1 tvg-id="PlutoTVToons.de@FR" tvg-name="Pluto TV Toons FR" tvg-logo="https://images.pluto.tv/channels/6880aa28164eb4890282e803/colorLogoPNG_1760522020317.png" group-title="Francês · Alemanha" tvg-language="French" tvg-country="DE" idioma="Francês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Toons FR
+https://jmp2.uk/plu-5f8eba14a4ffb8000764e950.m3u8
+#EXTINF:-1 tvg-id="SeriesbyPlutoTV.de@FR" tvg-name="Series by Pluto TV" tvg-logo="https://images.pluto.tv/channels/5f8ed2d1c34c2300073bf02c/colorLogoPNG_1775048963457.png" group-title="Francês · Alemanha" tvg-language="French" tvg-country="DE" idioma="Francês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Series by Pluto TV
+https://jmp2.uk/plu-5f8ed2d1c34c2300073bf02c.m3u8
+#EXTINF:-1 tvg-id="ToutlemondedetesteChris.de@FR" tvg-name="Tout le monde deteste Chris" tvg-logo="https://images.pluto.tv/channels/67b4b4a21a5ca760802d25fd/colorLogoPNG_1747394750060.png" group-title="Francês · Alemanha" tvg-language="French" tvg-country="DE" idioma="Francês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Tout le monde deteste Chris
+https://jmp2.uk/plu-67b4b4a21a5ca760802d25fd.m3u8
+#EXTINF:-1 tvg-id="TrueCrimebyPlutoTV.de@FR" tvg-name="True Crime by Pluto TV" tvg-logo="https://images.pluto.tv/channels/5f914f4b36d67d0007a91a04/colorLogoPNG.png" group-title="Francês · Alemanha" tvg-language="French" tvg-country="DE" idioma="Francês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",True Crime by Pluto TV
+https://jmp2.uk/plu-5f914f4b36d67d0007a91a04.m3u8
+#EXTINF:-1 tvg-id="Turbo.de@FR" tvg-name="Turbo" tvg-logo="https://images.pluto.tv/channels/66f55c3955567d0008ef9b68/colorLogoPNG.png" group-title="Francês · Alemanha" tvg-language="French" tvg-country="DE" idioma="Francês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Turbo
+https://jmp2.uk/plu-66f55c3955567d0008ef9b68.m3u8
+#EXTINF:-1 tvg-id="3ABNFrench.us@SD" tvg-name="3ABN French" tvg-logo="https://i.imgur.com/B5gsM7m.png" group-title="Francês · Estados Unidos" tvg-language="French" tvg-country="US" idioma="Francês" pais="Estados Unidos" tipo="comunitario" fonte="nexonic",3ABN French
+https://3abn.bozztv.com/3abn2/Fre_live/smil:Fre_live.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="BabyFirst.us@US" tvg-name="BabyFirst" tvg-logo="https://i.imgur.com/WxLHBwu.png" group-title="Francês · Estados Unidos" tvg-language="French" tvg-country="US" idioma="Francês" pais="Estados Unidos" tipo="comunitario" fonte="nexonic",BabyFirst
+https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
+#EXTINF:-1 tvg-id="BPXTVRadio.us@SD" tvg-name="BPX TV Radio" tvg-logo="https://i.imgur.com/86VXni8.jpeg" group-title="Francês · Estados Unidos" tvg-language="French" tvg-country="US" idioma="Francês" pais="Estados Unidos" tipo="comunitario" fonte="nexonic",BPX TV Radio
+https://video1.getstreamhosting.com:1936/8212/8212/playlist.m3u8
+#EXTINF:-1 tvg-id="EWTN.us@Canada" tvg-name="EWTN (Canada)" tvg-logo="https://i.imgur.com/sua70RO.png" group-title="Francês · Estados Unidos" tvg-language="French" tvg-country="US" idioma="Francês" pais="Estados Unidos" tipo="comunitario" fonte="nexonic",EWTN (Canada)
+https://cdn3.wowza.com/1/YW5wSWZiRGd2eFlU/bGV0aVBq/hls/live/playlist.m3u8
+#EXTINF:-1 tvg-id="HMIPROMZNEWS.us@SD" tvg-name="HMI PROMZ NEWS" tvg-logo="https://i.imgur.com/gwPaw3v.png" group-title="Francês · Estados Unidos" tvg-language="French" tvg-country="US" idioma="Francês" pais="Estados Unidos" tipo="comunitario" fonte="nexonic",HMI PROMZ NEWS
+https://video1.getstreamhosting.com:1936/8326/8326/playlist.m3u8
+#EXTINF:-1 tvg-id="KajouTV.us@SD" tvg-name="Kajou TV" tvg-logo="https://i.imgur.com/2XzghdT.png" group-title="Francês · Estados Unidos" tvg-language="French" tvg-country="US" idioma="Francês" pais="Estados Unidos" tipo="comunitario" fonte="nexonic",Kajou TV
+https://video1.getstreamhosting.com:1936/8055/8055/playlist.m3u8
+#EXTINF:-1 tvg-id="RadioTeleSentinel.us@SD" tvg-name="Radio Tele Sentinel" tvg-logo="https://i.imgur.com/hy3BJxj.png" group-title="Francês · Estados Unidos" tvg-language="French" tvg-country="US" idioma="Francês" pais="Estados Unidos" tipo="comunitario" fonte="nexonic",Radio Tele Sentinel
+https://59d39900ebfb8.streamlock.net/radiotelesentinel/radiotelesentinel/playlist.m3u8
+#EXTINF:-1 tvg-id="RTHTV2Gospel.us@SD" tvg-name="RTH-TV2 Gospel" tvg-logo="https://i.imgur.com/4z0FiEA.png" group-title="Francês · Estados Unidos" tvg-language="French" tvg-country="US" idioma="Francês" pais="Estados Unidos" tipo="comunitario" fonte="nexonic",RTH-TV2 Gospel
+https://2-fss-2.streamhoster.com/pl_120/amlst:206708-4202592/playlist.m3u8
+#EXTINF:-1 tvg-id="Yaquelaveritequicompte.us@France" tvg-name="Y'a que la verite qui compte" tvg-logo="https://i.imgur.com/MDHN2Vc.png" group-title="Francês · Estados Unidos" tvg-language="French" tvg-country="US" idioma="Francês" pais="Estados Unidos" tipo="comunitario" fonte="nexonic",Y'a que la verite qui compte
+https://jmp2.uk/plu-612e044c970e6f00083bcf3b.m3u8
+#EXTINF:-1 tvg-id="AlerteaMalibu.us@France" tvg-name="Alerte a Malibu" tvg-logo="https://i.imgur.com/hBiB6uk.png" group-title="Francês · Estados Unidos" tvg-language="French" tvg-country="US" idioma="Francês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Alerte a Malibu
+https://jmp2.uk/plu-60afaa535580be0007ac9ee4.m3u8
+#EXTINF:-1 tvg-id="Bobleponge.us@CA" tvg-name="Bob l'eponge" tvg-logo="https://images.pluto.tv/channels/66588931a3865300085ca800/colorLogoPNG.png" group-title="Francês · Estados Unidos" tvg-language="French" tvg-country="US" idioma="Francês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Bob l'eponge
+https://jmp2.uk/plu-66588931a3865300085ca800.m3u8
+#EXTINF:-1 tvg-id="DegaTV.us@SD" tvg-name="Dega TV" tvg-logo="https://i.ibb.co/ZTYvHyR/DEGA-TV-TELEPACK.jpg" group-title="Francês · Estados Unidos" tvg-language="French" tvg-country="US" idioma="Francês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Dega TV
+https://59d39900ebfb8.streamlock.net/saintlouisltv/saintlouisltv/playlist.m3u8
+#EXTINF:-1 tvg-id="DetectiveConan.us@France" tvg-name="Detective Conan France" tvg-logo="https://images.pluto.tv/channels/62f3e8ad2a8e8000077b013d/colorLogoPNG.png?w=512" group-title="Francês · Estados Unidos" tvg-language="French" tvg-country="US" idioma="Francês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Detective Conan France
+https://jmp2.uk/plu-62f3e8ad2a8e8000077b013d.m3u8
+#EXTINF:-1 tvg-id="DossiersFBI.us@France" tvg-name="Dossiers FBI" tvg-logo="https://i.imgur.com/8Zx6dA7.png" group-title="Francês · Estados Unidos" tvg-language="French" tvg-country="US" idioma="Francês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Dossiers FBI
+https://jmp2.uk/plu-5f8edad922b10b000753bc37.m3u8
+#EXTINF:-1 tvg-id="Heleneetlesgarcons.us@France" tvg-name="Helene et les garcons" tvg-logo="https://i.imgur.com/EjjzjF9.png" group-title="Francês · Estados Unidos" tvg-language="French" tvg-country="US" idioma="Francês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Helene et les garcons
+https://jmp2.uk/plu-604f8de01b479400078fb1e7.m3u8
+#EXTINF:-1 tvg-id="InazumaEleven.us@France" tvg-name="Inazuma Eleven" tvg-logo="https://i.imgur.com/pLv0T3D.png" group-title="Francês · Estados Unidos" tvg-language="French" tvg-country="US" idioma="Francês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Inazuma Eleven
+https://jmp2.uk/plu-632c6df43d2bc5000751f621.m3u8
+#EXTINF:-1 tvg-id="InstantSaga.us@US" tvg-name="Instant Saga" tvg-logo="https://i.imgur.com/PMpwaQN.png" group-title="Francês · Estados Unidos" tvg-language="French" tvg-country="US" idioma="Francês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Instant Saga
+https://jmp2.uk/plu-60549e98061b5f000776866a.m3u8
+#EXTINF:-1 tvg-id="Lemiracledelamour.us@France" tvg-name="Le miracle de l'amour" tvg-logo="https://i.imgur.com/3Xz4hjD.png" group-title="Francês · Estados Unidos" tvg-language="French" tvg-country="US" idioma="Francês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Le miracle de l'amour
+https://jmp2.uk/plu-60549c238c3f21000753d3e0.m3u8
+#EXTINF:-1 tvg-id="LesAnneesfac.us@France" tvg-name="Les Annees fac" tvg-logo="https://i.imgur.com/M1OjaB0.png" group-title="Francês · Estados Unidos" tvg-language="French" tvg-country="US" idioma="Francês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Les Annees fac
+https://jmp2.uk/plu-60afae68a7fc50000737186d.m3u8
+#EXTINF:-1 tvg-id="Lesfillesdacote.us@France" tvg-name="Les filles d'a cote" tvg-logo="https://i.imgur.com/dxipSaQ.png" group-title="Francês · Estados Unidos" tvg-language="French" tvg-country="US" idioma="Francês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Les filles d'a cote
+https://jmp2.uk/plu-60549d97cd7b090007c73314.m3u8
+#EXTINF:-1 tvg-id="LesNouveauxDetectives.us@France" tvg-name="Les Nouveaux Detectives" tvg-logo="https://i.imgur.com/ego8ozn.png" group-title="Francês · Estados Unidos" tvg-language="French" tvg-country="US" idioma="Francês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Les Nouveaux Detectives
+https://jmp2.uk/plu-5f8edb6df1ebb800072edf10.m3u8
+#EXTINF:-1 tvg-id="LouisLaBrocante.us@France" tvg-name="Louis La Brocante" tvg-logo="https://i.imgur.com/I1w7rFb.png" group-title="Francês · Estados Unidos" tvg-language="French" tvg-country="US" idioma="Francês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Louis La Brocante
+https://jmp2.uk/plu-5f8ed6d569d2d4000864a976.m3u8
+#EXTINF:-1 tvg-id="OnePiece.us@FR" tvg-name="One Piece FR" tvg-logo="https://i.imgur.com/XsvbAWR.png" group-title="Francês · Estados Unidos" tvg-language="French" tvg-country="US" idioma="Francês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",One Piece FR
+https://jmp2.uk/plu-6380c94947c72b0007ee9a13.m3u8
+#EXTINF:-1 tvg-id="RadioTeleKajou.us@SD" tvg-name="Radio Tele Kajou" tvg-logo="https://i.ibb.co/1MhvJ3B/logork.png" group-title="Francês · Estados Unidos" tvg-language="French" tvg-country="US" idioma="Francês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Radio Tele Kajou
+https://59d39900ebfb8.streamlock.net/RadioTelekAJOU/RadioTelekAJOU/playlist.m3u8
+#EXTINF:-1 tvg-id="RadioTelePuissance.us@SD" tvg-name="Radio Tele Puissance" tvg-logo="https://i.imgur.com/ZLPwJug.png" group-title="Francês · Estados Unidos" tvg-language="French" tvg-country="US" idioma="Francês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Radio Tele Puissance
+https://video1.getstreamhosting.com:1936/8560/8560/playlist.m3u8
+#EXTINF:-1 tvg-id="RadioTeleWisdom.us@SD" tvg-name="Radio Tele Wisdom" tvg-logo="https://i.ibb.co/DQksC23/unnamed-1.jpg" group-title="Francês · Estados Unidos" tvg-language="French" tvg-country="US" idioma="Francês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Radio Tele Wisdom
+https://59d39900ebfb8.streamlock.net/daniel/daniel/playlist.m3u8
+#EXTINF:-1 tvg-id="RTHTV1.us@SD" tvg-name="RTH-TV1" tvg-logo="https://i.imgur.com/4z0FiEA.png" group-title="Francês · Estados Unidos" tvg-language="French" tvg-country="US" idioma="Francês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",RTH-TV1
+https://2-fss-2.streamhoster.com/pl_120/amlst:206708-4203440/playlist.m3u8
+#EXTINF:-1 tvg-id="SouthParkEnFrancais.us@CA" tvg-name="South Park En Francais" tvg-logo="https://images.pluto.tv/channels/62bdb919d36cbd0007e6ab8a/colorLogoPNG.png" group-title="Francês · Estados Unidos" tvg-language="French" tvg-country="US" idioma="Francês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",South Park En Francais
+https://jmp2.uk/plu-62bdb919d36cbd0007e6ab8a.m3u8
+#EXTINF:-1 tvg-id="TeleBoston.us@SD" tvg-name="Tele Boston" tvg-logo="https://i.imgur.com/xeTtup8.png" group-title="Francês · Estados Unidos" tvg-language="French" tvg-country="US" idioma="Francês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Tele Boston
+https://tv2.fastcast4u.com:3238/live/radiotelebostonlive.m3u8
+#EXTINF:-1 tvg-id="TelePam.us@SD" tvg-name="Tele Pam" tvg-logo="https://i.ibb.co/xMYMyHh/telepammmm.png" group-title="Francês · Estados Unidos" tvg-language="French" tvg-country="US" idioma="Francês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Tele Pam
+https://watch.haitilive.net/app/2020/telepam/index.fmp4.m3u8
+#EXTINF:-1 tvg-id="TeleMIX.us@SD" tvg-name="TeleMIX" tvg-logo="https://i.ibb.co/HpX99Ks/unnamed.jpg" group-title="Francês · Estados Unidos" tvg-language="French" tvg-country="US" idioma="Francês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",TeleMIX
+https://haititivi.com/haiti/telemix1/index.m3u8
+#EXTINF:-1 tvg-id="WalkerTexasRanger.us@France" tvg-name="Walker Texas Ranger" tvg-logo="https://i.imgur.com/0N7EhuD.png" group-title="Francês · Estados Unidos" tvg-language="French" tvg-country="US" idioma="Francês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Walker Texas Ranger
+https://jmp2.uk/plu-635659445b4c4700076d2ad1.m3u8
+#EXTINF:-1 tvg-id="Savoirmedia.ca@CFTUDT" tvg-name="Savoir media" group-title="Francês · Canadá" tvg-language="French" tvg-country="CA" idioma="Francês" pais="Canadá" tipo="comunitario" fonte="nexonic",Savoir media
+https://hls.savoir.media/live/stream.m3u8
+#EXTINF:-1 tvg-id="StingrayClassica.ca@SD" tvg-name="Stingray Classica" group-title="Francês · Canadá" tvg-language="French" tvg-country="CA" idioma="Francês" pais="Canadá" tipo="comunitario" fonte="nexonic",Stingray Classica
+https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CFHDDT" tvg-name="Ici Radio-Canada Tele" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/SRC-TV.svg/960px-SRC-TV.svg.png" group-title="Francês · Canadá" tvg-language="French" tvg-country="CA" idioma="Francês" pais="Canadá" tipo="comunitario" fonte="nexonic",Ici Radio-Canada Tele
+https://amdici.akamaized.net/hls/live/873426/ICI-Live-Stream/master.m3u8
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CBFTDT" tvg-name="Ici Radio-Canada Tele (CBFT-DT)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/SRC-TV.svg/960px-SRC-TV.svg.png" group-title="Francês · Canadá" tvg-language="French" tvg-country="CA" idioma="Francês" pais="Canadá" tipo="comunitario" fonte="nexonic",Ici Radio-Canada Tele (CBFT-DT)
+https://rcavlive-dai.akamaized.net/hls/live/696614/cancbftprem/master.m3u8
+#EXTINF:-1 tvg-id="LegislativeAssemblyofOntario.ca@SD" tvg-name="Legislative Assembly of Ontario" tvg-logo="https://i.imgur.com/n24MrsX.png" group-title="Francês · Canadá" tvg-language="French" tvg-country="CA" idioma="Francês" pais="Canadá" tipo="comunitario" fonte="nexonic",Legislative Assembly of Ontario
+https://origin-http-delivery.isilive.ca/live/_definst_/ontla/house-fr/playlist.m3u8
+#EXTINF:-1 tvg-id="MontrealGreekTV.ca@SD" tvg-name="Montreal Greek TV" tvg-logo="https://i.imgur.com/Y5YnUit.png" group-title="Francês · Canadá" tvg-language="French" tvg-country="CA" idioma="Francês" pais="Canadá" tipo="comunitario" fonte="nexonic",Montreal Greek TV
+http://live.greektv.ca/hls1/greektv.m3u8
+#EXTINF:-1 tvg-id="NatureTime.ca@France" tvg-name="NatureTime" tvg-logo="https://i.imgur.com/72JmyjM.png" group-title="Francês · Canadá" tvg-language="French" tvg-country="CA" idioma="Francês" pais="Canadá" tipo="comunitario" fonte="nexonic",NatureTime
+https://bamusa-naturetime-emea-fra-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="RadioTeleEvangileSansLimite.ca@SD" tvg-name="Radio Tele Evangile Sans Limite" tvg-logo="https://i.imgur.com/CL32kFA.png" group-title="Francês · Canadá" tvg-language="French" tvg-country="CA" idioma="Francês" pais="Canadá" tipo="comunitario" fonte="nexonic",Radio Tele Evangile Sans Limite
+https://5790d294af2dc.streamlock.net/8124/8124/chunklist.m3u8
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CBAFTDT" tvg-name="Ici Radio-Canada Tele CBAFT-DT" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png" group-title="Francês · Canadá" tvg-language="French" tvg-country="CA" idioma="Francês" pais="Canadá" tipo="comunitario" fonte="iptv-org",Ici Radio-Canada Tele CBAFT-DT
+https://rcavlive.akamaized.net/hls/live/704014/cancbaft/master.m3u8
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CBKFTDT" tvg-name="Ici Radio-Canada Tele CBKFT-DT" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png" group-title="Francês · Canadá" tvg-language="French" tvg-country="CA" idioma="Francês" pais="Canadá" tipo="comunitario" fonte="iptv-org",Ici Radio-Canada Tele CBKFT-DT
+https://rcavlive.akamaized.net/hls/live/704019/cancbkft/master.m3u8
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CBLFTDT" tvg-name="Ici Radio-Canada Tele CBLFT-DT" tvg-logo="https://i.imgur.com/1f798e8.png" group-title="Francês · Canadá" tvg-language="French" tvg-country="CA" idioma="Francês" pais="Canadá" tipo="comunitario" fonte="iptv-org",Ici Radio-Canada Tele CBLFT-DT
+https://rcavlive.akamaized.net/hls/live/704022/cancblft/master.m3u8
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CBOFTDT" tvg-name="Ici Radio-Canada Tele CBOFT-DT" tvg-logo="https://i.imgur.com/373Y8Py.png" group-title="Francês · Canadá" tvg-language="French" tvg-country="CA" idioma="Francês" pais="Canadá" tipo="comunitario" fonte="iptv-org",Ici Radio-Canada Tele CBOFT-DT
+https://rcavlive.akamaized.net/hls/live/664046/cancboft/master.m3u8
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CBUFTDT" tvg-name="Ici Radio-Canada Tele CBUFT-DT" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png" group-title="Francês · Canadá" tvg-language="French" tvg-country="CA" idioma="Francês" pais="Canadá" tipo="comunitario" fonte="iptv-org",Ici Radio-Canada Tele CBUFT-DT
+https://rcavlive.akamaized.net/hls/live/704017/cancbuft/master.m3u8
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CBVTDT" tvg-name="Ici Radio-Canada Tele CBVT-DT" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png" group-title="Francês · Canadá" tvg-language="French" tvg-country="CA" idioma="Francês" pais="Canadá" tipo="comunitario" fonte="iptv-org",Ici Radio-Canada Tele CBVT-DT
+https://rcavlive.akamaized.net/hls/live/664045/cancbvt/master.m3u8
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CBWFTDT" tvg-name="Ici Radio-Canada Tele CBWFT-DT" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png" group-title="Francês · Canadá" tvg-language="French" tvg-country="CA" idioma="Francês" pais="Canadá" tipo="comunitario" fonte="iptv-org",Ici Radio-Canada Tele CBWFT-DT
+https://rcavlive.akamaized.net/hls/live/704018/cancbwft/master.m3u8
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CBXFTDT" tvg-name="Ici Radio-Canada Tele CBXFT-DT" tvg-logo="https://i.imgur.com/xN4Valg.png" group-title="Francês · Canadá" tvg-language="French" tvg-country="CA" idioma="Francês" pais="Canadá" tipo="comunitario" fonte="iptv-org",Ici Radio-Canada Tele CBXFT-DT
+https://rcavlive.akamaized.net/hls/live/704020/cancbxft/master.m3u8
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CJBRDT" tvg-name="Ici Radio-Canada Tele CJBR-DT" tvg-logo="https://i.imgur.com/1B3d8Jc.png" group-title="Francês · Canadá" tvg-language="French" tvg-country="CA" idioma="Francês" pais="Canadá" tipo="comunitario" fonte="iptv-org",Ici Radio-Canada Tele CJBR-DT
+https://rcavlive.akamaized.net/hls/live/704024/cancjbr/master.m3u8
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CKSHDT" tvg-name="Ici Radio-Canada Tele CKSH-DT" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png" group-title="Francês · Canadá" tvg-language="French" tvg-country="CA" idioma="Francês" pais="Canadá" tipo="comunitario" fonte="iptv-org",Ici Radio-Canada Tele CKSH-DT
+https://rcavlive.akamaized.net/hls/live/704016/cancksh/master.m3u8
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CKTMDT" tvg-name="Ici Radio-Canada Tele CKTM-DT" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png" group-title="Francês · Canadá" tvg-language="French" tvg-country="CA" idioma="Francês" pais="Canadá" tipo="comunitario" fonte="iptv-org",Ici Radio-Canada Tele CKTM-DT
+https://rcavlive.akamaized.net/hls/live/704021/cancktm/master.m3u8
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CKTVDT" tvg-name="Ici Radio-Canada Tele CKTV-DT" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png" group-title="Francês · Canadá" tvg-language="French" tvg-country="CA" idioma="Francês" pais="Canadá" tipo="comunitario" fonte="iptv-org",Ici Radio-Canada Tele CKTV-DT
+https://rcavlive.akamaized.net/hls/live/704023/cancktv/master.m3u8
+#EXTINF:-1 tvg-id="IciRDI.ca@SD" tvg-name="Ici RDI" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/ICI_RDI_logo.svg/960px-ICI_RDI_logo.svg.png" group-title="Francês · Canadá" tvg-language="French" tvg-country="CA" idioma="Francês" pais="Canadá" tipo="comunitario" fonte="iptv-org",Ici RDI
+https://rcavlive.akamaized.net/hls/live/704026/canrdi/master.m3u8
+#EXTINF:-1 tvg-id="LCN.ca@SD" tvg-name="LCN" tvg-logo="https://i.imgur.com/iKDLgOG.png" group-title="Francês · Canadá" tvg-language="French" tvg-country="CA" idioma="Francês" pais="Canadá" tipo="comunitario" fonte="iptv-org",LCN
+https://tvalive.akamaized.net/hls/live/2014213/tvan01/tvan01.m3u8
+#EXTINF:-1 tvg-id="TV5QuebecCanada.ca@SD" tvg-name="TV5 Quebec Canada" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/TV5_%28logo%29.svg/960px-TV5_%28logo%29.svg.png" group-title="Francês · Canadá" tvg-language="French" tvg-country="CA" idioma="Francês" pais="Canadá" tipo="comunitario" fonte="iptv-org",TV5 Quebec Canada
+http://23.133.220.149/TV5/index.m3u8
+#EXTINF:-1 tvg-id="TV5Unis.ca@HD" tvg-name="TV5 Unis" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/3a/TV5_Unis.svg" group-title="Francês · Canadá" tvg-language="French" tvg-country="CA" idioma="Francês" pais="Canadá" tipo="comunitario" fonte="iptv-org",TV5 Unis
+http://23.133.220.149/Unis_TV/index.m3u8
+#EXTINF:-1 tvg-id="TVA.ca@CFTMDT" tvg-name="TVA (Canada) CFTM-DT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/TVA_logo_2020.svg/960px-TVA_logo_2020.svg.png" group-title="Francês · Canadá" tvg-language="French" tvg-country="CA" idioma="Francês" pais="Canadá" tipo="comunitario" fonte="iptv-org",TVA (Canada) CFTM-DT
+https://tvalive-dai01.akamaized.net/Content/HLS/Live/channel(575b93c5-be31-ee34-6285-14620fd14048)/index.m3u8
+#EXTINF:-1 tvg-id="BAMTV.be@SD" tvg-name="BAM-TV" group-title="Francês · Bélgica" tvg-language="French" tvg-country="BE" idioma="Francês" pais="Bélgica" tipo="comunitario" fonte="nexonic",BAM-TV
+https://bamlive.tv/hls/bamtv.m3u8
+#EXTINF:-1 tvg-id="FunVision.be@SD" tvg-name="Fun Vision" group-title="Francês · Bélgica" tvg-language="French" tvg-country="BE" idioma="Francês" pais="Bélgica" tipo="comunitario" fonte="nexonic",Fun Vision
+https://funradiovisionhd.vedge.infomaniak.com/livecast/ik:funradiovisionhd/manifest.m3u8
+#EXTINF:-1 tvg-id="Matele.be@SD" tvg-name="Matele" group-title="Francês · Bélgica" tvg-language="French" tvg-country="BE" idioma="Francês" pais="Bélgica" tipo="comunitario" fonte="nexonic",Matele
+https://live.matele.be/hls/live.m3u8
+#EXTINF:-1 tvg-id="ACTV.be@SD" tvg-name="ACTV" tvg-logo="https://files.catbox.moe/8v2y8m.png" group-title="Francês · Bélgica" tvg-language="French" tvg-country="BE" idioma="Francês" pais="Bélgica" tipo="comunitario" fonte="nexonic",ACTV
+https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/4db788c7/index.m3u8
+#EXTINF:-1 tvg-id="Bouke.be@SD" tvg-name="Bouke" tvg-logo="https://i.imgur.com/STLavel.png" group-title="Francês · Bélgica" tvg-language="French" tvg-country="BE" idioma="Francês" pais="Bélgica" tipo="comunitario" fonte="nexonic",Bouke
+https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/e1ccc6aa/index.m3u8
+#EXTINF:-1 tvg-id="BX1.be@SD" tvg-name="BX1" tvg-logo="https://i.imgur.com/0OkSa6c.png" group-title="Francês · Bélgica" tvg-language="French" tvg-country="BE" idioma="Francês" pais="Bélgica" tipo="comunitario" fonte="nexonic",BX1
+https://59959724487e3.streamlock.net/stream/live/playlist.m3u8
+#EXTINF:-1 tvg-id="EbS.be@SD" tvg-name="EbS" tvg-logo="https://i.imgur.com/DIIRPNN.png" group-title="Francês · Bélgica" tvg-language="French" tvg-country="BE" idioma="Francês" pais="Bélgica" tipo="comunitario" fonte="nexonic",EbS
+https://streams.prd.commavservices.eu/live/ebs/index.m3u8
+#EXTINF:-1 tvg-id="TeleMB.be@SD" tvg-name="Tele MB" tvg-logo="https://i.imgur.com/XAggjM4.png" group-title="Francês · Bélgica" tvg-language="French" tvg-country="BE" idioma="Francês" pais="Bélgica" tipo="comunitario" fonte="nexonic",Tele MB
+https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/d14f1e64/index.m3u8
+#EXTINF:-1 tvg-id="Telesambre.be@SD" tvg-name="Telesambre" tvg-logo="https://i.imgur.com/TuIAkA3.png" group-title="Francês · Bélgica" tvg-language="French" tvg-country="BE" idioma="Francês" pais="Bélgica" tipo="comunitario" fonte="nexonic",Telesambre
+https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/2f00284b/index.m3u8
+#EXTINF:-1 tvg-id="TVLux.be@SD" tvg-name="TV Lux" tvg-logo="https://i.imgur.com/ljbdWkC.png" group-title="Francês · Bélgica" tvg-language="French" tvg-country="BE" idioma="Francês" pais="Bélgica" tipo="comunitario" fonte="nexonic",TV Lux
+https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/764748cd/index.m3u8
+#EXTINF:-1 tvg-id="BelRTL.be@SD" tvg-name="Bel RTL" tvg-logo="https://i.imgur.com/0DUprIW.png" group-title="Francês · Bélgica" tvg-language="French" tvg-country="BE" idioma="Francês" pais="Bélgica" tipo="comunitario" fonte="iptv-org",Bel RTL
+https://bel-live-hls.akamaized.net/hls/live/2038650/BEL-Live-HLS/master.m3u8
+#EXTINF:-1 tvg-id="Bruzz.be@SD" tvg-name="Bruzz" tvg-logo="https://i.imgur.com/OYlYidF.png" group-title="Francês · Bélgica" tvg-language="French" tvg-country="BE" idioma="Francês" pais="Bélgica" tipo="comunitario" fonte="iptv-org",Bruzz
+https://hls-origin01-bruzz.cdn02.rambla.be/main/adliveorigin-bruzz/_definst_/V3n5YY.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="CanalZ.be@SD" tvg-name="Canal Z" tvg-logo="https://i.imgur.com/qtiGLzZ.png" group-title="Francês · Bélgica" tvg-language="French" tvg-country="BE" idioma="Francês" pais="Bélgica" tipo="comunitario" fonte="iptv-org",Canal Z
+https://d1hz1p2gea2zy4.cloudfront.net/live/rmgtv/RMG-TRENDSZFR-LIVE/index.m3u8
+#EXTINF:-1 tvg-id="CanalZoom.be@SD" tvg-name="Canal Zoom" tvg-logo="https://i.imgur.com/JUNP8Rx.png" group-title="Francês · Bélgica" tvg-language="French" tvg-country="BE" idioma="Francês" pais="Bélgica" tipo="comunitario" fonte="iptv-org",Canal Zoom
+https://tvlocales-live.freecaster.com/live/95d2e3af-5ab8-45a9-9dc9-f544d006b5d5/95d2e3af-5ab8-45a9-9dc9-f544d006b5d5.isml/master.m3u8
+#EXTINF:-1 tvg-id="JapanimTV.be@SD" tvg-name="JapanimTV" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/6b97e19f-4243-4d48-b794-ff8cf54d795f-profile_image-300x300.png" group-title="Francês · Bélgica" tvg-language="French" tvg-country="BE" idioma="Francês" pais="Bélgica" tipo="comunitario" fonte="iptv-org",JapanimTV
+https://foxkidstv.be:3369/stream/play.m3u8
+#EXTINF:-1 tvg-id="LaUne.be@SD" tvg-name="La Une" tvg-logo="https://i.imgur.com/jMwZp7z.png" group-title="Francês · Bélgica" tvg-language="French" tvg-country="BE" idioma="Francês" pais="Bélgica" tipo="comunitario" fonte="iptv-org",La Une
+http://41.205.93.154/LA-UNE/index.m3u8
+#EXTINF:-1 tvg-id="QU4TRELiegeMedia.be@SD" tvg-name="QU4TRE Liege Media" tvg-logo="https://i.imgur.com/GHFuvmZ.png" group-title="Francês · Bélgica" tvg-language="French" tvg-country="BE" idioma="Francês" pais="Bélgica" tipo="comunitario" fonte="iptv-org",QU4TRE Liege Media
+https://tvlocales-live.freecaster.com/rtc/95d2f6ec-22f7-4027-b23d-d5372116b2ad/95d2f6ec-22f7-4027-b23d-d5372116b2ad.isml/master.m3u8
+#EXTINF:-1 tvg-id="RadioContact.be@SD" tvg-name="Radio Contact" tvg-logo="https://i.imgur.com/32mmGvB.png" group-title="Francês · Bélgica" tvg-language="French" tvg-country="BE" idioma="Francês" pais="Bélgica" tipo="comunitario" fonte="iptv-org",Radio Contact
+https://contact-live-hls.akamaized.net/hls/live/2038650/CONTACT-Live-HLS/master.m3u8
+#EXTINF:-1 tvg-id="Tipik.be@SD" tvg-name="Tipik" tvg-logo="https://i.imgur.com/LKLjnrp.png" group-title="Francês · Bélgica" tvg-language="French" tvg-country="BE" idioma="Francês" pais="Bélgica" tipo="comunitario" fonte="iptv-org",Tipik
+http://41.205.93.154/TIPIK/index.m3u8
+#EXTINF:-1 tvg-id="TVLux.be@SD" tvg-name="TV Lux (Belgium)" tvg-logo="https://i.imgur.com/ljbdWkC.png" group-title="Francês · Bélgica" tvg-language="French" tvg-country="BE" idioma="Francês" pais="Bélgica" tipo="comunitario" fonte="iptv-org",TV Lux (Belgium)
+https://tvlocales-live.freecaster.com/tvlux/95d2f632-0780-4ac1-9895-9e50212dd3b6/95d2f632-0780-4ac1-9895-9e50212dd3b6.isml/master.m3u8
+#EXTINF:-1 tvg-id="TVcom.be@SD" tvg-name="TVcom" tvg-logo="https://i.imgur.com/3KuRD19.png" group-title="Francês · Bélgica" tvg-language="French" tvg-country="BE" idioma="Francês" pais="Bélgica" tipo="comunitario" fonte="iptv-org",TVcom
+https://tvlocales-live.freecaster.com/tvcom/95d2f656-ba85-4e13-affc-f1936be1a86d/95d2f656-ba85-4e13-affc-f1936be1a86d.isml/master.m3u8
+#EXTINF:-1 tvg-id="Vedia.be@SD" tvg-name="Vedia" tvg-logo="https://i.imgur.com/7LnH6yu.png" group-title="Francês · Bélgica" tvg-language="French" tvg-country="BE" idioma="Francês" pais="Bélgica" tipo="comunitario" fonte="iptv-org",Vedia
+https://tvlocales-live.freecaster.com/vedia/95d2f480-b0b0-4027-9f4a-057183312305/95d2f480-b0b0-4027-9f4a-057183312305.isml/master.m3u8
+#EXTINF:-1 tvg-id="7Info.ci@SD" tvg-name="7 Info" group-title="Francês · Costa do Marfim" tvg-language="French" tvg-country="CI" idioma="Francês" pais="Costa do Marfim" tipo="comunitario" fonte="nexonic",7 Info
+https://stream.7info.net/live/7info/index.m3u8
+#EXTINF:-1 tvg-id="BenieTV.ci@SD" tvg-name="Benie TV" tvg-logo="https://i.imgur.com/7FXi05e.jpeg" group-title="Francês · Costa do Marfim" tvg-language="French" tvg-country="CI" idioma="Francês" pais="Costa do Marfim" tipo="comunitario" fonte="nexonic",Benie TV
+https://tv.voozmedia.fun/benietv/index.m3u8
+#EXTINF:-1 tvg-id="IvoireChannel.ci@SD" tvg-name="Ivoire Channel" tvg-logo="https://i.imgur.com/gKbNqQv.png" group-title="Francês · Costa do Marfim" tvg-language="French" tvg-country="CI" idioma="Francês" pais="Costa do Marfim" tipo="comunitario" fonte="nexonic",Ivoire Channel
+https://video1.getstreamhosting.com:1936/8244/8244/playlist.m3u8
+#EXTINF:-1 tvg-id="RTVC.ci@SD" tvg-name="RTVC" tvg-logo="https://i.imgur.com/oXuSkHz.png" group-title="Francês · Costa do Marfim" tvg-language="French" tvg-country="CI" idioma="Francês" pais="Costa do Marfim" tipo="comunitario" fonte="nexonic",RTVC
+https://cdn140m.panaccess.com/HLS/RTVC/index.m3u8
+#EXTINF:-1 tvg-id="TVAlBayane.ci@SD" tvg-name="TV Al Bayane" tvg-logo="https://i.imgur.com/Xs9oEG8.png" group-title="Francês · Costa do Marfim" tvg-language="French" tvg-country="CI" idioma="Francês" pais="Costa do Marfim" tipo="comunitario" fonte="nexonic",TV Al Bayane
+https://api.albayane.ci/streams/tv/playlist.m3u8
+#EXTINF:-1 tvg-id="A12TV.ci@SD" tvg-name="A12 TV" tvg-logo="https://i.imgur.com/JgnjgvF.png" group-title="Francês · Costa do Marfim" tvg-language="French" tvg-country="CI" idioma="Francês" pais="Costa do Marfim" tipo="comunitario" fonte="iptv-org",A12 TV
+https://video1.getstreamhosting.com:1936/8250/8250/manifest.m3u8
+#EXTINF:-1 tvg-id="AfroMagicChannel.ci@SD" tvg-name="Afro Magic Channel" tvg-logo="https://i.imgur.com/yQzXErU.png" group-title="Francês · Costa do Marfim" tvg-language="French" tvg-country="CI" idioma="Francês" pais="Costa do Marfim" tipo="comunitario" fonte="iptv-org",Afro Magic Channel
+https://video1.getstreamhosting.com:1936/8306/8306/playlist.m3u8
+#EXTINF:-1 tvg-id="AfrocultureTV.ci@SD" tvg-name="Afroculture TV" tvg-logo="https://i.imgur.com/bjaZ3kO.png" group-title="Francês · Costa do Marfim" tvg-language="French" tvg-country="CI" idioma="Francês" pais="Costa do Marfim" tipo="comunitario" fonte="iptv-org",Afroculture TV
+https://streamtv.cmediahosthosting.net:3836/live/myafroculturelive.m3u8
+#EXTINF:-1 tvg-id="BSTV.ci@SD" tvg-name="BS TV" tvg-logo="https://i.imgur.com/lnTvL1Z.png" group-title="Francês · Costa do Marfim" tvg-language="French" tvg-country="CI" idioma="Francês" pais="Costa do Marfim" tipo="comunitario" fonte="iptv-org",BS TV
+https://strhlslb01.streamakaci.tv/str_ntv_ntv/str_ntv_ntv_multi/playlist.m3u8
+#EXTINF:-1 tvg-id="ChampionTV.ci@SD" tvg-name="Champion TV" tvg-logo="https://i.imgur.com/WjHSrHN.png" group-title="Francês · Costa do Marfim" tvg-language="French" tvg-country="CI" idioma="Francês" pais="Costa do Marfim" tipo="comunitario" fonte="iptv-org",Champion TV
+https://stream.berosat.live/hls/champion-tv/champion-tv.m3u8
+#EXTINF:-1 tvg-id="ExploitsTV.ci@SD" tvg-name="Exploits TV" tvg-logo="https://i.imgur.com/3wC7tSG.jpeg" group-title="Francês · Costa do Marfim" tvg-language="French" tvg-country="CI" idioma="Francês" pais="Costa do Marfim" tipo="comunitario" fonte="iptv-org",Exploits TV
+https://stream.berosat.live/hls/exploits-tv/exploits-tv.m3u8
+#EXTINF:-1 tvg-id="GuideLoveTV.ci@SD" tvg-name="Guide Love TV" tvg-logo="https://i.ibb.co/9gS2Y4G/guidelove-logo.png" group-title="Francês · Costa do Marfim" tvg-language="French" tvg-country="CI" idioma="Francês" pais="Costa do Marfim" tipo="comunitario" fonte="iptv-org",Guide Love TV
+https://video1.getstreamhosting.com:1936/8056/8056/playlist.m3u8
+#EXTINF:-1 tvg-id="LMTVFrench.ci@SD" tvg-name="LM TV French" tvg-logo="https://i.imgur.com/FVnq2cQ.png" group-title="Francês · Costa do Marfim" tvg-language="French" tvg-country="CI" idioma="Francês" pais="Costa do Marfim" tipo="comunitario" fonte="iptv-org",LM TV French
+https://video1.getstreamhosting.com:1936/8282/8282/playlist.m3u8
+#EXTINF:-1 tvg-id="MiracleTVPlus.ci@SD" tvg-name="Miracle TV+" tvg-logo="https://i.imgur.com/AQ60OYO.png" group-title="Francês · Costa do Marfim" tvg-language="French" tvg-country="CI" idioma="Francês" pais="Costa do Marfim" tipo="comunitario" fonte="iptv-org",Miracle TV+
+https://strhlslb01.streamakaci.tv/str_mtv_mtv/str_mtv_multi/playlist.m3u8
+#EXTINF:-1 tvg-id="NovelaChannel.ci@SD" tvg-name="Novela Channel" tvg-logo="https://i.ibb.co/V3pfjfB/novela-channel-telepack.jpg" group-title="Francês · Costa do Marfim" tvg-language="French" tvg-country="CI" idioma="Francês" pais="Costa do Marfim" tipo="comunitario" fonte="iptv-org",Novela Channel
+https://video1.getstreamhosting.com:1936/8284/8284/playlist.m3u8
+#EXTINF:-1 tvg-id="RefletTV.ci@SD" tvg-name="Reflet TV" tvg-logo="https://i.imgur.com/EauXR22.png" group-title="Francês · Costa do Marfim" tvg-language="French" tvg-country="CI" idioma="Francês" pais="Costa do Marfim" tipo="comunitario" fonte="iptv-org",Reflet TV
+https://edge-a3.evrideo.tv/8f37c9f0-fe22-44f4-b64a-76ad11730daf_1000026630_HLS/manifest.m3u8
+#EXTINF:-1 tvg-id="RTI1.ci@SD" tvg-name="RTI 1" tvg-logo="https://i.imgur.com/TybQZQS.png" group-title="Francês · Costa do Marfim" tvg-language="French" tvg-country="CI" idioma="Francês" pais="Costa do Marfim" tipo="comunitario" fonte="iptv-org",RTI 1
+https://video1.getstreamhosting.com:1936/8336/8336/playlist.m3u8
+#EXTINF:-1 tvg-id="SerieMax.ci@SD" tvg-name="Serie Max" tvg-logo="https://i.imgur.com/GaRQXHT.png" group-title="Francês · Costa do Marfim" tvg-language="French" tvg-country="CI" idioma="Francês" pais="Costa do Marfim" tipo="comunitario" fonte="iptv-org",Serie Max
+https://video1.getstreamhosting.com:1936/8330/8330/playlist.m3u8
+#EXTINF:-1 tvg-id="BarakaTelevision.cd@SD" tvg-name="Baraka Television" tvg-logo="https://i.imgur.com/IKXddHN.png" group-title="Francês · República Democrática do Congo" tvg-language="French" tvg-country="CD" idioma="Francês" pais="República Democrática do Congo" tipo="comunitario" fonte="nexonic",Baraka Television
+https://stream.berosat.live:19360/baraka-hd/baraka-hd.m3u8
+#EXTINF:-1 tvg-id="EspoirTV.cd@SD" tvg-name="Espoir TV" tvg-logo="https://i.imgur.com/sBsAHqb.jpeg" group-title="Francês · República Democrática do Congo" tvg-language="French" tvg-country="CD" idioma="Francês" pais="República Democrática do Congo" tipo="comunitario" fonte="nexonic",Espoir TV
+https://stream.berosat.live/hls/espoir-tv-stream/espoir-tv-stream.m3u8
+#EXTINF:-1 tvg-id="EVITV.cd@SD" tvg-name="EVI TV" tvg-logo="https://i.imgur.com/fBc9JSM.png" group-title="Francês · República Democrática do Congo" tvg-language="French" tvg-country="CD" idioma="Francês" pais="República Democrática do Congo" tipo="comunitario" fonte="nexonic",EVI TV
+https://mistserver.evi-tv.com/hls/evi_tv_live/index.m3u8
+#EXTINF:-1 tvg-id="RLPROTV.cd@SD" tvg-name="RL PRO TV" tvg-logo="https://i.imgur.com/PIBtCEN.jpeg" group-title="Francês · República Democrática do Congo" tvg-language="French" tvg-country="CD" idioma="Francês" pais="República Democrática do Congo" tipo="comunitario" fonte="nexonic",RL PRO TV
+https://stream.berosat.live:19360/rlpro-tv/rlpro-tv.m3u8
+#EXTINF:-1 tvg-id="AntenneA.cd@SD" tvg-name="Antenne A" tvg-logo="https://i.imgur.com/tgxrcv7.png" group-title="Francês · República Democrática do Congo" tvg-language="French" tvg-country="CD" idioma="Francês" pais="República Democrática do Congo" tipo="comunitario" fonte="iptv-org",Antenne A
+http://51.254.199.122:8080/antenne_a-plus/index.m3u8
+#EXTINF:-1 tvg-id="BossBrothersTV.cd@SD" tvg-name="Boss Brothers TV" tvg-logo="https://i.imgur.com/rc9MXm5.png" group-title="Francês · República Democrática do Congo" tvg-language="French" tvg-country="CD" idioma="Francês" pais="República Democrática do Congo" tipo="comunitario" fonte="iptv-org",Boss Brothers TV
+http://51.254.199.122:8080/bossbrothersTV/index.m3u8
+#EXTINF:-1 tvg-id="CongoPlanetTelevision.cd@SD" tvg-name="Congo Planet Television" tvg-logo="https://i.imgur.com/9IIIvPf.png" group-title="Francês · República Democrática do Congo" tvg-language="French" tvg-country="CD" idioma="Francês" pais="República Democrática do Congo" tipo="comunitario" fonte="iptv-org",Congo Planet Television
+https://radio.congoplanet.com/Congo_Planet_TV.sdp/Congo_Planet_TV/playlist.m3u8
+#EXTINF:-1 tvg-id="DigitalCongoTV.cd@SD" tvg-name="Digital Congo TV" tvg-logo="https://i.imgur.com/uz2Rsu7.png" group-title="Francês · República Democrática do Congo" tvg-language="French" tvg-country="CD" idioma="Francês" pais="República Democrática do Congo" tipo="comunitario" fonte="iptv-org",Digital Congo TV
+http://51.254.199.122:8080/DigitalCongoTV/index.m3u8
+#EXTINF:-1 tvg-id="Kin24.cd@SD" tvg-name="Kin24" tvg-logo="https://i.imgur.com/Lak10Wo.png" group-title="Francês · República Democrática do Congo" tvg-language="French" tvg-country="CD" idioma="Francês" pais="República Democrática do Congo" tipo="comunitario" fonte="iptv-org",Kin24
+http://51.254.199.122:8080/kin24/index.m3u8
+#EXTINF:-1 tvg-id="LBFDRTV.cd@SD" tvg-name="LBFD RTV" tvg-logo="https://i.imgur.com/buMvLJc.jpeg" group-title="Francês · República Democrática do Congo" tvg-language="French" tvg-country="CD" idioma="Francês" pais="República Democrática do Congo" tipo="comunitario" fonte="iptv-org",LBFD RTV
+https://tnt-television.com/LBFD_RTV/index.m3u8
+#EXTINF:-1 tvg-id="LeMondeen24h.cd@SD" tvg-name="Le Monde en 24h" tvg-logo="https://i.imgur.com/2igwi7g.png" group-title="Francês · República Democrática do Congo" tvg-language="French" tvg-country="CD" idioma="Francês" pais="República Democrática do Congo" tipo="comunitario" fonte="iptv-org",Le Monde en 24h
+https://stream.berosat.live/hls/monde24h-tv-index/monde24h-tv-index.m3u8
+#EXTINF:-1 tvg-id="LollywoodHDTV.cd@SD" tvg-name="Lollywood HD TV" tvg-logo="https://i.imgur.com/fQhrsdr.png" group-title="Francês · República Democrática do Congo" tvg-language="French" tvg-country="CD" idioma="Francês" pais="República Democrática do Congo" tipo="comunitario" fonte="iptv-org",Lollywood HD TV
+https://stream.berosat.live/hls/lollywood-hd/lollywood-hd.m3u8
+#EXTINF:-1 tvg-id="MikubaTV.cd@SD" tvg-name="Mikuba TV" tvg-logo="https://i.imgur.com/yJehCQM.png" group-title="Francês · República Democrática do Congo" tvg-language="French" tvg-country="CD" idioma="Francês" pais="República Democrática do Congo" tipo="comunitario" fonte="iptv-org",Mikuba TV
+http://51.254.199.122:8080/MIKUBATV/index.m3u8
+#EXTINF:-1 tvg-id="ONETV.cd@SD" tvg-name="ONE-TV" tvg-logo="https://i.imgur.com/Wob7gjp.png" group-title="Francês · República Democrática do Congo" tvg-language="French" tvg-country="CD" idioma="Francês" pais="República Democrática do Congo" tipo="comunitario" fonte="iptv-org",ONE-TV
+https://core.live-apc.eu:5443/LiveApp/streams/backup.m3u8
+#EXTINF:-1 tvg-id="PSTVHD.cd@SD" tvg-name="PSTV HD" tvg-logo="https://i.imgur.com/xQlkuAa.png" group-title="Francês · República Democrática do Congo" tvg-language="French" tvg-country="CD" idioma="Francês" pais="República Democrática do Congo" tipo="comunitario" fonte="iptv-org",PSTV HD
+http://51.254.199.122:8080/PSTV/index.m3u8
+#EXTINF:-1 tvg-id="RTNC3.cd@SD" tvg-name="RTNC 3" tvg-logo="https://i.imgur.com/rr9Zsno.jpeg" group-title="Francês · República Democrática do Congo" tvg-language="French" tvg-country="CD" idioma="Francês" pais="República Democrática do Congo" tipo="comunitario" fonte="iptv-org",RTNC 3
+http://51.254.199.122:8080/e-cableRTNC3/index.m3u8
+#EXTINF:-1 tvg-id="RTNC.cd@SD" tvg-name="RTNC" tvg-logo="https://i.imgur.com/oVXO950.jpeg" group-title="Francês · República Democrática do Congo" tvg-language="French" tvg-country="CD" idioma="Francês" pais="República Democrática do Congo" tipo="comunitario" fonte="iptv-org",RTNC
+https://kali.vdopanel.com:3850/live/masterlive.m3u8
+#EXTINF:-1 tvg-id="RTVS1.cd@SD" tvg-name="RTVS1" tvg-logo="https://i.imgur.com/doaZCzy.png" group-title="Francês · República Democrática do Congo" tvg-language="French" tvg-country="CD" idioma="Francês" pais="República Democrática do Congo" tipo="comunitario" fonte="iptv-org",RTVS1
+http://51.254.199.122:8080/RTVS1/index.m3u8
+#EXTINF:-1 tvg-id="LauraDaveMediaTV.cm@SD" tvg-name="Laura Dave Media TV" group-title="Francês · Camarões" tvg-language="French" tvg-country="CM" idioma="Francês" pais="Camarões" tipo="comunitario" fonte="nexonic",Laura Dave Media TV
+https://streaming.lauradavemedia.com/ldm/index.m3u8
+#EXTINF:-1 tvg-id="CAM10TV.cm@SD" tvg-name="CAM 10 TV" tvg-logo="https://i.imgur.com/xspb9uY.png" group-title="Francês · Camarões" tvg-language="French" tvg-country="CM" idioma="Francês" pais="Camarões" tipo="comunitario" fonte="nexonic",CAM 10 TV
+https://stream.it-innov.com/cam10tv/index.m3u8
+#EXTINF:-1 tvg-id="Afrique54TV.cm@SD" tvg-name="Afrique54 TV" tvg-logo="https://i.imgur.com/WIaRpiS.png" group-title="Francês · Camarões" tvg-language="French" tvg-country="CM" idioma="Francês" pais="Camarões" tipo="comunitario" fonte="iptv-org",Afrique54 TV
+https://video1.getstreamhosting.com:1936/8318/8318/playlist.m3u8
+#EXTINF:-1 tvg-id="AfriqueMedia.cm@SD" tvg-name="Afrique Media" tvg-logo="https://i.imgur.com/spQgX7X.png" group-title="Francês · Camarões" tvg-language="French" tvg-country="CM" idioma="Francês" pais="Camarões" tipo="comunitario" fonte="iptv-org",Afrique Media
+#EXTVLCOPT:http-referrer=https://odysee.com
+https://cloud.odysee.live/content/fe06b3cdc9412e359368b2455b6ea5e93856e382/master.m3u8
+#EXTINF:-1 tvg-id="BalafonTV.cm@SD" tvg-name="Balafon TV" tvg-logo="https://i.imgur.com/EqOzhYw.png" group-title="Francês · Camarões" tvg-language="French" tvg-country="CM" idioma="Francês" pais="Camarões" tipo="comunitario" fonte="iptv-org",Balafon TV
+https://broadcasting-channels.com:9044/hls/test.m3u8
+#EXTINF:-1 tvg-id="CRTV.cm@SD" tvg-name="CRTV (Cameroon)" tvg-logo="https://i.imgur.com/cQWNh3L.png" group-title="Francês · Camarões" tvg-language="French" tvg-country="CM" idioma="Francês" pais="Camarões" tipo="comunitario" fonte="iptv-org",CRTV (Cameroon)
+https://10gb1.acangroup.org:1929/crtv/crtv_all/playlist.m3u8
+#EXTINF:-1 tvg-id="CRTVNews.cm@SD" tvg-name="CRTV News" tvg-logo="https://i.imgur.com/5CshVf9.png" group-title="Francês · Camarões" tvg-language="French" tvg-country="CM" idioma="Francês" pais="Camarões" tipo="comunitario" fonte="iptv-org",CRTV News
+https://live1.acangroup.org:1929/publiclive/crtv_news/playlist.m3u8
+#EXTINF:-1 tvg-id="CRTVSportsandEntertainment.cm@SD" tvg-name="CRTV Sports and Entertainment SD" tvg-logo="https://i.imgur.com/DiIei9F.png" group-title="Francês · Camarões" tvg-language="French" tvg-country="CM" idioma="Francês" pais="Camarões" tipo="comunitario" fonte="iptv-org",CRTV Sports and Entertainment SD
+#EXTVLCOPT:http-referrer=https://crtv.cm/live/crtv-sport
+https://live1.acangroup.org:1929/publiclive/crtv_sport/playlist.m3u8
+#EXTINF:-1 tvg-id="DreamChannel.cm@SD" tvg-name="Dream Channel" tvg-logo="https://i.ibb.co/2yCGTLP/download-65.jpg" group-title="Francês · Camarões" tvg-language="French" tvg-country="CM" idioma="Francês" pais="Camarões" tipo="comunitario" fonte="iptv-org",Dream Channel
+https://webtv.dreamtv.cm/memfs/e4f1dd84-8a47-4164-add4-d024efd9a1fa.m3u8
+#EXTINF:-1 tvg-id="ForYouTV.cm@SD" tvg-name="For You TV" tvg-logo="https://i.imgur.com/1oMboXL.png" group-title="Francês · Camarões" tvg-language="French" tvg-country="CM" idioma="Francês" pais="Camarões" tipo="comunitario" fonte="iptv-org",For You TV
+https://stream.az-multimedia.com:3325/live/foryoutvlive.m3u8
+#EXTINF:-1 tvg-id="KemetTV.cm@SD" tvg-name="Kemet TV" tvg-logo="https://i.imgur.com/NZ0YqOb.jpeg" group-title="Francês · Camarões" tvg-language="French" tvg-country="CM" idioma="Francês" pais="Camarões" tipo="comunitario" fonte="iptv-org",Kemet TV
+https://kemettv.cm/memfs/4e7fb105-9f92-4e8d-a7cd-09923f17a577.m3u8
+#EXTINF:-1 tvg-id="MyTVChannel.cm@SD" tvg-name="My TV Channel" tvg-logo="https://i.imgur.com/vh2373L.png" group-title="Francês · Camarões" tvg-language="French" tvg-country="CM" idioma="Francês" pais="Camarões" tipo="comunitario" fonte="iptv-org",My TV Channel
+http://connectiktv.ddns.net:5000/mytvchannel/@mytvchannel/playlist.m3u8
+#EXTINF:-1 tvg-id="PanafricanMediaTV.cm@SD" tvg-name="Panafrican Media TV" tvg-logo="https://i.imgur.com/wneSSYM.png" group-title="Francês · Camarões" tvg-language="French" tvg-country="CM" idioma="Francês" pais="Camarões" tipo="comunitario" fonte="iptv-org",Panafrican Media TV
+https://live20.bozztv.com/giatv/giatv-pmtv/pmtv/playlist.m3u8
+#EXTINF:-1 tvg-id="PlayTV.cm@SD" tvg-name="Play TV (Cameroon)" tvg-logo="https://i.imgur.com/1dmBqpf.png" group-title="Francês · Camarões" tvg-language="French" tvg-country="CM" idioma="Francês" pais="Camarões" tipo="comunitario" fonte="iptv-org",Play TV (Cameroon)
+http://connectiktv.ddns.net:5000/playtv/@playtv/playlist.m3u8
+#EXTINF:-1 tvg-id="PLEXTV.cm@SD" tvg-name="PLEX TV" tvg-logo="https://i.ibb.co/H4VktvG/Plex-TV-237.jpg" group-title="Francês · Camarões" tvg-language="French" tvg-country="CM" idioma="Francês" pais="Camarões" tipo="comunitario" fonte="iptv-org",PLEX TV
+http://connectiktv.ddns.net:5000/plextv/@plextv/playlist.m3u8
+#EXTINF:-1 tvg-id="TR24Television.cm@SD" tvg-name="TR24 Television" tvg-logo="https://i.ibb.co/fQrBY1M/tr24-telepack.jpg" group-title="Francês · Camarões" tvg-language="French" tvg-country="CM" idioma="Francês" pais="Camarões" tipo="comunitario" fonte="iptv-org",TR24 Television
+https://stream.it-innov.com/tr24/index.m3u8
+#EXTINF:-1 tvg-id="A2iMusic.sn@SD" tvg-name="A2i Music" tvg-logo="https://i.imgur.com/Fykhzxh.jpg" group-title="Francês · Senegal" tvg-language="French" tvg-country="SN" idioma="Francês" pais="Senegal" tipo="comunitario" fonte="nexonic",A2i Music
+https://stream.sen-gt.com/A2iMusic/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="A2iReligion.sn@SD" tvg-name="A2i Religion" tvg-logo="https://i.imgur.com/54WrwyN.jpg" group-title="Francês · Senegal" tvg-language="French" tvg-country="SN" idioma="Francês" pais="Senegal" tipo="comunitario" fonte="nexonic",A2i Religion
+https://stream.sen-gt.com/A2iReligion/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="AhlouSunnahTV.sn@SD" tvg-name="Ahlou Sunnah TV" tvg-logo="https://sunnahmediagroupe.com/logo.webp" group-title="Francês · Senegal" tvg-language="French" tvg-country="SN" idioma="Francês" pais="Senegal" tipo="comunitario" fonte="nexonic",Ahlou Sunnah TV
+https://tv.sunnahmediagroupe.com/index.m3u8
+#EXTINF:-1 tvg-id="GMSTV.sn@SD" tvg-name="GMS TV" tvg-logo="https://i.imgur.com/Ue02CIH.png" group-title="Francês · Senegal" tvg-language="French" tvg-country="SN" idioma="Francês" pais="Senegal" tipo="comunitario" fonte="nexonic",GMS TV
+https://acasmedia6.acangroup.org/gmstv/gmstv_output/playlist.m3u8
+#EXTINF:-1 tvg-id="LougaTV.sn@SD" tvg-name="Louga TV" tvg-logo="https://i.ibb.co/xXZ5kFy/unnamed.jpg" group-title="Francês · Senegal" tvg-language="French" tvg-country="SN" idioma="Francês" pais="Senegal" tipo="comunitario" fonte="nexonic",Louga TV
+https://stream.sen-gt.com/Mbacke/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="SenJeunesTV.sn@SD" tvg-name="SenJeunes TV" tvg-logo="https://i.imgur.com/MeCSPsI.jpg" group-title="Francês · Senegal" tvg-language="French" tvg-country="SN" idioma="Francês" pais="Senegal" tipo="comunitario" fonte="nexonic",SenJeunes TV
+https://stream.sen-gt.com/senjeunestv/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="A2iNaija.sn@SD" tvg-name="A2i Naija" tvg-logo="https://i.imgur.com/yq7ghPE.jpg" group-title="Francês · Senegal" tvg-language="French" tvg-country="SN" idioma="Francês" pais="Senegal" tipo="comunitario" fonte="iptv-org",A2i Naija
+https://stream.sen-gt.com/A2iNaija/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="AmaniTV.sn@SD" tvg-name="Amani TV" tvg-logo="https://i.imgur.com/0cY4K7G.png" group-title="Francês · Senegal" tvg-language="French" tvg-country="SN" idioma="Francês" pais="Senegal" tipo="comunitario" fonte="iptv-org",Amani TV
+https://goccn.cloud/hls/amanitv/index.m3u8
+#EXTINF:-1 tvg-id="ChabibaTV.sn@SD" tvg-name="Chabiba TV" tvg-logo="https://i.imgur.com/qVTOklV.png" group-title="Francês · Senegal" tvg-language="French" tvg-country="SN" idioma="Francês" pais="Senegal" tipo="comunitario" fonte="iptv-org",Chabiba TV
+https://endour.net/hls/RUgLAPCbPdF5oPSTX2Hvl/index.m3u8
+#EXTINF:-1 tvg-id="CNMTV.sn@SD" tvg-name="CNM TV" tvg-logo="https://i.ibb.co/0cfdGKv/1630802325205.jpg" group-title="Francês · Senegal" tvg-language="French" tvg-country="SN" idioma="Francês" pais="Senegal" tipo="comunitario" fonte="iptv-org",CNM TV
+https://stream.sen-gt.com/cnmtv/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="Diaspora24.sn@SD" tvg-name="Diaspora 24" tvg-logo="https://i.imgur.com/4devfx1.png" group-title="Francês · Senegal" tvg-language="French" tvg-country="SN" idioma="Francês" pais="Senegal" tipo="comunitario" fonte="iptv-org",Diaspora 24
+https://vdo3.pro-fhi.net:3218/stream/play.m3u8
+#EXTINF:-1 tvg-id="OneNationTV.sn@SD" tvg-name="One Nation TV" tvg-logo="https://i.imgur.com/RGHbkZU.png" group-title="Francês · Senegal" tvg-language="French" tvg-country="SN" idioma="Francês" pais="Senegal" tipo="comunitario" fonte="iptv-org",One Nation TV
+https://endour.net/hls/One_nationtv/index.m3u8
+#EXTINF:-1 tvg-id="SenewebTV.sn@SD" tvg-name="Seneweb TV" tvg-logo="https://i.imgur.com/i9P2qjs.png" group-title="Francês · Senegal" tvg-language="French" tvg-country="SN" idioma="Francês" pais="Senegal" tipo="comunitario" fonte="iptv-org",Seneweb TV
+https://vdo2.pro-fhi.net:3297/stream/play.m3u8
+#EXTINF:-1 tvg-id="SunuLabelTV.sn@SD" tvg-name="SunuLabel TV" tvg-logo="https://i.imgur.com/Ibp7IBk.jpeg" group-title="Francês · Senegal" tvg-language="French" tvg-country="SN" idioma="Francês" pais="Senegal" tipo="comunitario" fonte="iptv-org",SunuLabel TV
+https://live3.acangroup.org:1929/publiclive/sunulabel/playlist.m3u8
+#EXTINF:-1 tvg-id="TeleMusikSenegal.sn@SD" tvg-name="TeleMusik Senegal" tvg-logo="https://i.imgur.com/dPAPLsd.png" group-title="Francês · Senegal" tvg-language="French" tvg-country="SN" idioma="Francês" pais="Senegal" tipo="comunitario" fonte="iptv-org",TeleMusik Senegal
+https://58c04fb1d143f.streamlock.net/rezopropartner_1_live/rezopropartner_1_live/playlist.m3u8
+#EXTINF:-1 tvg-id="Carac1.ch@SD" tvg-name="Carac 1" tvg-logo="https://i.imgur.com/TSc35U6.png" group-title="Francês · Suíça" tvg-language="French" tvg-country="CH" idioma="Francês" pais="Suíça" tipo="comunitario" fonte="nexonic",Carac 1
+https://edge13.vedge.infomaniak.com/livecast/ik:event/manifest.m3u8
+#EXTINF:-1 tvg-id="Carac2.ch@SD" tvg-name="Carac 2" tvg-logo="https://i.imgur.com/hCoIPen.png" group-title="Francês · Suíça" tvg-language="French" tvg-country="CH" idioma="Francês" pais="Suíça" tipo="comunitario" fonte="nexonic",Carac 2
+https://onefmmd.vedge.infomaniak.com/livecast/ik:onefmmd/manifest.m3u8
+#EXTINF:-1 tvg-id="Carac3.ch@SD" tvg-name="Carac 3" tvg-logo="https://i.imgur.com/C4e8cjt.png" group-title="Francês · Suíça" tvg-language="French" tvg-country="CH" idioma="Francês" pais="Suíça" tipo="comunitario" fonte="nexonic",Carac 3
+https://lfmmd.vedge.infomaniak.com/livecast/smil:lfmmd.smil/manifest.m3u8
+#EXTINF:-1 tvg-id="Carac4.ch@SD" tvg-name="Carac 4" tvg-logo="https://i.imgur.com/Dj5LPy3.png" group-title="Francês · Suíça" tvg-language="French" tvg-country="CH" idioma="Francês" pais="Suíça" tipo="comunitario" fonte="nexonic",Carac 4
+https://edge17.vedge.infomaniak.com/livecast/ik:compack_media_1/playlist.m3u8
+#EXTINF:-1 tvg-id="Carac5.ch@SD" tvg-name="Carac 5" tvg-logo="https://i.imgur.com/0D4CvYp.png" group-title="Francês · Suíça" tvg-language="French" tvg-country="CH" idioma="Francês" pais="Suíça" tipo="comunitario" fonte="nexonic",Carac 5
+https://lfmmd.vedge.infomaniak.com/livecast/ik:carac5/manifest.m3u8
+#EXTINF:-1 tvg-id="MaxTV.ch@SD" tvg-name="Max TV" tvg-logo="https://i.imgur.com/13PjEk8.png" group-title="Francês · Suíça" tvg-language="French" tvg-country="CH" idioma="Francês" pais="Suíça" tipo="comunitario" fonte="nexonic",Max TV
+https://cdn.katapy.io/cache/stream/katapytv/dieu/playlist.m3u8
+#EXTINF:-1 tvg-id="TVM3.ch@SD" tvg-name="TVM 3" tvg-logo="https://i.imgur.com/zNJlFMg.png" group-title="Francês · Suíça" tvg-language="French" tvg-country="CH" idioma="Francês" pais="Suíça" tipo="comunitario" fonte="nexonic",TVM 3
+https://livevideo.infomaniak.com/streaming/livecast/tvm3/playlist.m3u8
+#EXTINF:-1 tvg-id="Canal9.ch@SD" tvg-name="Canal 9" tvg-logo="https://i.imgur.com/TNciMh2.png" group-title="Francês · Suíça" tvg-language="French" tvg-country="CH" idioma="Francês" pais="Suíça" tipo="comunitario" fonte="iptv-org",Canal 9
+https://livehd.vedge.infomaniak.com/livecast/livehd/master.m3u8
+#EXTINF:-1 tvg-id="Couleur3.ch@SD" tvg-name="Couleur 3" tvg-logo="https://i.imgur.com/VOIwYYd.png" group-title="Francês · Suíça" tvg-language="French" tvg-country="CH" idioma="Francês" pais="Suíça" tipo="comunitario" fonte="iptv-org",Couleur 3
+https://visualradio-rts-couleur3-d.akamaized.net/out/v1/6a1472634ad745f59a9e63ee8adbbc00/index.m3u8
+#EXTINF:-1 tvg-id="LemanBleu.ch@SD" tvg-name="Leman Bleu" tvg-logo="https://i.imgur.com/6ijbSTr.png" group-title="Francês · Suíça" tvg-language="French" tvg-country="CH" idioma="Francês" pais="Suíça" tipo="comunitario" fonte="iptv-org",Leman Bleu
+http://livevideo.infomaniak.com/streaming/livecast/naxoo/playlist.m3u8
+#EXTINF:-1 tvg-id="RhoneTV.ch@SD" tvg-name="Rhone TV" tvg-logo="https://i.imgur.com/YyXJaBN.png" group-title="Francês · Suíça" tvg-language="French" tvg-country="CH" idioma="Francês" pais="Suíça" tipo="comunitario" fonte="iptv-org",Rhone TV
+https://edge14.vedge.infomaniak.com/livecast/ik:rhonetv/manifest.m3u8
+#EXTINF:-1 tvg-id="RTS1.ch@SD" tvg-name="RTS 1 (Switzerland)" tvg-logo="https://i.imgur.com/OP5lHv9.png" group-title="Francês · Suíça" tvg-language="French" tvg-country="CH" idioma="Francês" pais="Suíça" tipo="comunitario" fonte="iptv-org",RTS 1 (Switzerland)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rts_un/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="RTSInfo.ch@SD" tvg-name="RTS Info" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/switzerland/rts-info-ch.png" group-title="Francês · Suíça" tvg-language="French" tvg-country="CH" idioma="Francês" pais="Suíça" tipo="comunitario" fonte="iptv-org",RTS Info
+https://rtsinfo-d.akamaized.net/out/v1/2b7ae2e1ba3f43c6aba15bced153baf5/index.m3u8
+#EXTINF:-1 tvg-id="BeninWebTV.bj@SD" tvg-name="Benin Web TV" group-title="Francês · Benin" tvg-language="French" tvg-country="BJ" idioma="Francês" pais="Benin" tipo="comunitario" fonte="nexonic",Benin Web TV
+https://stream.beninwebtv.bj/2/live/stream.m3u8
+#EXTINF:-1 tvg-id="DaabaaruTV.bj@SD" tvg-name="Daabaaru TV" group-title="Francês · Benin" tvg-language="French" tvg-country="BJ" idioma="Francês" pais="Benin" tipo="comunitario" fonte="nexonic",Daabaaru TV
+https://tv.daabaaru.bj/hls/live.m3u8
+#EXTINF:-1 tvg-id="DigitalChannel.bj@SD" tvg-name="Digital Channel" group-title="Francês · Benin" tvg-language="French" tvg-country="BJ" idioma="Francês" pais="Benin" tipo="comunitario" fonte="nexonic",Digital Channel
+https://stream.digitalchannel.bj/live/ds_64de185c18c9d786a760f01e0e592348.m3u8
+#EXTINF:-1 tvg-id="ICONETV.bj@SD" tvg-name="ICONE TV" group-title="Francês · Benin" tvg-language="French" tvg-country="BJ" idioma="Francês" pais="Benin" tipo="comunitario" fonte="nexonic",ICONE TV
+https://lecteur.iconetv.bj/hls/live/streamafrika.m3u8
+#EXTINF:-1 tvg-id="TVCBenin.bj@SD" tvg-name="TVC Benin" group-title="Francês · Benin" tvg-language="French" tvg-country="BJ" idioma="Francês" pais="Benin" tipo="comunitario" fonte="nexonic",TVC Benin
+https://live.tvcbenin.com/direct/729c37a1d3319ee21991227b1f84c687.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="EdenTV.bj@SD" tvg-name="Eden TV" tvg-logo="https://i.imgur.com/4ClnG0x.png" group-title="Francês · Benin" tvg-language="French" tvg-country="BJ" idioma="Francês" pais="Benin" tipo="comunitario" fonte="nexonic",Eden TV
+https://rtmp.edentv.bj/hls/stream.m3u8
+#EXTINF:-1 tvg-id="LeNouveauManagerTV.bj@SD" tvg-name="Le Nouveau Manager TV" tvg-logo="https://i.imgur.com/pEoOtEf.jpeg" group-title="Francês · Benin" tvg-language="French" tvg-country="BJ" idioma="Francês" pais="Benin" tipo="comunitario" fonte="nexonic",Le Nouveau Manager TV
+https://lnmlive.com/live/lnmtv.m3u8
+#EXTINF:-1 tvg-id="BeninTVJunior.bj@SD" tvg-name="Benin TV Junior" tvg-logo="https://i.imgur.com/bWxjtuJ.png" group-title="Francês · Benin" tvg-language="French" tvg-country="BJ" idioma="Francês" pais="Benin" tipo="comunitario" fonte="iptv-org",Benin TV Junior
+https://srtblive.streamakaci.tv/ortb/ortb2-multi/playlist_dvr.m3u8
+#EXTINF:-1 tvg-id="HC2TV.bj@SD" tvg-name="HC2 TV" tvg-logo="https://i.imgur.com/CV38429.jpeg" group-title="Francês · Benin" tvg-language="French" tvg-country="BJ" idioma="Francês" pais="Benin" tipo="comunitario" fonte="iptv-org",HC2 TV
+https://stream.hc2tv.bj/2/live/stream.m3u8
+#EXTINF:-1 tvg-id="KassouaTV.bj@SD" tvg-name="KassouaTV" tvg-logo="https://i.imgur.com/EfX3HNG.png" group-title="Francês · Benin" tvg-language="French" tvg-country="BJ" idioma="Francês" pais="Benin" tipo="comunitario" fonte="iptv-org",KassouaTV
+https://playtv4k.live/live/kassouatv/index.m3u8
+#EXTINF:-1 tvg-id="ORTBTV.bj@SD" tvg-name="ORTB TV (1080i)" tvg-logo="https://i.imgur.com/o6zAR88.png" group-title="Francês · Benin" tvg-language="French" tvg-country="BJ" idioma="Francês" pais="Benin" tipo="comunitario" fonte="iptv-org",ORTB TV (1080i)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36
+https://strhls.streamakaci.tv/ortb/ortb1-multi/playlist.m3u8
+#EXTINF:-1 tvg-id="SpeedlineTV.bj@SD" tvg-name="Speedline TV" tvg-logo="https://i.imgur.com/1lXShsh.png" group-title="Francês · Benin" tvg-language="French" tvg-country="BJ" idioma="Francês" pais="Benin" tipo="comunitario" fonte="iptv-org",Speedline TV
+https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/dbe59037-07a0-4f1c-82a2-7de94b4b62d2/index.m3u8
+#EXTINF:-1 tvg-id="HaitiNewsChannel.ht@SD" tvg-name="Haiti News Channel" tvg-logo="https://m.media-amazon.com/images/I/51bJg+c7vRL.png" group-title="Francês · Haiti" tvg-language="French" tvg-country="HT" idioma="Francês" pais="Haiti" tipo="comunitario" fonte="nexonic",Haiti News Channel
+https://cdn.haititivi.com/website/haitinews/index.m3u8
+#EXTINF:-1 tvg-id="RadioTele4VEH.ht@SD" tvg-name="Radio Tele 4VEH" tvg-logo="https://i.imgur.com/AnOjqaS.png" group-title="Francês · Haiti" tvg-language="French" tvg-country="HT" idioma="Francês" pais="Haiti" tipo="comunitario" fonte="nexonic",Radio Tele 4VEH
+https://uni01rtmp.tulix.tv/4vehtv/4vehtv-firetv/playlist.m3u8
+#EXTINF:-1 tvg-id="RadioTeleFullGospel.ht@SD" tvg-name="Radio Tele Full Gospel" tvg-logo="https://i.imgur.com/WbwIp9y.jpeg" group-title="Francês · Haiti" tvg-language="French" tvg-country="HT" idioma="Francês" pais="Haiti" tipo="comunitario" fonte="nexonic",Radio Tele Full Gospel
+https://f-tx-edge-87.christianworldmedia.com/EJCFG/mp4:EJCFG/playlist.m3u8
+#EXTINF:-1 tvg-id="RadioTeleGinen.ht@SD" tvg-name="Radio Tele Ginen" tvg-logo="https://i.imgur.com/ESlt16G.png" group-title="Francês · Haiti" tvg-language="French" tvg-country="HT" idioma="Francês" pais="Haiti" tipo="comunitario" fonte="nexonic",Radio Tele Ginen
+http://teleginen.srfms.com:1935/teleginen/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="RadioTeleHit.ht@SD" tvg-name="Radio Tele Hit" tvg-logo="https://i.ibb.co/Gt2QDgf/cropped-transparent2-103x70.png" group-title="Francês · Haiti" tvg-language="French" tvg-country="HT" idioma="Francês" pais="Haiti" tipo="comunitario" fonte="nexonic",Radio Tele Hit
+https://59d39900ebfb8.streamlock.net/RadioTelehit/RadioTelehit/playlist.m3u8
+#EXTINF:-1 tvg-id="TeleLouange.ht@SD" tvg-name="Tele Louange" tvg-logo="https://i.imgur.com/DjnMUuL.png" group-title="Francês · Haiti" tvg-language="French" tvg-country="HT" idioma="Francês" pais="Haiti" tipo="comunitario" fonte="nexonic",Tele Louange
+https://5790d294af2dc.streamlock.net/8124/8124/playlist.m3u8
+#EXTINF:-1 tvg-id="NetalkoleTV.ht@SD" tvg-name="Netalkole TV" tvg-logo="https://i.imgur.com/SdVrpzY.png" group-title="Francês · Haiti" tvg-language="French" tvg-country="HT" idioma="Francês" pais="Haiti" tipo="comunitario" fonte="iptv-org",Netalkole TV
+https://watch.haitilive.net/naktvhd/index.m3u8
+#EXTINF:-1 tvg-id="RadioTeleAmenFM.ht@SD" tvg-name="Radio Tele Amen FM" tvg-logo="https://i.imgur.com/MTaFdHE.png" group-title="Francês · Haiti" tvg-language="French" tvg-country="HT" idioma="Francês" pais="Haiti" tipo="comunitario" fonte="iptv-org",Radio Tele Amen FM
+http://184.173.179.163:1935/daniel/daniel/playlist.m3u8
+#EXTINF:-1 tvg-id="RadioTelePlanetCompas.ht@SD" tvg-name="Radio Tele Planet Compas" tvg-logo="https://i.imgur.com/ddb4lsa.png" group-title="Francês · Haiti" tvg-language="French" tvg-country="HT" idioma="Francês" pais="Haiti" tipo="comunitario" fonte="iptv-org",Radio Tele Planet Compas
+https://5dcab9aed5331.streamlock.net/mrcompas1/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="RadioTelevisionShilo.ht@SD" tvg-name="Radio Television Shilo" tvg-logo="https://cdn.onlineradiobox.com/img/l/0/98960.v3.png" group-title="Francês · Haiti" tvg-language="French" tvg-country="HT" idioma="Francês" pais="Haiti" tipo="comunitario" fonte="iptv-org",Radio Television Shilo
+https://watch.haitilive.net/freehb/rtvs/index.m3u8
+#EXTINF:-1 tvg-id="TeleHaiti.ht@SD" tvg-name="Tele Haiti (1088p)" tvg-logo="https://i.imgur.com/Hso9j58.png" group-title="Francês · Haiti" tvg-language="French" tvg-country="HT" idioma="Francês" pais="Haiti" tipo="comunitario" fonte="iptv-org",Tele Haiti (1088p)
+http://66.175.238.147:1935/live/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="TNH.ht@SD" tvg-name="TNH" tvg-logo="https://i.imgur.com/8nvCXzt.png" group-title="Francês · Haiti" tvg-language="French" tvg-country="HT" idioma="Francês" pais="Haiti" tipo="comunitario" fonte="iptv-org",TNH
+https://bozztv.com/dvrfl03/hdirect/hdirect-telecaraibes/index.m3u8
+#EXTINF:-1 tvg-id="CaviTV.gn@SD" tvg-name="Cavi TV" tvg-logo="https://i.imgur.com/kwXzUwd.png" group-title="Francês · Guiné" tvg-language="French" tvg-country="GN" idioma="Francês" pais="Guiné" tipo="comunitario" fonte="nexonic",Cavi TV
+https://broadlio.com/hls/tv/cavi-tv.m3u8
+#EXTINF:-1 tvg-id="GMDTV.gn@SD" tvg-name="GMD TV" tvg-logo="https://i.imgur.com/RpBi6GM.png" group-title="Francês · Guiné" tvg-language="French" tvg-country="GN" idioma="Francês" pais="Guiné" tipo="comunitario" fonte="nexonic",GMD TV
+https://srv1964792.hstgr.cloud/tv/index.m3u8
+#EXTINF:-1 tvg-id="IBMSoulTV.gn@SD" tvg-name="IBM Soul TV" tvg-logo="https://i.imgur.com/k8QBM5W.png" group-title="Francês · Guiné" tvg-language="French" tvg-country="GN" idioma="Francês" pais="Guiné" tipo="comunitario" fonte="nexonic",IBM Soul TV
+https://playtv4k.live/live/ibmsoultv/index.m3u8
+#EXTINF:-1 tvg-id="KabackTV.gn@SD" tvg-name="Kaback TV" tvg-logo="https://i.imgur.com/oIe98p4.png" group-title="Francês · Guiné" tvg-language="French" tvg-country="GN" idioma="Francês" pais="Guiné" tipo="comunitario" fonte="nexonic",Kaback TV
+https://broadlio.com/hls/tv/kaback-tv.m3u8
+#EXTINF:-1 tvg-id="AfrikInfoTV.gn@SD" tvg-name="Afrik Info TV" tvg-logo="https://i.imgur.com/hz2LOD8.jpeg" group-title="Francês · Guiné" tvg-language="French" tvg-country="GN" idioma="Francês" pais="Guiné" tipo="comunitario" fonte="iptv-org",Afrik Info TV
+https://kali.vdopanel.com:3119/hybrid/play.m3u8
+#EXTINF:-1 tvg-id="ATV.gn@SD" tvg-name="ATV (Guinea) (400p)" tvg-logo="https://i.imgur.com/YkJPCfR.jpeg" group-title="Francês · Guiné" tvg-language="French" tvg-country="GN" idioma="Francês" pais="Guiné" tipo="comunitario" fonte="iptv-org",ATV (Guinea) (400p)
+https://guineetvdirect.online:3320/live/atvguineelive.m3u8
+#EXTINF:-1 tvg-id="EspaceTV.gn@SD" tvg-name="Espace TV" tvg-logo="https://i.imgur.com/R5tbzFI.png" group-title="Francês · Guiné" tvg-language="French" tvg-country="GN" idioma="Francês" pais="Guiné" tipo="comunitario" fonte="iptv-org",Espace TV
+https://edge11.vedge.infomaniak.com/livecast/ik:espacetv/manifest.m3u8
+#EXTINF:-1 tvg-id="EvasionTV.gn@SD" tvg-name="Evasion TV" tvg-logo="https://i.imgur.com/TTWl2Iy.png" group-title="Francês · Guiné" tvg-language="French" tvg-country="GN" idioma="Francês" pais="Guiné" tipo="comunitario" fonte="iptv-org",Evasion TV
+https://kali.vdopanel.com:3788/hybrid/play.m3u8
+#EXTINF:-1 tvg-id="GuineeTV1.gn@SD" tvg-name="Guinee TV1" tvg-logo="https://i.imgur.com/X1AUjHr.png" group-title="Francês · Guiné" tvg-language="French" tvg-country="GN" idioma="Francês" pais="Guiné" tipo="comunitario" fonte="iptv-org",Guinee TV1
+https://playtv4k.live/live/gtv1/index.m3u8
+#EXTINF:-1 tvg-id="KalacTV.gn@SD" tvg-name="Kalac TV" tvg-logo="https://i.imgur.com/FgKJiHZ.png" group-title="Francês · Guiné" tvg-language="French" tvg-country="GN" idioma="Francês" pais="Guiné" tipo="comunitario" fonte="iptv-org",Kalac TV
+https://edge13.vedge.infomaniak.com/livecast/ik:kalactv/chunklist_w280736538.m3u8
+#EXTINF:-1 tvg-id="RTJVA.tg@SD" tvg-name="RT JVA" tvg-logo="https://i.imgur.com/Ja3HVLB.jpg" group-title="Francês · Togo" tvg-language="French" tvg-country="TG" idioma="Francês" pais="Togo" tipo="comunitario" fonte="nexonic",RT JVA
+https://cdn140m.panaccess.com/HLS/RTVJA/index.m3u8
+#EXTINF:-1 tvg-id="TelevisionEspoir47.tg@SD" tvg-name="Television Espoir 47" tvg-logo="https://i.imgur.com/utBh0xL.png" group-title="Francês · Togo" tvg-language="French" tvg-country="TG" idioma="Francês" pais="Togo" tipo="comunitario" fonte="nexonic",Television Espoir 47
+https://cdn140m.panaccess.com/HLS/Espoir47/index.m3u8
+#EXTINF:-1 tvg-id="ACTV.tg@SD" tvg-name="AC TV" tvg-logo="https://i.imgur.com/SYugK7Y.png" group-title="Francês · Togo" tvg-language="French" tvg-country="TG" idioma="Francês" pais="Togo" tipo="comunitario" fonte="iptv-org",AC TV
+https://ssh101stream.ssh101.com/akamaissh101/ssh101/actvstream/playlist.m3u8
+#EXTINF:-1 tvg-id="ChandelTV.tg@SD" tvg-name="Chandel TV" tvg-logo="https://i.imgur.com/jQO7dVE.png" group-title="Francês · Togo" tvg-language="French" tvg-country="TG" idioma="Francês" pais="Togo" tipo="comunitario" fonte="iptv-org",Chandel TV
+https://kali.vdopanel.com:3660/live/vj6jlam1rlive.m3u8
+#EXTINF:-1 tvg-id="DynamicGospelTV.tg@SD" tvg-name="Dynamic Gospel TV" tvg-logo="https://i.imgur.com/e36BNNK.jpg" group-title="Francês · Togo" tvg-language="French" tvg-country="TG" idioma="Francês" pais="Togo" tipo="comunitario" fonte="iptv-org",Dynamic Gospel TV
+https://ssh101stream.ssh101.com/akamaissh101/ssh101/tvdynamicstream/playlist.m3u8
+#EXTINF:-1 tvg-id="NWEconomie.tg@SD" tvg-name="NW Economie" tvg-logo="https://i.imgur.com/OmlFQa8.png" group-title="Francês · Togo" tvg-language="French" tvg-country="TG" idioma="Francês" pais="Togo" tipo="comunitario" fonte="iptv-org",NW Economie
+https://hls.newworldtv.com/nw-economie/video/live.m3u8
+#EXTINF:-1 tvg-id="NWInfo.tg@SD" tvg-name="NW Info" tvg-logo="https://i.imgur.com/UDEY91v.png" group-title="Francês · Togo" tvg-language="French" tvg-country="TG" idioma="Francês" pais="Togo" tipo="comunitario" fonte="iptv-org",NW Info
+https://hls.newworldtv.com/nw-info/video/live.m3u8
+#EXTINF:-1 tvg-id="NWMagazine.tg@SD" tvg-name="NW Magazine" tvg-logo="https://i.imgur.com/RZNJZYN.png" group-title="Francês · Togo" tvg-language="French" tvg-country="TG" idioma="Francês" pais="Togo" tipo="comunitario" fonte="iptv-org",NW Magazine
+https://hls.newworldtv.com/nw-magazine/video/live.m3u8
+#EXTINF:-1 tvg-id="SOSDocteurTV.tg@SD" tvg-name="SOS Docteur TV" tvg-logo="https://i.imgur.com/wQpooHw.png" group-title="Francês · Togo" tvg-language="French" tvg-country="TG" idioma="Francês" pais="Togo" tipo="comunitario" fonte="iptv-org",SOS Docteur TV
+https://wmoy82n4y2a7-hls-live.5centscdn.com/sostv/live.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="TVT.tg@SD" tvg-name="TVT (Togo)" tvg-logo="https://i.imgur.com/WtXonN9.png" group-title="Francês · Togo" tvg-language="French" tvg-country="TG" idioma="Francês" pais="Togo" tipo="comunitario" fonte="iptv-org",TVT (Togo)
+http://69.64.57.208/tvt/playlist.m3u8
+#EXTINF:-1 tvg-id="Canaf54TV.uk@SD" tvg-name="Canaf54 TV" tvg-logo="https://i.imgur.com/viB0FS2.png" group-title="Francês · Reino Unido" tvg-language="French" tvg-country="GB" idioma="Francês" pais="Reino Unido" tipo="comunitario" fonte="nexonic",Canaf54 TV
+https://5caf24a595d94.streamlock.net:1937/pvyugfkzkc/pvyugfkzkc/playlist.m3u8
+#EXTINF:-1 tvg-id="FIFAPlus.uk@French" tvg-name="FIFA+ (French)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9c/FIFA%2B_%282025%29.svg" group-title="Francês · Reino Unido" tvg-language="French" tvg-country="GB" idioma="Francês" pais="Reino Unido" tipo="comunitario" fonte="nexonic",FIFA+ (French)
+https://37b4c228.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWZyX0ZJRkFQbHVzRnJlbmNoX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-id="MrBeanAnimated.uk@FR" tvg-name="Mr Bean Animated (FR)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png" group-title="Francês · Reino Unido" tvg-language="French" tvg-country="GB" idioma="Francês" pais="Reino Unido" tipo="comunitario" fonte="nexonic",Mr Bean Animated (FR)
+https://amg00627-amg00627c31-rakuten-fr-3991.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanfrcc-rakutenfr/playlist.m3u8
+#EXTINF:-1 tvg-id="MTA1World.uk@SD" tvg-name="MTA1 World" tvg-logo="https://i.imgur.com/bYiRfAg.png" group-title="Francês · Reino Unido" tvg-language="French" tvg-country="GB" idioma="Francês" pais="Reino Unido" tipo="comunitario" fonte="nexonic",MTA1 World
+https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta1_world_main/prod_mta1_world_main-origin-v1/index-hls.m3u8
+#EXTINF:-1 tvg-id="MTA2Europe.uk@SD" tvg-name="MTA2 Europe" tvg-logo="https://i.imgur.com/aVts0sz.png" group-title="Francês · Reino Unido" tvg-language="French" tvg-country="GB" idioma="Francês" pais="Reino Unido" tipo="comunitario" fonte="nexonic",MTA2 Europe
+https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta2_europe/prod_mta2_europe-origin-v1/index-hls.m3u8
+#EXTINF:-1 tvg-id="MTA4Africa.uk@SD" tvg-name="MTA4 Africa" tvg-logo="https://i.imgur.com/lmVeQQX.png" group-title="Francês · Reino Unido" tvg-language="French" tvg-country="GB" idioma="Francês" pais="Reino Unido" tipo="comunitario" fonte="nexonic",MTA4 Africa
+https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta4_africa/prod_mta4_africa-origin-v1/index-hls.m3u8
+#EXTINF:-1 tvg-id="MTA5Africa.uk@SD" tvg-name="MTA5 Africa" tvg-logo="https://i.imgur.com/9Cobb2i.png" group-title="Francês · Reino Unido" tvg-language="French" tvg-country="GB" idioma="Francês" pais="Reino Unido" tipo="comunitario" fonte="nexonic",MTA5 Africa
+https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta5_africa/prod_mta5_africa-origin-v1/index-hls.m3u8
+#EXTINF:-1 tvg-id="ZeeOne.uk@French" tvg-name="Zee One (French)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/Zee_One_Logo_2025.png" group-title="Francês · Reino Unido" tvg-language="French" tvg-country="GB" idioma="Francês" pais="Reino Unido" tipo="comunitario" fonte="nexonic",Zee One (French)
+https://7689426c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1mcl9aZWVNYWdpY19ITFM/playlist.m3u8
+#EXTINF:-1 tvg-id="2MMonde.ma@Plus1" tvg-name="2M Monde (+1)" tvg-logo="https://i.imgur.com/MvpntzA.png" group-title="Francês · Marrocos" tvg-language="French" tvg-country="MA" idioma="Francês" pais="Marrocos" tipo="comunitario" fonte="nexonic",2M Monde (+1)
+https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8
+#EXTINF:-1 tvg-id="Medi1TVAfrique.ma@SD" tvg-name="Medi1TV Afrique" tvg-logo="https://i.imgur.com/a20DHnj.png" group-title="Francês · Marrocos" tvg-language="French" tvg-country="MA" idioma="Francês" pais="Marrocos" tipo="comunitario" fonte="nexonic",Medi1TV Afrique
+https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist_dvr.m3u8
+#EXTINF:-1 tvg-id="Medi1TVMaghreb.ma@SD" tvg-name="Medi1TV Maghreb" tvg-logo="https://i.imgur.com/F5OFQsp.jpeg" group-title="Francês · Marrocos" tvg-language="French" tvg-country="MA" idioma="Francês" pais="Marrocos" tipo="comunitario" fonte="nexonic",Medi1TV Maghreb
+https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-maghreb_jnbspmg/playlist_dvr.m3u8
+#EXTINF:-1 tvg-id="StoryChannelTV.ma@SD" tvg-name="StoryChannel TV" tvg-logo="https://i.imgur.com/ZBV6xph.png" group-title="Francês · Marrocos" tvg-language="French" tvg-country="MA" idioma="Francês" pais="Marrocos" tipo="comunitario" fonte="nexonic",StoryChannel TV
+https://136044159.r.cdnsun.net/storychannel.m3u8
+#EXTINF:-1 tvg-id="2MMonde.ma@SD" tvg-name="2M Monde" tvg-logo="https://i.imgur.com/MvpntzA.png" group-title="Francês · Marrocos" tvg-language="French" tvg-country="MA" idioma="Francês" pais="Marrocos" tipo="comunitario" fonte="iptv-org",2M Monde
+#EXTVLCOPT:http-referrer=http://www.radio2m.ma/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:134.0) Gecko/20100101 Firefox/134.0
+https://cdn-globecast.akamaized.net/live/eds/2m_monde/hls_video_ts_tuhawxpiemz257adfc/2m_monde.m3u8
+#EXTINF:-1 tvg-id="2MMonde.ma@HD" tvg-name="2M Monde HD (540p)" tvg-logo="https://i.imgur.com/MvpntzA.png" group-title="Francês · Marrocos" tvg-language="French" tvg-country="MA" idioma="Francês" pais="Marrocos" tipo="comunitario" fonte="iptv-org",2M Monde HD (540p)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/2m_monde/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="ZitataTV.mq@SD" tvg-name="Zitata TV" group-title="Francês · Martinica" tvg-language="French" tvg-country="MQ" idioma="Francês" pais="Martinica" tipo="comunitario" fonte="nexonic",Zitata TV
+https://live.zitata.tv/direct-hls/playlist.m3u8
+#EXTINF:-1 tvg-id="FUSIONTV.mq@SD" tvg-name="FUSION TV" tvg-logo="https://i.imgur.com/WMrYEgH.png" group-title="Francês · Martinica" tvg-language="French" tvg-country="MQ" idioma="Francês" pais="Martinica" tipo="comunitario" fonte="nexonic",FUSION TV
+https://edge20.vedge.infomaniak.com/livecast/ik:fusiontv/manifest.m3u8
+#EXTINF:-1 tvg-id="TVFamille.mq@SD" tvg-name="TV Famille" tvg-logo="https://i.imgur.com/Kbfihk5.png" group-title="Francês · Martinica" tvg-language="French" tvg-country="MQ" idioma="Francês" pais="Martinica" tipo="comunitario" fonte="nexonic",TV Famille
+https://streamer1.streamhost.org/salive/GMItvfh/playlist.m3u8
+#EXTINF:-1 tvg-id="IdentiteTeleCaraibes.mq@SD" tvg-name="Identite Tele Caraibes (548p)" tvg-logo="https://i.imgur.com/Atsf6Cd.png" group-title="Francês · Martinica" tvg-language="French" tvg-country="MQ" idioma="Francês" pais="Martinica" tipo="comunitario" fonte="iptv-org",Identite Tele Caraibes (548p)
+https://vdo2.pro-fhi.net:3769/stream/play.m3u8
+#EXTINF:-1 tvg-id="TeleZoukla.mq@SD" tvg-name="Tele Zoukla" tvg-logo="https://i.imgur.com/lWYKgPC.png" group-title="Francês · Martinica" tvg-language="French" tvg-country="MQ" idioma="Francês" pais="Martinica" tipo="comunitario" fonte="iptv-org",Tele Zoukla
+https://vdo.pro-fhi.net:3228/stream/play.m3u8
+#EXTINF:-1 tvg-id="ViaATV.mq@SD" tvg-name="ViaATV" tvg-logo="https://i.imgur.com/Ua6rOXo.png" group-title="Francês · Martinica" tvg-language="French" tvg-country="MQ" idioma="Francês" pais="Martinica" tipo="comunitario" fonte="iptv-org",ViaATV
+https://streamer01.myvideoplace.tv/streamer02/hls/ATV_DIRECT_EV_111018.m3u8
+#EXTINF:-1 tvg-id="FilinfoTV.bf@SD" tvg-name="Filinfo TV" tvg-logo="https://i.imgur.com/KG93Tvn.png" group-title="Francês · Burkina Faso" tvg-language="French" tvg-country="BF" idioma="Francês" pais="Burkina Faso" tipo="comunitario" fonte="nexonic",Filinfo TV
+https://d3t1ss6x7vm1uz.cloudfront.net/hls/master.m3u8
+#EXTINF:-1 tvg-id="RTB.bf@SD" tvg-name="RTB" tvg-logo="https://i.imgur.com/BFfLV0y.png" group-title="Francês · Burkina Faso" tvg-language="French" tvg-country="BF" idioma="Francês" pais="Burkina Faso" tipo="comunitario" fonte="nexonic",RTB
+https://edge12.vedge.infomaniak.com/livecast/ik:rtblive1_8/manifest.m3u8
+#EXTINF:-1 tvg-id="Canal3.bf@SD" tvg-name="Canal 3 (Burkina Faso)" tvg-logo="https://i.imgur.com/WIrVAa2.png" group-title="Francês · Burkina Faso" tvg-language="French" tvg-country="BF" idioma="Francês" pais="Burkina Faso" tipo="comunitario" fonte="iptv-org",Canal 3 (Burkina Faso)
+https://cs2.push2stream.com/CANAL3BENIN/playlist.m3u8
+#EXTINF:-1 tvg-id="ImpactTV.bf@SD" tvg-name="Impact TV (Burkina Faso)" tvg-logo="https://i.imgur.com/nynh5LY.png" group-title="Francês · Burkina Faso" tvg-language="French" tvg-country="BF" idioma="Francês" pais="Burkina Faso" tipo="comunitario" fonte="iptv-org",Impact TV (Burkina Faso)
+https://edge11.vedge.infomaniak.com/livecast/ik:impacttv-2/manifest.m3u8
+#EXTINF:-1 tvg-id="SavaneTV.bf@SD" tvg-name="Savane TV" tvg-logo="https://i.imgur.com/mv3S1Zc.png" group-title="Francês · Burkina Faso" tvg-language="French" tvg-country="BF" idioma="Francês" pais="Burkina Faso" tipo="comunitario" fonte="iptv-org",Savane TV
+https://savane24.tv:5443/LiveApp/streams/Y4fyif69Q0ll6MeH2190896734859843.m3u8
+#EXTINF:-1 tvg-id="TMA.gp@SD" tvg-name="TMA" group-title="Francês · Guadalupe" tvg-language="French" tvg-country="GP" idioma="Francês" pais="Guadalupe" tipo="comunitario" fonte="nexonic",TMA
+http://hls.tmacaraibes.com/live/index.m3u8
+#EXTINF:-1 tvg-id="ETV.gp@SD" tvg-name="ETV" tvg-logo="https://i.imgur.com/m5E2VP0.png" group-title="Francês · Guadalupe" tvg-language="French" tvg-country="GP" idioma="Francês" pais="Guadalupe" tipo="comunitario" fonte="nexonic",ETV
+https://edge12.vedge.infomaniak.com/livecast/ik:etvgp/manifest.m3u8
+#EXTINF:-1 tvg-id="MadrasFMTV.gp@SD" tvg-name="Madras FM TV" tvg-logo="https://i.imgur.com/spGg1CZ.png" group-title="Francês · Guadalupe" tvg-language="French" tvg-country="GP" idioma="Francês" pais="Guadalupe" tipo="comunitario" fonte="nexonic",Madras FM TV
+https://edge12.vedge.infomaniak.com/livecast/ik:madrasfmtv/manifest.m3u8
+#EXTINF:-1 tvg-id="RHTGuadeloupe.gp@SD" tvg-name="RHT Guadeloupe" tvg-logo="https://i.imgur.com/hQ0Q6nE.png" group-title="Francês · Guadalupe" tvg-language="French" tvg-country="GP" idioma="Francês" pais="Guadalupe" tipo="comunitario" fonte="nexonic",RHT Guadeloupe
+https://edge12.vedge.infomaniak.com/livecast/ik:livehautetension/manifest.m3u8
+#EXTINF:-1 tvg-id="RadioTVBasseTerre.gp@SD" tvg-name="Radio TV Basse-Terre" tvg-logo="https://i.imgur.com/OvnRplq.png" group-title="Francês · Guadalupe" tvg-language="French" tvg-country="GP" idioma="Francês" pais="Guadalupe" tipo="comunitario" fonte="iptv-org",Radio TV Basse-Terre
+https://vdo.ssl-stream.com:3412/stream/play.m3u8
+#EXTINF:-1 tvg-id="Esaie45Tele.cg@SD" tvg-name="Esaie 45 Tele" tvg-logo="https://i.imgur.com/nc9QBnD.png" group-title="Francês · República do Congo" tvg-language="French" tvg-country="CG" idioma="Francês" pais="República do Congo" tipo="comunitario" fonte="nexonic",Esaie 45 Tele
+https://stream.berosat.live/hls/esaie45-tv/esaie45-tv.m3u8
+#EXTINF:-1 tvg-id="BebTV.cg@SD" tvg-name="Beb TV" tvg-logo="https://i.imgur.com/3XOk1lP.jpeg" group-title="Francês · República do Congo" tvg-language="French" tvg-country="CG" idioma="Francês" pais="República do Congo" tipo="comunitario" fonte="iptv-org",Beb TV
+https://live-hls-qunv.livepush.io/live_cdn/em8A-kbzIfHqu73/index.m3u8
+#EXTINF:-1 tvg-id="DRTVInternational.cg@SD" tvg-name="DRTV International" tvg-logo="https://i.imgur.com/rGbTvtZ.png" group-title="Francês · República do Congo" tvg-language="French" tvg-country="CG" idioma="Francês" pais="República do Congo" tipo="comunitario" fonte="iptv-org",DRTV International
+https://vps122407.serveur-vps.net/hls/drtv.m3u8
+#EXTINF:-1 tvg-id="Evtele.cg@SD" tvg-name="Ev-tele" tvg-logo="https://i.imgur.com/iBlXl2T.png" group-title="Francês · República do Congo" tvg-language="French" tvg-country="CG" idioma="Francês" pais="República do Congo" tipo="comunitario" fonte="iptv-org",Ev-tele
+https://playtv4k.live/live/EVTELE/index.m3u8
+#EXTINF:-1 tvg-id="TeleCongo.cg@SD" tvg-name="Tele Congo" tvg-logo="https://i.imgur.com/gbFtP14.png" group-title="Francês · República do Congo" tvg-language="French" tvg-country="CG" idioma="Francês" pais="República do Congo" tipo="comunitario" fonte="iptv-org",Tele Congo
+http://51.254.199.122:8080/telecongo/index.m3u8
+#EXTINF:-1 tvg-id="AL24News.dz@SD" tvg-name="AL24 News" tvg-logo="https://i.imgur.com/vyVEXYL.png" group-title="Francês · Argélia" tvg-language="French" tvg-country="DZ" idioma="Francês" pais="Argélia" tipo="comunitario" fonte="nexonic",AL24 News
+https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_240p/chunks.m3u8
+#EXTINF:-1 tvg-id="AmouYazidTV.dz@SD" tvg-name="Amou Yazid TV" tvg-logo="https://i.imgur.com/L8UPGPC.png" group-title="Francês · Argélia" tvg-language="French" tvg-country="DZ" idioma="Francês" pais="Argélia" tipo="comunitario" fonte="iptv-org",Amou Yazid TV
+http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8
+#EXTINF:-1 tvg-id="CNA.dz@SD" tvg-name="CNA (Algeria)" tvg-logo="https://i.imgur.com/Ki3ySUE.png" group-title="Francês · Argélia" tvg-language="French" tvg-country="DZ" idioma="Francês" pais="Argélia" tipo="comunitario" fonte="iptv-org",CNA (Algeria)
+https://live.creacast.com/cna/stream/playlist.m3u8
+#EXTINF:-1 tvg-id="TV2.dz@SD" tvg-name="TV2 (Algeria)" tvg-logo="https://i.imgur.com/VEb631f.png" group-title="Francês · Argélia" tvg-language="French" tvg-country="DZ" idioma="Francês" pais="Argélia" tipo="comunitario" fonte="iptv-org",TV2 (Algeria)
+http://185.9.2.18/chid_347/index.m3u8
+#EXTINF:-1 tvg-id="A2iTV.it@SD" tvg-name="A2i TV" tvg-logo="https://i.imgur.com/YlDFir7.jpg" group-title="Francês · Itália" tvg-language="French" tvg-country="IT" idioma="Francês" pais="Itália" tipo="comunitario" fonte="nexonic",A2i TV
+https://stream.sen-gt.com/A2itv/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="NauticalChannel.it@SD" tvg-name="Nautical Channel" tvg-logo="https://i.imgur.com/2ByDyzL.png" group-title="Francês · Itália" tvg-language="French" tvg-country="IT" idioma="Francês" pais="Itália" tipo="comunitario" fonte="nexonic",Nautical Channel
+https://streams2.sofast.tv/vglive-sk-231198/index.m3u8
+#EXTINF:-1 tvg-id="Telepace2.it@SD" tvg-name="Telepace 2" tvg-logo="https://i.imgur.com/qvcf6QC.png" group-title="Francês · Itália" tvg-language="French" tvg-country="IT" idioma="Francês" pais="Itália" tipo="comunitario" fonte="nexonic",Telepace 2
+https://zkpywrbgdbeg-hls-live.mariatvcdn.it/teleradiopace2/254c9b5c52a73a94ef0f6169cbd05dc2.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="Telepace4.it@SD" tvg-name="Telepace 4" tvg-logo="https://i.imgur.com/JKHEL1H.png" group-title="Francês · Itália" tvg-language="French" tvg-country="IT" idioma="Francês" pais="Itália" tipo="comunitario" fonte="nexonic",Telepace 4
+https://j78dpr7nyq5r-hls-live.mariatvcdn.it/teleradiopace4/13d74f2cfe921bfbc262697203d47d8f.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="DouniaTV.ne@SD" tvg-name="Dounia TV" tvg-logo="https://i.imgur.com/ENBCDaQ.png" group-title="Francês · Níger" tvg-language="French" tvg-country="NE" idioma="Francês" pais="Níger" tipo="comunitario" fonte="iptv-org",Dounia TV
+https://live20.bozztv.com/dvrfl06/astv/astv-douniatv/index.m3u8
+#EXTINF:-1 tvg-id="SaraouniaTV.ne@SD" tvg-name="Saraounia TV" tvg-logo="https://i.imgur.com/O8XIcpH.png" group-title="Francês · Níger" tvg-language="French" tvg-country="NE" idioma="Francês" pais="Níger" tipo="comunitario" fonte="iptv-org",Saraounia TV
+https://live20.bozztv.com/dvrfl06/astv/astv-saraouna/index.m3u8
+#EXTINF:-1 tvg-id="TalTV.ne@SD" tvg-name="Tal TV" tvg-logo="https://i.imgur.com/KWMP0t1.png" group-title="Francês · Níger" tvg-language="French" tvg-country="NE" idioma="Francês" pais="Níger" tipo="comunitario" fonte="iptv-org",Tal TV
+https://mediaserver1.castpin.com/hls/taltv/index.m3u8
+#EXTINF:-1 tvg-id="TeleSahel.ne@SD" tvg-name="Tele Sahel" tvg-logo="https://i.imgur.com/vboq428.png" group-title="Francês · Níger" tvg-language="French" tvg-country="NE" idioma="Francês" pais="Níger" tipo="comunitario" fonte="iptv-org",Tele Sahel
+https://mediaserver1.castpin.com/hls/telesahel/index.m3u8
+#EXTINF:-1 tvg-id="RTLZwee.lu@SD" tvg-name="RTL Zwee" group-title="Francês · Luxemburgo" tvg-language="French" tvg-country="LU" idioma="Francês" pais="Luxemburgo" tipo="comunitario" fonte="nexonic",RTL Zwee
+https://live-edge.rtl.lu/channel2/smil:channel2/playlist.m3u8
+#EXTINF:-1 tvg-id="LuxeTV.lu@SD" tvg-name="Luxe TV" tvg-logo="https://i.imgur.com/24ehonx.png" group-title="Francês · Luxemburgo" tvg-language="French" tvg-country="LU" idioma="Francês" pais="Luxemburgo" tipo="comunitario" fonte="iptv-org",Luxe TV
+http://103.154.3.101:5001/live/1736.m3u8
+#EXTINF:-1 tvg-id="RTL9.lu@SD" tvg-name="RTL9" tvg-logo="https://i.imgur.com/nFqjVNW.png" group-title="Francês · Luxemburgo" tvg-language="French" tvg-country="LU" idioma="Francês" pais="Luxemburgo" tipo="comunitario" fonte="iptv-org",RTL9
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rtl_9/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="D3TV.ml@SD" tvg-name="D3 TV" tvg-logo="https://i.imgur.com/uFEIBtB.png" group-title="Francês · Mali" tvg-language="French" tvg-country="ML" idioma="Francês" pais="Mali" tipo="comunitario" fonte="iptv-org",D3 TV
+https://lbgo.bozztv.com/ssh101/ssh101/d3tvnet/playlist.m3u8
+#EXTINF:-1 tvg-id="ORTM1.ml@SD" tvg-name="ORTM 1" tvg-logo="https://i.imgur.com/eKUpcls.png" group-title="Francês · Mali" tvg-language="French" tvg-country="ML" idioma="Francês" pais="Mali" tipo="comunitario" fonte="iptv-org",ORTM 1
+https://cs2.push2stream.com/ORTM-DVR/playlist.m3u8
+#EXTINF:-1 tvg-id="TM1TV.ml@SD" tvg-name="TM1 TV" tvg-logo="https://i.imgur.com/83BgaBa.png" group-title="Francês · Mali" tvg-language="French" tvg-country="ML" idioma="Francês" pais="Mali" tipo="comunitario" fonte="iptv-org",TM1 TV
+http://69.64.57.208/tm1/playlist.m3u8
+#EXTINF:-1 tvg-id="IqraaAfricaEurope.sa@SD" tvg-name="Iqraa Africa & Europe" tvg-logo="https://i.imgur.com/nUlZvSe.png" group-title="Francês · Arábia Saudita" tvg-language="French" tvg-country="SA" idioma="Francês" pais="Arábia Saudita" tipo="comunitario" fonte="nexonic",Iqraa Africa & Europe
+https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv1/playlist.m3u8
+#EXTINF:-1 tvg-id="IqraaQuran.sa@SD" tvg-name="Iqraa Quran" tvg-logo="https://i.imgur.com/HPVsIa4.png" group-title="Francês · Arábia Saudita" tvg-language="French" tvg-country="SA" idioma="Francês" pais="Arábia Saudita" tipo="comunitario" fonte="nexonic",Iqraa Quran
+https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv2/playlist.m3u8
+#EXTINF:-1 tvg-id="RTNBDivertissement.bi@SD" tvg-name="RTNB Divertissement" group-title="Francês · Burundi" tvg-language="French" tvg-country="BI" idioma="Francês" pais="Burundi" tipo="comunitario" fonte="nexonic",RTNB Divertissement
+https://tv2-stream.rtnb.bi/hls/master.m3u8
+#EXTINF:-1 tvg-id="RTNBTV.bi@SD" tvg-name="RTNB TV" group-title="Francês · Burundi" tvg-language="French" tvg-country="BI" idioma="Francês" pais="Burundi" tipo="comunitario" fonte="nexonic",RTNB TV
+https://tv1-stream.rtnb.bi/hls/master.m3u8
+#EXTINF:-1 tvg-id="CGTNFrench.cn@SD" tvg-name="CGTN French" group-title="Francês · China" tvg-language="French" tvg-country="CN" idioma="Francês" pais="China" tipo="comunitario" fonte="nexonic",CGTN French
+https://francais-liveali.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8
+#EXTINF:-1 tvg-id="ChineMerveille.cn@SD" tvg-name="Chine Merveille" tvg-logo="https://i.imgur.com/FlbLRC4.png" group-title="Francês · China" tvg-language="French" tvg-country="CN" idioma="Francês" pais="China" tipo="comunitario" fonte="nexonic",Chine Merveille
+https://fastlive.cctvplus.com/out/v1/a0730029752d4af7b1e5cc03d4e9c361/index.m3u8
+#EXTINF:-1 tvg-id="i24NEWSFrench.il@SD" tvg-name="i24NEWS French" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/LOGO_i24NEWS.png/960px-LOGO_i24NEWS.png" group-title="Francês · Israel" tvg-language="French" tvg-country="IL" idioma="Francês" pais="Israel" tipo="comunitario" fonte="nexonic",i24NEWS French
+https://i24newsfrench-cdn.encoders.immergo.tv/master.m3u8
+#EXTINF:-1 tvg-id="FreeTVMoviesFeelGood.il@SD" tvg-name="FreeTV Movies Feel Good" tvg-logo="https://antifriz.tv/storage/images/channel_logos/a120d1faf7d9b1335944a248a25844bf.png" group-title="Francês · Israel" tvg-language="French" tvg-country="IL" idioma="Francês" pais="Israel" tipo="comunitario" fonte="iptv-org",FreeTV Movies Feel Good
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/feel_good/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="TVMonaco.mc" tvg-name="TV Monaco" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/TVMonaco_2023.svg/330px-TVMonaco_2023.svg.png" group-title="Francês · Mônaco" tvg-language="French" tvg-country="MC" idioma="Francês" pais="Mônaco" tipo="publico" fonte="free-tv",TV Monaco
+https://production-fast-mcrtv.content.okast.tv/channels/2116dc08-1959-465d-857f-3619daefb66b/b702b2b9-aebd-436c-be69-2118f56f3d86/master.m3u8
+#EXTINF:-1 tvg-id="MonacoInfo.mc" tvg-name="MonacoInfo" tvg-logo="https://www.lyngsat.com/logo/tv/mm/monaco_info.png" group-title="Francês · Mônaco" tvg-language="French" tvg-country="MC" idioma="Francês" pais="Mônaco" tipo="publico" fonte="free-tv",MonacoInfo
+https://webtv.monacoinfo.com/live/prod/index.m3u8
+#EXTINF:-1 tvg-id="KC2.rw@SD" tvg-name="KC2" tvg-logo="https://i.imgur.com/PsYPzNc.png" group-title="Francês · Ruanda" tvg-language="French" tvg-country="RW" idioma="Francês" pais="Ruanda" tipo="comunitario" fonte="nexonic",KC2
+https://5c46fa289c89f.streamlock.net/kc2/kc2/chunklist.m3u8
+#EXTINF:-1 tvg-id="RwandaTV.rw@SD" tvg-name="Rwanda TV" tvg-logo="https://i.imgur.com/4nbGvxW.png" group-title="Francês · Ruanda" tvg-language="French" tvg-country="RW" idioma="Francês" pais="Ruanda" tipo="comunitario" fonte="nexonic",Rwanda TV
+https://5c46fa289c89f.streamlock.net/rtv25/rtv/playlist.m3u8
+#EXTINF:-1 tvg-id="FashionTV.ru@SD" tvg-name="FashionTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Fashion_TV_logo.svg/960px-Fashion_TV_logo.svg.png" group-title="Francês · Rússia" tvg-language="French" tvg-country="RU" idioma="Francês" pais="Rússia" tipo="comunitario" fonte="nexonic",FashionTV
+http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8
+#EXTINF:-1 tvg-id="MCMTop.ru@SD" tvg-name="MCM Top (Russia)" tvg-logo="https://i.imgur.com/EVtWQLd.png" group-title="Francês · Rússia" tvg-language="French" tvg-country="RU" idioma="Francês" pais="Rússia" tipo="comunitario" fonte="iptv-org",MCM Top (Russia)
+http://46.32.176.50/mcmtop/index.m3u8
+#EXTINF:-1 tvg-id="TVCARiBGospel.sx@SD" tvg-name="TVCARiB Gospel" tvg-logo="https://i.imgur.com/fvGlwKo.png" group-title="Francês · Sint Maarten" tvg-language="French" tvg-country="SX" idioma="Francês" pais="Sint Maarten" tipo="comunitario" fonte="nexonic",TVCARiB Gospel
+https://cdn.mycloudstream.io/hls/live/broadcast/wokrhjkd/index.m3u8
+#EXTINF:-1 tvg-id="TVCARiB.sx@SD" tvg-name="TVCARiB" tvg-logo="https://i.imgur.com/fvGlwKo.png" group-title="Francês · Sint Maarten" tvg-language="French" tvg-country="SX" idioma="Francês" pais="Sint Maarten" tipo="comunitario" fonte="iptv-org",TVCARiB
+https://cdn.mycloudstream.io/hls/live/broadcast/s6nitpvn/index.m3u8
+#EXTINF:-1 tvg-id="Turkmenistan.tm@SD" tvg-name="Turkmenistan" tvg-logo="https://i.imgur.com/iBBpBx4.png" group-title="Francês · Turcomenistão" tvg-language="French" tvg-country="TM" idioma="Francês" pais="Turcomenistão" tipo="comunitario" fonte="nexonic",Turkmenistan
+https://alpha.tv.online.tm/legacyhls/ch007.m3u8
+#EXTINF:-1 tvg-id="Turkmenistan.tm@SD" tvg-name="Turkmenistan (406p)" tvg-logo="https://i.imgur.com/iBBpBx4.png" group-title="Francês · Turcomenistão" tvg-language="French" tvg-country="TM" idioma="Francês" pais="Turcomenistão" tipo="comunitario" fonte="iptv-org",Turkmenistan (406p)
+https://alpha.tv.online.tm/hls/ch007.m3u8

@@ -9,17 +9,17 @@
     "url_gzip": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/brasil.xml.gz",
     "url_cobertura": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/cobertura.json",
     "documentacao": "https://github.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/blob/main/ferramentas/EPG-E-RECURSOS.md",
-    "atualizado_em": "2026-12-31T12:25:27Z",
-    "canais_com_epg": 149,
-    "entradas_com_epg": 156,
-    "total_entradas_lista": 361,
-    "total_canais_lista": 351,
-    "total_programas": 7914,
+    "atualizado_em": "2026-12-31T07:26:30Z",
+    "canais_com_epg": 147,
+    "entradas_com_epg": 154,
+    "total_entradas_lista": 359,
+    "total_canais_lista": 349,
+    "total_programas": 8091,
     "fontes": {
-      "pluto": 74,
+      "pluto": 75,
       "mi.tv": 42,
       "samsung": 22,
-      "plex": 8,
+      "plex": 5,
       "ebc": 1,
       "seculo21": 1,
       "tvufop": 1
@@ -273,6 +273,14 @@
     "total_idiomas": 20,
     "total_listas": 257,
     "total_canais": 8919,
+    "total_canais_todas": 8568,
+    "arquivo_todas": "todas-as-linguas.m3u",
+    "url_todas_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/todas-as-linguas.m3u",
+    "url_todas_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/todas-as-linguas.m3u",
+    "arquivo_zip": "downloads/internacional-completo.zip",
+    "url_zip_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/downloads/internacional-completo.zip",
+    "url_zip_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/downloads/internacional-completo.zip",
+    "tamanho_zip_bytes": 1453208,
     "fontes": {
       "Free-TV/IPTV": "público/oficial (playlists por país)",
       "M3UPT": "público/oficial (Portugal e países de língua portuguesa)",
@@ -287,6 +295,9 @@
         "idioma_en": "Portuguese",
         "total_listas": 5,
         "total_canais": 67,
+        "total_canais_completo": 67,
+        "arquivo_completo": "portugues-todas.m3u",
+        "caminho_completo": "listas-prontas/internacional/portugues/portugues-todas.m3u",
         "paises": [
           {
             "codigo": "PT",
@@ -375,7 +386,9 @@
             "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/portugues/portugues-estados-unidos.m3u",
             "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/portugues/portugues-estados-unidos.m3u"
           }
-        ]
+        ],
+        "url_completo_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/portugues/portugues-todas.m3u",
+        "url_completo_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/portugues/portugues-todas.m3u"
       },
       {
         "codigo": "spa",
@@ -384,6 +397,9 @@
         "idioma_en": "Spanish",
         "total_listas": 29,
         "total_canais": 2261,
+        "total_canais_completo": 2261,
+        "arquivo_completo": "espanhol-todas.m3u",
+        "caminho_completo": "listas-prontas/internacional/espanhol/espanhol-todas.m3u",
         "paises": [
           {
             "codigo": "DO",
@@ -883,7 +899,9 @@
             "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-portugal.m3u",
             "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/espanhol/espanhol-portugal.m3u"
           }
-        ]
+        ],
+        "url_completo_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-todas.m3u",
+        "url_completo_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/espanhol/espanhol-todas.m3u"
       },
       {
         "codigo": "eng",
@@ -892,6 +910,9 @@
         "idioma_en": "English",
         "total_listas": 87,
         "total_canais": 2626,
+        "total_canais_completo": 2625,
+        "arquivo_completo": "ingles-todas.m3u",
+        "caminho_completo": "listas-prontas/internacional/ingles/ingles-todas.m3u",
         "paises": [
           {
             "codigo": "US",
@@ -2362,7 +2383,9 @@
             "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-vietna.m3u",
             "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/ingles/ingles-vietna.m3u"
           }
-        ]
+        ],
+        "url_completo_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-todas.m3u",
+        "url_completo_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/ingles/ingles-todas.m3u"
       },
       {
         "codigo": "fra",
@@ -2371,6 +2394,9 @@
         "idioma_en": "French",
         "total_listas": 34,
         "total_canais": 462,
+        "total_canais_completo": 462,
+        "arquivo_completo": "frances-todas.m3u",
+        "caminho_completo": "listas-prontas/internacional/frances/frances-todas.m3u",
         "paises": [
           {
             "codigo": "FR",
@@ -2942,7 +2968,9 @@
             "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-turcomenistao.m3u",
             "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/frances/frances-turcomenistao.m3u"
           }
-        ]
+        ],
+        "url_completo_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-todas.m3u",
+        "url_completo_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/frances/frances-todas.m3u"
       },
       {
         "codigo": "deu",
@@ -2951,6 +2979,9 @@
         "idioma_en": "German",
         "total_listas": 7,
         "total_canais": 300,
+        "total_canais_completo": 300,
+        "arquivo_completo": "alemao-todas.m3u",
+        "caminho_completo": "listas-prontas/internacional/alemao/alemao-todas.m3u",
         "paises": [
           {
             "codigo": "DE",
@@ -3073,7 +3104,9 @@
             "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/alemao/alemao-franca.m3u",
             "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/alemao/alemao-franca.m3u"
           }
-        ]
+        ],
+        "url_completo_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/alemao/alemao-todas.m3u",
+        "url_completo_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/alemao/alemao-todas.m3u"
       },
       {
         "codigo": "ita",
@@ -3082,6 +3115,9 @@
         "idioma_en": "Italian",
         "total_listas": 8,
         "total_canais": 563,
+        "total_canais_completo": 563,
+        "arquivo_completo": "italiano-todas.m3u",
+        "caminho_completo": "listas-prontas/internacional/italiano/italiano-todas.m3u",
         "paises": [
           {
             "codigo": "IT",
@@ -3216,7 +3252,9 @@
             "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/italiano/italiano-san-marino.m3u",
             "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/italiano/italiano-san-marino.m3u"
           }
-        ]
+        ],
+        "url_completo_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/italiano/italiano-todas.m3u",
+        "url_completo_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/italiano/italiano-todas.m3u"
       },
       {
         "codigo": "nld",
@@ -3225,6 +3263,9 @@
         "idioma_en": "Dutch",
         "total_listas": 7,
         "total_canais": 175,
+        "total_canais_completo": 175,
+        "arquivo_completo": "holandes-todas.m3u",
+        "caminho_completo": "listas-prontas/internacional/holandes/holandes-todas.m3u",
         "paises": [
           {
             "codigo": "NL",
@@ -3344,7 +3385,9 @@
             "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/holandes/holandes-suriname.m3u",
             "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/holandes/holandes-suriname.m3u"
           }
-        ]
+        ],
+        "url_completo_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/holandes/holandes-todas.m3u",
+        "url_completo_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/holandes/holandes-todas.m3u"
       },
       {
         "codigo": "jpn",
@@ -3353,6 +3396,9 @@
         "idioma_en": "Japanese",
         "total_listas": 1,
         "total_canais": 23,
+        "total_canais_completo": 23,
+        "arquivo_completo": "japones-todas.m3u",
+        "caminho_completo": "listas-prontas/internacional/japones/japones-todas.m3u",
         "paises": [
           {
             "codigo": "JP",
@@ -3372,7 +3418,9 @@
             "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/japones/japones-japao.m3u",
             "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/japones/japones-japao.m3u"
           }
-        ]
+        ],
+        "url_completo_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/japones/japones-todas.m3u",
+        "url_completo_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/japones/japones-todas.m3u"
       },
       {
         "codigo": "kor",
@@ -3381,6 +3429,9 @@
         "idioma_en": "Korean",
         "total_listas": 3,
         "total_canais": 88,
+        "total_canais_completo": 88,
+        "arquivo_completo": "coreano-todas.m3u",
+        "caminho_completo": "listas-prontas/internacional/coreano/coreano-todas.m3u",
         "paises": [
           {
             "codigo": "KR",
@@ -3434,7 +3485,9 @@
             "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/coreano/coreano-estados-unidos.m3u",
             "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/coreano/coreano-estados-unidos.m3u"
           }
-        ]
+        ],
+        "url_completo_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/coreano/coreano-todas.m3u",
+        "url_completo_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/coreano/coreano-todas.m3u"
       },
       {
         "codigo": "ara",
@@ -3443,6 +3496,9 @@
         "idioma_en": "Arabic",
         "total_listas": 27,
         "total_canais": 395,
+        "total_canais_completo": 394,
+        "arquivo_completo": "arabe-todas.m3u",
+        "caminho_completo": "listas-prontas/internacional/arabe/arabe-todas.m3u",
         "paises": [
           {
             "codigo": "SA",
@@ -3904,7 +3960,9 @@
             "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-turcomenistao.m3u",
             "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/arabe/arabe-turcomenistao.m3u"
           }
-        ]
+        ],
+        "url_completo_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-todas.m3u",
+        "url_completo_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/arabe/arabe-todas.m3u"
       },
       {
         "codigo": "hin",
@@ -3913,6 +3971,9 @@
         "idioma_en": "Hindi",
         "total_listas": 6,
         "total_canais": 322,
+        "total_canais_completo": 322,
+        "arquivo_completo": "hindi-todas.m3u",
+        "caminho_completo": "listas-prontas/internacional/hindi/hindi-todas.m3u",
         "paises": [
           {
             "codigo": "IN",
@@ -4013,7 +4074,9 @@
             "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/hindi/hindi-romenia.m3u",
             "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/hindi/hindi-romenia.m3u"
           }
-        ]
+        ],
+        "url_completo_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/hindi/hindi-todas.m3u",
+        "url_completo_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/hindi/hindi-todas.m3u"
       },
       {
         "codigo": "rus",
@@ -4022,6 +4085,9 @@
         "idioma_en": "Russian",
         "total_listas": 14,
         "total_canais": 544,
+        "total_canais_completo": 544,
+        "arquivo_completo": "russo-todas.m3u",
+        "caminho_completo": "listas-prontas/internacional/russo/russo-todas.m3u",
         "paises": [
           {
             "codigo": "RU",
@@ -4258,7 +4324,9 @@
             "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/russo/russo-turcomenistao.m3u",
             "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/russo/russo-turcomenistao.m3u"
           }
-        ]
+        ],
+        "url_completo_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/russo/russo-todas.m3u",
+        "url_completo_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/russo/russo-todas.m3u"
       },
       {
         "codigo": "zho",
@@ -4267,6 +4335,9 @@
         "idioma_en": "Chinese",
         "total_listas": 9,
         "total_canais": 214,
+        "total_canais_completo": 214,
+        "arquivo_completo": "chines-todas.m3u",
+        "caminho_completo": "listas-prontas/internacional/chines/chines-todas.m3u",
         "paises": [
           {
             "codigo": "CN",
@@ -4420,7 +4491,9 @@
             "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/chines/chines-singapura.m3u",
             "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/chines/chines-singapura.m3u"
           }
-        ]
+        ],
+        "url_completo_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/chines/chines-todas.m3u",
+        "url_completo_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/chines/chines-todas.m3u"
       },
       {
         "codigo": "tur",
@@ -4429,6 +4502,9 @@
         "idioma_en": "Turkish",
         "total_listas": 6,
         "total_canais": 171,
+        "total_canais_completo": 170,
+        "arquivo_completo": "turco-todas.m3u",
+        "caminho_completo": "listas-prontas/internacional/turco/turco-todas.m3u",
         "paises": [
           {
             "codigo": "TR",
@@ -4531,7 +4607,9 @@
             "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/turco/turco-iraque.m3u",
             "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/turco/turco-iraque.m3u"
           }
-        ]
+        ],
+        "url_completo_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/turco/turco-todas.m3u",
+        "url_completo_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/turco/turco-todas.m3u"
       },
       {
         "codigo": "pol",
@@ -4540,6 +4618,9 @@
         "idioma_en": "Polish",
         "total_listas": 1,
         "total_canais": 169,
+        "total_canais_completo": 169,
+        "arquivo_completo": "polones-todas.m3u",
+        "caminho_completo": "listas-prontas/internacional/polones/polones-todas.m3u",
         "paises": [
           {
             "codigo": "PL",
@@ -4559,7 +4640,9 @@
             "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/polones/polones-polonia.m3u",
             "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/polones/polones-polonia.m3u"
           }
-        ]
+        ],
+        "url_completo_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/polones/polones-todas.m3u",
+        "url_completo_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/polones/polones-todas.m3u"
       },
       {
         "codigo": "ukr",
@@ -4568,6 +4651,9 @@
         "idioma_en": "Ukrainian",
         "total_listas": 3,
         "total_canais": 149,
+        "total_canais_completo": 149,
+        "arquivo_completo": "ucraniano-todas.m3u",
+        "caminho_completo": "listas-prontas/internacional/ucraniano/ucraniano-todas.m3u",
         "paises": [
           {
             "codigo": "UA",
@@ -4620,7 +4706,9 @@
             "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ucraniano/ucraniano-russia.m3u",
             "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/ucraniano/ucraniano-russia.m3u"
           }
-        ]
+        ],
+        "url_completo_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ucraniano/ucraniano-todas.m3u",
+        "url_completo_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/ucraniano/ucraniano-todas.m3u"
       },
       {
         "codigo": "vie",
@@ -4629,6 +4717,9 @@
         "idioma_en": "Vietnamese",
         "total_listas": 3,
         "total_canais": 67,
+        "total_canais_completo": 67,
+        "arquivo_completo": "vietnamita-todas.m3u",
+        "caminho_completo": "listas-prontas/internacional/vietnamita/vietnamita-todas.m3u",
         "paises": [
           {
             "codigo": "VN",
@@ -4679,7 +4770,9 @@
             "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/vietnamita/vietnamita-laos.m3u",
             "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/vietnamita/vietnamita-laos.m3u"
           }
-        ]
+        ],
+        "url_completo_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/vietnamita/vietnamita-todas.m3u",
+        "url_completo_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/vietnamita/vietnamita-todas.m3u"
       },
       {
         "codigo": "tha",
@@ -4688,6 +4781,9 @@
         "idioma_en": "Thai",
         "total_listas": 2,
         "total_canais": 70,
+        "total_canais_completo": 70,
+        "arquivo_completo": "tailandes-todas.m3u",
+        "caminho_completo": "listas-prontas/internacional/tailandes/tailandes-todas.m3u",
         "paises": [
           {
             "codigo": "TH",
@@ -4723,7 +4819,9 @@
             "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/tailandes/tailandes-estados-unidos.m3u",
             "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/tailandes/tailandes-estados-unidos.m3u"
           }
-        ]
+        ],
+        "url_completo_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/tailandes/tailandes-todas.m3u",
+        "url_completo_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/tailandes/tailandes-todas.m3u"
       },
       {
         "codigo": "ind",
@@ -4732,6 +4830,9 @@
         "idioma_en": "Indonesian",
         "total_listas": 1,
         "total_canais": 167,
+        "total_canais_completo": 167,
+        "arquivo_completo": "indonesio-todas.m3u",
+        "caminho_completo": "listas-prontas/internacional/indonesio/indonesio-todas.m3u",
         "paises": [
           {
             "codigo": "ID",
@@ -4751,7 +4852,9 @@
             "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/indonesio/indonesio-indonesia.m3u",
             "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/indonesio/indonesio-indonesia.m3u"
           }
-        ]
+        ],
+        "url_completo_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/indonesio/indonesio-todas.m3u",
+        "url_completo_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/indonesio/indonesio-todas.m3u"
       },
       {
         "codigo": "ben",
@@ -4760,6 +4863,9 @@
         "idioma_en": "Bengali",
         "total_listas": 4,
         "total_canais": 86,
+        "total_canais_completo": 86,
+        "arquivo_completo": "bengali-todas.m3u",
+        "caminho_completo": "listas-prontas/internacional/bengali/bengali-todas.m3u",
         "paises": [
           {
             "codigo": "IN",
@@ -4829,7 +4935,9 @@
             "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/bengali/bengali-reino-unido.m3u",
             "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/bengali/bengali-reino-unido.m3u"
           }
-        ]
+        ],
+        "url_completo_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/bengali/bengali-todas.m3u",
+        "url_completo_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/bengali/bengali-todas.m3u"
       }
     ]
   }

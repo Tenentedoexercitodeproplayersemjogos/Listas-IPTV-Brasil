@@ -3,6 +3,11 @@
   "total_idiomas": 20,
   "total_listas": 257,
   "total_canais": 8919,
+  "total_canais_todas": 8568,
+  "arquivo_todas": "todas-as-linguas.m3u",
+  "caminho_todas": "listas-prontas/internacional/todas-as-linguas.m3u",
+  "arquivo_zip": "downloads/internacional-completo.zip",
+  "caminho_zip": "downloads/internacional-completo.zip",
   "fontes": {
     "Free-TV/IPTV": "público/oficial (playlists por país)",
     "M3UPT": "público/oficial (Portugal e países de língua portuguesa)",
@@ -17,6 +22,9 @@
       "idioma_en": "Portuguese",
       "total_listas": 5,
       "total_canais": 67,
+      "total_canais_completo": 67,
+      "arquivo_completo": "portugues-todas.m3u",
+      "caminho_completo": "listas-prontas/internacional/portugues/portugues-todas.m3u",
       "paises": [
         {
           "codigo": "PT",
@@ -104,6 +112,9 @@
       "idioma_en": "Spanish",
       "total_listas": 29,
       "total_canais": 2261,
+      "total_canais_completo": 2261,
+      "arquivo_completo": "espanhol-todas.m3u",
+      "caminho_completo": "listas-prontas/internacional/espanhol/espanhol-todas.m3u",
       "paises": [
         {
           "codigo": "DO",
@@ -554,6 +565,9 @@
       "idioma_en": "English",
       "total_listas": 87,
       "total_canais": 2626,
+      "total_canais_completo": 2625,
+      "arquivo_completo": "ingles-todas.m3u",
+      "caminho_completo": "listas-prontas/internacional/ingles/ingles-todas.m3u",
       "paises": [
         {
           "codigo": "US",
@@ -1859,6 +1873,9 @@
       "idioma_en": "French",
       "total_listas": 34,
       "total_canais": 462,
+      "total_canais_completo": 462,
+      "arquivo_completo": "frances-todas.m3u",
+      "caminho_completo": "listas-prontas/internacional/frances/frances-todas.m3u",
       "paises": [
         {
           "codigo": "FR",
@@ -2371,6 +2388,9 @@
       "idioma_en": "German",
       "total_listas": 7,
       "total_canais": 300,
+      "total_canais_completo": 300,
+      "arquivo_completo": "alemao-todas.m3u",
+      "caminho_completo": "listas-prontas/internacional/alemao/alemao-todas.m3u",
       "paises": [
         {
           "codigo": "DE",
@@ -2488,6 +2508,9 @@
       "idioma_en": "Italian",
       "total_listas": 8,
       "total_canais": 563,
+      "total_canais_completo": 563,
+      "arquivo_completo": "italiano-todas.m3u",
+      "caminho_completo": "listas-prontas/internacional/italiano/italiano-todas.m3u",
       "paises": [
         {
           "codigo": "IT",
@@ -2615,6 +2638,9 @@
       "idioma_en": "Dutch",
       "total_listas": 7,
       "total_canais": 175,
+      "total_canais_completo": 175,
+      "arquivo_completo": "holandes-todas.m3u",
+      "caminho_completo": "listas-prontas/internacional/holandes/holandes-todas.m3u",
       "paises": [
         {
           "codigo": "NL",
@@ -2729,6 +2755,9 @@
       "idioma_en": "Japanese",
       "total_listas": 1,
       "total_canais": 23,
+      "total_canais_completo": 23,
+      "arquivo_completo": "japones-todas.m3u",
+      "caminho_completo": "listas-prontas/internacional/japones/japones-todas.m3u",
       "paises": [
         {
           "codigo": "JP",
@@ -2755,6 +2784,9 @@
       "idioma_en": "Korean",
       "total_listas": 3,
       "total_canais": 88,
+      "total_canais_completo": 88,
+      "arquivo_completo": "coreano-todas.m3u",
+      "caminho_completo": "listas-prontas/internacional/coreano/coreano-todas.m3u",
       "paises": [
         {
           "codigo": "KR",
@@ -2811,6 +2843,9 @@
       "idioma_en": "Arabic",
       "total_listas": 27,
       "total_canais": 395,
+      "total_canais_completo": 394,
+      "arquivo_completo": "arabe-todas.m3u",
+      "caminho_completo": "listas-prontas/internacional/arabe/arabe-todas.m3u",
       "paises": [
         {
           "codigo": "SA",
@@ -3227,6 +3262,9 @@
       "idioma_en": "Hindi",
       "total_listas": 6,
       "total_canais": 322,
+      "total_canais_completo": 322,
+      "arquivo_completo": "hindi-todas.m3u",
+      "caminho_completo": "listas-prontas/internacional/hindi/hindi-todas.m3u",
       "paises": [
         {
           "codigo": "IN",
@@ -3324,6 +3362,9 @@
       "idioma_en": "Russian",
       "total_listas": 14,
       "total_canais": 544,
+      "total_canais_completo": 544,
+      "arquivo_completo": "russo-todas.m3u",
+      "caminho_completo": "listas-prontas/internacional/russo/russo-todas.m3u",
       "paises": [
         {
           "codigo": "RU",
@@ -3541,6 +3582,9 @@
       "idioma_en": "Chinese",
       "total_listas": 9,
       "total_canais": 214,
+      "total_canais_completo": 214,
+      "arquivo_completo": "chines-todas.m3u",
+      "caminho_completo": "listas-prontas/internacional/chines/chines-todas.m3u",
       "paises": [
         {
           "codigo": "CN",
@@ -3685,6 +3729,9 @@
       "idioma_en": "Turkish",
       "total_listas": 6,
       "total_canais": 171,
+      "total_canais_completo": 170,
+      "arquivo_completo": "turco-todas.m3u",
+      "caminho_completo": "listas-prontas/internacional/turco/turco-todas.m3u",
       "paises": [
         {
           "codigo": "TR",
@@ -3784,6 +3831,9 @@
       "idioma_en": "Polish",
       "total_listas": 1,
       "total_canais": 169,
+      "total_canais_completo": 169,
+      "arquivo_completo": "polones-todas.m3u",
+      "caminho_completo": "listas-prontas/internacional/polones/polones-todas.m3u",
       "paises": [
         {
           "codigo": "PL",
@@ -3810,6 +3860,9 @@
       "idioma_en": "Ukrainian",
       "total_listas": 3,
       "total_canais": 149,
+      "total_canais_completo": 149,
+      "arquivo_completo": "ucraniano-todas.m3u",
+      "caminho_completo": "listas-prontas/internacional/ucraniano/ucraniano-todas.m3u",
       "paises": [
         {
           "codigo": "UA",
@@ -3865,6 +3918,9 @@
       "idioma_en": "Vietnamese",
       "total_listas": 3,
       "total_canais": 67,
+      "total_canais_completo": 67,
+      "arquivo_completo": "vietnamita-todas.m3u",
+      "caminho_completo": "listas-prontas/internacional/vietnamita/vietnamita-todas.m3u",
       "paises": [
         {
           "codigo": "VN",
@@ -3918,6 +3974,9 @@
       "idioma_en": "Thai",
       "total_listas": 2,
       "total_canais": 70,
+      "total_canais_completo": 70,
+      "arquivo_completo": "tailandes-todas.m3u",
+      "caminho_completo": "listas-prontas/internacional/tailandes/tailandes-todas.m3u",
       "paises": [
         {
           "codigo": "TH",
@@ -3958,6 +4017,9 @@
       "idioma_en": "Indonesian",
       "total_listas": 1,
       "total_canais": 167,
+      "total_canais_completo": 167,
+      "arquivo_completo": "indonesio-todas.m3u",
+      "caminho_completo": "listas-prontas/internacional/indonesio/indonesio-todas.m3u",
       "paises": [
         {
           "codigo": "ID",
@@ -3984,6 +4046,9 @@
       "idioma_en": "Bengali",
       "total_listas": 4,
       "total_canais": 86,
+      "total_canais_completo": 86,
+      "arquivo_completo": "bengali-todas.m3u",
+      "caminho_completo": "listas-prontas/internacional/bengali/bengali-todas.m3u",
       "paises": [
         {
           "codigo": "IN",
@@ -4047,5 +4112,6 @@
         }
       ]
     }
-  ]
+  ],
+  "tamanho_zip_bytes": 1453208
 }

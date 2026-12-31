@@ -61,6 +61,15 @@
   details.lang .langmeta { color: var(--muted); font-weight: 400; font-size: 0.85rem; }
   details.lang[open] { padding-bottom: 14px; }
   details.lang .grid { margin-top: 12px; }
+  .intl-download { background: var(--card2); border: 1px solid var(--line); border-radius: 14px;
+    padding: 12px 14px; margin: 0 0 14px; }
+  .intl-dlrow { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+  .intl-dlrow .dlmeta { color: var(--muted); font-size: 0.85rem; }
+  .intl-download .urlbox { margin-top: 10px; }
+  .intl-download a.btn { text-decoration: none; }
+  .langfull { margin: 12px 0 2px; }
+  .langfull .urlbox { margin: 0 0 8px; }
+  .langfull a.btn { text-decoration: none; }
   footer { margin-top: 34px; color: var(--muted); font-size: 0.82rem; }
   footer a, .como a { color: var(--accent); }
   code { background: #162033; border: 1px solid var(--line); padding: 1px 6px; border-radius: 6px; }
@@ -343,8 +352,29 @@
 
   <h2 id="internacional">🌎 Outras línguas e países</h2>
   <p style="margin:-4px 0 12px;color:var(--muted);font-size:.9rem">Área separada das listas Brasil: <strong>257 listas</strong> em <strong>20 idiomas</strong> (8919 canais no total). Cada lista é classificada por <strong>idioma</strong>, <strong>país/região</strong> e <strong>tipo de fonte</strong> — <strong>Público/Oficial</strong> (Free-TV, M3UPT) ou <strong>Comunitário filtrado</strong> (iptv-org, nexonic-iptv). O EPG do projeto continua apenas para o Brasil.</p>
+  <div class="intl-download">
+    <div class="intl-dlrow">
+      <a class="btn primary" href="https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/downloads/internacional-completo.zip" download>⬇️ Baixar tudo (.zip)</a>
+      <span class="dlmeta">Pacote com todas as 257 listas por país + 20 playlists por idioma + M3U único + LEIA-ME · 1419 KB</span>
+    </div>
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">M3U único com todas as línguas (8568 entradas)</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/todas-as-linguas.m3u</code></div>
+          <button class="btn" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/todas-as-linguas.m3u">Copiar</button>
+        </div>
+    <div class="intl-dlrow" style="margin-top:8px">
+      <a class="btn" href="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/downloads/internacional-completo.zip">Link direto do ZIP (raw)</a>
+      <a class="btn" href="https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/todas-as-linguas.m3u" download>⬇️ Baixar M3U único</a>
+    </div>
+  </div>
   <details class="lang">
     <summary><span>🌐 Português</span><span class="langmeta">5 países/regiões · 67 canais</span></summary>
+    <div class="langfull">
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">M3U com todas as listas de Português (67 canais)</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/portugues/portugues-todas.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/portugues/portugues-todas.m3u">Copiar</button>
+        </div>
+      <a class="btn" href="https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/portugues/portugues-todas.m3u" download>⬇️ Baixar M3U do idioma</a>
+    </div>
     <div class="grid">
       <article class="card">
         <div class="card-top">
@@ -405,6 +435,13 @@
   </details>
   <details class="lang">
     <summary><span>🌐 Espanhol</span><span class="langmeta">29 países/regiões · 2261 canais</span></summary>
+    <div class="langfull">
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">M3U com todas as listas de Espanhol (2261 canais)</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-todas.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-todas.m3u">Copiar</button>
+        </div>
+      <a class="btn" href="https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/espanhol/espanhol-todas.m3u" download>⬇️ Baixar M3U do idioma</a>
+    </div>
     <div class="grid">
       <article class="card">
         <div class="card-top">
@@ -729,6 +766,13 @@
   </details>
   <details class="lang">
     <summary><span>🌐 Inglês</span><span class="langmeta">87 países/regiões · 2626 canais</span></summary>
+    <div class="langfull">
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">M3U com todas as listas de Inglês (2625 canais)</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-todas.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-todas.m3u">Copiar</button>
+        </div>
+      <a class="btn" href="https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/ingles/ingles-todas.m3u" download>⬇️ Baixar M3U do idioma</a>
+    </div>
     <div class="grid">
       <article class="card">
         <div class="card-top">
@@ -1691,6 +1735,13 @@
   </details>
   <details class="lang">
     <summary><span>🌐 Francês</span><span class="langmeta">34 países/regiões · 462 canais</span></summary>
+    <div class="langfull">
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">M3U com todas as listas de Francês (462 canais)</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-todas.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-todas.m3u">Copiar</button>
+        </div>
+      <a class="btn" href="https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/frances/frances-todas.m3u" download>⬇️ Baixar M3U do idioma</a>
+    </div>
     <div class="grid">
       <article class="card">
         <div class="card-top">
@@ -2070,6 +2121,13 @@
   </details>
   <details class="lang">
     <summary><span>🌐 Alemão</span><span class="langmeta">7 países/regiões · 300 canais</span></summary>
+    <div class="langfull">
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">M3U com todas as listas de Alemão (300 canais)</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/alemao/alemao-todas.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/alemao/alemao-todas.m3u">Copiar</button>
+        </div>
+      <a class="btn" href="https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/alemao/alemao-todas.m3u" download>⬇️ Baixar M3U do idioma</a>
+    </div>
     <div class="grid">
       <article class="card">
         <div class="card-top">
@@ -2152,6 +2210,13 @@
   </details>
   <details class="lang">
     <summary><span>🌐 Italiano</span><span class="langmeta">8 países/regiões · 563 canais</span></summary>
+    <div class="langfull">
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">M3U com todas as listas de Italiano (563 canais)</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/italiano/italiano-todas.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/italiano/italiano-todas.m3u">Copiar</button>
+        </div>
+      <a class="btn" href="https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/italiano/italiano-todas.m3u" download>⬇️ Baixar M3U do idioma</a>
+    </div>
     <div class="grid">
       <article class="card">
         <div class="card-top">
@@ -2245,6 +2310,13 @@
   </details>
   <details class="lang">
     <summary><span>🌐 Holandês</span><span class="langmeta">7 países/regiões · 175 canais</span></summary>
+    <div class="langfull">
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">M3U com todas as listas de Holandês (175 canais)</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/holandes/holandes-todas.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/holandes/holandes-todas.m3u">Copiar</button>
+        </div>
+      <a class="btn" href="https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/holandes/holandes-todas.m3u" download>⬇️ Baixar M3U do idioma</a>
+    </div>
     <div class="grid">
       <article class="card">
         <div class="card-top">
@@ -2327,6 +2399,13 @@
   </details>
   <details class="lang">
     <summary><span>🌐 Japonês</span><span class="langmeta">1 países/regiões · 23 canais</span></summary>
+    <div class="langfull">
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">M3U com todas as listas de Japonês (23 canais)</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/japones/japones-todas.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/japones/japones-todas.m3u">Copiar</button>
+        </div>
+      <a class="btn" href="https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/japones/japones-todas.m3u" download>⬇️ Baixar M3U do idioma</a>
+    </div>
     <div class="grid">
       <article class="card">
         <div class="card-top">
@@ -2343,6 +2422,13 @@
   </details>
   <details class="lang">
     <summary><span>🌐 Coreano</span><span class="langmeta">3 países/regiões · 88 canais</span></summary>
+    <div class="langfull">
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">M3U com todas as listas de Coreano (88 canais)</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/coreano/coreano-todas.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/coreano/coreano-todas.m3u">Copiar</button>
+        </div>
+      <a class="btn" href="https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/coreano/coreano-todas.m3u" download>⬇️ Baixar M3U do idioma</a>
+    </div>
     <div class="grid">
       <article class="card">
         <div class="card-top">
@@ -2381,6 +2467,13 @@
   </details>
   <details class="lang">
     <summary><span>🌐 Árabe</span><span class="langmeta">27 países/regiões · 395 canais</span></summary>
+    <div class="langfull">
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">M3U com todas as listas de Árabe (394 canais)</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-todas.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-todas.m3u">Copiar</button>
+        </div>
+      <a class="btn" href="https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/arabe/arabe-todas.m3u" download>⬇️ Baixar M3U do idioma</a>
+    </div>
     <div class="grid">
       <article class="card">
         <div class="card-top">
@@ -2683,6 +2776,13 @@
   </details>
   <details class="lang">
     <summary><span>🌐 Hindi</span><span class="langmeta">6 países/regiões · 322 canais</span></summary>
+    <div class="langfull">
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">M3U com todas as listas de Hindi (322 canais)</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/hindi/hindi-todas.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/hindi/hindi-todas.m3u">Copiar</button>
+        </div>
+      <a class="btn" href="https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/hindi/hindi-todas.m3u" download>⬇️ Baixar M3U do idioma</a>
+    </div>
     <div class="grid">
       <article class="card">
         <div class="card-top">
@@ -2754,6 +2854,13 @@
   </details>
   <details class="lang">
     <summary><span>🌐 Russo</span><span class="langmeta">14 países/regiões · 544 canais</span></summary>
+    <div class="langfull">
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">M3U com todas as listas de Russo (544 canais)</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/russo/russo-todas.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/russo/russo-todas.m3u">Copiar</button>
+        </div>
+      <a class="btn" href="https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/russo/russo-todas.m3u" download>⬇️ Baixar M3U do idioma</a>
+    </div>
     <div class="grid">
       <article class="card">
         <div class="card-top">
@@ -2913,6 +3020,13 @@
   </details>
   <details class="lang">
     <summary><span>🌐 Chinês</span><span class="langmeta">9 países/regiões · 214 canais</span></summary>
+    <div class="langfull">
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">M3U com todas as listas de Chinês (214 canais)</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/chines/chines-todas.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/chines/chines-todas.m3u">Copiar</button>
+        </div>
+      <a class="btn" href="https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/chines/chines-todas.m3u" download>⬇️ Baixar M3U do idioma</a>
+    </div>
     <div class="grid">
       <article class="card">
         <div class="card-top">
@@ -3017,6 +3131,13 @@
   </details>
   <details class="lang">
     <summary><span>🌐 Turco</span><span class="langmeta">6 países/regiões · 171 canais</span></summary>
+    <div class="langfull">
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">M3U com todas as listas de Turco (170 canais)</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/turco/turco-todas.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/turco/turco-todas.m3u">Copiar</button>
+        </div>
+      <a class="btn" href="https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/turco/turco-todas.m3u" download>⬇️ Baixar M3U do idioma</a>
+    </div>
     <div class="grid">
       <article class="card">
         <div class="card-top">
@@ -3088,6 +3209,13 @@
   </details>
   <details class="lang">
     <summary><span>🌐 Polonês</span><span class="langmeta">1 países/regiões · 169 canais</span></summary>
+    <div class="langfull">
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">M3U com todas as listas de Polonês (169 canais)</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/polones/polones-todas.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/polones/polones-todas.m3u">Copiar</button>
+        </div>
+      <a class="btn" href="https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/polones/polones-todas.m3u" download>⬇️ Baixar M3U do idioma</a>
+    </div>
     <div class="grid">
       <article class="card">
         <div class="card-top">
@@ -3104,6 +3232,13 @@
   </details>
   <details class="lang">
     <summary><span>🌐 Ucraniano</span><span class="langmeta">3 países/regiões · 149 canais</span></summary>
+    <div class="langfull">
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">M3U com todas as listas de Ucraniano (149 canais)</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ucraniano/ucraniano-todas.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ucraniano/ucraniano-todas.m3u">Copiar</button>
+        </div>
+      <a class="btn" href="https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/ucraniano/ucraniano-todas.m3u" download>⬇️ Baixar M3U do idioma</a>
+    </div>
     <div class="grid">
       <article class="card">
         <div class="card-top">
@@ -3142,6 +3277,13 @@
   </details>
   <details class="lang">
     <summary><span>🌐 Vietnamita</span><span class="langmeta">3 países/regiões · 67 canais</span></summary>
+    <div class="langfull">
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">M3U com todas as listas de Vietnamita (67 canais)</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/vietnamita/vietnamita-todas.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/vietnamita/vietnamita-todas.m3u">Copiar</button>
+        </div>
+      <a class="btn" href="https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/vietnamita/vietnamita-todas.m3u" download>⬇️ Baixar M3U do idioma</a>
+    </div>
     <div class="grid">
       <article class="card">
         <div class="card-top">
@@ -3180,6 +3322,13 @@
   </details>
   <details class="lang">
     <summary><span>🌐 Tailandês</span><span class="langmeta">2 países/regiões · 70 canais</span></summary>
+    <div class="langfull">
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">M3U com todas as listas de Tailandês (70 canais)</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/tailandes/tailandes-todas.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/tailandes/tailandes-todas.m3u">Copiar</button>
+        </div>
+      <a class="btn" href="https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/tailandes/tailandes-todas.m3u" download>⬇️ Baixar M3U do idioma</a>
+    </div>
     <div class="grid">
       <article class="card">
         <div class="card-top">
@@ -3207,6 +3356,13 @@
   </details>
   <details class="lang">
     <summary><span>🌐 Indonésio</span><span class="langmeta">1 países/regiões · 167 canais</span></summary>
+    <div class="langfull">
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">M3U com todas as listas de Indonésio (167 canais)</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/indonesio/indonesio-todas.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/indonesio/indonesio-todas.m3u">Copiar</button>
+        </div>
+      <a class="btn" href="https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/indonesio/indonesio-todas.m3u" download>⬇️ Baixar M3U do idioma</a>
+    </div>
     <div class="grid">
       <article class="card">
         <div class="card-top">
@@ -3223,6 +3379,13 @@
   </details>
   <details class="lang">
     <summary><span>🌐 Bengali</span><span class="langmeta">4 países/regiões · 86 canais</span></summary>
+    <div class="langfull">
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">M3U com todas as listas de Bengali (86 canais)</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/bengali/bengali-todas.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/bengali/bengali-todas.m3u">Copiar</button>
+        </div>
+      <a class="btn" href="https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/bengali/bengali-todas.m3u" download>⬇️ Baixar M3U do idioma</a>
+    </div>
     <div class="grid">
       <article class="card">
         <div class="card-top">
@@ -3272,7 +3435,7 @@
   </details>
   <h2>📺 EPG (guia de programação)</h2>
   <section class="como">
-    <p style="margin-top:0;color:#cbd5e1"><strong>156/361</strong> entradas de TV da Lista Completa (149 IDs únicos) têm grade pública, com <strong>7914</strong> programas. Fontes: pluto (74), mi.tv (42), samsung (22), plex (8), ebc (1), seculo21 (1), tvufop (1). Atualizado em <code>2026-12-31T12:25:27Z</code>.</p>
+    <p style="margin-top:0;color:#cbd5e1"><strong>154/359</strong> entradas de TV da Lista Completa (147 IDs únicos) têm grade pública, com <strong>8091</strong> programas. Fontes: pluto (75), mi.tv (42), samsung (22), plex (5), ebc (1), seculo21 (1), tvufop (1). Atualizado em <code>2026-12-31T07:26:30Z</code>.</p>
     <div class="urlbox">
       <div class="urltext"><span class="urltag">XMLTV (URL do EPG)</span><code>https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/brasil.xml</code></div>
       <button class="btn primary" data-copy="https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/brasil.xml">Copiar</button>

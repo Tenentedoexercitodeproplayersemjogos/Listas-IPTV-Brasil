@@ -170,12 +170,28 @@ def info_internacional() -> dict:
             item["url_raw"] = RAW_BASE + quote(rel)
             item["url_pagina"] = PAGES_URL + quote(rel)
             paises.append(item)
-        idiomas.append({**lang, "paises": paises})
+        item_lang = {**lang, "paises": paises}
+        rel_completo = lang.get("caminho_completo", "")
+        if rel_completo:
+            item_lang["url_completo_raw"] = RAW_BASE + quote(rel_completo)
+            item_lang["url_completo_pagina"] = PAGES_URL + quote(rel_completo)
+        item_lang["total_canais_completo"] = lang.get("total_canais_completo", lang.get("total_canais", 0))
+        idiomas.append(item_lang)
+    caminho_todas = dados.get("caminho_todas", "listas-prontas/internacional/todas-as-linguas.m3u")
+    caminho_zip = dados.get("caminho_zip", "downloads/internacional-completo.zip")
     return {
         "gerado_em": dados.get("gerado_em"),
         "total_idiomas": dados.get("total_idiomas", len(idiomas)),
         "total_listas": dados.get("total_listas", sum(l["total_listas"] for l in idiomas)),
         "total_canais": dados.get("total_canais", sum(l["total_canais"] for l in idiomas)),
+        "total_canais_todas": dados.get("total_canais_todas", sum(l["total_canais"] for l in idiomas)),
+        "arquivo_todas": dados.get("arquivo_todas", "todas-as-linguas.m3u"),
+        "url_todas_raw": RAW_BASE + quote(caminho_todas),
+        "url_todas_pagina": PAGES_URL + quote(caminho_todas),
+        "arquivo_zip": dados.get("arquivo_zip", caminho_zip),
+        "url_zip_raw": RAW_BASE + quote(caminho_zip),
+        "url_zip_pagina": PAGES_URL + quote(caminho_zip),
+        "tamanho_zip_bytes": dados.get("tamanho_zip_bytes"),
         "fontes": dados.get("fontes", {}),
         "idiomas": idiomas,
     }
@@ -268,15 +284,52 @@ def internacional_html(internacional: dict | None) -> str:
     blocos = []
     for lang in internacional["idiomas"]:
         cards = "\n".join(card_html_intl(p, lang["nome"]) for p in lang["paises"])
+        langfull = ""
+        if lang.get("url_completo_raw"):
+            caixa_lang = _urlbox(
+                e,
+                f"M3U com todas as listas de {lang['nome']} ({lang.get('total_canais_completo', lang['total_canais'])} canais)",
+                lang["url_completo_raw"],
+                primary=True,
+            )
+            langfull = (
+                '    <div class="langfull">\n'
+                f'{caixa_lang}\n'
+                f'      <a class="btn" href="{e(lang.get("url_completo_pagina", ""))}" download>⬇️ Baixar M3U do idioma</a>\n'
+                '    </div>\n'
+            )
         blocos.append(
             '  <details class="lang">\n'
             f'    <summary><span>🌐 {e(lang["nome"])}</span>'
             f'<span class="langmeta">{lang["total_listas"]} países/regiões · {lang["total_canais"]} canais</span></summary>\n'
+            f'{langfull}'
             '    <div class="grid">\n'
             f'{cards}\n'
             '    </div>\n'
             '  </details>'
         )
+
+    zip_tam = internacional.get("tamanho_zip_bytes")
+    zip_meta = f" · {kb(zip_tam)}" if zip_tam else ""
+    caixa_todas = _urlbox(
+        e,
+        f"M3U único com todas as línguas ({internacional.get('total_canais_todas', internacional['total_canais'])} entradas)",
+        internacional["url_todas_raw"],
+        primary=False,
+    )
+    download_box = (
+        '  <div class="intl-download">\n'
+        '    <div class="intl-dlrow">\n'
+        f'      <a class="btn primary" href="{e(internacional["url_zip_pagina"])}" download>⬇️ Baixar tudo (.zip)</a>\n'
+        f'      <span class="dlmeta">Pacote com todas as {internacional["total_listas"]} listas por país + {internacional["total_idiomas"]} playlists por idioma + M3U único + LEIA-ME{zip_meta}</span>\n'
+        '    </div>\n'
+        f'{caixa_todas}\n'
+        '    <div class="intl-dlrow" style="margin-top:8px">\n'
+        f'      <a class="btn" href="{e(internacional["url_zip_raw"])}">Link direto do ZIP (raw)</a>\n'
+        f'      <a class="btn" href="{e(internacional["url_todas_pagina"])}" download>⬇️ Baixar M3U único</a>\n'
+        '    </div>\n'
+        '  </div>\n'
+    )
     return (
         '\n  <h2 id="internacional">🌎 Outras línguas e países</h2>\n'
         f'  <p style="margin:-4px 0 12px;color:var(--muted);font-size:.9rem">'
@@ -286,6 +339,7 @@ def internacional_html(internacional: dict | None) -> str:
         '<strong>tipo de fonte</strong> — <strong>Público/Oficial</strong> (Free-TV, M3UPT) ou '
         '<strong>Comunitário filtrado</strong> (iptv-org, nexonic-iptv). '
         'O EPG do projeto continua apenas para o Brasil.</p>\n'
+        + download_box
         + "\n".join(blocos)
     )
 
@@ -383,6 +437,15 @@ def gerar_html(principais: list[dict], categorias: list[dict], epg: dict,
   details.lang .langmeta {{ color: var(--muted); font-weight: 400; font-size: 0.85rem; }}
   details.lang[open] {{ padding-bottom: 14px; }}
   details.lang .grid {{ margin-top: 12px; }}
+  .intl-download {{ background: var(--card2); border: 1px solid var(--line); border-radius: 14px;
+    padding: 12px 14px; margin: 0 0 14px; }}
+  .intl-dlrow {{ display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }}
+  .intl-dlrow .dlmeta {{ color: var(--muted); font-size: 0.85rem; }}
+  .intl-download .urlbox {{ margin-top: 10px; }}
+  .intl-download a.btn {{ text-decoration: none; }}
+  .langfull {{ margin: 12px 0 2px; }}
+  .langfull .urlbox {{ margin: 0 0 8px; }}
+  .langfull a.btn {{ text-decoration: none; }}
   footer {{ margin-top: 34px; color: var(--muted); font-size: 0.82rem; }}
   footer a, .como a {{ color: var(--accent); }}
   code {{ background: #162033; border: 1px solid var(--line); padding: 1px 6px; border-radius: 6px; }}
@@ -536,6 +599,9 @@ def gerar_readme(principais: list[dict], categorias: list[dict],
             "",
             f"- **{internacional['total_listas']} listas** em **{internacional['total_idiomas']} idiomas** ({internacional['total_canais']} canais no total)",
             "- Estrutura: `listas-prontas/internacional/<idioma>/<idioma>-<pais>.m3u`",
+            "- **Baixar tudo (.zip):** " + PAGES_URL + "downloads/internacional-completo.zip (listas por país + M3U por idioma + M3U único + LEIA-ME)",
+            "- **M3U único com todas as línguas:** " + RAW_BASE + "listas-prontas/internacional/todas-as-linguas.m3u",
+            "- Por idioma: `listas-prontas/internacional/<idioma>/<idioma>-todas.m3u`",
             "- Classificação no M3U: `group-title` (idioma · país), `idioma`, `pais`, `tipo` (`publico` = Público/Oficial; `comunitario` = Comunitário filtrado) e `fonte`",
             "- Fontes: **Free-TV/IPTV** e **M3UPT** (públicas/oficiais) + **nexonic-iptv** e **iptv-org/iptv** (comunitárias filtradas); gerado por `scripts/atualizar_internacional.py`",
             f"- Todos os links: página na seção “Outras línguas e países” → {PAGES_URL}#internacional",

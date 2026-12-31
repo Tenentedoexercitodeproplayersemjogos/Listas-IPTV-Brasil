@@ -1,0 +1,174 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="ZBCartoon.in@HD" tvg-name="ZB Cartoon" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="nexonic",ZB Cartoon
+https://server.zillarbarta.com/zbcatun/video.m3u8
+#EXTINF:-1 tvg-id="ZBCinema.in@HD" tvg-name="ZB Cinema" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="nexonic",ZB Cinema
+https://server.zillarbarta.com/ZBCINEMA/index.m3u8
+#EXTINF:-1 tvg-id="ZBMusic.in@HD" tvg-name="ZB Music" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="nexonic",ZB Music
+https://server.zillarbarta.com/zbmusic/index.m3u8
+#EXTINF:-1 tvg-id="ZillarBartaNews.in@HD" tvg-name="ZillarBarta News" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="nexonic",ZillarBarta News
+https://server.zillarbarta.com/zillarbarta/index.m3u8
+#EXTINF:-1 tvg-id="AakaashAath.in@SD" tvg-name="Aakaash Aath" tvg-logo="https://dtil.tmsimg.com/assets/s142510_ld_h15_ab.png?lock=720x540" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="nexonic",Aakaash Aath
+https://samitaorigin.tangotv.in/AAKASHAATH/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 tvg-id="ABPAnanda.in@SD" tvg-name="ABP Ananda" tvg-logo="https://dtil.tmsimg.com/assets/s142518_ld_h15_aa.png?lock=720x540" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="nexonic",ABP Ananda
+https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ananda-livetv/master.m3u8
+#EXTINF:-1 tvg-id="AkhonKolkata.in@SD" tvg-name="Akhon Kolkata" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ekhonkolkata.png" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="nexonic",Akhon Kolkata
+https://server.playontv.in/ekhonkolkata/ekhonkolkata/index.m3u8
+#EXTINF:-1 tvg-id="AnandaBarta.in@SD" tvg-name="Ananda Barta" tvg-logo="https://i.imgur.com/yWo4RaV.jpeg" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="nexonic",Ananda Barta
+https://account19.livebox.co.in/Anandabarta2hls/live.m3u8
+#EXTINF:-1 tvg-id="BanglaJago.in@SD" tvg-name="Bangla Jago" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Bangla_Jago.png" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="nexonic",Bangla Jago
+https://banglajagotv.livebox.co.in/banglajagohls/24x7.m3u8
+#EXTINF:-1 tvg-id="BHIChannel.in@SD" tvg-name="BHI Channel" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/BHI.png" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="nexonic",BHI Channel
+https://server.livelegitpro.in/bhichannel/bhichannel/index.m3u8
+#EXTINF:-1 tvg-id="CineJomjomat.in@SD" tvg-name="Cine Jomjomat" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Cine_Jomjomat.png" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="nexonic",Cine Jomjomat
+https://amg13779-amg13779c1-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13779-amg13779c1-amgplt0016/playlist.m3u8
+#EXTINF:-1 tvg-id="CTVNAKDPlus.in@SD" tvg-name="CTVN AKD Plus" tvg-logo="https://dtil.tmsimg.com/assets/s142754_ld_h15_aa.png?lock=720x540" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="nexonic",CTVN AKD Plus
+https://live.legitpro.co.in/ctvnakdplus/index.m3u8
+#EXTINF:-1 tvg-id="DDBangla.in@SD" tvg-name="DD Bangla" tvg-logo="https://dtil.tmsimg.com/assets/s142778_ld_h15_aa.png?lock=720x540" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="nexonic",DD Bangla
+https://cdn.pishow.tv/ott/live/37/master.m3u8
+#EXTINF:-1 tvg-id="DDTripura.in@SD" tvg-name="DD Tripura" tvg-logo="https://i.imgur.com/ctlcdOw.png" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="nexonic",DD Tripura
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/52b998e9510d41c29ad2ceca8ea3d849/index.m3u8
+#EXTINF:-1 tvg-id="DhoomMusic.in@SD" tvg-name="Dhoom Music" tvg-logo="https://dtil.tmsimg.com/assets/s142882_ld_h15_aa.png?lock=720x540" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="nexonic",Dhoom Music
+https://cdn.pishow.tv/ott/live/1456/master.m3u8
+#EXTINF:-1 tvg-id="Enterr10Bangla.in@SD" tvg-name="Enterr 10 Bangla" tvg-logo="https://i.imgur.com/uQbYTbh.png" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="nexonic",Enterr 10 Bangla
+https://amg01448-samsungin-enterr10bangla-samsungin-ad-gg.amagi.tv/playlist/amg01448-samsungin-enterr10bangla-samsungin/playlist.m3u8
+#EXTINF:-1 tvg-id="FriendsTV.in@SD" tvg-name="Friends TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Friends_TV.png" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="nexonic",Friends TV
+https://server.playontv.in/friendstv/index.m3u8
+#EXTINF:-1 tvg-id="HeadlinesTripura.in@SD" tvg-name="Headlines Tripura" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Headlines_Tripura.png" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="nexonic",Headlines Tripura
+https://distro.ottlive.co.in/headlinestripura/headlinestripura/index.m3u8
+#EXTINF:-1 tvg-id="HighNews.in@SD" tvg-name="High News" tvg-logo="https://pbs.twimg.com/profile_images/1104268476858937351/USUT4ykS_400x400.png" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="nexonic",High News
+https://highmedia.livebox.co.in/HIGHNEWShls/LIVE.m3u8
+#EXTINF:-1 tvg-id="JTBSClassic.in@Main" tvg-name="JTBS Classic" tvg-logo="https://jtbsclassic.dpdns.org/logo.png" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="nexonic",JTBS Classic
+https://jtbsclassic.dpdns.org/live.m3u8
+#EXTINF:-1 tvg-id="KhushbooBangla.in@SD" tvg-name="Khushboo Bangla" tvg-logo="https://dtil.tmsimg.com/assets/s143265_ld_h9_aa.png?lock=720x540" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="nexonic",Khushboo Bangla
+https://cdn.pishow.tv/ott/live/1473/master.m3u8
+#EXTINF:-1 tvg-id="KolkataTV.in@SD" tvg-name="Kolkata TV" tvg-logo="https://dtil.tmsimg.com/assets/s143271_ld_h15_aa.png?lock=720x540" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="nexonic",Kolkata TV
+https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d4017753-7155-4cee-8755-10f1b3eb6d77/index.m3u8
+#EXTINF:-1 tvg-id="NewsLiveBangla.in@SD" tvg-name="News Live Bangla" tvg-logo="https://papaji.freetvindia.com/media/News_Live_Bangla.png" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="nexonic",News Live Bangla
+https://mumt06.tangotv.in/qYyB8fXVINDRADHANU/index.m3u8
+#EXTINF:-1 tvg-id="News18Bangla.in@SD" tvg-name="News18 Bangla" tvg-logo="https://dtil.tmsimg.com/assets/s143607_ld_h15_aa.png?lock=720x540" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="nexonic",News18 Bangla
+https://n18syndication.akamaized.net/bpk-tv/News18_Bangla_NW18_MOB/output01/master.m3u8
+#EXTINF:-1 tvg-id="NKTVBangla.in@SD" tvg-name="NK TV Bangla" tvg-logo="https://www.nktvbangla.com/wp-content/uploads/2023/09/WhatsApp-Image-2023-09-12-at-2.59.18-PM.jpg" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="nexonic",NK TV Bangla
+https://mumt05.tangotv.in/87NeALx2NKTVPLUSBANGLA/index.m3u8
+#EXTINF:-1 tvg-id="OnkarNews.in@SD" tvg-name="Onkar News" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/onkarnews.png" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="nexonic",Onkar News
+https://stream.ottlive.co.in/onkarnews/index.m3u8
+#EXTINF:-1 tvg-id="RPlus.in@SD" tvg-name="R Plus" tvg-logo="https://i.imgur.com/XUnWcZF.png" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="nexonic",R Plus
+https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e5dcc9dc-3a33-4b19-a361-5a5b3aa022f7/index.m3u8
+#EXTINF:-1 tvg-id="RPlusGold.in@SD" tvg-name="R Plus Gold" tvg-logo="https://i.imgur.com/dpI7XPC.png" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="nexonic",R Plus Gold
+https://stream.ottlive.co.in/rplusgold/index.m3u8
+#EXTINF:-1 tvg-id="RaatdinBangla.in@SD" tvg-name="Raatdin Bangla" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/raatdinbangla.png" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="nexonic",Raatdin Bangla
+https://server.playontv.in/raatdinbangla/index.m3u8
+#EXTINF:-1 tvg-id="RepublicBangla.in@SD" tvg-name="Republic Bangla" tvg-logo="https://dtil.tmsimg.com/assets/s143697_ld_h15_aa.png?lock=720x540" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="nexonic",Republic Bangla
+https://streams.tangotv.in/RBANGLA/ORIGIN/index.m3u8
+#EXTINF:-1 tvg-id="RupasiBangla.in@SD" tvg-name="Rupasi Bangla" tvg-logo="https://dtil.tmsimg.com/assets/s143733_ld_h15_aa.png?lock=720x540" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="nexonic",Rupasi Bangla
+https://cdn.pishow.tv/ott/live/1039/master.m3u8
+#EXTINF:-1 tvg-id="SangeetBangla.in@SD" tvg-name="Sangeet Bangla" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG00211H7T.png?lock=720x540" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="nexonic",Sangeet Bangla
+https://cdn.pishow.tv/ott/live/1143/master.m3u8
+#EXTINF:-1 tvg-id="SonarBangla.in@SD" tvg-name="Sonar Bangla" tvg-logo="https://papaji.freetvindia.com/media/1518_FreeTV_Sonar_Bangla.png" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="nexonic",Sonar Bangla
+https://samitaorigin.tangotv.in/SONARBANGLA/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 tvg-id="SristiTV.in@SD" tvg-name="Sristi TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sristi_TV.png" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="nexonic",Sristi TV
+https://stream.ottlive.co.in/sristitv/index.m3u8
+#EXTINF:-1 tvg-id="StarJalsha.in@HD" tvg-name="Star Jalsha" tvg-logo="https://dtil.tmsimg.com/assets/s143818_ld_h15_aa.png?lock=720x540" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="nexonic",Star Jalsha
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
+#EXTINF:-1 tvg-id="TaraTV.in@SD" tvg-name="Tara TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Tara_TV.png" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="nexonic",Tara TV
+https://stream.ottlive.co.in/taratv/index.m3u8
+#EXTINF:-1 tvg-id="TV9Bangla.in@SD" tvg-name="TV9 Bangla" tvg-logo="https://dtil.tmsimg.com/assets/s144026_ld_h15_aa.png?lock=720x540" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="nexonic",TV9 Bangla
+https://amg01106-amg01106c1-amgplt0747.playout.now3.amagi.tv/amg01106c1/hls.m3u8
+#EXTINF:-1 tvg-id="UBangla.in@SD" tvg-name="U Bangla" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/U_Bangla.png" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="nexonic",U Bangla
+https://stream.ottlive.co.in/ubangla/index.m3u8
+#EXTINF:-1 tvg-id="ZBBhakti.in@HD" tvg-name="ZB Bhakti" tvg-logo="https://i.imgur.com/MBaKNPC.jpeg" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="nexonic",ZB Bhakti
+https://server.zillarbarta.com/zbbhakti/index.m3u8
+#EXTINF:-1 tvg-id="Zee24Ghanta.in@SD" tvg-name="Zee 24 Ghanta" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0022KGXP.png?lock=720x540" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="nexonic",Zee 24 Ghanta
+https://d2dsoyvkr33m05.cloudfront.net/index_4.m3u8
+#EXTINF:-1 tvg-id="AKDCalcuttaNews.in@SD" tvg-name="AKD Calcutta News" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Calcutta%20News.png" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="iptv-org",AKD Calcutta News
+https://live.legitpro.co.in/cnnnews/index.m3u8
+#EXTINF:-1 tvg-id="DDSports.in@HD" tvg-name="DD Sports HD" tvg-logo="https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="iptv-org",DD Sports HD
+https://cdn.pishow.tv/ott/live/1161/master.m3u8
+#EXTINF:-1 tvg-id="GlobeTV.in@SD" tvg-name="Globe TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Globe_TV.png" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="iptv-org",Globe TV
+https://mumbai-edge.smartplaytv.in/GlobeTV/index.m3u8
+#EXTINF:-1 tvg-id="KTVBangla.in@SD" tvg-name="KTV Bangla" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/channel/2f8e3b371c660faa2f43a7f0942948a4.png" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="iptv-org",KTV Bangla
+https://stream.ottlive.co.in/ktvbangla/index.m3u8
+#EXTINF:-1 tvg-id="OrangeBanglaTV.in@SD" tvg-name="Orange Bangla TV" tvg-logo="https://i.imgur.com/wjSaHj5.png" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="iptv-org",Orange Bangla TV
+https://cdn.pishow.tv/ott/live/1499/master.m3u8
+#EXTINF:-1 tvg-id="Travelxp.in@4KHDR" tvg-name="Travelxp 4K HDR (2160p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TRAVELXP/images/LOGO_HD/image.png" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="iptv-org",Travelxp 4K HDR (2160p)
+https://deltatesttatasky.akamaized.net/out/i/968284.m3u8
+#EXTINF:-1 tvg-id="Travelxp.in@HD" tvg-name="Travelxp HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TRAVELXP/images/LOGO_HD/image.png" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="iptv-org",Travelxp HD
+https://amg00416-amg00416c9-samsung-in-4882.playouts.now.amagi.tv/playlist/amg00416-travelxp-travelxphd-samsungin/playlist.m3u8
+#EXTINF:-1 tvg-id="ZeeBangla.in@HD" tvg-name="Zee Bangla HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_BANGLA/images/LOGO_HD/LOGO_HD_image.png" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="iptv-org",Zee Bangla HD
+https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8
+#EXTINF:-1 tvg-id="ZodiakTV.in@SD" tvg-name="Zodiak TV" tvg-logo="https://i.imgur.com/gE166hZ.jpeg" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="iptv-org",Zodiak TV
+https://ranacable.duckdns.org/ZodiakTv/index.m3u8
+#EXTINF:-1 tvg-id="AnandaTV.bd@SD" tvg-name="Ananda TV" tvg-logo="https://i.imgur.com/jkbo7Qe.png" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="nexonic",Ananda TV
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="BoishakhiTV.bd@SD" tvg-name="Boishakhi TV" tvg-logo="https://i.imgur.com/gxL05Y4.png" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="nexonic",Boishakhi TV
+https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8
+#EXTINF:-1 tvg-id="ChannelS.bd@SD" tvg-name="Channel S" tvg-logo="https://www.channels.com.bd/storage/project_files/logo/2024-05-14a_n17156821814310.png" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="nexonic",Channel S
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="EkusheyTV.bd@SD" tvg-name="Ekushey TV" tvg-logo="https://i.imgur.com/lRpkGHj.png" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="nexonic",Ekushey TV
+https://ekusheyserver.com/etvlivesn.m3u8
+#EXTINF:-1 tvg-id="GaziTV.bd@SD" tvg-name="Gazi TV" tvg-logo="https://i.imgur.com/2Lzhiq6.png" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="nexonic",Gazi TV
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="MovieBangla.bd@SD" tvg-name="Movie Bangla" tvg-logo="https://www.jagobd.com/wp-content/uploads/2016/02/moviebangla.jpg?x50681" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="nexonic",Movie Bangla
+http://alvetv.com/moviebanglatv/8080/index.m3u8
+#EXTINF:-1 tvg-id="MyTV.bd@SD" tvg-name="My TV" tvg-logo="https://i.imgur.com/475qK5T.png" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="nexonic",My TV
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/mytv-up-off.stream/live-orgin/mytv-up-off.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="RajdhaniTV.bd@HD" tvg-name="Rajdhani TV" tvg-logo="https://i.imgur.com/MBm2gPz.jpeg" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="nexonic",Rajdhani TV
+https://stream.shariarsuvo.com/hls6/rajdhaniweb.m3u8
+#EXTINF:-1 tvg-id="RTV.bd@SD" tvg-name="RTV" tvg-logo="https://i.imgur.com/yu8ugqt.png" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="nexonic",RTV
+https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtv-sg.stream/index.m3u8
+#EXTINF:-1 tvg-id="ATNBangla.bd@SD" tvg-name="ATN Bangla" tvg-logo="https://i.imgur.com/K1HmMRz.png" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="iptv-org",ATN Bangla
+https://tvsen5.aynaott.com/atnbangla/index.m3u8
+#EXTINF:-1 tvg-id="ATNMusic.bd@SD" tvg-name="ATN Music" tvg-logo="https://www.jagobd.com/wp-content/uploads/2015/12/atnmusic.jpg?x50681" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="iptv-org",ATN Music
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/atnmusic.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="BanglaVision.bd@SD" tvg-name="Bangla Vision" tvg-logo="https://i.imgur.com/nCWgp38.png" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="iptv-org",Bangla Vision
+https://tvsen5.aynaott.com/banglavision/index.m3u8
+#EXTINF:-1 tvg-id="DBCNews.bd@SD" tvg-name="DBC News" tvg-logo="https://i.imgur.com/Qbt6q4z.png" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="iptv-org",DBC News
+http://tvn3.chowdhury-shaheb.com/dbc/index.m3u8
+#EXTINF:-1 tvg-id="DurontoTV.bd@SD" tvg-name="Duronto TV" tvg-logo="https://i.imgur.com/gXsddRK.png" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="iptv-org",Duronto TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/109.0.0.0 Safari/537.36
+https://box.bbaria.net/DurontoTV/index.m3u8
+#EXTINF:-1 tvg-id="EkhonTV.bd@SD" tvg-name="Ekhon TV" tvg-logo="https://i.imgur.com/tRrDh6z.png" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="iptv-org",Ekhon TV
+https://tplay.live/out/bangladesh/ekhontv.index.m3u8
+#EXTINF:-1 tvg-id="GreenTV.bd@SD" tvg-name="Green TV" tvg-logo="https://www.jagobd.com/wp-content/uploads/2022/12/green-tv.jpg" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="iptv-org",Green TV
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/greentv.stream/live-orgin/greentv.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="M3UWorld4K.bd@HD" tvg-name="M3U World 4K" tvg-logo="https://i.imgur.com/9V6lrgV.png" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="iptv-org",M3U World 4K
+https://m3uworld4k.paid4k.workers.dev/index.m3u8
+#EXTINF:-1 tvg-id="MaasrangaTV.bd@SD" tvg-name="Maasranga TV" tvg-logo="https://i.imgur.com/uVZJMed.png" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="iptv-org",Maasranga TV
+https://tvsen5.aynaott.com/maasrangatv/index.m3u8
+#EXTINF:-1 tvg-id="MadaniChannelBangla.bd@SD" tvg-name="Madani Channel Bangla" tvg-logo="https://i.imgur.com/vIJTVia.png" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="iptv-org",Madani Channel Bangla
+https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8
+#EXTINF:-1 tvg-id="MatribhumiTV.bd@HD" tvg-name="Matribhumi TV" tvg-logo="https://www.jagobd.com/wp-content/uploads/2024/10/matribhumi.jpg" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="iptv-org",Matribhumi TV
+http://live.playmax.live/matribhumi/index.m3u8
+#EXTINF:-1 tvg-id="NANTV.bd@SD" tvg-name="NAN TV" tvg-logo="https://www.jagobd.com/wp-content/uploads/2019/11/NAN-TV-Logo-02.png" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="iptv-org",NAN TV
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/nantv.stream/live-orgin/nantv.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="News21BanglaTV.bd@SD" tvg-name="News 21 Bangla TV" tvg-logo="https://i.imgur.com/ijuJfmd.png" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="iptv-org",News 21 Bangla TV
+http://103.190.133.68:1935/news21live/live/playlist.m3u8
+#EXTINF:-1 tvg-id="NexusTV.bd@SD" tvg-name="Nexus TV" tvg-logo="https://i.imgur.com/XcJZKg4.png" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="iptv-org",Nexus TV
+https://tvsen6.aynaott.com/Epm7WrFa/index.m3u8
+#EXTINF:-1 tvg-id="NTV.bd@SD" tvg-name="NTV (Bangladesh)" tvg-logo="https://i.imgur.com/l75bDTx.png" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="iptv-org",NTV (Bangladesh)
+https://tvsen5.aynaott.com/xV4jEKf3D9zc/index.m3u8
+#EXTINF:-1 tvg-id="RupashiBanglaTV.bd@SD" tvg-name="Rupashi Bangla TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Rupashi_Bangla.png" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="iptv-org",Rupashi Bangla TV
+https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ruposhibangla.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="TSports.bd@SD" tvg-name="T Sports" tvg-logo="https://i.imgur.com/2JzlorD.png" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="iptv-org",T Sports
+https://tvsen5.aynaott.com/TnMn5kZz8aLm/index.m3u8
+#EXTINF:-1 tvg-id="VoktaTV.bd@SD" tvg-name="Vokta TV" tvg-logo="https://i.imgur.com/szAGBCU.png" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="iptv-org",Vokta TV
+https://vokta.raytahost.com/live/voktatv/index.m3u8
+#EXTINF:-1 tvg-id="DoyelTV.ca@SD" tvg-name="Doyel TV" group-title="Bengali · Canadá" tvg-language="Bengali" tvg-country="CA" idioma="Bengali" pais="Canadá" tipo="comunitario" fonte="nexonic",Doyel TV
+https://3d46w.doyeltv.com/memfs/aa3aa6f7-ec12-41a2-8183-a891e157bbf8.m3u8
+#EXTINF:-1 tvg-id="AzanTV.ca@SD" tvg-name="Azan TV" tvg-logo="https://i.imgur.com/JlqS6I4.jpeg" group-title="Bengali · Canadá" tvg-language="Bengali" tvg-country="CA" idioma="Bengali" pais="Canadá" tipo="comunitario" fonte="nexonic",Azan TV
+https://dbcanada.sonarbanglatv.com/azantv/atv/index.m3u8
+#EXTINF:-1 tvg-id="DesheBidesheTV.ca@SD" tvg-name="DesheBideshe TV" tvg-logo="https://i.imgur.com/Ek1Ohj6.png" group-title="Bengali · Canadá" tvg-language="Bengali" tvg-country="CA" idioma="Bengali" pais="Canadá" tipo="comunitario" fonte="nexonic",DesheBideshe TV
+https://dbcanada.sonarbanglatv.com/deshebideshe/dbtv/index.m3u8
+#EXTINF:-1 tvg-id="DeshiTV.ca@SD" tvg-name="Deshi TV" tvg-logo="https://i.imgur.com/PzqzgMm.png" group-title="Bengali · Canadá" tvg-language="Bengali" tvg-country="CA" idioma="Bengali" pais="Canadá" tipo="comunitario" fonte="nexonic",Deshi TV
+https://deshitv.deshitv24.net/live/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="ProbashiTVNews.ca@SD" tvg-name="Probashi TV News" tvg-logo="https://i.imgur.com/7oTsfQ4.png" group-title="Bengali · Canadá" tvg-language="Bengali" tvg-country="CA" idioma="Bengali" pais="Canadá" tipo="comunitario" fonte="iptv-org",Probashi TV News
+http://158.69.24.53:8080/probashi_tv/index.m3u8
+#EXTINF:-1 tvg-id="MTA1World.uk@SD" tvg-name="MTA1 World" tvg-logo="https://i.imgur.com/bYiRfAg.png" group-title="Bengali · Reino Unido" tvg-language="Bengali" tvg-country="GB" idioma="Bengali" pais="Reino Unido" tipo="comunitario" fonte="nexonic",MTA1 World
+https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta1_world_main/prod_mta1_world_main-origin-v1/index-hls.m3u8
+#EXTINF:-1 tvg-id="MTA2Europe.uk@SD" tvg-name="MTA2 Europe" tvg-logo="https://i.imgur.com/aVts0sz.png" group-title="Bengali · Reino Unido" tvg-language="Bengali" tvg-country="GB" idioma="Bengali" pais="Reino Unido" tipo="comunitario" fonte="nexonic",MTA2 Europe
+https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta2_europe/prod_mta2_europe-origin-v1/index-hls.m3u8
+#EXTINF:-1 tvg-id="MTA6Asia.uk@SD" tvg-name="MTA6 Asia" tvg-logo="https://i.imgur.com/nhCNPJI.png" group-title="Bengali · Reino Unido" tvg-language="Bengali" tvg-country="GB" idioma="Bengali" pais="Reino Unido" tipo="comunitario" fonte="nexonic",MTA6 Asia
+https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta6_asia/prod_mta6_asia-origin-v1/index-hls.m3u8
+#EXTINF:-1 tvg-id="MTA7Asia.uk@SD" tvg-name="MTA7 Asia" tvg-logo="https://i.imgur.com/3Nl8Tpu.png" group-title="Bengali · Reino Unido" tvg-language="Bengali" tvg-country="GB" idioma="Bengali" pais="Reino Unido" tipo="comunitario" fonte="nexonic",MTA7 Asia
+https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta7_asia/prod_mta7_asia-origin-v1/index-hls.m3u8
+#EXTINF:-1 tvg-id="DeenTV.uk@SD" tvg-name="Deen TV" tvg-logo="https://i.imgur.com/Zp62Nbd.png" group-title="Bengali · Reino Unido" tvg-language="Bengali" tvg-country="GB" idioma="Bengali" pais="Reino Unido" tipo="comunitario" fonte="iptv-org",Deen TV
+https://cd198.anystream.uk:9092/iqapp/d33ntv/playlist.m3u8

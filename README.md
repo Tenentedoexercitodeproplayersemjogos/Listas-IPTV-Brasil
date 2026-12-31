@@ -54,6 +54,9 @@ https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas
 
 - **257 listas** em **20 idiomas** (8919 canais no total)
 - Estrutura: `listas-prontas/internacional/<idioma>/<idioma>-<pais>.m3u`
+- **Baixar tudo (.zip):** https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/downloads/internacional-completo.zip (listas por país + M3U por idioma + M3U único + LEIA-ME)
+- **M3U único com todas as línguas:** https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/todas-as-linguas.m3u
+- Por idioma: `listas-prontas/internacional/<idioma>/<idioma>-todas.m3u`
 - Classificação no M3U: `group-title` (idioma · país), `idioma`, `pais`, `tipo` (`publico` = Público/Oficial; `comunitario` = Comunitário filtrado) e `fonte`
 - Fontes: **Free-TV/IPTV** e **M3UPT** (públicas/oficiais) + **nexonic-iptv** e **iptv-org/iptv** (comunitárias filtradas); gerado por `scripts/atualizar_internacional.py`
 - Todos os links: página na seção “Outras línguas e países” → https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/#internacional
