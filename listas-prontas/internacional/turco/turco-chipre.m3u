@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="BRT1.cy@SD" tvg-name="BRT 1" tvg-logo="https://i.imgur.com/gOPAi2c.png" group-title="Turco · Chipre" tvg-language="Turkish" tvg-country="CY" idioma="Turco" pais="Chipre" tipo="comunitario" fonte="nexonic",BRT 1
+https://edge.kuzeykibrissmart.tv/brt1hd/bant1/chunks.m3u8
+#EXTINF:-1 tvg-id="Sat7Turk.cy@SD" tvg-name="Sat 7 Turk" tvg-logo="https://i.imgur.com/cKQIK4i.png" group-title="Turco · Chipre" tvg-language="Turkish" tvg-country="CY" idioma="Turco" pais="Chipre" tipo="comunitario" fonte="nexonic",Sat 7 Turk
+https://svs.itworkscdn.net/sat7turklive/sat7turk.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="AdaTV.cy@SD" tvg-name="Ada TV" tvg-logo="https://i.imgur.com/YWmkUWU.png" group-title="Turco · Chipre" tvg-language="Turkish" tvg-country="CY" idioma="Turco" pais="Chipre" tipo="comunitario" fonte="iptv-org",Ada TV
+https://yayin1.canlitv.fun/live/kibrisadatv.stream/playlist.m3u8

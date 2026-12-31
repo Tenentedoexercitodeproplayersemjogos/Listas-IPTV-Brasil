@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="LoveThePlanet.es@IT" tvg-name="Love The Planet IT" tvg-logo="https://i.imgur.com/RBcD49X.png" group-title="Italiano · Espanha" tvg-language="Italian" tvg-country="ES" idioma="Italiano" pais="Espanha" tipo="comunitario" fonte="iptv-org",Love The Planet IT
+https://amg01821-amg01821c11-rlaxx-gb-10459.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="StorieCriminali.es@IT" tvg-name="Storie Criminali" tvg-logo="https://images.pluto.tv/channels/66177d18c8311c0008d077d0/colorLogoPNG.png" group-title="Italiano · Espanha" tvg-language="Italian" tvg-country="ES" idioma="Italiano" pais="Espanha" tipo="comunitario" fonte="iptv-org",Storie Criminali
+https://jmp2.uk/plu-66177d18c8311c0008d077d0.m3u8

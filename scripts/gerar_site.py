@@ -150,7 +150,39 @@ def info_epg() -> dict:
     return info
 
 
-def gerar_json(principais: list[dict], categorias: list[dict], epg: dict) -> None:
+def info_internacional() -> dict:
+    """Lê o índice gerado por atualizar_internacional.py e adiciona as URLs públicas."""
+    vazio = {"gerado_em": None, "total_idiomas": 0, "total_listas": 0,
+             "total_canais": 0, "fontes": {}, "idiomas": []}
+    caminho = ROOT / "dados" / "internacional.json"
+    if not caminho.is_file():
+        return vazio
+    try:
+        dados = json.loads(caminho.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return vazio
+    idiomas = []
+    for lang in dados.get("idiomas", []):
+        paises = []
+        for pais in lang.get("paises", []):
+            item = dict(pais)
+            rel = item.get("caminho", "")
+            item["url_raw"] = RAW_BASE + quote(rel)
+            item["url_pagina"] = PAGES_URL + quote(rel)
+            paises.append(item)
+        idiomas.append({**lang, "paises": paises})
+    return {
+        "gerado_em": dados.get("gerado_em"),
+        "total_idiomas": dados.get("total_idiomas", len(idiomas)),
+        "total_listas": dados.get("total_listas", sum(l["total_listas"] for l in idiomas)),
+        "total_canais": dados.get("total_canais", sum(l["total_canais"] for l in idiomas)),
+        "fontes": dados.get("fontes", {}),
+        "idiomas": idiomas,
+    }
+
+
+def gerar_json(principais: list[dict], categorias: list[dict], epg: dict,
+               internacional: dict | None = None) -> None:
     dados = {
         "repositorio": f"https://github.com/{OWNER}/{REPO}",
         "pagina": PAGES_URL,
@@ -161,6 +193,11 @@ def gerar_json(principais: list[dict], categorias: list[dict], epg: dict) -> Non
         "listas_principais": principais,
         "listas_por_categoria": categorias,
     }
+    if internacional and internacional.get("idiomas"):
+        dados["listas_internacionais"] = {
+            "observacao": "Área separada das listas Brasil: organizada por idioma -> país/região e classificada por tipo de fonte (publico = Público/Oficial; comunitario = Comunitário filtrado). Sem EPG embutido.",
+            **internacional,
+        }
     (ROOT / "listas.json").write_text(
         json.dumps(dados, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
@@ -170,18 +207,41 @@ def kb(n: int) -> str:
     return f"{n / 1024:.0f} KB" if n >= 1024 else f"{n} B"
 
 
+def _urlbox(e, label: str, url: str, primary: bool = False) -> str:
+    cls = "btn primary" if primary else "btn"
+    tag = f'<span class="urltag">{e(label)}</span>' if label else ""
+    return (
+        '        <div class="urlbox">\n'
+        f'          <div class="urltext">{tag}<code>{e(url)}</code></div>\n'
+        f'          <button class="{cls}" data-copy="{e(url)}">Copiar</button>\n'
+        '        </div>'
+    )
+
+
+def card_html_intl(pais: dict, idioma_nome: str) -> str:
+    e = html.escape
+    pub = pais.get("publicos", 0)
+    com = pais.get("comunitarios", 0)
+    tipos = []
+    if pub:
+        tipos.append(f"Público/Oficial: {pub}")
+    if com:
+        tipos.append(f"Comunitário: {com}")
+    detalhes = " · ".join([f"Idioma: {idioma_nome}"] + tipos)
+    caixa = _urlbox(e, "", pais["url_raw"], primary=True)
+    return f"""      <article class="card">
+        <div class="card-top">
+          <h3>{e(pais.get("bandeira", ""))} {e(pais["nome"])}</h3>
+          <span class="badge">{pais["canais"]} canais</span>
+        </div>
+        <p class="file">{e(detalhes)}<br>{e(pais["arquivo"])}</p>
+{caixa}
+      </article>"""
+
+
 def card_html(item: dict) -> str:
     e = html.escape
-
-    def urlbox(label: str, url: str, primary: bool = False) -> str:
-        cls = "btn primary" if primary else "btn"
-        tag = f'<span class="urltag">{e(label)}</span>' if label else ""
-        return (
-            '        <div class="urlbox">\n'
-            f'          <div class="urltext">{tag}<code>{e(url)}</code></div>\n'
-            f'          <button class="{cls}" data-copy="{e(url)}">Copiar</button>\n'
-            '        </div>'
-        )
+    urlbox = lambda label, url, primary=False: _urlbox(e, label, url, primary)
 
     if item.get("url_com_epg_raw"):
         caixas = "\n".join([
@@ -200,7 +260,38 @@ def card_html(item: dict) -> str:
       </article>"""
 
 
-def gerar_html(principais: list[dict], categorias: list[dict], epg: dict) -> None:
+def internacional_html(internacional: dict | None) -> str:
+    """Seção separada com as listas em outras línguas, agrupadas por idioma."""
+    if not internacional or not internacional.get("idiomas"):
+        return ""
+    e = html.escape
+    blocos = []
+    for lang in internacional["idiomas"]:
+        cards = "\n".join(card_html_intl(p, lang["nome"]) for p in lang["paises"])
+        blocos.append(
+            '  <details class="lang">\n'
+            f'    <summary><span>🌐 {e(lang["nome"])}</span>'
+            f'<span class="langmeta">{lang["total_listas"]} países/regiões · {lang["total_canais"]} canais</span></summary>\n'
+            '    <div class="grid">\n'
+            f'{cards}\n'
+            '    </div>\n'
+            '  </details>'
+        )
+    return (
+        '\n  <h2 id="internacional">🌎 Outras línguas e países</h2>\n'
+        f'  <p style="margin:-4px 0 12px;color:var(--muted);font-size:.9rem">'
+        f'Área separada das listas Brasil: <strong>{internacional["total_listas"]} listas</strong> em '
+        f'<strong>{internacional["total_idiomas"]} idiomas</strong> ({internacional["total_canais"]} canais no total). '
+        'Cada lista é classificada por <strong>idioma</strong>, <strong>país/região</strong> e '
+        '<strong>tipo de fonte</strong> — <strong>Público/Oficial</strong> (Free-TV, M3UPT) ou '
+        '<strong>Comunitário filtrado</strong> (iptv-org, nexonic-iptv). '
+        'O EPG do projeto continua apenas para o Brasil.</p>\n'
+        + "\n".join(blocos)
+    )
+
+
+def gerar_html(principais: list[dict], categorias: list[dict], epg: dict,
+               internacional: dict | None = None) -> None:
     total_canais = sum(i["canais"] for i in principais)
     n_completa = next(
         (i["canais"] for i in principais if i["arquivo"] == "Brasil-PT-BR-Completa.m3u"),
@@ -209,6 +300,7 @@ def gerar_html(principais: list[dict], categorias: list[dict], epg: dict) -> Non
     atualizado = datetime.now(timezone.utc).strftime("%d/%m/%Y")
     cards_p = "\n".join(card_html(i) for i in principais)
     cards_c = "\n".join(card_html(i) for i in categorias)
+    internacional_secao = internacional_html(internacional)
     if epg.get("canais_com_epg"):
         fontes_txt = ", ".join(
             f"{nome} ({qtd})" for nome, qtd in (epg.get("fontes") or {}).items()
@@ -280,6 +372,17 @@ def gerar_html(principais: list[dict], categorias: list[dict], epg: dict) -> Non
   .como {{ background: var(--card2); border: 1px solid var(--line); border-radius: 14px;
     padding: 16px 18px; margin-top: 30px; }}
   .como ol {{ margin: 8px 0 0; padding-left: 20px; color: #cbd5e1; }}
+  details.lang {{ background: var(--card2); border: 1px solid var(--line); border-radius: 14px;
+    padding: 10px 14px; margin: 10px 0; }}
+  details.lang > summary {{ cursor: pointer; display: flex; justify-content: space-between; gap: 10px;
+    flex-wrap: wrap; font-weight: 600; list-style: none; }}
+  details.lang > summary::-webkit-details-marker {{ display: none; }}
+  details.lang > summary::before {{ content: "▸"; color: var(--accent); margin-right: 6px; }}
+  details.lang[open] > summary::before {{ content: "▾"; }}
+  details.lang > summary span:first-child {{ margin-right: auto; }}
+  details.lang .langmeta {{ color: var(--muted); font-weight: 400; font-size: 0.85rem; }}
+  details.lang[open] {{ padding-bottom: 14px; }}
+  details.lang .grid {{ margin-top: 12px; }}
   footer {{ margin-top: 34px; color: var(--muted); font-size: 0.82rem; }}
   footer a, .como a {{ color: var(--accent); }}
   code {{ background: #162033; border: 1px solid var(--line); padding: 1px 6px; border-radius: 6px; }}
@@ -291,6 +394,7 @@ def gerar_html(principais: list[dict], categorias: list[dict], epg: dict) -> Non
   <header>
     <h1>📺 Listas IPTV Brasil <span aria-hidden="true">🇧🇷</span></h1>
     <p>Listas M3U prontas com canais e rádios em português do Brasil. Os links padrão vêm <strong>sem EPG no cabeçalho</strong> para você usar o guia que preferir; cada lista de TV também tem a opção <strong>Com EPG embutido</strong>. Use o botão <strong>Copiar</strong> (ou selecione o link na caixa) e cole no campo <strong>M3U URL / Playlist URL</strong> do seu app de IPTV.</p>
+    <p style="margin-top:6px;font-size:.88rem">O foco do projeto é o Brasil; também há uma <a href="#internacional">área separada com listas de outras línguas</a> classificadas por idioma e país.</p>
     <div class="pill">
       <span>📡 {n_completa} entradas na Lista Completa (TV + rádios)</span>
       <span>🗂️ {len(principais)} listas principais</span>
@@ -309,7 +413,7 @@ def gerar_html(principais: list[dict], categorias: list[dict], epg: dict) -> Non
   <section class="grid">
 {cards_c}
   </section>
-
+{internacional_secao}
   <h2>📺 EPG (guia de programação)</h2>
   <section class="como">
     {cobertura_html}
@@ -376,7 +480,8 @@ document.querySelectorAll('[data-copy]').forEach(btn => {{
     (ROOT / "index.html").write_text(pagina, encoding="utf-8")
 
 
-def gerar_readme(principais: list[dict], categorias: list[dict]) -> None:
+def gerar_readme(principais: list[dict], categorias: list[dict],
+                 internacional: dict | None = None) -> None:
     readme = ROOT / "README.md"
     if not readme.exists():
         return
@@ -421,15 +526,41 @@ def gerar_readme(principais: list[dict], categorias: list[dict]) -> None:
             conteudo = conteudo.replace(marcador, "\n" + bloco + marcador, 1)
         else:
             conteudo = conteudo.rstrip() + "\n\n" + bloco
+
+    if internacional and internacional.get("idiomas"):
+        bloco_intl = "\n".join([
+            "<!-- INTERNACIONAL:INICIO -->",
+            "## 🌎 Outras línguas e países",
+            "",
+            "Área separada das listas Brasil, organizada por **idioma → país/região** e classificada por **tipo de fonte** (Público/Oficial ou Comunitário filtrado). O EPG do projeto continua apenas para o Brasil.",
+            "",
+            f"- **{internacional['total_listas']} listas** em **{internacional['total_idiomas']} idiomas** ({internacional['total_canais']} canais no total)",
+            "- Estrutura: `listas-prontas/internacional/<idioma>/<idioma>-<pais>.m3u`",
+            "- Classificação no M3U: `group-title` (idioma · país), `idioma`, `pais`, `tipo` (`publico` = Público/Oficial; `comunitario` = Comunitário filtrado) e `fonte`",
+            "- Fontes: **Free-TV/IPTV** e **M3UPT** (públicas/oficiais) + **nexonic-iptv** e **iptv-org/iptv** (comunitárias filtradas); gerado por `scripts/atualizar_internacional.py`",
+            f"- Todos os links: página na seção “Outras línguas e países” → {PAGES_URL}#internacional",
+            f"- Índice JSON: {PAGES_URL}listas.json (campo `listas_internacionais`)",
+            "<!-- INTERNACIONAL:FIM -->",
+        ]) + "\n"
+        padrao_intl = re.compile(r"<!-- INTERNACIONAL:INICIO -->.*?<!-- INTERNACIONAL:FIM -->\n?", re.S)
+        if padrao_intl.search(conteudo):
+            conteudo = padrao_intl.sub(bloco_intl, conteudo)
+        else:
+            marcador = "\n## Estrutura"
+            if marcador in conteudo:
+                conteudo = conteudo.replace(marcador, "\n" + bloco_intl + marcador, 1)
+            else:
+                conteudo = conteudo.rstrip() + "\n\n" + bloco_intl
     readme.write_text(conteudo, encoding="utf-8")
 
 
 def main() -> None:
     principais, categorias = coletar()
     epg = info_epg()
-    gerar_json(principais, categorias, epg)
-    gerar_html(principais, categorias, epg)
-    gerar_readme(principais, categorias)
+    internacional = info_internacional()
+    gerar_json(principais, categorias, epg, internacional)
+    gerar_html(principais, categorias, epg, internacional)
+    gerar_readme(principais, categorias, internacional)
     print(f"OK: {len(principais)} listas principais + {len(categorias)} categorias")
     print(f"Página: {PAGES_URL}")
     if epg.get("canais_com_epg"):

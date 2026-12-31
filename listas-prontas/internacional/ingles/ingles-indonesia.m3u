@@ -1,0 +1,15 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="TVRIWorld.id@SD" tvg-name="TVRI World" group-title="Inglês · Indonésia" tvg-language="English" tvg-country="ID" idioma="Inglês" pais="Indonésia" tipo="comunitario" fonte="nexonic",TVRI World
+https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8
+#EXTINF:-1 tvg-id="Moji.id@SD" tvg-name="Moji" tvg-logo="https://i.imgur.com/mM9zapJ.png" group-title="Inglês · Indonésia" tvg-language="English" tvg-country="ID" idioma="Inglês" pais="Indonésia" tipo="comunitario" fonte="nexonic",Moji
+https://op-flashcon-digdayahd-1.dens.tv/h/h207/01.m3u8
+#EXTINF:-1 tvg-id="TheIndonesiaChannel.id@SD" tvg-name="The Indonesia Channel" tvg-logo="https://i.imgur.com/jAAPgpV.png" group-title="Inglês · Indonésia" tvg-language="English" tvg-country="ID" idioma="Inglês" pais="Indonésia" tipo="comunitario" fonte="nexonic",The Indonesia Channel
+https://restreamer.indonusa.id:8443/d5f4ad43-1b5a-4b0f-8bef-5b37224ed221.m3u8
+#EXTINF:-1 tvg-id="MyCinema.id@SD" tvg-name="My Cinema" tvg-logo="https://i.imgur.com/BTmcTQO.png" group-title="Inglês · Indonésia" tvg-language="English" tvg-country="ID" idioma="Inglês" pais="Indonésia" tipo="comunitario" fonte="iptv-org",My Cinema
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36
+https://op-group1-swiftservehd-1.dens.tv/h/h192/index.m3u8
+#EXTINF:-1 tvg-id="MyFamily.id@SD" tvg-name="My Family" tvg-logo="https://i.imgur.com/IaCmCt9.png" group-title="Inglês · Indonésia" tvg-language="English" tvg-country="ID" idioma="Inglês" pais="Indonésia" tipo="comunitario" fonte="iptv-org",My Family
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36
+https://op-group1-swiftservehd-1.dens.tv/h/h194/index.m3u8

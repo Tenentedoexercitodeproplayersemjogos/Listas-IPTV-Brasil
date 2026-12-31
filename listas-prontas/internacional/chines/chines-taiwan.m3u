@@ -1,0 +1,43 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="BeautifulLifeTV.tw@SD" tvg-name="Beautiful Life TV" tvg-logo="https://i.imgur.com/hkwcBM9.png" group-title="Chinês · Taiwan" tvg-language="Chinese" tvg-country="TW" idioma="Chinês" pais="Taiwan" tipo="comunitario" fonte="nexonic",Beautiful Life TV
+https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
+#EXTINF:-1 tvg-id="CGNTVChinese.tw@SD" tvg-name="CGNTV Chinese" tvg-logo="https://i.imgur.com/bPoPAbR.png" group-title="Chinês · Taiwan" tvg-language="Chinese" tvg-country="TW" idioma="Chinês" pais="Taiwan" tipo="comunitario" fonte="nexonic",CGNTV Chinese
+https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
+#EXTINF:-1 tvg-id="Good2.tw@SD" tvg-name="Good 2" tvg-logo="https://i.imgur.com/YxFRoft.png" group-title="Chinês · Taiwan" tvg-language="Chinese" tvg-country="TW" idioma="Chinês" pais="Taiwan" tipo="comunitario" fonte="nexonic",Good 2
+https://live.streamingfast.net/osmflivech2.m3u8
+#EXTINF:-1 tvg-id="GoodTV.tw@SD" tvg-name="Good TV" tvg-logo="https://i.imgur.com/k28Kc3o.png" group-title="Chinês · Taiwan" tvg-language="Chinese" tvg-country="TW" idioma="Chinês" pais="Taiwan" tipo="comunitario" fonte="nexonic",Good TV
+https://live.streamingfast.net/osmflivech1.m3u8
+#EXTINF:-1 tvg-id="TaiwanIndigenousTV.tw@SD" tvg-name="Taiwan Indigenous TV" tvg-logo="https://i.imgur.com/QqIdVqz.png" group-title="Chinês · Taiwan" tvg-language="Chinese" tvg-country="TW" idioma="Chinês" pais="Taiwan" tipo="comunitario" fonte="nexonic",Taiwan Indigenous TV
+https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
+#EXTINF:-1 tvg-id="TTVNews.tw@SD" tvg-name="TTV News" tvg-logo="https://i.imgur.com/AfkK0gv.png" group-title="Chinês · Taiwan" tvg-language="Chinese" tvg-country="TW" idioma="Chinês" pais="Taiwan" tipo="comunitario" fonte="nexonic",TTV News
+https://hzbq8pjnoxu7ez0.wcetv.com/hls/master-ttvnews.m3u8
+#EXTINF:-1 tvg-id="WXTV.tw@SD" tvg-name="WXTV" tvg-logo="https://i.imgur.com/s8tiTeb.png" group-title="Chinês · Taiwan" tvg-language="Chinese" tvg-country="TW" idioma="Chinês" pais="Taiwan" tipo="comunitario" fonte="nexonic",WXTV
+https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
+#EXTINF:-1 tvg-id="CTSNews.tw@SD" tvg-name="CTS News" tvg-logo="https://i.imgur.com/V1EVtRm.png" group-title="Chinês · Taiwan" tvg-language="Chinese" tvg-country="TW" idioma="Chinês" pais="Taiwan" tipo="comunitario" fonte="iptv-org",CTS News
+http://seb.sason.top/sc/hsxw_fhd.m3u8
+#EXTINF:-1 tvg-id="DaAi1.tw@SD" tvg-name="DaAi 1" tvg-logo="https://i.imgur.com/KdJi9af.png" group-title="Chinês · Taiwan" tvg-language="Chinese" tvg-country="TW" idioma="Chinês" pais="Taiwan" tipo="comunitario" fonte="iptv-org",DaAi 1
+https://pulltv1.wanfudaluye.com/live/tv1.m3u8
+#EXTINF:-1 tvg-id="DaAi2.tw@SD" tvg-name="DaAi 2" tvg-logo="https://i.imgur.com/KdJi9af.png" group-title="Chinês · Taiwan" tvg-language="Chinese" tvg-country="TW" idioma="Chinês" pais="Taiwan" tipo="comunitario" fonte="iptv-org",DaAi 2
+https://pulltv2.wanfudaluye.com/live/tv2.m3u8
+#EXTINF:-1 tvg-id="EBCFinancialNews.tw@SD" tvg-name="EBC Financial News" tvg-logo="https://i.imgur.com/uFDkOhV.png" group-title="Chinês · Taiwan" tvg-language="Chinese" tvg-country="TW" idioma="Chinês" pais="Taiwan" tipo="comunitario" fonte="iptv-org",EBC Financial News
+http://seb.sason.top/sc/dscjxw_fhd.m3u8
+#EXTINF:-1 tvg-id="EBCForeignMovie.tw@SD" tvg-name="EBC Foreign Movie" tvg-logo="https://i.imgur.com/oUhYdea.png" group-title="Chinês · Taiwan" tvg-language="Chinese" tvg-country="TW" idioma="Chinês" pais="Taiwan" tipo="comunitario" fonte="iptv-org",EBC Foreign Movie
+http://111.59.139.85:11888/tsfile/live/1217_1.m3u8?key=txiptv
+#EXTINF:-1 tvg-id="EBCNews.tw@SD" tvg-name="EBC News" tvg-logo="https://i.imgur.com/QFZs80p.png" group-title="Chinês · Taiwan" tvg-language="Chinese" tvg-country="TW" idioma="Chinês" pais="Taiwan" tipo="comunitario" fonte="iptv-org",EBC News
+http://seb.sason.top/sc/dsxw_fhd.m3u8
+#EXTINF:-1 tvg-id="HakkaTV.tw@SD" tvg-name="Hakka TV" tvg-logo="https://i.imgur.com/1CdGSbU.png" group-title="Chinês · Taiwan" tvg-language="Chinese" tvg-country="TW" idioma="Chinês" pais="Taiwan" tipo="comunitario" fonte="iptv-org",Hakka TV
+https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8
+#EXTINF:-1 tvg-id="IndigenousTV.tw@SD" tvg-name="Indigenous TV" tvg-logo="https://i.imgur.com/vmk4F9u.png" group-title="Chinês · Taiwan" tvg-language="Chinese" tvg-country="TW" idioma="Chinês" pais="Taiwan" tipo="comunitario" fonte="iptv-org",Indigenous TV
+http://streamipcf.akamaized.net/live/_definst_/smil:liveabr.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="PTS3.tw@SD" tvg-name="PTS 3" tvg-logo="https://i.imgur.com/I6sVDDt.png" group-title="Chinês · Taiwan" tvg-language="Chinese" tvg-country="TW" idioma="Chinês" pais="Taiwan" tipo="comunitario" fonte="iptv-org",PTS 3
+http://111.59.139.85:11888/tsfile/live/1222_1.m3u8?key=txiptv
+#EXTINF:-1 tvg-id="SETNews.tw@SD" tvg-name="SET News" tvg-logo="https://i.imgur.com/EGVbAvJ.png" group-title="Chinês · Taiwan" tvg-language="Chinese" tvg-country="TW" idioma="Chinês" pais="Taiwan" tipo="comunitario" fonte="iptv-org",SET News
+http://seb.sason.top/sc/sllive_fhd.m3u8
+#EXTINF:-1 tvg-id="SJTV.tw@SD" tvg-name="SJTV" tvg-logo="https://i.imgur.com/PTsFn9B.png" group-title="Chinês · Taiwan" tvg-language="Chinese" tvg-country="TW" idioma="Chinês" pais="Taiwan" tipo="comunitario" fonte="iptv-org",SJTV
+http://111.59.139.85:11888/tsfile/live/1220_1.m3u8?key=txiptv
+#EXTINF:-1 tvg-id="TTV.tw@SD" tvg-name="TTV (Taiwan)" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/3/32/TTV_2nd_logo.svg/960px-TTV_2nd_logo.svg.png" group-title="Chinês · Taiwan" tvg-language="Chinese" tvg-country="TW" idioma="Chinês" pais="Taiwan" tipo="comunitario" fonte="iptv-org",TTV (Taiwan)
+http://162.19.247.76:22222/live/taishi/index.m3u8
+#EXTINF:-1 tvg-id="TVBSNews.tw@SD" tvg-name="TVBS News" tvg-logo="https://i.imgur.com/171lwfg.png" group-title="Chinês · Taiwan" tvg-language="Chinese" tvg-country="TW" idioma="Chinês" pais="Taiwan" tipo="comunitario" fonte="iptv-org",TVBS News
+http://seb.sason.top/sc/tvbsxw_fhd.m3u8
+#EXTINF:-1 tvg-id="TVBSAsia.tw@SD" tvg-name="TVBS-Asia" tvg-logo="https://i.imgur.com/4S1rkhm.png" group-title="Chinês · Taiwan" tvg-language="Chinese" tvg-country="TW" idioma="Chinês" pais="Taiwan" tipo="comunitario" fonte="iptv-org",TVBS-Asia
+http://38.64.72.148/hls/modn/list/4005/playlist.m3u8

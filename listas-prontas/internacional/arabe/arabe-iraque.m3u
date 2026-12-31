@@ -1,0 +1,90 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="AlhurraTVIraq.iq" tvg-name="Al-Hurra Iraq" tvg-logo="https://i.imgur.com/mXBZEQP.png" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="publico" fonte="free-tv",Al-Hurra Iraq
+https://mbnvvideoingest-i.akamaihd.net/hls/live/1004674/MBNV_ALHURRA_IRAQ/playlist.m3u8
+#EXTINF:-1 tvg-id="AlHurra.iq" tvg-name="Al-Hurra" tvg-logo="https://i.imgur.com/0izeu5z.png" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="publico" fonte="free-tv",Al-Hurra
+https://mbnvvideoingest-i.akamaihd.net/hls/live/1004673/MBNV_ALHURRA_MAIN/playlist.m3u8
+#EXTINF:-1 tvg-id="al-iraqiya.iq" tvg-name="Al-Iraqiya" tvg-logo="https://i.imgur.com/imdV6kL.png" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="publico" fonte="free-tv",Al-Iraqiya
+https://cdn.catiacast.video/abr/8d2ffb0aba244e8d9101a9488a7daa05/playlist.m3u8
+#EXTINF:-1 tvg-id="AlRafidainTV.iq" tvg-name="Al-Rafidain" tvg-logo="https://i.imgur.com/D78qG91.png" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="publico" fonte="free-tv",Al-Rafidain
+https://cdg8.edge.technocdn.com/arrafidaintv/abr_live/playlist.m3u8
+#EXTINF:-1 tvg-id="AlRasheedTV.iq" tvg-name="Al-Rasheed" tvg-logo="https://i.imgur.com/SU9HbXY.png" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="publico" fonte="free-tv",Al-Rasheed
+https://media1.livaat.com/AL-RASHEED-HD/tracks-v1a1/playlist.m3u8
+#EXTINF:-1 tvg-id="AlSharqiyaNews.iq" tvg-name="Al-Sharqiya News" tvg-logo="https://i.imgur.com/P6p17ZY.jpg" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="publico" fonte="free-tv",Al-Sharqiya News
+https://5d94523502c2d.streamlock.net/alsharqiyalive/mystream/playlist.m3u8
+#EXTINF:-1 tvg-id="AlSharqiya.iq" tvg-name="Al-Sharqiya" tvg-logo="https://i.imgur.com/bPYyXNf.png" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="publico" fonte="free-tv",Al-Sharqiya
+https://5d94523502c2d.streamlock.net/home/mystream/playlist.m3u8
+#EXTINF:-1 tvg-id="DijlahTarab.iq" tvg-name="Dijlah Tarab" tvg-logo="https://i.imgur.com/2SBjjBQ.png" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="publico" fonte="free-tv",Dijlah Tarab
+https://ghaasiflu.online/tarab/tracks-v1a1/playlist.m3u8
+#EXTINF:-1 tvg-id="DijlahTV.iq" tvg-name="Dijlah TV" tvg-logo="https://i.imgur.com/FJEeYiz.png" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="publico" fonte="free-tv",Dijlah TV
+https://ghaasiflu.online/Dijlah/index.m3u8
+#EXTINF:-1 tvg-id="INews.iq" tvg-name="iNEWS" tvg-logo="https://i.imgur.com/PeuBkaH.png" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="publico" fonte="free-tv",iNEWS
+https://live.i-news.tv/hls/stream.m3u8
+#EXTINF:-1 tvg-id="IraqFuture.iq" tvg-name="Iraq Future" tvg-logo="https://i.imgur.com/Z7woTe5.png" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="publico" fonte="free-tv",Iraq Future
+https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_040/Stream/playlist.m3u8
+#EXTINF:-1 tvg-id="TurkmeneliTV.iq" tvg-name="Turkmeneli TV" tvg-logo="https://i.imgur.com/iUhhg4B.png" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="publico" fonte="free-tv",Turkmeneli TV
+https://137840.global.ssl.fastly.net/edge/live_6b7c6e205afb11ebb010f5a331abaf98/playlist.m3u8
+#EXTINF:-1 tvg-id="ZagrosTV.iq" tvg-name="Zagros TV" tvg-logo="https://i.imgur.com/UjIuIQX.png" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="publico" fonte="free-tv",Zagros TV
+https://5a3ed7a72ed4b.streamlock.net/zagrostv/SMIL:myStream.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="AlabbassiaTV.iq" tvg-name="Alabbassia TV" tvg-logo="https://i.imgur.com/BPyrjO5.png" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="publico" fonte="free-tv",Alabbassia TV
+https://stream.alabbassia.com/live/alabbassia/index.m3u8
+#EXTINF:-1 tvg-id="AlawlaTV.iq" tvg-name="Alawla TV" tvg-logo="https://alawla.tv/logo.png" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="publico" fonte="free-tv",Alawla TV
+https://live.alawla.tv/hls/stream.m3u8
+#EXTINF:-1 tvg-id="Channel8.iq@SD" tvg-name="Channel8" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="comunitario" fonte="nexonic",Channel8
+https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8
+#EXTINF:-1 tvg-id="SamarraTV.iq@SD" tvg-name="Samarra TV" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="comunitario" fonte="nexonic",Samarra TV
+https://live.samarra.tv/samarra/ngrp:live_abr/playlist.m3u8
+#EXTINF:-1 tvg-id="ShamsTV.iq@SD" tvg-name="Shams TV" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="comunitario" fonte="nexonic",Shams TV
+https://stream.shams.tv/hls/stream.m3u8
+#EXTINF:-1 tvg-id="ABNsat.iq@SD" tvg-name="ABNsat" tvg-logo="https://i.imgur.com/WhPlJzh.jpeg" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="comunitario" fonte="nexonic",ABNsat
+https://mediaserver.abnvideos.com/streams/abnsat.m3u8
+#EXTINF:-1 tvg-id="AlIraqia.iq@SD" tvg-name="Al Iraqia" tvg-logo="https://i.imgur.com/8qQouTW.jpg" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="comunitario" fonte="nexonic",Al Iraqia
+https://imn-live.esite-lab.com/hls/iraqia-general.m3u8
+#EXTINF:-1 tvg-id="AlIraqiaNews.iq@SD" tvg-name="Al Iraqia News" tvg-logo="https://i.imgur.com/feQTXeZ.jpg" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="comunitario" fonte="nexonic",Al Iraqia News
+https://imn-live.esite-lab.com/hls/iraqia-news.m3u8
+#EXTINF:-1 tvg-id="AlRasheedTV.iq@SD" tvg-name="Al Rasheed TV" tvg-logo="https://i.imgur.com/ltyRjPK.png" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="comunitario" fonte="nexonic",Al Rasheed TV
+https://media1.livaat.com/static/AL-RASHEED-HD/playlist.m3u8
+#EXTINF:-1 tvg-id="AlAimmaTV.iq@SD" tvg-name="Al-Aimma TV" tvg-logo="https://alaimma.tv/alaimma-logo.png" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="comunitario" fonte="nexonic",Al-Aimma TV
+https://alaimma.tv/live/index.m3u8
+#EXTINF:-1 tvg-id="Alquran.iq@SD" tvg-name="Alquran" tvg-logo="https://i.imgur.com/lqVwrAF.png" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="comunitario" fonte="nexonic",Alquran
+https://ktvlive.online/stream/hls/ch1.m3u8
+#EXTINF:-1 tvg-id="BeitolAbbasTVChannel.iq@SD" tvg-name="BeitolAbbas TV Channel" tvg-logo="https://i.imgur.com/s8PfUQy.png" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="comunitario" fonte="nexonic",BeitolAbbas TV Channel
+https://live.beitolabbas.tv/live/beitolabbastv.m3u8
+#EXTINF:-1 tvg-id="ImamHusseinTV2Arabic.iq@SD" tvg-name="Imam Hussein TV2 Arabic" tvg-logo="https://i.imgur.com/IXVSPdJ.png" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="comunitario" fonte="nexonic",Imam Hussein TV2 Arabic
+http://ar.imamhossaintv.com/live/ih2.m3u8
+#EXTINF:-1 tvg-id="IshtarTV.iq@SD" tvg-name="Ishtar TV" tvg-logo="https://i.imgur.com/qzApokm.png" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="comunitario" fonte="nexonic",Ishtar TV
+https://stream.ishtartv.com/live/iShtarHD/playlist.m3u8
+#EXTINF:-1 tvg-id="KarbalaDocumentary.iq@HD" tvg-name="Karbala Documentary" tvg-logo="https://www.karbala-tv.iq/documentary/static/img/logo.png" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="comunitario" fonte="nexonic",Karbala Documentary
+https://ktvlive.online/stream/hls/ch3.m3u8
+#EXTINF:-1 tvg-id="Kurdsat.iq@SD" tvg-name="Kurdsat" tvg-logo="https://i.imgur.com/UAbSwYA.png" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="comunitario" fonte="nexonic",Kurdsat
+https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8
+#EXTINF:-1 tvg-id="KurdsatNews.iq@SD" tvg-name="Kurdsat News" tvg-logo="https://i.imgur.com/F3XRwkt.png" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="comunitario" fonte="nexonic",Kurdsat News
+https://hlspackager.akamaized.net/live/DB/KURDSAT_NEWS/HLS/KURDSAT_NEWS.m3u8
+#EXTINF:-1 tvg-id="MahdawiounTV.iq@HD" tvg-name="MahdawiounTV" tvg-logo="https://mahdawioun.tv/wp-content/uploads/2024/03/New-Logo-Color.png" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="comunitario" fonte="nexonic",MahdawiounTV
+https://live.mahdawioun.tv/stream/mahdawioun/playlist.m3u8
+#EXTINF:-1 tvg-id="ManuChat.iq@SD" tvg-name="Manu Chat" tvg-logo="https://i.imgur.com/voyoljW.png" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="comunitario" fonte="nexonic",Manu Chat
+https://vmi747311.contaboserver.net/hls/livetv.m3u8
+#EXTINF:-1 tvg-id="MarjaeyatTVArabic.iq@SD" tvg-name="Marjaeyat TV Arabic" tvg-logo="https://i.imgur.com/LsYYkUI.png" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="comunitario" fonte="nexonic",Marjaeyat TV Arabic
+https://livefa.marjaeyattv.com/mtv_ar/playlist.m3u8
+#EXTINF:-1 tvg-id="MBCIraq.iq@SD" tvg-name="MBC Iraq" tvg-logo="https://i.imgur.com/D0LxiPE.png" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="comunitario" fonte="nexonic",MBC Iraq
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-iraq/e38c44b1b43474e1c39cb5b90203691e/index.m3u8
+#EXTINF:-1 tvg-id="UTV.iq@SD" tvg-name="UTV" tvg-logo="https://i.imgur.com/9qFHjnu.png" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="comunitario" fonte="nexonic",UTV
+https://utviraqi-live.lg.mncdn.com/utviraqi-live/64c80359/index.m3u8
+#EXTINF:-1 tvg-id="AfaqTV.iq@SD" tvg-name="Afaq TV" tvg-logo="https://i.imgur.com/t7CaTu3.png" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="comunitario" fonte="iptv-org",Afaq TV
+https://stream.afaq.iq/live/channel/afaqtv/playlist.m3u8
+#EXTINF:-1 tvg-id="AlIraqiaSport.iq@SD" tvg-name="Al Iraqia Sport" tvg-logo="https://i.imgur.com/DrrlxTO.png" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="comunitario" fonte="iptv-org",Al Iraqia Sport
+https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8
+#EXTINF:-1 tvg-id="AlJanoubTV.iq@SD" tvg-name="Al Janoub TV" tvg-logo="https://i.imgur.com/rxDh6W1.png" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="comunitario" fonte="iptv-org",Al Janoub TV
+https://live.alissahost.net/hls/test.m3u8
+#EXTINF:-1 tvg-id="AlJawadainTV.iq@SD" tvg-name="Al-Jawadain TV" tvg-logo="https://i.imgur.com/Eo3UYCK.png" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="comunitario" fonte="iptv-org",Al-Jawadain TV
+https://live.aljawadain.org/live/aljawadaintv/playlist.m3u8
+#EXTINF:-1 tvg-id="AlNaeemTV.iq@SD" tvg-name="Al-Naeem TV" tvg-logo="https://i.imgur.com/JyWjfIB.png" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="comunitario" fonte="iptv-org",Al-Naeem TV
+http://37.238.136.61/hls/stream.m3u8
+#EXTINF:-1 tvg-id="AlghadeerTV.iq@SD" tvg-name="Alghadeer TV" tvg-logo="https://i.imgur.com/YPj6kXq.png" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="comunitario" fonte="iptv-org",Alghadeer TV
+https://sd343444.vodu.store:3356/live/Alghadeer/index.m3u8
+#EXTINF:-1 tvg-id="AnwarTV2.iq@SD" tvg-name="Anwar TV2" tvg-logo="https://i.imgur.com/yHZXPcn.png" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="comunitario" fonte="iptv-org",Anwar TV2
+#EXTVLCOPT:http-referrer=https://odysee.com/
+https://cloud.odysee.live/content/f92670235a1ce2bce4cf77671cc4dcc2188baa1d/master.m3u8
+#EXTINF:-1 tvg-id="KurdistanTV.iq@SD" tvg-name="Kurdistan TV" tvg-logo="https://i.imgur.com/mjQptpc.png" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="comunitario" fonte="iptv-org",Kurdistan TV
+https://5a3ed7a72ed4b.streamlock.net/live/SMIL:myStream.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="ZagrosTV.iq@SD" tvg-name="Zagros TV (Iraq)" tvg-logo="https://i.imgur.com/9Mspf32.png" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="comunitario" fonte="iptv-org",Zagros TV (Iraq)
+https://hlspackager.akamaized.net/live/DB/ZAGROS_TV/HLS/ZAGROS_TV.m3u8

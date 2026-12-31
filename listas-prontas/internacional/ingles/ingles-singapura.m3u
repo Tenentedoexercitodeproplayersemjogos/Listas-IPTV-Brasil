@@ -1,0 +1,25 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="AnimaxAsia.sg@India" tvg-name="Animax Asia (India)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Animax.png/960px-Animax.png" group-title="Inglês · Singapura" tvg-language="English" tvg-country="SG" idioma="Inglês" pais="Singapura" tipo="comunitario" fonte="nexonic",Animax Asia (India)
+https://amg02159-kcglobal-amg02159c1-samsung-in-521.playouts.now.amagi.tv/playlist/amg02159-kcglobal-animax-samsungin/playlist.m3u8
+#EXTINF:-1 tvg-id="AniplusAsia.sg@SD" tvg-name="Aniplus Asia" tvg-logo="https://i.imgur.com/Im3MePy.png" group-title="Inglês · Singapura" tvg-language="English" tvg-country="SG" idioma="Inglês" pais="Singapura" tipo="comunitario" fonte="nexonic",Aniplus Asia
+https://amg18481-amg18481c1-amgplt0352.playout.now3.amagi.tv/playlist/amg18481-amg18481c1-amgplt0352/playlist.m3u8
+#EXTINF:-1 tvg-id="CNA.sg@SD" tvg-name="CNA" tvg-logo="https://i.imgur.com/awIDugE.png" group-title="Inglês · Singapura" tvg-language="English" tvg-country="SG" idioma="Inglês" pais="Singapura" tipo="comunitario" fonte="nexonic",CNA
+https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
+#EXTINF:-1 tvg-id="CNAInternational.sg@SD" tvg-name="CNA International" tvg-logo="https://i.imgur.com/xWglicB.png" group-title="Inglês · Singapura" tvg-language="English" tvg-country="SG" idioma="Inglês" pais="Singapura" tipo="comunitario" fonte="nexonic",CNA International
+https://mumt05.tangotv.in/87NeALx2CNA/index.m3u8
+#EXTINF:-1 tvg-id="CNAOriginals.sg@SD" tvg-name="CNA Originals" tvg-logo="https://i.imgur.com/hlFQTrB.png" group-title="Inglês · Singapura" tvg-language="English" tvg-country="SG" idioma="Inglês" pais="Singapura" tipo="comunitario" fonte="nexonic",CNA Originals
+https://amg01082-cna-amg01082c1-vidaa-gb-7580.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="KCM.sg@SD" tvg-name="KCM" tvg-logo="https://img1.wsimg.com/isteam/ip/31e9f2fb-aa91-4437-b7ce-f34ad0f7e457/blob-c09ea31.png" group-title="Inglês · Singapura" tvg-language="English" tvg-country="SG" idioma="Inglês" pais="Singapura" tipo="comunitario" fonte="nexonic",KCM
+https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg02159-kcglobalmediasi-kcm-asia-hls-sooka-sooka/playlist.m3u8
+#EXTINF:-1 tvg-id="KCM.sg@India" tvg-name="KCM (India)" tvg-logo="https://img1.wsimg.com/isteam/ip/31e9f2fb-aa91-4437-b7ce-f34ad0f7e457/blob-c09ea31.png" group-title="Inglês · Singapura" tvg-language="English" tvg-country="SG" idioma="Inglês" pais="Singapura" tipo="comunitario" fonte="nexonic",KCM (India)
+https://amg02159-amg02159c7-samsung-in-4001.playouts.now.amagi.tv/playlist/amg02159-kcglobal-kcm-samsungin/playlist.m3u8
+#EXTINF:-1 tvg-id="meWATCHLIVE1.sg@SD" tvg-name="meWATCH LIVE 1" tvg-logo="https://i.imgur.com/ppxUDxB.png" group-title="Inglês · Singapura" tvg-language="English" tvg-country="SG" idioma="Inglês" pais="Singapura" tipo="comunitario" fonte="nexonic",meWATCH LIVE 1
+https://tglmp04.akamaized.net/out/v1/898b1cbac7c747e3b1f3deb460e9b67e/manifest.mpd
+#EXTINF:-1 tvg-id="ZooMoo.sg@SD" tvg-name="ZooMoo" tvg-logo="https://i.imgur.com/ciTJrnl.png" group-title="Inglês · Singapura" tvg-language="English" tvg-country="SG" idioma="Inglês" pais="Singapura" tipo="comunitario" fonte="nexonic",ZooMoo
+https://zoomoo-samsungau.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="CrimePlusInvestigationAsia.sg@SD" tvg-name="Crime + Investigation Asia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4d/Crime_%2B_Investigation_Logo_10.2019.svg" group-title="Inglês · Singapura" tvg-language="English" tvg-country="SG" idioma="Inglês" pais="Singapura" tipo="comunitario" fonte="iptv-org",Crime + Investigation Asia
+https://cdn09jtedge.indihometv.com/joss/133/crimeinvestigation/index.m3u8
+#EXTINF:-1 tvg-id="TechStorm.sg@SD" tvg-name="TechStorm" tvg-logo="https://i.imgur.com/fAprFBJ.png" group-title="Inglês · Singapura" tvg-language="English" tvg-country="SG" idioma="Inglês" pais="Singapura" tipo="comunitario" fonte="iptv-org",TechStorm
+https://cdn-telkomsel-01.akamaized.net/Content/HLS/Live/channel(abe4ead2-1a88-4330-9f41-382fcf94bba2)/index.m3u8
+#EXTINF:-1 tvg-id="ZeeTVAsiaPacific.sg@SD" tvg-name="Zee TV Asia Pacific" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Zee_TV_Logo_2025.svg/960px-Zee_TV_Logo_2025.svg.png" group-title="Inglês · Singapura" tvg-language="English" tvg-country="SG" idioma="Inglês" pais="Singapura" tipo="comunitario" fonte="iptv-org",Zee TV Asia Pacific
+https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ZeeTVHDAPAC.m3u8

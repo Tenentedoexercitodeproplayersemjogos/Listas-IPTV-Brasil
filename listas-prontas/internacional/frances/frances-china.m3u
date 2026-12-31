@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="CGTNFrench.cn@SD" tvg-name="CGTN French" group-title="Francês · China" tvg-language="French" tvg-country="CN" idioma="Francês" pais="China" tipo="comunitario" fonte="nexonic",CGTN French
+https://francais-liveali.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8
+#EXTINF:-1 tvg-id="ChineMerveille.cn@SD" tvg-name="Chine Merveille" tvg-logo="https://i.imgur.com/FlbLRC4.png" group-title="Francês · China" tvg-language="French" tvg-country="CN" idioma="Francês" pais="China" tipo="comunitario" fonte="nexonic",Chine Merveille
+https://fastlive.cctvplus.com/out/v1/a0730029752d4af7b1e5cc03d4e9c361/index.m3u8

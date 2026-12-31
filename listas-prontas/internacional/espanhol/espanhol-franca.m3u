@@ -1,0 +1,15 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="EuronewsSpanish.fr@SD" tvg-name="Euronews Español" group-title="Espanhol · França" tvg-language="Spanish" tvg-country="FR" idioma="Espanhol" pais="França" tipo="comunitario" fonte="nexonic",Euronews Español
+https://cdn-euronews.akamaized.net/live/eds/euronews-es/25053/index.m3u8
+#EXTINF:-1 tvg-id="France24.fr@Spanish" tvg-name="France 24 Español" group-title="Espanhol · França" tvg-language="Spanish" tvg-country="FR" idioma="Espanhol" pais="França" tipo="comunitario" fonte="nexonic",France 24 Español
+https://live.france24.com/hls/live/2037220/F24_ES_HI_HLS/master_5000.m3u8
+#EXTINF:-1 tvg-id="EuronewsSpanish.fr@SD" tvg-name="Euronews Spanish" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="Espanhol · França" tvg-language="Spanish" tvg-country="FR" idioma="Espanhol" pais="França" tipo="comunitario" fonte="iptv-org",Euronews Spanish
+https://69c8e7fb.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/WGlhb21pLWV1X0V1cm9uZXdzU3BhbmlzaF9ITFM/playlist.m3u8
+#EXTINF:-1 tvg-id="France24.fr@Spanish" tvg-name="France 24 Spanish" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png" group-title="Espanhol · França" tvg-language="Spanish" tvg-country="FR" idioma="Espanhol" pais="França" tipo="comunitario" fonte="iptv-org",France 24 Spanish
+https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8
+#EXTINF:-1 tvg-id="MyZenTV.fr@SD" tvg-name="MyZen TV" tvg-logo="https://i.imgur.com/fIi8o0C.png" group-title="Espanhol · França" tvg-language="Spanish" tvg-country="FR" idioma="Espanhol" pais="França" tipo="comunitario" fonte="iptv-org",MyZen TV
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/myzen_tv/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="PersianaLatino.fr@SD" tvg-name="Persiana Latino" group-title="Espanhol · França" tvg-language="Spanish" tvg-country="FR" idioma="Espanhol" pais="França" tipo="comunitario" fonte="iptv-org",Persiana Latino
+https://latinohls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="TV5MondeLatinAmerica.fr@SD" tvg-name="TV5Monde Latin America" tvg-logo="https://i.imgur.com/x8rjGhp.png" group-title="Espanhol · França" tvg-language="Spanish" tvg-country="FR" idioma="Espanhol" pais="França" tipo="comunitario" fonte="iptv-org",TV5Monde Latin America
+http://45.162.231.38:7779/TV5_Monde/index.m3u8

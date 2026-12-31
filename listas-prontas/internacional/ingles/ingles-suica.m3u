@@ -1,0 +1,17 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="WaterBear.ch@SD" tvg-name="WaterBear" tvg-logo="https://framerusercontent.com/images/41VQQ7F0fYlp1MX1N4Ixog5QnPI.png" group-title="Inglês · Suíça" tvg-language="English" tvg-country="CH" idioma="Inglês" pais="Suíça" tipo="comunitario" fonte="nexonic",WaterBear
+https://amg01415-waterbearnetwor-waterbear-samsunguk-1h0y8.amagi.tv/playlist/amg01415-waterbearnetwor-waterbear-samsunguk/playlist.m3u8
+#EXTINF:-1 tvg-id="wedotvAmor.ch@INT" tvg-name="wedotv Amor" tvg-logo="https://cdn-01.watch4.com/01/1720621000_wedo-amor_white_logo.png" group-title="Inglês · Suíça" tvg-language="English" tvg-country="CH" idioma="Inglês" pais="Suíça" tipo="comunitario" fonte="nexonic",wedotv Amor
+https://amg00735-videosolutions-amg00735c15-wedotv-eu-1915.playouts.now.amagi.tv/playlist/amg00735-videosolutionsagfast-wedoamor-wedotveu/playlist.m3u8
+#EXTINF:-1 tvg-id="wedotvBigStories.ch@INT" tvg-name="wedotv Big Stories" tvg-logo="https://i.imgur.com/6uB2U0y.png" group-title="Inglês · Suíça" tvg-language="English" tvg-country="CH" idioma="Inglês" pais="Suíça" tipo="comunitario" fonte="nexonic",wedotv Big Stories
+https://amg00735-videosolutionsa-wedobigdocs-ono-0urlz.amagi.tv/playlist/amg00735-videosolutionsa-wedobigdocs-ono/playlist.m3u8
+#EXTINF:-1 tvg-id="wedotvCars.ch@INT" tvg-name="wedotv Cars" tvg-logo="https://i.imgur.com/tzLxfjw.png" group-title="Inglês · Suíça" tvg-language="English" tvg-country="CH" idioma="Inglês" pais="Suíça" tipo="comunitario" fonte="nexonic",wedotv Cars
+https://a-cdn.klowdtv.com/live3/cars_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="wedotvMovies.ch@UK" tvg-name="wedotv Movies" tvg-logo="https://i.imgur.com/GYw6dpI.png" group-title="Inglês · Suíça" tvg-language="English" tvg-country="CH" idioma="Inglês" pais="Suíça" tipo="comunitario" fonte="nexonic",wedotv Movies
+https://videosolu-w4freemovies-samsunguk-jpmp3.amagi.tv/playlist/videosolu-w4freemovies-samsunguk/playlist.m3u8
+#EXTINF:-1 tvg-id="MyCinemaEurope.ch@SD" tvg-name="My Cinema Europe" tvg-logo="https://i.imgur.com/jz0d8tH.png" group-title="Inglês · Suíça" tvg-language="English" tvg-country="CH" idioma="Inglês" pais="Suíça" tipo="comunitario" fonte="iptv-org",My Cinema Europe
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36
+https://op-group1-swiftservehd-1.dens.tv/h/h18/index.m3u8
+#EXTINF:-1 tvg-id="SRFinfo.ch@SD" tvg-name="SRF info" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Logo_SRF_info.svg/960px-Logo_SRF_info.svg.png" group-title="Inglês · Suíça" tvg-language="English" tvg-country="CH" idioma="Inglês" pais="Suíça" tipo="comunitario" fonte="iptv-org",SRF info
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/srf_info/live.livx/playlist.m3u8

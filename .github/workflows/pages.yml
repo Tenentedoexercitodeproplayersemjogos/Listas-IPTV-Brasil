@@ -51,6 +51,10 @@ jobs:
         if: (github.event_name == 'schedule') || (github.event_name == 'workflow_dispatch' && inputs.atualizar_fontes)
         run: python3 scripts/atualizar_listas_br.py
 
+      - name: Atualizar listas internacionais (outras línguas)
+        if: (github.event_name == 'schedule') || (github.event_name == 'workflow_dispatch' && inputs.atualizar_fontes)
+        run: python3 scripts/atualizar_internacional.py
+
       - name: Gerar EPG XMLTV Brasil
         id: epg
         continue-on-error: true

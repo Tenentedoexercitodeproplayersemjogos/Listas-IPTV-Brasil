@@ -1,0 +1,21 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="EuronewsPortuguese.fr@SD" tvg-name="Euronews em Português" group-title="Português · França" tvg-language="Portuguese" tvg-country="FR" idioma="Português" pais="França" tipo="comunitario" fonte="nexonic",Euronews em Português
+https://cdn-euronews.akamaized.net/live/eds/euronews-pt/25040/index.m3u8
+#EXTINF:-1 tvg-id="TraceBrazuca.fr@SD" tvg-name="Trace Brazuca" tvg-logo="https://i.imgur.com/DFBocPu.png" group-title="Português · França" tvg-language="Portuguese" tvg-country="FR" idioma="Português" pais="França" tipo="comunitario" fonte="nexonic",Trace Brazuca
+https://amg01131-tracetv-amg01131c4-stirr-us-4390.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="TraceUrban.fr@SD" tvg-name="Trace Urban" tvg-logo="https://i.imgur.com/DLIbUMx.png" group-title="Português · França" tvg-language="Portuguese" tvg-country="FR" idioma="Português" pais="França" tipo="comunitario" fonte="nexonic",Trace Urban
+https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="TraceBrazuca.fr@SD" tvg-name="Trace Brazuca (1090p)" tvg-logo="https://i.imgur.com/DFBocPu.png" group-title="Português · França" tvg-language="Portuguese" tvg-country="FR" idioma="Português" pais="França" tipo="comunitario" fonte="iptv-org",Trace Brazuca (1090p)
+#EXTVLCOPT:http-referrer=https://trace.plus
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://channels.trace.plus/Traceprod/BRAZIL_sd/index.m3u8
+#EXTINF:-1 tvg-id="TraceBrazuca.fr@HD" tvg-name="Trace Brazuca HD" tvg-logo="https://i.imgur.com/DFBocPu.png" group-title="Português · França" tvg-language="Portuguese" tvg-country="FR" idioma="Português" pais="França" tipo="comunitario" fonte="iptv-org",Trace Brazuca HD
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-samsungbr/playlist.m3u8
+#EXTINF:-1 tvg-id="TraceToca.fr@SD" tvg-name="Trace Toca" tvg-logo="https://i.imgur.com/6SpWnBR.png" group-title="Português · França" tvg-language="Portuguese" tvg-country="FR" idioma="Português" pais="França" tipo="comunitario" fonte="iptv-org",Trace Toca
+#EXTVLCOPT:http-referrer=https://trace.plus
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://channels.trace.plus/Traceprod/TOCA_hd/index.m3u8
+#EXTINF:-1 tvg-id="TraceUrban.fr@HD" tvg-name="Trace Urban HD" tvg-logo="https://i.imgur.com/DLIbUMx.png" group-title="Português · França" tvg-language="Portuguese" tvg-country="FR" idioma="Português" pais="França" tipo="comunitario" fonte="iptv-org",Trace Urban HD
+#EXTVLCOPT:http-referrer=https://trace.plus
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://channels.trace.plus/Traceprod/URBAN_FR_hd/index.m3u8

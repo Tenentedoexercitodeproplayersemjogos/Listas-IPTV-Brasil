@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="TalentTV.lk@HD" tvg-name="Talent TV" group-title="Inglês · Sri Lanka" tvg-language="English" tvg-country="LK" idioma="Inglês" pais="Sri Lanka" tipo="comunitario" fonte="nexonic",Talent TV
+https://cast.talenttv.lk/hls/mcrlo1ygwpu8x4bj/index.m3u8
+#EXTINF:-1 tvg-id="AsiaTV.lk@HD" tvg-name="Asia TV" tvg-logo="https://saddlebrown-jellyfish-181801.hostingersite.com/ATV-logo.png" group-title="Inglês · Sri Lanka" tvg-language="English" tvg-country="LK" idioma="Inglês" pais="Sri Lanka" tipo="comunitario" fonte="iptv-org",Asia TV
+https://stream.asiatvnet.com/1/live/master.m3u8
+#EXTINF:-1 tvg-id="TNLTV.lk@SD" tvg-name="TNL TV" tvg-logo="https://i.imgur.com/UWsxPJK.png" group-title="Inglês · Sri Lanka" tvg-language="English" tvg-country="LK" idioma="Inglês" pais="Sri Lanka" tipo="comunitario" fonte="iptv-org",TNL TV
+https://str001.peotv.lk/ndrm/live/tv-supreme/master.m3u8

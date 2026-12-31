@@ -1,0 +1,35 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="LauraDaveMediaTV.cm@SD" tvg-name="Laura Dave Media TV" group-title="Francês · Camarões" tvg-language="French" tvg-country="CM" idioma="Francês" pais="Camarões" tipo="comunitario" fonte="nexonic",Laura Dave Media TV
+https://streaming.lauradavemedia.com/ldm/index.m3u8
+#EXTINF:-1 tvg-id="CAM10TV.cm@SD" tvg-name="CAM 10 TV" tvg-logo="https://i.imgur.com/xspb9uY.png" group-title="Francês · Camarões" tvg-language="French" tvg-country="CM" idioma="Francês" pais="Camarões" tipo="comunitario" fonte="nexonic",CAM 10 TV
+https://stream.it-innov.com/cam10tv/index.m3u8
+#EXTINF:-1 tvg-id="Afrique54TV.cm@SD" tvg-name="Afrique54 TV" tvg-logo="https://i.imgur.com/WIaRpiS.png" group-title="Francês · Camarões" tvg-language="French" tvg-country="CM" idioma="Francês" pais="Camarões" tipo="comunitario" fonte="iptv-org",Afrique54 TV
+https://video1.getstreamhosting.com:1936/8318/8318/playlist.m3u8
+#EXTINF:-1 tvg-id="AfriqueMedia.cm@SD" tvg-name="Afrique Media" tvg-logo="https://i.imgur.com/spQgX7X.png" group-title="Francês · Camarões" tvg-language="French" tvg-country="CM" idioma="Francês" pais="Camarões" tipo="comunitario" fonte="iptv-org",Afrique Media
+#EXTVLCOPT:http-referrer=https://odysee.com
+https://cloud.odysee.live/content/fe06b3cdc9412e359368b2455b6ea5e93856e382/master.m3u8
+#EXTINF:-1 tvg-id="BalafonTV.cm@SD" tvg-name="Balafon TV" tvg-logo="https://i.imgur.com/EqOzhYw.png" group-title="Francês · Camarões" tvg-language="French" tvg-country="CM" idioma="Francês" pais="Camarões" tipo="comunitario" fonte="iptv-org",Balafon TV
+https://broadcasting-channels.com:9044/hls/test.m3u8
+#EXTINF:-1 tvg-id="CRTV.cm@SD" tvg-name="CRTV (Cameroon)" tvg-logo="https://i.imgur.com/cQWNh3L.png" group-title="Francês · Camarões" tvg-language="French" tvg-country="CM" idioma="Francês" pais="Camarões" tipo="comunitario" fonte="iptv-org",CRTV (Cameroon)
+https://10gb1.acangroup.org:1929/crtv/crtv_all/playlist.m3u8
+#EXTINF:-1 tvg-id="CRTVNews.cm@SD" tvg-name="CRTV News" tvg-logo="https://i.imgur.com/5CshVf9.png" group-title="Francês · Camarões" tvg-language="French" tvg-country="CM" idioma="Francês" pais="Camarões" tipo="comunitario" fonte="iptv-org",CRTV News
+https://live1.acangroup.org:1929/publiclive/crtv_news/playlist.m3u8
+#EXTINF:-1 tvg-id="CRTVSportsandEntertainment.cm@SD" tvg-name="CRTV Sports and Entertainment SD" tvg-logo="https://i.imgur.com/DiIei9F.png" group-title="Francês · Camarões" tvg-language="French" tvg-country="CM" idioma="Francês" pais="Camarões" tipo="comunitario" fonte="iptv-org",CRTV Sports and Entertainment SD
+#EXTVLCOPT:http-referrer=https://crtv.cm/live/crtv-sport
+https://live1.acangroup.org:1929/publiclive/crtv_sport/playlist.m3u8
+#EXTINF:-1 tvg-id="DreamChannel.cm@SD" tvg-name="Dream Channel" tvg-logo="https://i.ibb.co/2yCGTLP/download-65.jpg" group-title="Francês · Camarões" tvg-language="French" tvg-country="CM" idioma="Francês" pais="Camarões" tipo="comunitario" fonte="iptv-org",Dream Channel
+https://webtv.dreamtv.cm/memfs/e4f1dd84-8a47-4164-add4-d024efd9a1fa.m3u8
+#EXTINF:-1 tvg-id="ForYouTV.cm@SD" tvg-name="For You TV" tvg-logo="https://i.imgur.com/1oMboXL.png" group-title="Francês · Camarões" tvg-language="French" tvg-country="CM" idioma="Francês" pais="Camarões" tipo="comunitario" fonte="iptv-org",For You TV
+https://stream.az-multimedia.com:3325/live/foryoutvlive.m3u8
+#EXTINF:-1 tvg-id="KemetTV.cm@SD" tvg-name="Kemet TV" tvg-logo="https://i.imgur.com/NZ0YqOb.jpeg" group-title="Francês · Camarões" tvg-language="French" tvg-country="CM" idioma="Francês" pais="Camarões" tipo="comunitario" fonte="iptv-org",Kemet TV
+https://kemettv.cm/memfs/4e7fb105-9f92-4e8d-a7cd-09923f17a577.m3u8
+#EXTINF:-1 tvg-id="MyTVChannel.cm@SD" tvg-name="My TV Channel" tvg-logo="https://i.imgur.com/vh2373L.png" group-title="Francês · Camarões" tvg-language="French" tvg-country="CM" idioma="Francês" pais="Camarões" tipo="comunitario" fonte="iptv-org",My TV Channel
+http://connectiktv.ddns.net:5000/mytvchannel/@mytvchannel/playlist.m3u8
+#EXTINF:-1 tvg-id="PanafricanMediaTV.cm@SD" tvg-name="Panafrican Media TV" tvg-logo="https://i.imgur.com/wneSSYM.png" group-title="Francês · Camarões" tvg-language="French" tvg-country="CM" idioma="Francês" pais="Camarões" tipo="comunitario" fonte="iptv-org",Panafrican Media TV
+https://live20.bozztv.com/giatv/giatv-pmtv/pmtv/playlist.m3u8
+#EXTINF:-1 tvg-id="PlayTV.cm@SD" tvg-name="Play TV (Cameroon)" tvg-logo="https://i.imgur.com/1dmBqpf.png" group-title="Francês · Camarões" tvg-language="French" tvg-country="CM" idioma="Francês" pais="Camarões" tipo="comunitario" fonte="iptv-org",Play TV (Cameroon)
+http://connectiktv.ddns.net:5000/playtv/@playtv/playlist.m3u8
+#EXTINF:-1 tvg-id="PLEXTV.cm@SD" tvg-name="PLEX TV" tvg-logo="https://i.ibb.co/H4VktvG/Plex-TV-237.jpg" group-title="Francês · Camarões" tvg-language="French" tvg-country="CM" idioma="Francês" pais="Camarões" tipo="comunitario" fonte="iptv-org",PLEX TV
+http://connectiktv.ddns.net:5000/plextv/@plextv/playlist.m3u8
+#EXTINF:-1 tvg-id="TR24Television.cm@SD" tvg-name="TR24 Television" tvg-logo="https://i.ibb.co/fQrBY1M/tr24-telepack.jpg" group-title="Francês · Camarões" tvg-language="French" tvg-country="CM" idioma="Francês" pais="Camarões" tipo="comunitario" fonte="iptv-org",TR24 Television
+https://stream.it-innov.com/tr24/index.m3u8

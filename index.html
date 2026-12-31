@@ -50,6 +50,17 @@
   .como { background: var(--card2); border: 1px solid var(--line); border-radius: 14px;
     padding: 16px 18px; margin-top: 30px; }
   .como ol { margin: 8px 0 0; padding-left: 20px; color: #cbd5e1; }
+  details.lang { background: var(--card2); border: 1px solid var(--line); border-radius: 14px;
+    padding: 10px 14px; margin: 10px 0; }
+  details.lang > summary { cursor: pointer; display: flex; justify-content: space-between; gap: 10px;
+    flex-wrap: wrap; font-weight: 600; list-style: none; }
+  details.lang > summary::-webkit-details-marker { display: none; }
+  details.lang > summary::before { content: "▸"; color: var(--accent); margin-right: 6px; }
+  details.lang[open] > summary::before { content: "▾"; }
+  details.lang > summary span:first-child { margin-right: auto; }
+  details.lang .langmeta { color: var(--muted); font-weight: 400; font-size: 0.85rem; }
+  details.lang[open] { padding-bottom: 14px; }
+  details.lang .grid { margin-top: 12px; }
   footer { margin-top: 34px; color: var(--muted); font-size: 0.82rem; }
   footer a, .como a { color: var(--accent); }
   code { background: #162033; border: 1px solid var(--line); padding: 1px 6px; border-radius: 6px; }
@@ -61,6 +72,7 @@
   <header>
     <h1>📺 Listas IPTV Brasil <span aria-hidden="true">🇧🇷</span></h1>
     <p>Listas M3U prontas com canais e rádios em português do Brasil. Os links padrão vêm <strong>sem EPG no cabeçalho</strong> para você usar o guia que preferir; cada lista de TV também tem a opção <strong>Com EPG embutido</strong>. Use o botão <strong>Copiar</strong> (ou selecione o link na caixa) e cole no campo <strong>M3U URL / Playlist URL</strong> do seu app de IPTV.</p>
+    <p style="margin-top:6px;font-size:.88rem">O foco do projeto é o Brasil; também há uma <a href="#internacional">área separada com listas de outras línguas</a> classificadas por idioma e país.</p>
     <div class="pill">
       <span>📡 364 entradas na Lista Completa (TV + rádios)</span>
       <span>🗂️ 4 listas principais</span>
@@ -329,6 +341,2935 @@
       </article>
   </section>
 
+  <h2 id="internacional">🌎 Outras línguas e países</h2>
+  <p style="margin:-4px 0 12px;color:var(--muted);font-size:.9rem">Área separada das listas Brasil: <strong>257 listas</strong> em <strong>20 idiomas</strong> (8919 canais no total). Cada lista é classificada por <strong>idioma</strong>, <strong>país/região</strong> e <strong>tipo de fonte</strong> — <strong>Público/Oficial</strong> (Free-TV, M3UPT) ou <strong>Comunitário filtrado</strong> (iptv-org, nexonic-iptv). O EPG do projeto continua apenas para o Brasil.</p>
+  <details class="lang">
+    <summary><span>🌐 Português</span><span class="langmeta">5 países/regiões · 67 canais</span></summary>
+    <div class="grid">
+      <article class="card">
+        <div class="card-top">
+          <h3>🇵🇹 Portugal</h3>
+          <span class="badge">47 canais</span>
+        </div>
+        <p class="file">Idioma: Português · Público/Oficial: 41 · Comunitário: 6<br>portugues-portugal.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/portugues/portugues-portugal.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/portugues/portugues-portugal.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇲🇿 Moçambique</h3>
+          <span class="badge">8 canais</span>
+        </div>
+        <p class="file">Idioma: Português · Público/Oficial: 3 · Comunitário: 5<br>portugues-mocambique.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/portugues/portugues-mocambique.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/portugues/portugues-mocambique.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇫🇷 França</h3>
+          <span class="badge">7 canais</span>
+        </div>
+        <p class="file">Idioma: Português · Comunitário: 7<br>portugues-franca.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/portugues/portugues-franca.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/portugues/portugues-franca.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇦🇴 Angola</h3>
+          <span class="badge">3 canais</span>
+        </div>
+        <p class="file">Idioma: Português · Público/Oficial: 2 · Comunitário: 1<br>portugues-angola.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/portugues/portugues-angola.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/portugues/portugues-angola.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇺🇸 Estados Unidos</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Português · Comunitário: 2<br>portugues-estados-unidos.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/portugues/portugues-estados-unidos.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/portugues/portugues-estados-unidos.m3u">Copiar</button>
+        </div>
+      </article>
+    </div>
+  </details>
+  <details class="lang">
+    <summary><span>🌐 Espanhol</span><span class="langmeta">29 países/regiões · 2261 canais</span></summary>
+    <div class="grid">
+      <article class="card">
+        <div class="card-top">
+          <h3>🇩🇴 República Dominicana</h3>
+          <span class="badge">236 canais</span>
+        </div>
+        <p class="file">Idioma: Espanhol · Público/Oficial: 1 · Comunitário: 235<br>espanhol-republica-dominicana.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-republica-dominicana.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-republica-dominicana.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇺🇸 Estados Unidos</h3>
+          <span class="badge">235 canais</span>
+        </div>
+        <p class="file">Idioma: Espanhol · Comunitário: 235<br>espanhol-estados-unidos.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-estados-unidos.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-estados-unidos.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇪🇸 Espanha</h3>
+          <span class="badge">230 canais</span>
+        </div>
+        <p class="file">Idioma: Espanhol · Público/Oficial: 48 · Comunitário: 182<br>espanhol-espanha.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-espanha.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-espanha.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇨🇱 Chile</h3>
+          <span class="badge">206 canais</span>
+        </div>
+        <p class="file">Idioma: Espanhol · Público/Oficial: 26 · Comunitário: 180<br>espanhol-chile.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-chile.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-chile.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇵🇪 Peru</h3>
+          <span class="badge">178 canais</span>
+        </div>
+        <p class="file">Idioma: Espanhol · Público/Oficial: 5 · Comunitário: 173<br>espanhol-peru.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-peru.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-peru.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇲🇽 México</h3>
+          <span class="badge">177 canais</span>
+        </div>
+        <p class="file">Idioma: Espanhol · Público/Oficial: 14 · Comunitário: 163<br>espanhol-mexico.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-mexico.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-mexico.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇦🇷 Argentina</h3>
+          <span class="badge">173 canais</span>
+        </div>
+        <p class="file">Idioma: Espanhol · Público/Oficial: 13 · Comunitário: 160<br>espanhol-argentina.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-argentina.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-argentina.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇨🇴 Colômbia</h3>
+          <span class="badge">129 canais</span>
+        </div>
+        <p class="file">Idioma: Espanhol · Comunitário: 129<br>espanhol-colombia.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-colombia.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-colombia.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇧🇴 Bolívia</h3>
+          <span class="badge">90 canais</span>
+        </div>
+        <p class="file">Idioma: Espanhol · Comunitário: 90<br>espanhol-bolivia.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-bolivia.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-bolivia.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇭🇳 Honduras</h3>
+          <span class="badge">83 canais</span>
+        </div>
+        <p class="file">Idioma: Espanhol · Comunitário: 83<br>espanhol-honduras.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-honduras.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-honduras.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇻🇪 Venezuela</h3>
+          <span class="badge">83 canais</span>
+        </div>
+        <p class="file">Idioma: Espanhol · Público/Oficial: 9 · Comunitário: 74<br>espanhol-venezuela.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-venezuela.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-venezuela.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇪🇨 Equador</h3>
+          <span class="badge">76 canais</span>
+        </div>
+        <p class="file">Idioma: Espanhol · Comunitário: 76<br>espanhol-equador.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-equador.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-equador.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇨🇷 Costa Rica</h3>
+          <span class="badge">72 canais</span>
+        </div>
+        <p class="file">Idioma: Espanhol · Público/Oficial: 4 · Comunitário: 68<br>espanhol-costa-rica.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-costa-rica.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-costa-rica.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇬🇹 Guatemala</h3>
+          <span class="badge">64 canais</span>
+        </div>
+        <p class="file">Idioma: Espanhol · Comunitário: 64<br>espanhol-guatemala.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-guatemala.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-guatemala.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇵🇾 Paraguai</h3>
+          <span class="badge">61 canais</span>
+        </div>
+        <p class="file">Idioma: Espanhol · Comunitário: 61<br>espanhol-paraguai.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-paraguai.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-paraguai.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇸🇻 El Salvador</h3>
+          <span class="badge">33 canais</span>
+        </div>
+        <p class="file">Idioma: Espanhol · Comunitário: 33<br>espanhol-el-salvador.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-el-salvador.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-el-salvador.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇩🇪 Alemanha</h3>
+          <span class="badge">29 canais</span>
+        </div>
+        <p class="file">Idioma: Espanhol · Comunitário: 29<br>espanhol-alemanha.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-alemanha.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-alemanha.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇵🇷 Porto Rico</h3>
+          <span class="badge">25 canais</span>
+        </div>
+        <p class="file">Idioma: Espanhol · Comunitário: 25<br>espanhol-porto-rico.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-porto-rico.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-porto-rico.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇵🇦 Panamá</h3>
+          <span class="badge">23 canais</span>
+        </div>
+        <p class="file">Idioma: Espanhol · Comunitário: 23<br>espanhol-panama.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-panama.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-panama.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇳🇮 Nicarágua</h3>
+          <span class="badge">13 canais</span>
+        </div>
+        <p class="file">Idioma: Espanhol · Comunitário: 13<br>espanhol-nicaragua.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-nicaragua.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-nicaragua.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇺🇾 Uruguai</h3>
+          <span class="badge">10 canais</span>
+        </div>
+        <p class="file">Idioma: Espanhol · Comunitário: 10<br>espanhol-uruguai.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-uruguai.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-uruguai.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇬🇧 Reino Unido</h3>
+          <span class="badge">9 canais</span>
+        </div>
+        <p class="file">Idioma: Espanhol · Comunitário: 9<br>espanhol-reino-unido.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-reino-unido.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-reino-unido.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇫🇷 França</h3>
+          <span class="badge">7 canais</span>
+        </div>
+        <p class="file">Idioma: Espanhol · Comunitário: 7<br>espanhol-franca.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-franca.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-franca.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇨🇦 Canadá</h3>
+          <span class="badge">6 canais</span>
+        </div>
+        <p class="file">Idioma: Espanhol · Comunitário: 6<br>espanhol-canada.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-canada.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-canada.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇨🇺 Cuba</h3>
+          <span class="badge">4 canais</span>
+        </div>
+        <p class="file">Idioma: Espanhol · Comunitário: 4<br>espanhol-cuba.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-cuba.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-cuba.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇬🇶 Guiné Equatorial</h3>
+          <span class="badge">3 canais</span>
+        </div>
+        <p class="file">Idioma: Espanhol · Comunitário: 3<br>espanhol-guine-equatorial.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-guine-equatorial.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-guine-equatorial.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇦🇼 Aruba</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Espanhol · Comunitário: 2<br>espanhol-aruba.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-aruba.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-aruba.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇨🇳 China</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Espanhol · Comunitário: 2<br>espanhol-china.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-china.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-china.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇵🇹 Portugal</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Espanhol · Comunitário: 2<br>espanhol-portugal.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-portugal.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-portugal.m3u">Copiar</button>
+        </div>
+      </article>
+    </div>
+  </details>
+  <details class="lang">
+    <summary><span>🌐 Inglês</span><span class="langmeta">87 países/regiões · 2626 canais</span></summary>
+    <div class="grid">
+      <article class="card">
+        <div class="card-top">
+          <h3>🇺🇸 Estados Unidos</h3>
+          <span class="badge">1320 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Público/Oficial: 28 · Comunitário: 1292<br>ingles-estados-unidos.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-estados-unidos.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-estados-unidos.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇸🇪 Suécia</h3>
+          <span class="badge">222 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 222<br>ingles-suecia.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-suecia.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-suecia.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇬🇧 Reino Unido</h3>
+          <span class="badge">203 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Público/Oficial: 52 · Comunitário: 151<br>ingles-reino-unido.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-reino-unido.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-reino-unido.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇨🇦 Canadá</h3>
+          <span class="badge">99 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 99<br>ingles-canada.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-canada.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-canada.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇮🇳 Índia</h3>
+          <span class="badge">66 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 66<br>ingles-india.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-india.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-india.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇦🇺 Austrália</h3>
+          <span class="badge">57 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Público/Oficial: 25 · Comunitário: 32<br>ingles-australia.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-australia.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-australia.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇳🇬 Nigéria</h3>
+          <span class="badge">54 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Público/Oficial: 9 · Comunitário: 45<br>ingles-nigeria.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-nigeria.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-nigeria.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇩🇪 Alemanha</h3>
+          <span class="badge">38 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 38<br>ingles-alemanha.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-alemanha.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-alemanha.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇰🇪 Quênia</h3>
+          <span class="badge">33 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Público/Oficial: 1 · Comunitário: 32<br>ingles-quenia.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-quenia.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-quenia.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇫🇷 França</h3>
+          <span class="badge">29 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 29<br>ingles-franca.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-franca.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-franca.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇿🇦 África do Sul</h3>
+          <span class="badge">25 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 25<br>ingles-africa-do-sul.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-africa-do-sul.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-africa-do-sul.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇵🇰 Paquistão</h3>
+          <span class="badge">22 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 22<br>ingles-paquistao.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-paquistao.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-paquistao.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇵🇱 Polônia</h3>
+          <span class="badge">20 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 20<br>ingles-polonia.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-polonia.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-polonia.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇺🇬 Uganda</h3>
+          <span class="badge">20 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 20<br>ingles-uganda.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-uganda.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-uganda.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇮🇪 Irlanda</h3>
+          <span class="badge">19 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Público/Oficial: 9 · Comunitário: 10<br>ingles-irlanda.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-irlanda.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-irlanda.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇹🇭 Tailândia</h3>
+          <span class="badge">19 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 19<br>ingles-tailandia.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-tailandia.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-tailandia.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇳🇱 Países Baixos</h3>
+          <span class="badge">17 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 17<br>ingles-paises-baixos.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-paises-baixos.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-paises-baixos.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇷🇴 Romênia</h3>
+          <span class="badge">17 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 17<br>ingles-romenia.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-romenia.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-romenia.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇪🇪 Estônia</h3>
+          <span class="badge">15 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 15<br>ingles-estonia.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-estonia.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-estonia.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇮🇹 Itália</h3>
+          <span class="badge">15 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 15<br>ingles-italia.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-italia.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-italia.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇵🇭 Filipinas</h3>
+          <span class="badge">12 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 12<br>ingles-filipinas.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-filipinas.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-filipinas.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇬🇭 Gana</h3>
+          <span class="badge">12 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 12<br>ingles-gana.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-gana.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-gana.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇷🇺 Rússia</h3>
+          <span class="badge">12 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 12<br>ingles-russia.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-russia.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-russia.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇸🇬 Singapura</h3>
+          <span class="badge">12 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 12<br>ingles-singapura.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-singapura.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-singapura.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇪🇸 Espanha</h3>
+          <span class="badge">11 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 11<br>ingles-espanha.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-espanha.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-espanha.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇳🇿 Nova Zelândia</h3>
+          <span class="badge">11 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 11<br>ingles-nova-zelandia.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-nova-zelandia.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-nova-zelandia.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇦🇪 Emirados Árabes Unidos</h3>
+          <span class="badge">10 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 10<br>ingles-emirados-arabes-unidos.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-emirados-arabes-unidos.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-emirados-arabes-unidos.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇸🇦 Arábia Saudita</h3>
+          <span class="badge">9 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 9<br>ingles-arabia-saudita.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-arabia-saudita.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-arabia-saudita.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇰🇷 Coreia do Sul</h3>
+          <span class="badge">8 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 8<br>ingles-coreia-do-sul.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-coreia-do-sul.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-coreia-do-sul.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇭🇰 Hong Kong</h3>
+          <span class="badge">8 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 8<br>ingles-hong-kong.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-hong-kong.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-hong-kong.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇹🇹 Trinidad e Tobago</h3>
+          <span class="badge">8 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 8<br>ingles-trinidad-e-tobago.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-trinidad-e-tobago.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-trinidad-e-tobago.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇹🇷 Turquia</h3>
+          <span class="badge">8 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 8<br>ingles-turquia.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-turquia.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-turquia.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇦🇹 Áustria</h3>
+          <span class="badge">8 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 8<br>ingles-austria.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-austria.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-austria.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇦🇼 Aruba</h3>
+          <span class="badge">7 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 7<br>ingles-aruba.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-aruba.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-aruba.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇨🇲 Camarões</h3>
+          <span class="badge">7 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 7<br>ingles-camaroes.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-camaroes.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-camaroes.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇨🇳 China</h3>
+          <span class="badge">7 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 7<br>ingles-china.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-china.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-china.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇮🇱 Israel</h3>
+          <span class="badge">7 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 7<br>ingles-israel.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-israel.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-israel.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇯🇲 Jamaica</h3>
+          <span class="badge">7 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 7<br>ingles-jamaica.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-jamaica.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-jamaica.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇨🇭 Suíça</h3>
+          <span class="badge">7 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 7<br>ingles-suica.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-suica.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-suica.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇲🇻 Maldivas</h3>
+          <span class="badge">6 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 6<br>ingles-maldivas.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-maldivas.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-maldivas.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇵🇹 Portugal</h3>
+          <span class="badge">6 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 6<br>ingles-portugal.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-portugal.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-portugal.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇮🇩 Indonésia</h3>
+          <span class="badge">5 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 5<br>ingles-indonesia.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-indonesia.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-indonesia.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇮🇶 Iraque</h3>
+          <span class="badge">5 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 5<br>ingles-iraque.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-iraque.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-iraque.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇵🇷 Porto Rico</h3>
+          <span class="badge">5 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 5<br>ingles-porto-rico.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-porto-rico.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-porto-rico.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇨🇿 República Tcheca</h3>
+          <span class="badge">5 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 5<br>ingles-republica-tcheca.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-republica-tcheca.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-republica-tcheca.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇸🇽 Sint Maarten</h3>
+          <span class="badge">5 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 5<br>ingles-sint-maarten.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-sint-maarten.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-sint-maarten.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇧🇸 Bahamas</h3>
+          <span class="badge">4 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 4<br>ingles-bahamas.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-bahamas.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-bahamas.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇭🇺 Hungria</h3>
+          <span class="badge">4 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 4<br>ingles-hungria.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-hungria.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-hungria.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇲🇾 Malásia</h3>
+          <span class="badge">4 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 4<br>ingles-malasia.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-malasia.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-malasia.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇷🇼 Ruanda</h3>
+          <span class="badge">4 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 4<br>ingles-ruanda.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-ruanda.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-ruanda.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇹🇿 Tanzânia</h3>
+          <span class="badge">4 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 4<br>ingles-tanzania.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-tanzania.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-tanzania.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇦🇷 Argentina</h3>
+          <span class="badge">3 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 3<br>ingles-argentina.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-argentina.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-argentina.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇨🇴 Colômbia</h3>
+          <span class="badge">3 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 3<br>ingles-colombia.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-colombia.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-colombia.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇨🇷 Costa Rica</h3>
+          <span class="badge">3 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 3<br>ingles-costa-rica.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-costa-rica.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-costa-rica.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇨🇼 Curaçao</h3>
+          <span class="badge">3 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 3<br>ingles-curacao.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-curacao.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-curacao.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇬🇾 Guiana</h3>
+          <span class="badge">3 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 3<br>ingles-guiana.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-guiana.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-guiana.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇮🇷 Irã</h3>
+          <span class="badge">3 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 3<br>ingles-ira.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-ira.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-ira.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇯🇵 Japão</h3>
+          <span class="badge">3 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 3<br>ingles-japao.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-japao.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-japao.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇱🇺 Luxemburgo</h3>
+          <span class="badge">3 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 3<br>ingles-luxemburgo.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-luxemburgo.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-luxemburgo.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇲🇹 Malta</h3>
+          <span class="badge">3 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 3<br>ingles-malta.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-malta.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-malta.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇲🇽 México</h3>
+          <span class="badge">3 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 3<br>ingles-mexico.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-mexico.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-mexico.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇳🇵 Nepal</h3>
+          <span class="badge">3 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 3<br>ingles-nepal.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-nepal.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-nepal.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇩🇴 República Dominicana</h3>
+          <span class="badge">3 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 3<br>ingles-republica-dominicana.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-republica-dominicana.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-republica-dominicana.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇱🇰 Sri Lanka</h3>
+          <span class="badge">3 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 3<br>ingles-sri-lanka.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-sri-lanka.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-sri-lanka.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇰🇳 São Cristóvão e Névis</h3>
+          <span class="badge">3 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 3<br>ingles-sao-cristovao-e-nevis.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-sao-cristovao-e-nevis.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-sao-cristovao-e-nevis.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇺🇦 Ucrânia</h3>
+          <span class="badge">3 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 3<br>ingles-ucrania.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-ucrania.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-ucrania.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇻🇪 Venezuela</h3>
+          <span class="badge">3 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 3<br>ingles-venezuela.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-venezuela.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-venezuela.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇩🇿 Argélia</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 2<br>ingles-argelia.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-argelia.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-argelia.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇧🇾 Bielorrússia</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 2<br>ingles-bielorrussia.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-bielorrussia.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-bielorrussia.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇧🇴 Bolívia</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 2<br>ingles-bolivia.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-bolivia.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-bolivia.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇧🇶 Bonaire</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 2<br>ingles-bonaire.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-bonaire.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-bonaire.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇧🇳 Brunei</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 2<br>ingles-brunei.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-brunei.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-brunei.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇧🇮 Burundi</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 2<br>ingles-burundi.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-burundi.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-burundi.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇰🇿 Cazaquistão</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 2<br>ingles-cazaquistao.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-cazaquistao.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-cazaquistao.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇸🇰 Eslováquia</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 2<br>ingles-eslovaquia.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-eslovaquia.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-eslovaquia.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇬🇺 Guam</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 2<br>ingles-guam.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-guam.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-guam.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇭🇹 Haiti</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 2<br>ingles-haiti.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-haiti.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-haiti.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇻🇬 Ilhas Virgens Britânicas</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 2<br>ingles-ilhas-virgens-britanicas.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-ilhas-virgens-britanicas.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-ilhas-virgens-britanicas.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇰🇼 Kuwait</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 2<br>ingles-kuwait.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-kuwait.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-kuwait.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇱🇧 Líbano</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 2<br>ingles-libano.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-libano.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-libano.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇲🇲 Mianmar</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 2<br>ingles-mianmar.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-mianmar.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-mianmar.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇲🇳 Mongólia</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 2<br>ingles-mongolia.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-mongolia.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-mongolia.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇳🇦 Namíbia</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 2<br>ingles-namibia.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-namibia.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-namibia.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇱🇨 Santa Lúcia</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 2<br>ingles-santa-lucia.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-santa-lucia.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-santa-lucia.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇹🇼 Taiwan</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 2<br>ingles-taiwan.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-taiwan.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-taiwan.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇹🇲 Turcomenistão</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 2<br>ingles-turcomenistao.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-turcomenistao.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-turcomenistao.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇻🇳 Vietnã</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Inglês · Comunitário: 2<br>ingles-vietna.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-vietna.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-vietna.m3u">Copiar</button>
+        </div>
+      </article>
+    </div>
+  </details>
+  <details class="lang">
+    <summary><span>🌐 Francês</span><span class="langmeta">34 países/regiões · 462 canais</span></summary>
+    <div class="grid">
+      <article class="card">
+        <div class="card-top">
+          <h3>🇫🇷 França</h3>
+          <span class="badge">152 canais</span>
+        </div>
+        <p class="file">Idioma: Francês · Público/Oficial: 22 · Comunitário: 130<br>frances-franca.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-franca.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-franca.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇩🇪 Alemanha</h3>
+          <span class="badge">36 canais</span>
+        </div>
+        <p class="file">Idioma: Francês · Comunitário: 36<br>frances-alemanha.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-alemanha.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-alemanha.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇺🇸 Estados Unidos</h3>
+          <span class="badge">32 canais</span>
+        </div>
+        <p class="file">Idioma: Francês · Comunitário: 32<br>frances-estados-unidos.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-estados-unidos.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-estados-unidos.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇨🇦 Canadá</h3>
+          <span class="badge">25 canais</span>
+        </div>
+        <p class="file">Idioma: Francês · Comunitário: 25<br>frances-canada.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-canada.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-canada.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇧🇪 Bélgica</h3>
+          <span class="badge">22 canais</span>
+        </div>
+        <p class="file">Idioma: Francês · Comunitário: 22<br>frances-belgica.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-belgica.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-belgica.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇨🇮 Costa do Marfim</h3>
+          <span class="badge">18 canais</span>
+        </div>
+        <p class="file">Idioma: Francês · Comunitário: 18<br>frances-costa-do-marfim.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-costa-do-marfim.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-costa-do-marfim.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇨🇩 República Democrática do Congo</h3>
+          <span class="badge">18 canais</span>
+        </div>
+        <p class="file">Idioma: Francês · Comunitário: 18<br>frances-republica-democratica-do-congo.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-republica-democratica-do-congo.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-republica-democratica-do-congo.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇨🇲 Camarões</h3>
+          <span class="badge">16 canais</span>
+        </div>
+        <p class="file">Idioma: Francês · Comunitário: 16<br>frances-camaroes.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-camaroes.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-camaroes.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇸🇳 Senegal</h3>
+          <span class="badge">15 canais</span>
+        </div>
+        <p class="file">Idioma: Francês · Comunitário: 15<br>frances-senegal.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-senegal.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-senegal.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇨🇭 Suíça</h3>
+          <span class="badge">13 canais</span>
+        </div>
+        <p class="file">Idioma: Francês · Comunitário: 13<br>frances-suica.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-suica.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-suica.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇧🇯 Benin</h3>
+          <span class="badge">12 canais</span>
+        </div>
+        <p class="file">Idioma: Francês · Comunitário: 12<br>frances-benin.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-benin.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-benin.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇭🇹 Haiti</h3>
+          <span class="badge">12 canais</span>
+        </div>
+        <p class="file">Idioma: Francês · Comunitário: 12<br>frances-haiti.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-haiti.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-haiti.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇬🇳 Guiné</h3>
+          <span class="badge">10 canais</span>
+        </div>
+        <p class="file">Idioma: Francês · Comunitário: 10<br>frances-guine.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-guine.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-guine.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇹🇬 Togo</h3>
+          <span class="badge">10 canais</span>
+        </div>
+        <p class="file">Idioma: Francês · Comunitário: 10<br>frances-togo.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-togo.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-togo.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇬🇧 Reino Unido</h3>
+          <span class="badge">8 canais</span>
+        </div>
+        <p class="file">Idioma: Francês · Comunitário: 8<br>frances-reino-unido.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-reino-unido.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-reino-unido.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇲🇦 Marrocos</h3>
+          <span class="badge">6 canais</span>
+        </div>
+        <p class="file">Idioma: Francês · Comunitário: 6<br>frances-marrocos.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-marrocos.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-marrocos.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇲🇶 Martinica</h3>
+          <span class="badge">6 canais</span>
+        </div>
+        <p class="file">Idioma: Francês · Comunitário: 6<br>frances-martinica.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-martinica.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-martinica.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇧🇫 Burkina Faso</h3>
+          <span class="badge">5 canais</span>
+        </div>
+        <p class="file">Idioma: Francês · Comunitário: 5<br>frances-burkina-faso.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-burkina-faso.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-burkina-faso.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇬🇵 Guadalupe</h3>
+          <span class="badge">5 canais</span>
+        </div>
+        <p class="file">Idioma: Francês · Comunitário: 5<br>frances-guadalupe.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-guadalupe.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-guadalupe.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇨🇬 República do Congo</h3>
+          <span class="badge">5 canais</span>
+        </div>
+        <p class="file">Idioma: Francês · Comunitário: 5<br>frances-republica-do-congo.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-republica-do-congo.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-republica-do-congo.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇩🇿 Argélia</h3>
+          <span class="badge">4 canais</span>
+        </div>
+        <p class="file">Idioma: Francês · Comunitário: 4<br>frances-argelia.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-argelia.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-argelia.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇮🇹 Itália</h3>
+          <span class="badge">4 canais</span>
+        </div>
+        <p class="file">Idioma: Francês · Comunitário: 4<br>frances-italia.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-italia.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-italia.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇳🇪 Níger</h3>
+          <span class="badge">4 canais</span>
+        </div>
+        <p class="file">Idioma: Francês · Comunitário: 4<br>frances-niger.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-niger.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-niger.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇱🇺 Luxemburgo</h3>
+          <span class="badge">3 canais</span>
+        </div>
+        <p class="file">Idioma: Francês · Comunitário: 3<br>frances-luxemburgo.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-luxemburgo.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-luxemburgo.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇲🇱 Mali</h3>
+          <span class="badge">3 canais</span>
+        </div>
+        <p class="file">Idioma: Francês · Comunitário: 3<br>frances-mali.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-mali.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-mali.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇸🇦 Arábia Saudita</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Francês · Comunitário: 2<br>frances-arabia-saudita.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-arabia-saudita.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-arabia-saudita.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇧🇮 Burundi</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Francês · Comunitário: 2<br>frances-burundi.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-burundi.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-burundi.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇨🇳 China</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Francês · Comunitário: 2<br>frances-china.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-china.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-china.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇮🇱 Israel</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Francês · Comunitário: 2<br>frances-israel.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-israel.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-israel.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇲🇨 Mônaco</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Francês · Público/Oficial: 2<br>frances-monaco.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-monaco.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-monaco.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇷🇼 Ruanda</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Francês · Comunitário: 2<br>frances-ruanda.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-ruanda.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-ruanda.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇷🇺 Rússia</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Francês · Comunitário: 2<br>frances-russia.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-russia.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-russia.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇸🇽 Sint Maarten</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Francês · Comunitário: 2<br>frances-sint-maarten.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-sint-maarten.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-sint-maarten.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇹🇲 Turcomenistão</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Francês · Comunitário: 2<br>frances-turcomenistao.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-turcomenistao.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-turcomenistao.m3u">Copiar</button>
+        </div>
+      </article>
+    </div>
+  </details>
+  <details class="lang">
+    <summary><span>🌐 Alemão</span><span class="langmeta">7 países/regiões · 300 canais</span></summary>
+    <div class="grid">
+      <article class="card">
+        <div class="card-top">
+          <h3>🇩🇪 Alemanha</h3>
+          <span class="badge">241 canais</span>
+        </div>
+        <p class="file">Idioma: Alemão · Público/Oficial: 34 · Comunitário: 207<br>alemao-alemanha.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/alemao/alemao-alemanha.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/alemao/alemao-alemanha.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇦🇹 Áustria</h3>
+          <span class="badge">30 canais</span>
+        </div>
+        <p class="file">Idioma: Alemão · Público/Oficial: 9 · Comunitário: 21<br>alemao-austria.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/alemao/alemao-austria.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/alemao/alemao-austria.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇨🇭 Suíça</h3>
+          <span class="badge">13 canais</span>
+        </div>
+        <p class="file">Idioma: Alemão · Comunitário: 13<br>alemao-suica.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/alemao/alemao-suica.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/alemao/alemao-suica.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇺🇸 Estados Unidos</h3>
+          <span class="badge">7 canais</span>
+        </div>
+        <p class="file">Idioma: Alemão · Comunitário: 7<br>alemao-estados-unidos.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/alemao/alemao-estados-unidos.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/alemao/alemao-estados-unidos.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇬🇧 Reino Unido</h3>
+          <span class="badge">4 canais</span>
+        </div>
+        <p class="file">Idioma: Alemão · Comunitário: 4<br>alemao-reino-unido.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/alemao/alemao-reino-unido.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/alemao/alemao-reino-unido.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇮🇹 Itália</h3>
+          <span class="badge">3 canais</span>
+        </div>
+        <p class="file">Idioma: Alemão · Comunitário: 3<br>alemao-italia.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/alemao/alemao-italia.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/alemao/alemao-italia.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇫🇷 França</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Alemão · Comunitário: 2<br>alemao-franca.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/alemao/alemao-franca.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/alemao/alemao-franca.m3u">Copiar</button>
+        </div>
+      </article>
+    </div>
+  </details>
+  <details class="lang">
+    <summary><span>🌐 Italiano</span><span class="langmeta">8 países/regiões · 563 canais</span></summary>
+    <div class="grid">
+      <article class="card">
+        <div class="card-top">
+          <h3>🇮🇹 Itália</h3>
+          <span class="badge">511 canais</span>
+        </div>
+        <p class="file">Idioma: Italiano · Público/Oficial: 416 · Comunitário: 95<br>italiano-italia.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/italiano/italiano-italia.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/italiano/italiano-italia.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇩🇪 Alemanha</h3>
+          <span class="badge">32 canais</span>
+        </div>
+        <p class="file">Idioma: Italiano · Comunitário: 32<br>italiano-alemanha.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/italiano/italiano-alemanha.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/italiano/italiano-alemanha.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇺🇸 Estados Unidos</h3>
+          <span class="badge">8 canais</span>
+        </div>
+        <p class="file">Idioma: Italiano · Comunitário: 8<br>italiano-estados-unidos.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/italiano/italiano-estados-unidos.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/italiano/italiano-estados-unidos.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇨🇭 Suíça</h3>
+          <span class="badge">4 canais</span>
+        </div>
+        <p class="file">Idioma: Italiano · Comunitário: 4<br>italiano-suica.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/italiano/italiano-suica.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/italiano/italiano-suica.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇪🇸 Espanha</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Italiano · Comunitário: 2<br>italiano-espanha.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/italiano/italiano-espanha.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/italiano/italiano-espanha.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇫🇷 França</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Italiano · Comunitário: 2<br>italiano-franca.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/italiano/italiano-franca.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/italiano/italiano-franca.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇬🇧 Reino Unido</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Italiano · Comunitário: 2<br>italiano-reino-unido.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/italiano/italiano-reino-unido.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/italiano/italiano-reino-unido.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇸🇲 San Marino</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Italiano · Público/Oficial: 2<br>italiano-san-marino.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/italiano/italiano-san-marino.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/italiano/italiano-san-marino.m3u">Copiar</button>
+        </div>
+      </article>
+    </div>
+  </details>
+  <details class="lang">
+    <summary><span>🌐 Holandês</span><span class="langmeta">7 países/regiões · 175 canais</span></summary>
+    <div class="grid">
+      <article class="card">
+        <div class="card-top">
+          <h3>🇳🇱 Países Baixos</h3>
+          <span class="badge">139 canais</span>
+        </div>
+        <p class="file">Idioma: Holandês · Público/Oficial: 13 · Comunitário: 126<br>holandes-paises-baixos.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/holandes/holandes-paises-baixos.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/holandes/holandes-paises-baixos.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇧🇪 Bélgica</h3>
+          <span class="badge">13 canais</span>
+        </div>
+        <p class="file">Idioma: Holandês · Comunitário: 13<br>holandes-belgica.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/holandes/holandes-belgica.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/holandes/holandes-belgica.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇦🇼 Aruba</h3>
+          <span class="badge">9 canais</span>
+        </div>
+        <p class="file">Idioma: Holandês · Comunitário: 9<br>holandes-aruba.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/holandes/holandes-aruba.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/holandes/holandes-aruba.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇧🇶 Bonaire</h3>
+          <span class="badge">5 canais</span>
+        </div>
+        <p class="file">Idioma: Holandês · Comunitário: 5<br>holandes-bonaire.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/holandes/holandes-bonaire.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/holandes/holandes-bonaire.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇨🇼 Curaçao</h3>
+          <span class="badge">5 canais</span>
+        </div>
+        <p class="file">Idioma: Holandês · Comunitário: 5<br>holandes-curacao.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/holandes/holandes-curacao.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/holandes/holandes-curacao.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇸🇽 Sint Maarten</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Holandês · Comunitário: 2<br>holandes-sint-maarten.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/holandes/holandes-sint-maarten.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/holandes/holandes-sint-maarten.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇸🇷 Suriname</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Holandês · Comunitário: 2<br>holandes-suriname.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/holandes/holandes-suriname.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/holandes/holandes-suriname.m3u">Copiar</button>
+        </div>
+      </article>
+    </div>
+  </details>
+  <details class="lang">
+    <summary><span>🌐 Japonês</span><span class="langmeta">1 países/regiões · 23 canais</span></summary>
+    <div class="grid">
+      <article class="card">
+        <div class="card-top">
+          <h3>🇯🇵 Japão</h3>
+          <span class="badge">23 canais</span>
+        </div>
+        <p class="file">Idioma: Japonês · Público/Oficial: 14 · Comunitário: 9<br>japones-japao.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/japones/japones-japao.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/japones/japones-japao.m3u">Copiar</button>
+        </div>
+      </article>
+    </div>
+  </details>
+  <details class="lang">
+    <summary><span>🌐 Coreano</span><span class="langmeta">3 países/regiões · 88 canais</span></summary>
+    <div class="grid">
+      <article class="card">
+        <div class="card-top">
+          <h3>🇰🇷 Coreia do Sul</h3>
+          <span class="badge">78 canais</span>
+        </div>
+        <p class="file">Idioma: Coreano · Público/Oficial: 17 · Comunitário: 61<br>coreano-coreia-do-sul.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/coreano/coreano-coreia-do-sul.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/coreano/coreano-coreia-do-sul.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇰🇵 Coreia do Norte</h3>
+          <span class="badge">7 canais</span>
+        </div>
+        <p class="file">Idioma: Coreano · Público/Oficial: 3 · Comunitário: 4<br>coreano-coreia-do-norte.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/coreano/coreano-coreia-do-norte.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/coreano/coreano-coreia-do-norte.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇺🇸 Estados Unidos</h3>
+          <span class="badge">3 canais</span>
+        </div>
+        <p class="file">Idioma: Coreano · Comunitário: 3<br>coreano-estados-unidos.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/coreano/coreano-estados-unidos.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/coreano/coreano-estados-unidos.m3u">Copiar</button>
+        </div>
+      </article>
+    </div>
+  </details>
+  <details class="lang">
+    <summary><span>🌐 Árabe</span><span class="langmeta">27 países/regiões · 395 canais</span></summary>
+    <div class="grid">
+      <article class="card">
+        <div class="card-top">
+          <h3>🇸🇦 Arábia Saudita</h3>
+          <span class="badge">64 canais</span>
+        </div>
+        <p class="file">Idioma: Árabe · Público/Oficial: 14 · Comunitário: 50<br>arabe-arabia-saudita.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-arabia-saudita.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-arabia-saudita.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇦🇪 Emirados Árabes Unidos</h3>
+          <span class="badge">54 canais</span>
+        </div>
+        <p class="file">Idioma: Árabe · Público/Oficial: 35 · Comunitário: 19<br>arabe-emirados-arabes-unidos.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-emirados-arabes-unidos.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-emirados-arabes-unidos.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇮🇶 Iraque</h3>
+          <span class="badge">44 canais</span>
+        </div>
+        <p class="file">Idioma: Árabe · Público/Oficial: 15 · Comunitário: 29<br>arabe-iraque.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-iraque.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-iraque.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇱🇧 Líbano</h3>
+          <span class="badge">33 canais</span>
+        </div>
+        <p class="file">Idioma: Árabe · Público/Oficial: 15 · Comunitário: 18<br>arabe-libano.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-libano.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-libano.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇶🇦 Catar</h3>
+          <span class="badge">22 canais</span>
+        </div>
+        <p class="file">Idioma: Árabe · Público/Oficial: 12 · Comunitário: 10<br>arabe-catar.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-catar.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-catar.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇺🇸 Estados Unidos</h3>
+          <span class="badge">21 canais</span>
+        </div>
+        <p class="file">Idioma: Árabe · Comunitário: 21<br>arabe-estados-unidos.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-estados-unidos.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-estados-unidos.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇵🇸 Palestina</h3>
+          <span class="badge">20 canais</span>
+        </div>
+        <p class="file">Idioma: Árabe · Comunitário: 20<br>arabe-palestina.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-palestina.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-palestina.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇪🇬 Egito</h3>
+          <span class="badge">19 canais</span>
+        </div>
+        <p class="file">Idioma: Árabe · Público/Oficial: 12 · Comunitário: 7<br>arabe-egito.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-egito.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-egito.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇯🇴 Jordânia</h3>
+          <span class="badge">18 canais</span>
+        </div>
+        <p class="file">Idioma: Árabe · Comunitário: 18<br>arabe-jordania.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-jordania.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-jordania.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇬🇧 Reino Unido</h3>
+          <span class="badge">12 canais</span>
+        </div>
+        <p class="file">Idioma: Árabe · Comunitário: 12<br>arabe-reino-unido.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-reino-unido.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-reino-unido.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇰🇼 Kuwait</h3>
+          <span class="badge">10 canais</span>
+        </div>
+        <p class="file">Idioma: Árabe · Comunitário: 10<br>arabe-kuwait.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-kuwait.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-kuwait.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇲🇦 Marrocos</h3>
+          <span class="badge">10 canais</span>
+        </div>
+        <p class="file">Idioma: Árabe · Comunitário: 10<br>arabe-marrocos.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-marrocos.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-marrocos.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇸🇾 Síria</h3>
+          <span class="badge">10 canais</span>
+        </div>
+        <p class="file">Idioma: Árabe · Comunitário: 10<br>arabe-siria.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-siria.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-siria.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇹🇷 Turquia</h3>
+          <span class="badge">7 canais</span>
+        </div>
+        <p class="file">Idioma: Árabe · Comunitário: 7<br>arabe-turquia.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-turquia.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-turquia.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇩🇿 Argélia</h3>
+          <span class="badge">6 canais</span>
+        </div>
+        <p class="file">Idioma: Árabe · Comunitário: 6<br>arabe-argelia.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-argelia.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-argelia.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇮🇷 Irã</h3>
+          <span class="badge">6 canais</span>
+        </div>
+        <p class="file">Idioma: Árabe · Comunitário: 6<br>arabe-ira.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-ira.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-ira.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇹🇳 Tunísia</h3>
+          <span class="badge">6 canais</span>
+        </div>
+        <p class="file">Idioma: Árabe · Comunitário: 6<br>arabe-tunisia.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-tunisia.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-tunisia.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇧🇭 Bahrein</h3>
+          <span class="badge">5 canais</span>
+        </div>
+        <p class="file">Idioma: Árabe · Comunitário: 5<br>arabe-bahrein.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-bahrein.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-bahrein.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇴🇲 Omã</h3>
+          <span class="badge">5 canais</span>
+        </div>
+        <p class="file">Idioma: Árabe · Comunitário: 5<br>arabe-oma.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-oma.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-oma.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇾🇪 Iêmen</h3>
+          <span class="badge">4 canais</span>
+        </div>
+        <p class="file">Idioma: Árabe · Comunitário: 4<br>arabe-iemen.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-iemen.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-iemen.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇱🇾 Líbia</h3>
+          <span class="badge">4 canais</span>
+        </div>
+        <p class="file">Idioma: Árabe · Comunitário: 4<br>arabe-libia.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-libia.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-libia.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇸🇩 Sudão</h3>
+          <span class="badge">4 canais</span>
+        </div>
+        <p class="file">Idioma: Árabe · Comunitário: 4<br>arabe-sudao.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-sudao.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-sudao.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇮🇱 Israel</h3>
+          <span class="badge">3 canais</span>
+        </div>
+        <p class="file">Idioma: Árabe · Comunitário: 3<br>arabe-israel.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-israel.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-israel.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇨🇳 China</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Árabe · Comunitário: 2<br>arabe-china.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-china.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-china.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇨🇾 Chipre</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Árabe · Comunitário: 2<br>arabe-chipre.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-chipre.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-chipre.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇵🇰 Paquistão</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Árabe · Comunitário: 2<br>arabe-paquistao.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-paquistao.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-paquistao.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇹🇲 Turcomenistão</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Árabe · Comunitário: 2<br>arabe-turcomenistao.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-turcomenistao.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-turcomenistao.m3u">Copiar</button>
+        </div>
+      </article>
+    </div>
+  </details>
+  <details class="lang">
+    <summary><span>🌐 Hindi</span><span class="langmeta">6 países/regiões · 322 canais</span></summary>
+    <div class="grid">
+      <article class="card">
+        <div class="card-top">
+          <h3>🇮🇳 Índia</h3>
+          <span class="badge">301 canais</span>
+        </div>
+        <p class="file">Idioma: Hindi · Comunitário: 301<br>hindi-india.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/hindi/hindi-india.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/hindi/hindi-india.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇺🇸 Estados Unidos</h3>
+          <span class="badge">7 canais</span>
+        </div>
+        <p class="file">Idioma: Hindi · Comunitário: 7<br>hindi-estados-unidos.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/hindi/hindi-estados-unidos.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/hindi/hindi-estados-unidos.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇬🇧 Reino Unido</h3>
+          <span class="badge">6 canais</span>
+        </div>
+        <p class="file">Idioma: Hindi · Comunitário: 6<br>hindi-reino-unido.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/hindi/hindi-reino-unido.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/hindi/hindi-reino-unido.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇨🇦 Canadá</h3>
+          <span class="badge">4 canais</span>
+        </div>
+        <p class="file">Idioma: Hindi · Comunitário: 4<br>hindi-canada.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/hindi/hindi-canada.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/hindi/hindi-canada.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇵🇰 Paquistão</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Hindi · Comunitário: 2<br>hindi-paquistao.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/hindi/hindi-paquistao.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/hindi/hindi-paquistao.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇷🇴 Romênia</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Hindi · Comunitário: 2<br>hindi-romenia.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/hindi/hindi-romenia.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/hindi/hindi-romenia.m3u">Copiar</button>
+        </div>
+      </article>
+    </div>
+  </details>
+  <details class="lang">
+    <summary><span>🌐 Russo</span><span class="langmeta">14 países/regiões · 544 canais</span></summary>
+    <div class="grid">
+      <article class="card">
+        <div class="card-top">
+          <h3>🇷🇺 Rússia</h3>
+          <span class="badge">463 canais</span>
+        </div>
+        <p class="file">Idioma: Russo · Público/Oficial: 36 · Comunitário: 427<br>russo-russia.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/russo/russo-russia.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/russo/russo-russia.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇧🇾 Bielorrússia</h3>
+          <span class="badge">17 canais</span>
+        </div>
+        <p class="file">Idioma: Russo · Comunitário: 17<br>russo-bielorrussia.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/russo/russo-bielorrussia.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/russo/russo-bielorrussia.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇰🇬 Quirguistão</h3>
+          <span class="badge">14 canais</span>
+        </div>
+        <p class="file">Idioma: Russo · Comunitário: 14<br>russo-quirguistao.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/russo/russo-quirguistao.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/russo/russo-quirguistao.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇺🇦 Ucrânia</h3>
+          <span class="badge">14 canais</span>
+        </div>
+        <p class="file">Idioma: Russo · Comunitário: 14<br>russo-ucrania.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/russo/russo-ucrania.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/russo/russo-ucrania.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇰🇿 Cazaquistão</h3>
+          <span class="badge">10 canais</span>
+        </div>
+        <p class="file">Idioma: Russo · Comunitário: 10<br>russo-cazaquistao.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/russo/russo-cazaquistao.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/russo/russo-cazaquistao.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇪🇪 Estônia</h3>
+          <span class="badge">6 canais</span>
+        </div>
+        <p class="file">Idioma: Russo · Comunitário: 6<br>russo-estonia.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/russo/russo-estonia.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/russo/russo-estonia.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇲🇩 Moldávia</h3>
+          <span class="badge">4 canais</span>
+        </div>
+        <p class="file">Idioma: Russo · Comunitário: 4<br>russo-moldavia.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/russo/russo-moldavia.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/russo/russo-moldavia.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇺🇸 Estados Unidos</h3>
+          <span class="badge">3 canais</span>
+        </div>
+        <p class="file">Idioma: Russo · Comunitário: 3<br>russo-estados-unidos.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/russo/russo-estados-unidos.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/russo/russo-estados-unidos.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇫🇷 França</h3>
+          <span class="badge">3 canais</span>
+        </div>
+        <p class="file">Idioma: Russo · Comunitário: 3<br>russo-franca.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/russo/russo-franca.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/russo/russo-franca.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇨🇦 Canadá</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Russo · Comunitário: 2<br>russo-canada.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/russo/russo-canada.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/russo/russo-canada.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇮🇱 Israel</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Russo · Comunitário: 2<br>russo-israel.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/russo/russo-israel.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/russo/russo-israel.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇱🇻 Letônia</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Russo · Comunitário: 2<br>russo-letonia.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/russo/russo-letonia.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/russo/russo-letonia.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇵🇹 Portugal</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Russo · Comunitário: 2<br>russo-portugal.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/russo/russo-portugal.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/russo/russo-portugal.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇹🇲 Turcomenistão</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Russo · Comunitário: 2<br>russo-turcomenistao.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/russo/russo-turcomenistao.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/russo/russo-turcomenistao.m3u">Copiar</button>
+        </div>
+      </article>
+    </div>
+  </details>
+  <details class="lang">
+    <summary><span>🌐 Chinês</span><span class="langmeta">9 países/regiões · 214 canais</span></summary>
+    <div class="grid">
+      <article class="card">
+        <div class="card-top">
+          <h3>🇨🇳 China</h3>
+          <span class="badge">152 canais</span>
+        </div>
+        <p class="file">Idioma: Chinês · Público/Oficial: 19 · Comunitário: 133<br>chines-china.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/chines/chines-china.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/chines/chines-china.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇹🇼 Taiwan</h3>
+          <span class="badge">21 canais</span>
+        </div>
+        <p class="file">Idioma: Chinês · Comunitário: 21<br>chines-taiwan.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/chines/chines-taiwan.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/chines/chines-taiwan.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇭🇰 Hong Kong</h3>
+          <span class="badge">13 canais</span>
+        </div>
+        <p class="file">Idioma: Chinês · Público/Oficial: 3 · Comunitário: 10<br>chines-hong-kong.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/chines/chines-hong-kong.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/chines/chines-hong-kong.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇺🇸 Estados Unidos</h3>
+          <span class="badge">12 canais</span>
+        </div>
+        <p class="file">Idioma: Chinês · Comunitário: 12<br>chines-estados-unidos.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/chines/chines-estados-unidos.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/chines/chines-estados-unidos.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇲🇴 Macau</h3>
+          <span class="badge">7 canais</span>
+        </div>
+        <p class="file">Idioma: Chinês · Público/Oficial: 5 · Comunitário: 2<br>chines-macau.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/chines/chines-macau.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/chines/chines-macau.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇲🇾 Malásia</h3>
+          <span class="badge">3 canais</span>
+        </div>
+        <p class="file">Idioma: Chinês · Comunitário: 3<br>chines-malasia.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/chines/chines-malasia.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/chines/chines-malasia.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇨🇦 Canadá</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Chinês · Comunitário: 2<br>chines-canada.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/chines/chines-canada.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/chines/chines-canada.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇵🇰 Paquistão</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Chinês · Comunitário: 2<br>chines-paquistao.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/chines/chines-paquistao.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/chines/chines-paquistao.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇸🇬 Singapura</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Chinês · Comunitário: 2<br>chines-singapura.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/chines/chines-singapura.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/chines/chines-singapura.m3u">Copiar</button>
+        </div>
+      </article>
+    </div>
+  </details>
+  <details class="lang">
+    <summary><span>🌐 Turco</span><span class="langmeta">6 países/regiões · 171 canais</span></summary>
+    <div class="grid">
+      <article class="card">
+        <div class="card-top">
+          <h3>🇹🇷 Turquia</h3>
+          <span class="badge">155 canais</span>
+        </div>
+        <p class="file">Idioma: Turco · Público/Oficial: 16 · Comunitário: 139<br>turco-turquia.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/turco/turco-turquia.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/turco/turco-turquia.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇫🇷 França</h3>
+          <span class="badge">5 canais</span>
+        </div>
+        <p class="file">Idioma: Turco · Comunitário: 5<br>turco-franca.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/turco/turco-franca.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/turco/turco-franca.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇩🇪 Alemanha</h3>
+          <span class="badge">3 canais</span>
+        </div>
+        <p class="file">Idioma: Turco · Comunitário: 3<br>turco-alemanha.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/turco/turco-alemanha.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/turco/turco-alemanha.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇨🇦 Canadá</h3>
+          <span class="badge">3 canais</span>
+        </div>
+        <p class="file">Idioma: Turco · Comunitário: 3<br>turco-canada.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/turco/turco-canada.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/turco/turco-canada.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇨🇾 Chipre</h3>
+          <span class="badge">3 canais</span>
+        </div>
+        <p class="file">Idioma: Turco · Comunitário: 3<br>turco-chipre.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/turco/turco-chipre.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/turco/turco-chipre.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇮🇶 Iraque</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Turco · Comunitário: 2<br>turco-iraque.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/turco/turco-iraque.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/turco/turco-iraque.m3u">Copiar</button>
+        </div>
+      </article>
+    </div>
+  </details>
+  <details class="lang">
+    <summary><span>🌐 Polonês</span><span class="langmeta">1 países/regiões · 169 canais</span></summary>
+    <div class="grid">
+      <article class="card">
+        <div class="card-top">
+          <h3>🇵🇱 Polônia</h3>
+          <span class="badge">169 canais</span>
+        </div>
+        <p class="file">Idioma: Polonês · Público/Oficial: 139 · Comunitário: 30<br>polones-polonia.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/polones/polones-polonia.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/polones/polones-polonia.m3u">Copiar</button>
+        </div>
+      </article>
+    </div>
+  </details>
+  <details class="lang">
+    <summary><span>🌐 Ucraniano</span><span class="langmeta">3 países/regiões · 149 canais</span></summary>
+    <div class="grid">
+      <article class="card">
+        <div class="card-top">
+          <h3>🇺🇦 Ucrânia</h3>
+          <span class="badge">145 canais</span>
+        </div>
+        <p class="file">Idioma: Ucraniano · Público/Oficial: 46 · Comunitário: 99<br>ucraniano-ucrania.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ucraniano/ucraniano-ucrania.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ucraniano/ucraniano-ucrania.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇪🇪 Estônia</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Ucraniano · Comunitário: 2<br>ucraniano-estonia.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ucraniano/ucraniano-estonia.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ucraniano/ucraniano-estonia.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇷🇺 Rússia</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Ucraniano · Comunitário: 2<br>ucraniano-russia.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ucraniano/ucraniano-russia.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ucraniano/ucraniano-russia.m3u">Copiar</button>
+        </div>
+      </article>
+    </div>
+  </details>
+  <details class="lang">
+    <summary><span>🌐 Vietnamita</span><span class="langmeta">3 países/regiões · 67 canais</span></summary>
+    <div class="grid">
+      <article class="card">
+        <div class="card-top">
+          <h3>🇻🇳 Vietnã</h3>
+          <span class="badge">58 canais</span>
+        </div>
+        <p class="file">Idioma: Vietnamita · Comunitário: 58<br>vietnamita-vietna.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/vietnamita/vietnamita-vietna.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/vietnamita/vietnamita-vietna.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇺🇸 Estados Unidos</h3>
+          <span class="badge">6 canais</span>
+        </div>
+        <p class="file">Idioma: Vietnamita · Comunitário: 6<br>vietnamita-estados-unidos.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/vietnamita/vietnamita-estados-unidos.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/vietnamita/vietnamita-estados-unidos.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇱🇦 Laos</h3>
+          <span class="badge">3 canais</span>
+        </div>
+        <p class="file">Idioma: Vietnamita · Comunitário: 3<br>vietnamita-laos.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/vietnamita/vietnamita-laos.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/vietnamita/vietnamita-laos.m3u">Copiar</button>
+        </div>
+      </article>
+    </div>
+  </details>
+  <details class="lang">
+    <summary><span>🌐 Tailandês</span><span class="langmeta">2 países/regiões · 70 canais</span></summary>
+    <div class="grid">
+      <article class="card">
+        <div class="card-top">
+          <h3>🇹🇭 Tailândia</h3>
+          <span class="badge">68 canais</span>
+        </div>
+        <p class="file">Idioma: Tailandês · Comunitário: 68<br>tailandes-tailandia.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/tailandes/tailandes-tailandia.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/tailandes/tailandes-tailandia.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇺🇸 Estados Unidos</h3>
+          <span class="badge">2 canais</span>
+        </div>
+        <p class="file">Idioma: Tailandês · Comunitário: 2<br>tailandes-estados-unidos.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/tailandes/tailandes-estados-unidos.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/tailandes/tailandes-estados-unidos.m3u">Copiar</button>
+        </div>
+      </article>
+    </div>
+  </details>
+  <details class="lang">
+    <summary><span>🌐 Indonésio</span><span class="langmeta">1 países/regiões · 167 canais</span></summary>
+    <div class="grid">
+      <article class="card">
+        <div class="card-top">
+          <h3>🇮🇩 Indonésia</h3>
+          <span class="badge">167 canais</span>
+        </div>
+        <p class="file">Idioma: Indonésio · Público/Oficial: 3 · Comunitário: 164<br>indonesio-indonesia.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/indonesio/indonesio-indonesia.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/indonesio/indonesio-indonesia.m3u">Copiar</button>
+        </div>
+      </article>
+    </div>
+  </details>
+  <details class="lang">
+    <summary><span>🌐 Bengali</span><span class="langmeta">4 países/regiões · 86 canais</span></summary>
+    <div class="grid">
+      <article class="card">
+        <div class="card-top">
+          <h3>🇮🇳 Índia</h3>
+          <span class="badge">49 canais</span>
+        </div>
+        <p class="file">Idioma: Bengali · Comunitário: 49<br>bengali-india.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/bengali/bengali-india.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/bengali/bengali-india.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇧🇩 Bangladesh</h3>
+          <span class="badge">27 canais</span>
+        </div>
+        <p class="file">Idioma: Bengali · Comunitário: 27<br>bengali-bangladesh.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/bengali/bengali-bangladesh.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/bengali/bengali-bangladesh.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇨🇦 Canadá</h3>
+          <span class="badge">5 canais</span>
+        </div>
+        <p class="file">Idioma: Bengali · Comunitário: 5<br>bengali-canada.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/bengali/bengali-canada.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/bengali/bengali-canada.m3u">Copiar</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <h3>🇬🇧 Reino Unido</h3>
+          <span class="badge">5 canais</span>
+        </div>
+        <p class="file">Idioma: Bengali · Comunitário: 5<br>bengali-reino-unido.m3u</p>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/bengali/bengali-reino-unido.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/bengali/bengali-reino-unido.m3u">Copiar</button>
+        </div>
+      </article>
+    </div>
+  </details>
   <h2>📺 EPG (guia de programação)</h2>
   <section class="como">
     <p style="margin-top:0;color:#cbd5e1"><strong>154/359</strong> entradas de TV da Lista Completa (147 IDs únicos) têm grade pública, com <strong>8091</strong> programas. Fontes: pluto (75), mi.tv (42), samsung (22), plex (5), ebc (1), seculo21 (1), tvufop (1). Atualizado em <code>2026-12-31T07:26:30Z</code>.</p>

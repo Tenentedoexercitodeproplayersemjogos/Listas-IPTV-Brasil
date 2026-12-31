@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="NHKWorldJapan.jp@SD" tvg-name="NHK World-Japan" group-title="Inglês · Japão" tvg-language="English" tvg-country="JP" idioma="Inglês" pais="Japão" tipo="comunitario" fonte="nexonic",NHK World-Japan
+https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8
+#EXTINF:-1 tvg-id="NHKWorldPremium.jp@SD" tvg-name="NHK World Premium" tvg-logo="https://i.imgur.com/4ESi2La.png" group-title="Inglês · Japão" tvg-language="English" tvg-country="JP" idioma="Inglês" pais="Japão" tipo="comunitario" fonte="nexonic",NHK World Premium
+https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8
+#EXTINF:-1 tvg-id="CNNj.jp@SD" tvg-name="CNNj" tvg-logo="https://i.imgur.com/Ft6wEdO.png" group-title="Inglês · Japão" tvg-language="English" tvg-country="JP" idioma="Inglês" pais="Japão" tipo="comunitario" fonte="iptv-org",CNNj
+http://103.255.250.188:5002/cs16.m3u8?channel=zhongying&gid=cs16&token=guoziyun

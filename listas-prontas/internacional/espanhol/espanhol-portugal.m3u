@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="ManaIglesiaOnline.pt@SD" tvg-name="Mana Iglesia Online" tvg-logo="https://i.imgur.com/0IUvfcJ.png" group-title="Espanhol · Portugal" tvg-language="Spanish" tvg-country="PT" idioma="Espanhol" pais="Portugal" tipo="comunitario" fonte="nexonic",Mana Iglesia Online
+https://w2.manasat.com/iglesia-online/smil:iglesia-online.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TVManaEspanhol.pt@SD" tvg-name="TV Mana Espanhol" tvg-logo="https://i.imgur.com/sUlrSwP.png" group-title="Espanhol · Portugal" tvg-language="Spanish" tvg-country="PT" idioma="Espanhol" pais="Portugal" tipo="comunitario" fonte="nexonic",TV Mana Espanhol
+https://w1.manasat.com/tvmana-espanol/smil:tvmana-espanol.smil/playlist.m3u8

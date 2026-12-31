@@ -1,0 +1,9 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="RadioTicinoChannel.ch@SD" tvg-name="Radio Ticino Channel" group-title="Italiano · Suíça" tvg-language="Italian" tvg-country="CH" idioma="Italiano" pais="Suíça" tipo="comunitario" fonte="nexonic",Radio Ticino Channel
+https://radioticino.com/tv.m3u8
+#EXTINF:-1 tvg-id="RADIODISCOuntTV.ch@SD" tvg-name="RADIO DISCOunt TV" tvg-logo="https://i.imgur.com/ScNYMmx.png" group-title="Italiano · Suíça" tvg-language="Italian" tvg-country="CH" idioma="Italiano" pais="Suíça" tipo="comunitario" fonte="nexonic",RADIO DISCOunt TV
+https://585b674743bbb.streamlock.net/9030/9030/playlist.m3u8
+#EXTINF:-1 tvg-id="TeleTicino.ch@SD" tvg-name="TeleTicino" tvg-logo="https://i.imgur.com/u6dLKa9.png" group-title="Italiano · Suíça" tvg-language="Italian" tvg-country="CH" idioma="Italiano" pais="Suíça" tipo="comunitario" fonte="nexonic",TeleTicino
+https://vstream-cdn.ch/hls/teleticino.m3u8
+#EXTINF:-1 tvg-id="wedotvBigStories.ch@INT" tvg-name="wedotv Big Stories" tvg-logo="https://i.imgur.com/6uB2U0y.png" group-title="Italiano · Suíça" tvg-language="Italian" tvg-country="CH" idioma="Italiano" pais="Suíça" tipo="comunitario" fonte="nexonic",wedotv Big Stories
+https://amg00735-videosolutionsa-wedobigdocs-ono-0urlz.amagi.tv/playlist/amg00735-videosolutionsa-wedobigdocs-ono/playlist.m3u8

@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="LaVozdeJesusHD.do@HD" tvg-name="La Voz de Jesus HD" tvg-logo="https://gia.tv/streams/pstream/208429.png" group-title="Inglês · República Dominicana" tvg-language="English" tvg-country="DO" idioma="Inglês" pais="República Dominicana" tipo="comunitario" fonte="nexonic",La Voz de Jesus HD
+https://183.giatvcdn.com/giatvplayout7/giatv-208429/playlist.m3u8
+#EXTINF:-1 tvg-id="TomAndJerry.do@HD" tvg-name="Tom And Jerry" tvg-logo="https://gia.tv/streams/pptv/208314.jpg?1750373428" group-title="Inglês · República Dominicana" tvg-language="English" tvg-country="DO" idioma="Inglês" pais="República Dominicana" tipo="comunitario" fonte="nexonic",Tom And Jerry
+https://183.giatvcdn.com/giatvplayout7/giatv-208314/playlist.m3u8
+#EXTINF:-1 tvg-id="TurismoHD.do@HD" tvg-name="Turismo HD" tvg-logo="https://gia.tv/streams/pptv/208343.jpg" group-title="Inglês · República Dominicana" tvg-language="English" tvg-country="DO" idioma="Inglês" pais="República Dominicana" tipo="comunitario" fonte="nexonic",Turismo HD
+https://183.giatvcdn.com/giatvplayout7/giatv-208343/playlist.m3u8

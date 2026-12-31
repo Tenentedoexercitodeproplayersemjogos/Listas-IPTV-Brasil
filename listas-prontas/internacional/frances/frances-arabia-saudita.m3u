@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="IqraaAfricaEurope.sa@SD" tvg-name="Iqraa Africa & Europe" tvg-logo="https://i.imgur.com/nUlZvSe.png" group-title="Francês · Arábia Saudita" tvg-language="French" tvg-country="SA" idioma="Francês" pais="Arábia Saudita" tipo="comunitario" fonte="nexonic",Iqraa Africa & Europe
+https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv1/playlist.m3u8
+#EXTINF:-1 tvg-id="IqraaQuran.sa@SD" tvg-name="Iqraa Quran" tvg-logo="https://i.imgur.com/HPVsIa4.png" group-title="Francês · Arábia Saudita" tvg-language="French" tvg-country="SA" idioma="Francês" pais="Arábia Saudita" tipo="comunitario" fonte="nexonic",Iqraa Quran
+https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv2/playlist.m3u8

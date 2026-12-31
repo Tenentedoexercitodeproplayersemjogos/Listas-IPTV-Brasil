@@ -1,0 +1,29 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="Balastan.kg@SD" tvg-name="Balastan" group-title="Russo · Quirguistão" tvg-language="Russian" tvg-country="KG" idioma="Russo" pais="Quirguistão" tipo="comunitario" fonte="nexonic",Balastan
+https://stream.utrk.kg/tv/balastan/playlist.m3u8
+#EXTINF:-1 tvg-id="Madaniyat.kg@SD" tvg-name="Madaniyat" group-title="Russo · Quirguistão" tvg-language="Russian" tvg-country="KG" idioma="Russo" pais="Quirguistão" tipo="comunitario" fonte="nexonic",Madaniyat
+https://stream.utrk.kg/tv/madanyat/playlist.m3u8
+#EXTINF:-1 tvg-id="UTRK.kg@SD" tvg-name="UTRK" group-title="Russo · Quirguistão" tvg-language="Russian" tvg-country="KG" idioma="Russo" pais="Quirguistão" tipo="comunitario" fonte="nexonic",UTRK
+https://stream.utrk.kg/tv/utrk2026/playlist.m3u8
+#EXTINF:-1 tvg-id="312Kino.kg@SD" tvg-name="312 Kino (406p)" tvg-logo="https://i.ibb.co/3m9LrLj/k7gIibH.png" group-title="Russo · Quirguistão" tvg-language="Russian" tvg-country="KG" idioma="Russo" pais="Quirguistão" tipo="comunitario" fonte="iptv-org",312 Kino (406p)
+http://176.126.166.43:1935/live/312kino/playlist.m3u8
+#EXTINF:-1 tvg-id="312TV.kg@SD" tvg-name="312 TV (406p)" tvg-logo="https://i.ibb.co/S6sZvqk/iLSGi6c.png" group-title="Russo · Quirguistão" tvg-language="Russian" tvg-country="KG" idioma="Russo" pais="Quirguistão" tipo="comunitario" fonte="iptv-org",312 TV (406p)
+http://176.126.166.43:1935/live/312musik/playlist.m3u8
+#EXTINF:-1 tvg-id="AlaToo24.kg@SD" tvg-name="Ala-Too 24" tvg-logo="https://i.imgur.com/vBPmUQA.png" group-title="Russo · Quirguistão" tvg-language="Russian" tvg-country="KG" idioma="Russo" pais="Quirguistão" tipo="comunitario" fonte="iptv-org",Ala-Too 24
+https://st2.mediabay.tv/KG_KTRK-Ala-too/playlist.m3u8
+#EXTINF:-1 tvg-id="BilimIlim.kg@SD" tvg-name="Bilim Ilim" tvg-logo="https://i.ibb.co/qswtSWm/428598841-309456895457301-6206911287895397651-n-1.png" group-title="Russo · Quirguistão" tvg-language="Russian" tvg-country="KG" idioma="Russo" pais="Quirguistão" tipo="comunitario" fonte="iptv-org",Bilim Ilim
+http://gohoski.fvds.ru:3000/mediabay/611/index.m3u8
+#EXTINF:-1 tvg-id="ElTR.kg@SD" tvg-name="ElTR" tvg-logo="https://i.ibb.co/r6czQwQ/365049798-774721644658455-5702658175909463406-n-2.png" group-title="Russo · Quirguistão" tvg-language="Russian" tvg-country="KG" idioma="Russo" pais="Quirguistão" tipo="comunitario" fonte="iptv-org",ElTR
+http://gohoski.fvds.ru:3000/mediabay/162/index.m3u8
+#EXTINF:-1 tvg-id="Music.kg@SD" tvg-name="Music" tvg-logo="https://www.utrk.kg/img/stream/45.png" group-title="Russo · Quirguistão" tvg-language="Russian" tvg-country="KG" idioma="Russo" pais="Quirguistão" tipo="comunitario" fonte="iptv-org",Music
+https://st2.mediabay.tv/KG_KTRK-Muzika/index.m3u8
+#EXTINF:-1 tvg-id="NextTV.kg@SD" tvg-name="Next TV" tvg-logo="https://i.imgur.com/9MiwdgD.png" group-title="Russo · Quirguistão" tvg-language="Russian" tvg-country="KG" idioma="Russo" pais="Quirguistão" tipo="comunitario" fonte="iptv-org",Next TV
+http://gohoski.fvds.ru:3000/mediabay/601/playlist.m3u8
+#EXTINF:-1 tvg-id="OshPirim.kg@SD" tvg-name="Osh Pirim" tvg-logo="https://i.ibb.co/9VBnyQ1/cropped-white.png" group-title="Russo · Quirguistão" tvg-language="Russian" tvg-country="KG" idioma="Russo" pais="Quirguistão" tipo="comunitario" fonte="iptv-org",Osh Pirim
+http://gohoski.fvds.ru:3000/mediabay/697/playlist.m3u8
+#EXTINF:-1 tvg-id="Sport.kg@SD" tvg-name="Sport (Kyrgyzstan)" tvg-logo="https://i.imgur.com/ORCu0w0.png" group-title="Russo · Quirguistão" tvg-language="Russian" tvg-country="KG" idioma="Russo" pais="Quirguistão" tipo="comunitario" fonte="iptv-org",Sport (Kyrgyzstan)
+https://st2.mediabay.tv/KG_KTRK-Sport/index.m3u8
+#EXTINF:-1 tvg-id="TV1KG.kg@SD" tvg-name="TV1.KG" tvg-logo="https://i.imgur.com/Mti9t9C.png" group-title="Russo · Quirguistão" tvg-language="Russian" tvg-country="KG" idioma="Russo" pais="Quirguistão" tipo="comunitario" fonte="iptv-org",TV1.KG
+http://212.2.225.30:1935/live/site.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="TV15.kg@SD" tvg-name="TV15" tvg-logo="https://i.ibb.co/1byxRtp/tv15.png" group-title="Russo · Quirguistão" tvg-language="Russian" tvg-country="KG" idioma="Russo" pais="Quirguistão" tipo="comunitario" fonte="iptv-org",TV15
+http://gohoski.fvds.ru:3000/mediabay/655/playlist.m3u8

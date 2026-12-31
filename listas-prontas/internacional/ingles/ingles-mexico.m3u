@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="CineMexicano.mx@SD" tvg-name="Cine Mexicano" tvg-logo="https://i.imgur.com/qHtOVRO.png" group-title="Inglês · México" tvg-language="English" tvg-country="MX" idioma="Inglês" pais="México" tipo="comunitario" fonte="iptv-org",Cine Mexicano
+https://streaming.onnethn.com/CINE_MEXICANO/playlist.m3u8
+#EXTINF:-1 tvg-id="DistritoComedia.mx@SD" tvg-name="Distrito Comedia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/DistritoComediaLOGO2018.png/960px-DistritoComediaLOGO2018.png" group-title="Inglês · México" tvg-language="English" tvg-country="MX" idioma="Inglês" pais="México" tipo="comunitario" fonte="iptv-org",Distrito Comedia
+http://15.204.142.109:22880/TELEVISA-PROVEEDOR-DISTRITO-COMEDIA/index.m3u8
+#EXTINF:-1 tvg-id="Panico.mx@SD" tvg-name="Panico" tvg-logo="https://i.imgur.com/XOJzlfS.png" group-title="Inglês · México" tvg-language="English" tvg-country="MX" idioma="Inglês" pais="México" tipo="comunitario" fonte="iptv-org",Panico
+http://181.78.8.199:8000/play/a0bt/index.m3u8

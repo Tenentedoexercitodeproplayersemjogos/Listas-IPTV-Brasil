@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="HypeRadioTV.cw@SD" tvg-name="Hype Radio TV" group-title="Inglês · Curaçao" tvg-language="English" tvg-country="CW" idioma="Inglês" pais="Curaçao" tipo="comunitario" fonte="nexonic",Hype Radio TV
+https://stream.hyperadio.nl/tv/master.m3u8
+#EXTINF:-1 tvg-id="VAMTV.cw@SD" tvg-name="VAM TV" tvg-logo="https://i.imgur.com/CD1PffA.png" group-title="Inglês · Curaçao" tvg-language="English" tvg-country="CW" idioma="Inglês" pais="Curaçao" tipo="comunitario" fonte="nexonic",VAM TV
+https://sincerecloud.stream/loadbalancer/public/J9EmQQGf.m3u8
+#EXTINF:-1 tvg-id="NosPais.cw@SD" tvg-name="Nos Pais" tvg-logo="https://i.imgur.com/ZUob2uZ.png" group-title="Inglês · Curaçao" tvg-language="English" tvg-country="CW" idioma="Inglês" pais="Curaçao" tipo="comunitario" fonte="iptv-org",Nos Pais
+https://5f86a49aedff6.streamlock.net/nos_pais_24_7/nos_pais_24_7/playlist.m3u8

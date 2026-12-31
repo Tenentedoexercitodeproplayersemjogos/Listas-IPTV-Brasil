@@ -1,0 +1,9 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="TVZimbo.ao" tvg-name="TV Zimbo" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TVZimbo.ao.png" group-title="Português · Angola" tvg-language="Portuguese" tvg-country="AO" idioma="Português" pais="Angola" tipo="publico" fonte="m3upt",TV Zimbo
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+https://sgn-cdn-video.vods2africa.com/Tv-Zimbo/index.fmp4.m3u8
+#EXTINF:-1 tvg-id="MuzangalaTV.ao" tvg-name="Muzangala TV" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/MuzangalaTV.ao.png" group-title="Português · Angola" tvg-language="Portuguese" tvg-country="AO" idioma="Português" pais="Angola" tipo="publico" fonte="m3upt",Muzangala TV
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+https://5cf4a2c2512a2.streamlock.net/tvmuzangala/tvmuzangala/playlist.m3u8
+#EXTINF:-1 tvg-id="KKTV.ao@SD" tvg-name="KK TV" tvg-logo="https://i.imgur.com/jWOB0oU.png" group-title="Português · Angola" tvg-language="Portuguese" tvg-country="AO" idioma="Português" pais="Angola" tipo="comunitario" fonte="nexonic",KK TV
+https://w1.manasat.com/ktv-angola/smil:ktv-angola.smil/playlist.m3u8

@@ -1,0 +1,21 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="TVM.mz" tvg-name="TVM" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TVM.mz.png" group-title="Português · Moçambique" tvg-language="Portuguese" tvg-country="MZ" idioma="Português" pais="Moçambique" tipo="publico" fonte="m3upt",TVM
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+https://stream.tvm.co.mz/hls/tvm/playlist.m3u8
+#EXTINF:-1 tvg-id="TVMInternacional.mz" tvg-name="TVM Internacional" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TVMInternacional.mz.png" group-title="Português · Moçambique" tvg-language="Portuguese" tvg-country="MZ" idioma="Português" pais="Moçambique" tipo="publico" fonte="m3upt",TVM Internacional
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+https://stream.tvm.co.mz/hls/tvmi/playlist.m3u8
+#EXTINF:-1 tvg-id="TVManaMocambique.mz" tvg-name="TV Maná Moçambique" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TVManaMocambique.mz.png" group-title="Português · Moçambique" tvg-language="Portuguese" tvg-country="MZ" idioma="Português" pais="Moçambique" tipo="publico" fonte="m3upt",TV Maná Moçambique
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+https://w2.manasat.com/tvmana-mz/smil:tvmana-mz.smil/manifest.mpd
+#EXTINF:-1 tvg-id="ReinoInfantil.mz@SD" tvg-name="Reino Infantil" tvg-logo="https://i.imgur.com/oAygpDw.png" group-title="Português · Moçambique" tvg-language="Portuguese" tvg-country="MZ" idioma="Português" pais="Moçambique" tipo="comunitario" fonte="nexonic",Reino Infantil
+https://www.khuwemultimedia.com/hls/reinoinfantiltv/reinoinfantiltv.m3u8
+#EXTINF:-1 tvg-id="TelevisaoAcademica.mz@SD" tvg-name="Televisao Academica" tvg-logo="https://i.imgur.com/YmxGoPW.png" group-title="Português · Moçambique" tvg-language="Portuguese" tvg-country="MZ" idioma="Português" pais="Moçambique" tipo="comunitario" fonte="nexonic",Televisao Academica
+https://stream-hls.castr-cdn.com/696393a1681ed8469d37aba8/live_9fb9b070eeea11f088034b4b9dd1fd84/index.m3u8
+#EXTINF:-1 tvg-id="EcoTV.mz@SD" tvg-name="EcoTV (1080i)" tvg-logo="https://i.imgur.com/1V6VENw.png" group-title="Português · Moçambique" tvg-language="Portuguese" tvg-country="MZ" idioma="Português" pais="Moçambique" tipo="comunitario" fonte="iptv-org",EcoTV (1080i)
+#EXTVLCOPT:http-referrer=https://site.ecotv.co.mz/ecotv-mocambique-online
+https://streaming.ecotv.co.mz/hls/index.m3u8
+#EXTINF:-1 tvg-id="MNTV.mz@SD" tvg-name="MNTV" tvg-logo="https://mntv.co.mz/wp-content/uploads/2025/11/Prancheta-4_1-1.png" group-title="Português · Moçambique" tvg-language="Portuguese" tvg-country="MZ" idioma="Português" pais="Moçambique" tipo="comunitario" fonte="iptv-org",MNTV
+https://www.khuwemultimedia.com/hls/mntv/mntv.m3u8
+#EXTINF:-1 tvg-id="TVVitoria.mz@SD" tvg-name="TV Vitoria" tvg-logo="https://i.imgur.com/HlWzzfj.png" group-title="Português · Moçambique" tvg-language="Portuguese" tvg-country="MZ" idioma="Português" pais="Moçambique" tipo="comunitario" fonte="iptv-org",TV Vitoria
+https://stmv1.srvif.com/tvvitoriamz/tvvitoriamz/playlist.m3u8

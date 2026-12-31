@@ -1,0 +1,79 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="DW.de@English" tvg-name="DW English" group-title="Inglês · Alemanha" tvg-language="English" tvg-country="DE" idioma="Inglês" pais="Alemanha" tipo="comunitario" fonte="nexonic",DW English
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
+#EXTINF:-1 tvg-id="AdventureEarth.de@SD" tvg-name="Adventure Earth" tvg-logo="https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/adventureearth_white.png" group-title="Inglês · Alemanha" tvg-language="English" tvg-country="DE" idioma="Inglês" pais="Alemanha" tipo="comunitario" fonte="nexonic",Adventure Earth
+https://a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AdventureEarth/playlist.m3u8
+#EXTINF:-1 tvg-id="CuriosityNOW.de@EN" tvg-name="Curiosity NOW (EN)" tvg-logo="https://i.imgur.com/gJ9eMaG.png" group-title="Inglês · Alemanha" tvg-language="English" tvg-country="DE" idioma="Inglês" pais="Alemanha" tipo="comunitario" fonte="nexonic",Curiosity NOW (EN)
+https://amg00170-amg00170c4-samsung-gb-4232.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="DeluxeDance.de@SD" tvg-name="Deluxe Dance" tvg-logo="https://i.imgur.com/Qu7t15Y.png" group-title="Inglês · Alemanha" tvg-language="English" tvg-country="DE" idioma="Inglês" pais="Alemanha" tipo="comunitario" fonte="nexonic",Deluxe Dance
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/64733/64733_264_live.m3u8
+#EXTINF:-1 tvg-id="DeluxeRap.de@SD" tvg-name="Deluxe Rap" tvg-logo="https://i.imgur.com/s3h67hx.png" group-title="Inglês · Alemanha" tvg-language="English" tvg-country="DE" idioma="Inglês" pais="Alemanha" tipo="comunitario" fonte="nexonic",Deluxe Rap
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.m3u8
+#EXTINF:-1 tvg-id="GrjngoWesternMovies.de@SD" tvg-name="Grjngo Western Movies" tvg-logo="https://i.imgur.com/wFqhK3p.png" group-title="Inglês · Alemanha" tvg-language="English" tvg-country="DE" idioma="Inglês" pais="Alemanha" tipo="comunitario" fonte="nexonic",Grjngo Western Movies
+https://amogonetworx-grjngo-3-se.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="KTVEnglish.de@SD" tvg-name="K-TV English" tvg-logo="https://i.imgur.com/CkC7nPS.png" group-title="Inglês · Alemanha" tvg-language="English" tvg-country="DE" idioma="Inglês" pais="Alemanha" tipo="comunitario" fonte="nexonic",K-TV English
+https://hlspackager.akamaized.net/live/DB/0512_KTV_HB13_05/HLS/0512_KTV_HB13_05.m3u8
+#EXTINF:-1 tvg-id="ANIMALKINGDOM.de@SD" tvg-name="ANIMAL KINGDOM" group-title="Inglês · Alemanha" tvg-language="English" tvg-country="DE" idioma="Inglês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",ANIMAL KINGDOM
+https://cdn6.goprimetime.info/feed/202306140918/LC18/index.m3u8
+#EXTINF:-1 tvg-id="AuctionHunters.de@GB" tvg-name="Auction Hunters (Germany) GB" tvg-logo="https://i.imgur.com/4SPOVN7.png" group-title="Inglês · Alemanha" tvg-language="English" tvg-country="DE" idioma="Inglês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Auction Hunters (Germany) GB
+https://jmp2.uk/plu-62ac50e92c48f900071444c9.m3u8
+#EXTINF:-1 tvg-id="Avatar.de@GB" tvg-name="Avatar (Germany)" tvg-logo="https://images.pluto.tv/channels/656df599c0fc8800089c75ab/colorLogoPNG.png" group-title="Inglês · Alemanha" tvg-language="English" tvg-country="DE" idioma="Inglês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Avatar (Germany)
+https://jmp2.uk/plu-656df599c0fc8800089c75ab.m3u8
+#EXTINF:-1 tvg-id="CagneyLacey.de@GB" tvg-name="Cagney & Lacey" tvg-logo="https://images.pluto.tv/channels/6960c5a906d76f50db2816dc/colorLogoPNG_1767949823270.png" group-title="Inglês · Alemanha" tvg-language="English" tvg-country="DE" idioma="Inglês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Cagney & Lacey
+https://jmp2.uk/plu-6960c5a906d76f50db2816dc.m3u8
+#EXTINF:-1 tvg-id="CSICrimeSceneInvestigation.de@GB" tvg-name="CSI: Crime Scene Investigation" tvg-logo="https://images.pluto.tv/channels/6304f8d5ffb61000071ab478/colorLogoPNG.png" group-title="Inglês · Alemanha" tvg-language="English" tvg-country="DE" idioma="Inglês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",CSI: Crime Scene Investigation
+https://jmp2.uk/plu-6304f8d5ffb61000071ab478.m3u8
+#EXTINF:-1 tvg-id="GeordieShore.de@GB" tvg-name="Geordie Shore (Germany) GB" tvg-logo="https://images.pluto.tv/channels/619263ee9541940007d20d60/colorLogoPNG.png" group-title="Inglês · Alemanha" tvg-language="English" tvg-country="DE" idioma="Inglês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Geordie Shore (Germany) GB
+https://jmp2.uk/plu-65c4960d11ced7000812c433.m3u8
+#EXTINF:-1 tvg-id="JudgeJudy.de@GB" tvg-name="Judge Judy (Germany)" tvg-logo="https://images.pluto.tv/channels/622f498d119b4c000719c0b7/colorLogoPNG.png" group-title="Inglês · Alemanha" tvg-language="English" tvg-country="DE" idioma="Inglês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Judge Judy (Germany)
+https://jmp2.uk/plu-622f498d119b4c000719c0b7.m3u8
+#EXTINF:-1 tvg-id="MoreTVCrime.de@GB" tvg-name="More TV Crime" tvg-logo="https://images.pluto.tv/channels/639b558c73423d00071ce624/colorLogoPNG.png" group-title="Inglês · Alemanha" tvg-language="English" tvg-country="DE" idioma="Inglês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",More TV Crime
+https://jmp2.uk/plu-639b558c73423d00071ce624.m3u8
+#EXTINF:-1 tvg-id="Motorvision.de@SD" tvg-name="Motorvision" tvg-logo="https://i.imgur.com/v4kj8pI.png" group-title="Inglês · Alemanha" tvg-language="English" tvg-country="DE" idioma="Inglês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Motorvision
+https://jmp2.uk/plu-60e5ea9a9bb4200008376f76.m3u8
+#EXTINF:-1 tvg-id="PlutoTVAlienInvasion.de@GB" tvg-name="Pluto TV Alien Invasion (Germany)" tvg-logo="https://images.pluto.tv/channels/6462190b7cb4b1000862dd60/colorLogoPNG.png" group-title="Inglês · Alemanha" tvg-language="English" tvg-country="DE" idioma="Inglês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Alien Invasion (Germany)
+https://jmp2.uk/plu-6462190b7cb4b1000862dd60.m3u8
+#EXTINF:-1 tvg-id="PlutoTVAmericanTrueCrime.de@GB" tvg-name="Pluto TV American True Crime" tvg-logo="https://images.pluto.tv/channels/692ebafce72f03e07e7df985/colorLogoPNG_1768902223754.png" group-title="Inglês · Alemanha" tvg-language="English" tvg-country="DE" idioma="Inglês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV American True Crime
+https://jmp2.uk/plu-692ebafce72f03e07e7df985.m3u8
+#EXTINF:-1 tvg-id="PlutoTVAnimals.de@GB" tvg-name="Pluto TV Animals GB" tvg-logo="https://images.pluto.tv/channels/5d767ae7b456c8cf265ce922/colorLogoPNG.png" group-title="Inglês · Alemanha" tvg-language="English" tvg-country="DE" idioma="Inglês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Animals GB
+https://jmp2.uk/plu-5ddf8ea0d000120009bcad83.m3u8
+#EXTINF:-1 tvg-id="PlutoTVAnimation.de@GB" tvg-name="Pluto TV Animation" tvg-logo="https://images.pluto.tv/channels/612f761008a9e50007984ba0/colorLogoPNG.png" group-title="Inglês · Alemanha" tvg-language="English" tvg-country="DE" idioma="Inglês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Animation
+https://jmp2.uk/plu-612f761008a9e50007984ba0.m3u8
+#EXTINF:-1 tvg-id="PlutoTVBritainatWar.de@GB" tvg-name="Pluto TV Britain at War" tvg-logo="https://images.pluto.tv/channels/625e8cb585ef320007806caf/colorLogoPNG.png" group-title="Inglês · Alemanha" tvg-language="English" tvg-country="DE" idioma="Inglês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Britain at War
+https://jmp2.uk/plu-625e8cb585ef320007806caf.m3u8
+#EXTINF:-1 tvg-id="PlutoTVClassicTV.de@GB" tvg-name="Pluto TV Classic TV" tvg-logo="https://images.pluto.tv/channels/5d134a74ca91eedee1630faa/colorLogoPNG.png" group-title="Inglês · Alemanha" tvg-language="English" tvg-country="DE" idioma="Inglês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Classic TV
+https://jmp2.uk/plu-5d134a74ca91eedee1630faa.m3u8
+#EXTINF:-1 tvg-id="PlutoTVConspiracy.de@GB" tvg-name="Pluto TV Conspiracy" tvg-logo="https://images.pluto.tv/channels/5d4ae94ef1a1bbb350ca41bb/colorLogoPNG.png" group-title="Inglês · Alemanha" tvg-language="English" tvg-country="DE" idioma="Inglês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Conspiracy
+https://jmp2.uk/plu-5d4ae94ef1a1bbb350ca41bb.m3u8
+#EXTINF:-1 tvg-id="PlutoTVCrime.de@GB" tvg-name="Pluto TV Crime GB" tvg-logo="https://images.pluto.tv/channels/5e7b6c60fd20c50007910bf5/colorLogoPNG.png" group-title="Inglês · Alemanha" tvg-language="English" tvg-country="DE" idioma="Inglês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Crime GB
+https://jmp2.uk/plu-5d767790d0438aceb41d03ae.m3u8
+#EXTINF:-1 tvg-id="PlutoTVCultFilms.de@GB" tvg-name="Pluto TV Cult Films (Germany)" tvg-logo="https://images.pluto.tv/channels/5c5c31f2f21b553c1f673fb0/colorLogoPNG.png" group-title="Inglês · Alemanha" tvg-language="English" tvg-country="DE" idioma="Inglês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Cult Films (Germany)
+https://jmp2.uk/plu-5c5c31f2f21b553c1f673fb0.m3u8
+#EXTINF:-1 tvg-id="PlutoTVFamilyMovieClub.de@GB" tvg-name="Pluto TV Family Movie Club" tvg-logo="https://images.pluto.tv/channels/5dc3fc6b9133f500099c7d98/colorLogoPNG.png" group-title="Inglês · Alemanha" tvg-language="English" tvg-country="DE" idioma="Inglês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Family Movie Club
+https://jmp2.uk/plu-5dc3fc6b9133f500099c7d98.m3u8
+#EXTINF:-1 tvg-id="PlutoTVFantasyHorror.de@GB" tvg-name="Pluto TV Fantasy & Horror" tvg-logo="https://images.pluto.tv/channels/685041d936c9361b1921c26c/colorLogoPNG_1753696741486.png" group-title="Inglês · Alemanha" tvg-language="English" tvg-country="DE" idioma="Inglês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Fantasy & Horror
+https://jmp2.uk/plu-685041d936c9361b1921c26c.m3u8
+#EXTINF:-1 tvg-id="PlutoTVFood.de@GB" tvg-name="Pluto TV Food GB" tvg-logo="https://images.pluto.tv/channels/5dc280c9aa218c0009724b4b/colorLogoPNG_1769092247484.png" group-title="Inglês · Alemanha" tvg-language="English" tvg-country="DE" idioma="Inglês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Food GB
+https://jmp2.uk/plu-5ddf930548ff9b00090d5686.m3u8
+#EXTINF:-1 tvg-id="PlutoTVInvestigation.de@GB" tvg-name="Pluto TV Investigation" tvg-logo="https://images.pluto.tv/channels/63808dc806aa4700075f319a/colorLogoPNG.png" group-title="Inglês · Alemanha" tvg-language="English" tvg-country="DE" idioma="Inglês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Investigation
+https://jmp2.uk/plu-63808dc806aa4700075f319a.m3u8
+#EXTINF:-1 tvg-id="PlutoTVMovies.de@GB" tvg-name="Pluto TV Movies GB" tvg-logo="https://images.pluto.tv/channels/5c5c3b948002db3c3e0b262e/colorLogoPNG.png" group-title="Inglês · Alemanha" tvg-language="English" tvg-country="DE" idioma="Inglês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Movies GB
+https://jmp2.uk/plu-5ad8d3a31b95267e225e4e09.m3u8
+#EXTINF:-1 tvg-id="PlutoTVPetrolHeads.de@GB" tvg-name="Pluto TV PetrolHeads" tvg-logo="https://images.pluto.tv/channels/65a7b0814a10d800085ff2df/colorLogoPNG.png" group-title="Inglês · Alemanha" tvg-language="English" tvg-country="DE" idioma="Inglês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV PetrolHeads
+https://jmp2.uk/plu-65a7b0814a10d800085ff2df.m3u8
+#EXTINF:-1 tvg-id="PlutoTVRetroToons.de@GB" tvg-name="Pluto TV Retro Toons GB" tvg-logo="https://images.pluto.tv/channels/611e6a9b4bb5790007a6f0f8/colorLogoPNG.png" group-title="Inglês · Alemanha" tvg-language="English" tvg-country="DE" idioma="Inglês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Retro Toons GB
+https://jmp2.uk/plu-5c5c2b9d8002db3c3e0b1c6d.m3u8
+#EXTINF:-1 tvg-id="PlutoTVScifiSeries.de@GB" tvg-name="Pluto TV Sci-fi Series" tvg-logo="https://images.pluto.tv/channels/619247c34a270700077c8415/colorLogoPNG.png" group-title="Inglês · Alemanha" tvg-language="English" tvg-country="DE" idioma="Inglês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Sci-fi Series
+https://jmp2.uk/plu-619247c34a270700077c8415.m3u8
+#EXTINF:-1 tvg-id="PlutoTVSherlock.de@GB" tvg-name="Pluto TV Sherlock" tvg-logo="https://images.pluto.tv/channels/5dc2c00abfed110009d97243/colorLogoPNG.png" group-title="Inglês · Alemanha" tvg-language="English" tvg-country="DE" idioma="Inglês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Sherlock
+https://jmp2.uk/plu-5dc2c00abfed110009d97243.m3u8
+#EXTINF:-1 tvg-id="PlutoTVSitcoms.de@GB" tvg-name="Pluto TV Sitcoms GB" tvg-logo="https://images.pluto.tv/channels/5d767ab2b456c8cf265ce921/colorLogoPNG.png" group-title="Inglês · Alemanha" tvg-language="English" tvg-country="DE" idioma="Inglês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Sitcoms GB
+https://jmp2.uk/plu-62f53dc6ee9a0400071dc22b.m3u8
+#EXTINF:-1 tvg-id="PlutoTVToughJobs.de@GB" tvg-name="Pluto TV Tough Jobs" tvg-logo="https://images.pluto.tv/channels/600acaff5f2d6e000745effb/colorLogoPNG.png" group-title="Inglês · Alemanha" tvg-language="English" tvg-country="DE" idioma="Inglês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Tough Jobs
+https://jmp2.uk/plu-600acaff5f2d6e000745effb.m3u8
+#EXTINF:-1 tvg-id="SabrinaTheTeenageWitch.de@GB" tvg-name="Sabrina The Teenage Witch" tvg-logo="https://images.pluto.tv/channels/66276091cee0d900085fe053/colorLogoPNG.png" group-title="Inglês · Alemanha" tvg-language="English" tvg-country="DE" idioma="Inglês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Sabrina The Teenage Witch
+https://jmp2.uk/plu-66276091cee0d900085fe053.m3u8
+#EXTINF:-1 tvg-id="TELE5.de@SD" tvg-name="TELE 5" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Tele_5_Logo_2021.svg/500px-Tele_5_Logo_2021.svg.png" group-title="Inglês · Alemanha" tvg-language="English" tvg-country="DE" idioma="Inglês" pais="Alemanha" tipo="comunitario" fonte="iptv-org",TELE 5
+#EXTVLCOPT:http-referrer=https://w1.hopslan.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://w1.hopslan.com/TELE50/tracks-v1a1/mono.m3u8

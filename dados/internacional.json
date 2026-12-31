@@ -1,0 +1,4051 @@
+{
+  "gerado_em": "2026-12-31",
+  "total_idiomas": 20,
+  "total_listas": 257,
+  "total_canais": 8919,
+  "fontes": {
+    "Free-TV/IPTV": "público/oficial (playlists por país)",
+    "M3UPT": "público/oficial (Portugal e países de língua portuguesa)",
+    "nexonic-iptv": "comunitário filtrado (playlists por idioma)",
+    "iptv-org/iptv": "comunitário filtrado (playlists por idioma)"
+  },
+  "idiomas": [
+    {
+      "codigo": "por",
+      "slug": "portugues",
+      "nome": "Português",
+      "idioma_en": "Portuguese",
+      "total_listas": 5,
+      "total_canais": 67,
+      "paises": [
+        {
+          "codigo": "PT",
+          "slug": "portugal",
+          "nome": "Portugal",
+          "bandeira": "🇵🇹",
+          "arquivo": "portugues-portugal.m3u",
+          "caminho": "listas-prontas/internacional/portugues/portugues-portugal.m3u",
+          "canais": 47,
+          "publicos": 41,
+          "comunitarios": 6,
+          "fontes": {
+            "free-tv": 14,
+            "iptv-org": 3,
+            "m3upt": 27,
+            "nexonic": 3
+          }
+        },
+        {
+          "codigo": "MZ",
+          "slug": "mocambique",
+          "nome": "Moçambique",
+          "bandeira": "🇲🇿",
+          "arquivo": "portugues-mocambique.m3u",
+          "caminho": "listas-prontas/internacional/portugues/portugues-mocambique.m3u",
+          "canais": 8,
+          "publicos": 3,
+          "comunitarios": 5,
+          "fontes": {
+            "iptv-org": 3,
+            "m3upt": 3,
+            "nexonic": 2
+          }
+        },
+        {
+          "codigo": "FR",
+          "slug": "franca",
+          "nome": "França",
+          "bandeira": "🇫🇷",
+          "arquivo": "portugues-franca.m3u",
+          "caminho": "listas-prontas/internacional/portugues/portugues-franca.m3u",
+          "canais": 7,
+          "publicos": 0,
+          "comunitarios": 7,
+          "fontes": {
+            "iptv-org": 4,
+            "nexonic": 3
+          }
+        },
+        {
+          "codigo": "AO",
+          "slug": "angola",
+          "nome": "Angola",
+          "bandeira": "🇦🇴",
+          "arquivo": "portugues-angola.m3u",
+          "caminho": "listas-prontas/internacional/portugues/portugues-angola.m3u",
+          "canais": 3,
+          "publicos": 2,
+          "comunitarios": 1,
+          "fontes": {
+            "m3upt": 2,
+            "nexonic": 1
+          }
+        },
+        {
+          "codigo": "US",
+          "slug": "estados-unidos",
+          "nome": "Estados Unidos",
+          "bandeira": "🇺🇸",
+          "arquivo": "portugues-estados-unidos.m3u",
+          "caminho": "listas-prontas/internacional/portugues/portugues-estados-unidos.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "nexonic": 2
+          }
+        }
+      ]
+    },
+    {
+      "codigo": "spa",
+      "slug": "espanhol",
+      "nome": "Espanhol",
+      "idioma_en": "Spanish",
+      "total_listas": 29,
+      "total_canais": 2261,
+      "paises": [
+        {
+          "codigo": "DO",
+          "slug": "republica-dominicana",
+          "nome": "República Dominicana",
+          "bandeira": "🇩🇴",
+          "arquivo": "espanhol-republica-dominicana.m3u",
+          "caminho": "listas-prontas/internacional/espanhol/espanhol-republica-dominicana.m3u",
+          "canais": 236,
+          "publicos": 1,
+          "comunitarios": 235,
+          "fontes": {
+            "free-tv": 1,
+            "iptv-org": 72,
+            "nexonic": 163
+          }
+        },
+        {
+          "codigo": "US",
+          "slug": "estados-unidos",
+          "nome": "Estados Unidos",
+          "bandeira": "🇺🇸",
+          "arquivo": "espanhol-estados-unidos.m3u",
+          "caminho": "listas-prontas/internacional/espanhol/espanhol-estados-unidos.m3u",
+          "canais": 235,
+          "publicos": 0,
+          "comunitarios": 235,
+          "fontes": {
+            "iptv-org": 158,
+            "nexonic": 77
+          }
+        },
+        {
+          "codigo": "ES",
+          "slug": "espanha",
+          "nome": "Espanha",
+          "bandeira": "🇪🇸",
+          "arquivo": "espanhol-espanha.m3u",
+          "caminho": "listas-prontas/internacional/espanhol/espanhol-espanha.m3u",
+          "canais": 230,
+          "publicos": 48,
+          "comunitarios": 182,
+          "fontes": {
+            "free-tv": 48,
+            "iptv-org": 74,
+            "nexonic": 108
+          }
+        },
+        {
+          "codigo": "CL",
+          "slug": "chile",
+          "nome": "Chile",
+          "bandeira": "🇨🇱",
+          "arquivo": "espanhol-chile.m3u",
+          "caminho": "listas-prontas/internacional/espanhol/espanhol-chile.m3u",
+          "canais": 206,
+          "publicos": 26,
+          "comunitarios": 180,
+          "fontes": {
+            "free-tv": 26,
+            "iptv-org": 43,
+            "nexonic": 137
+          }
+        },
+        {
+          "codigo": "PE",
+          "slug": "peru",
+          "nome": "Peru",
+          "bandeira": "🇵🇪",
+          "arquivo": "espanhol-peru.m3u",
+          "caminho": "listas-prontas/internacional/espanhol/espanhol-peru.m3u",
+          "canais": 178,
+          "publicos": 5,
+          "comunitarios": 173,
+          "fontes": {
+            "free-tv": 5,
+            "iptv-org": 58,
+            "nexonic": 115
+          }
+        },
+        {
+          "codigo": "MX",
+          "slug": "mexico",
+          "nome": "México",
+          "bandeira": "🇲🇽",
+          "arquivo": "espanhol-mexico.m3u",
+          "caminho": "listas-prontas/internacional/espanhol/espanhol-mexico.m3u",
+          "canais": 177,
+          "publicos": 14,
+          "comunitarios": 163,
+          "fontes": {
+            "free-tv": 14,
+            "iptv-org": 90,
+            "nexonic": 73
+          }
+        },
+        {
+          "codigo": "AR",
+          "slug": "argentina",
+          "nome": "Argentina",
+          "bandeira": "🇦🇷",
+          "arquivo": "espanhol-argentina.m3u",
+          "caminho": "listas-prontas/internacional/espanhol/espanhol-argentina.m3u",
+          "canais": 173,
+          "publicos": 13,
+          "comunitarios": 160,
+          "fontes": {
+            "free-tv": 13,
+            "iptv-org": 62,
+            "nexonic": 98
+          }
+        },
+        {
+          "codigo": "CO",
+          "slug": "colombia",
+          "nome": "Colômbia",
+          "bandeira": "🇨🇴",
+          "arquivo": "espanhol-colombia.m3u",
+          "caminho": "listas-prontas/internacional/espanhol/espanhol-colombia.m3u",
+          "canais": 129,
+          "publicos": 0,
+          "comunitarios": 129,
+          "fontes": {
+            "iptv-org": 61,
+            "nexonic": 68
+          }
+        },
+        {
+          "codigo": "BO",
+          "slug": "bolivia",
+          "nome": "Bolívia",
+          "bandeira": "🇧🇴",
+          "arquivo": "espanhol-bolivia.m3u",
+          "caminho": "listas-prontas/internacional/espanhol/espanhol-bolivia.m3u",
+          "canais": 90,
+          "publicos": 0,
+          "comunitarios": 90,
+          "fontes": {
+            "iptv-org": 46,
+            "nexonic": 44
+          }
+        },
+        {
+          "codigo": "HN",
+          "slug": "honduras",
+          "nome": "Honduras",
+          "bandeira": "🇭🇳",
+          "arquivo": "espanhol-honduras.m3u",
+          "caminho": "listas-prontas/internacional/espanhol/espanhol-honduras.m3u",
+          "canais": 83,
+          "publicos": 0,
+          "comunitarios": 83,
+          "fontes": {
+            "iptv-org": 35,
+            "nexonic": 48
+          }
+        },
+        {
+          "codigo": "VE",
+          "slug": "venezuela",
+          "nome": "Venezuela",
+          "bandeira": "🇻🇪",
+          "arquivo": "espanhol-venezuela.m3u",
+          "caminho": "listas-prontas/internacional/espanhol/espanhol-venezuela.m3u",
+          "canais": 83,
+          "publicos": 9,
+          "comunitarios": 74,
+          "fontes": {
+            "free-tv": 9,
+            "iptv-org": 40,
+            "nexonic": 34
+          }
+        },
+        {
+          "codigo": "EC",
+          "slug": "equador",
+          "nome": "Equador",
+          "bandeira": "🇪🇨",
+          "arquivo": "espanhol-equador.m3u",
+          "caminho": "listas-prontas/internacional/espanhol/espanhol-equador.m3u",
+          "canais": 76,
+          "publicos": 0,
+          "comunitarios": 76,
+          "fontes": {
+            "iptv-org": 33,
+            "nexonic": 43
+          }
+        },
+        {
+          "codigo": "CR",
+          "slug": "costa-rica",
+          "nome": "Costa Rica",
+          "bandeira": "🇨🇷",
+          "arquivo": "espanhol-costa-rica.m3u",
+          "caminho": "listas-prontas/internacional/espanhol/espanhol-costa-rica.m3u",
+          "canais": 72,
+          "publicos": 4,
+          "comunitarios": 68,
+          "fontes": {
+            "free-tv": 4,
+            "iptv-org": 29,
+            "nexonic": 39
+          }
+        },
+        {
+          "codigo": "GT",
+          "slug": "guatemala",
+          "nome": "Guatemala",
+          "bandeira": "🇬🇹",
+          "arquivo": "espanhol-guatemala.m3u",
+          "caminho": "listas-prontas/internacional/espanhol/espanhol-guatemala.m3u",
+          "canais": 64,
+          "publicos": 0,
+          "comunitarios": 64,
+          "fontes": {
+            "iptv-org": 48,
+            "nexonic": 16
+          }
+        },
+        {
+          "codigo": "PY",
+          "slug": "paraguai",
+          "nome": "Paraguai",
+          "bandeira": "🇵🇾",
+          "arquivo": "espanhol-paraguai.m3u",
+          "caminho": "listas-prontas/internacional/espanhol/espanhol-paraguai.m3u",
+          "canais": 61,
+          "publicos": 0,
+          "comunitarios": 61,
+          "fontes": {
+            "iptv-org": 23,
+            "nexonic": 38
+          }
+        },
+        {
+          "codigo": "SV",
+          "slug": "el-salvador",
+          "nome": "El Salvador",
+          "bandeira": "🇸🇻",
+          "arquivo": "espanhol-el-salvador.m3u",
+          "caminho": "listas-prontas/internacional/espanhol/espanhol-el-salvador.m3u",
+          "canais": 33,
+          "publicos": 0,
+          "comunitarios": 33,
+          "fontes": {
+            "iptv-org": 18,
+            "nexonic": 15
+          }
+        },
+        {
+          "codigo": "DE",
+          "slug": "alemanha",
+          "nome": "Alemanha",
+          "bandeira": "🇩🇪",
+          "arquivo": "espanhol-alemanha.m3u",
+          "caminho": "listas-prontas/internacional/espanhol/espanhol-alemanha.m3u",
+          "canais": 29,
+          "publicos": 0,
+          "comunitarios": 29,
+          "fontes": {
+            "iptv-org": 26,
+            "nexonic": 3
+          }
+        },
+        {
+          "codigo": "PR",
+          "slug": "porto-rico",
+          "nome": "Porto Rico",
+          "bandeira": "🇵🇷",
+          "arquivo": "espanhol-porto-rico.m3u",
+          "caminho": "listas-prontas/internacional/espanhol/espanhol-porto-rico.m3u",
+          "canais": 25,
+          "publicos": 0,
+          "comunitarios": 25,
+          "fontes": {
+            "iptv-org": 9,
+            "nexonic": 16
+          }
+        },
+        {
+          "codigo": "PA",
+          "slug": "panama",
+          "nome": "Panamá",
+          "bandeira": "🇵🇦",
+          "arquivo": "espanhol-panama.m3u",
+          "caminho": "listas-prontas/internacional/espanhol/espanhol-panama.m3u",
+          "canais": 23,
+          "publicos": 0,
+          "comunitarios": 23,
+          "fontes": {
+            "iptv-org": 10,
+            "nexonic": 13
+          }
+        },
+        {
+          "codigo": "NI",
+          "slug": "nicaragua",
+          "nome": "Nicarágua",
+          "bandeira": "🇳🇮",
+          "arquivo": "espanhol-nicaragua.m3u",
+          "caminho": "listas-prontas/internacional/espanhol/espanhol-nicaragua.m3u",
+          "canais": 13,
+          "publicos": 0,
+          "comunitarios": 13,
+          "fontes": {
+            "iptv-org": 8,
+            "nexonic": 5
+          }
+        },
+        {
+          "codigo": "UY",
+          "slug": "uruguai",
+          "nome": "Uruguai",
+          "bandeira": "🇺🇾",
+          "arquivo": "espanhol-uruguai.m3u",
+          "caminho": "listas-prontas/internacional/espanhol/espanhol-uruguai.m3u",
+          "canais": 10,
+          "publicos": 0,
+          "comunitarios": 10,
+          "fontes": {
+            "iptv-org": 4,
+            "nexonic": 6
+          }
+        },
+        {
+          "codigo": "GB",
+          "slug": "reino-unido",
+          "nome": "Reino Unido",
+          "bandeira": "🇬🇧",
+          "arquivo": "espanhol-reino-unido.m3u",
+          "caminho": "listas-prontas/internacional/espanhol/espanhol-reino-unido.m3u",
+          "canais": 9,
+          "publicos": 0,
+          "comunitarios": 9,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 8
+          }
+        },
+        {
+          "codigo": "FR",
+          "slug": "franca",
+          "nome": "França",
+          "bandeira": "🇫🇷",
+          "arquivo": "espanhol-franca.m3u",
+          "caminho": "listas-prontas/internacional/espanhol/espanhol-franca.m3u",
+          "canais": 7,
+          "publicos": 0,
+          "comunitarios": 7,
+          "fontes": {
+            "iptv-org": 5,
+            "nexonic": 2
+          }
+        },
+        {
+          "codigo": "CA",
+          "slug": "canada",
+          "nome": "Canadá",
+          "bandeira": "🇨🇦",
+          "arquivo": "espanhol-canada.m3u",
+          "caminho": "listas-prontas/internacional/espanhol/espanhol-canada.m3u",
+          "canais": 6,
+          "publicos": 0,
+          "comunitarios": 6,
+          "fontes": {
+            "iptv-org": 4,
+            "nexonic": 2
+          }
+        },
+        {
+          "codigo": "CU",
+          "slug": "cuba",
+          "nome": "Cuba",
+          "bandeira": "🇨🇺",
+          "arquivo": "espanhol-cuba.m3u",
+          "caminho": "listas-prontas/internacional/espanhol/espanhol-cuba.m3u",
+          "canais": 4,
+          "publicos": 0,
+          "comunitarios": 4,
+          "fontes": {
+            "iptv-org": 3,
+            "nexonic": 1
+          }
+        },
+        {
+          "codigo": "GQ",
+          "slug": "guine-equatorial",
+          "nome": "Guiné Equatorial",
+          "bandeira": "🇬🇶",
+          "arquivo": "espanhol-guine-equatorial.m3u",
+          "caminho": "listas-prontas/internacional/espanhol/espanhol-guine-equatorial.m3u",
+          "canais": 3,
+          "publicos": 0,
+          "comunitarios": 3,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 2
+          }
+        },
+        {
+          "codigo": "AW",
+          "slug": "aruba",
+          "nome": "Aruba",
+          "bandeira": "🇦🇼",
+          "arquivo": "espanhol-aruba.m3u",
+          "caminho": "listas-prontas/internacional/espanhol/espanhol-aruba.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "nexonic": 2
+          }
+        },
+        {
+          "codigo": "CN",
+          "slug": "china",
+          "nome": "China",
+          "bandeira": "🇨🇳",
+          "arquivo": "espanhol-china.m3u",
+          "caminho": "listas-prontas/internacional/espanhol/espanhol-china.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "nexonic": 2
+          }
+        },
+        {
+          "codigo": "PT",
+          "slug": "portugal",
+          "nome": "Portugal",
+          "bandeira": "🇵🇹",
+          "arquivo": "espanhol-portugal.m3u",
+          "caminho": "listas-prontas/internacional/espanhol/espanhol-portugal.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "nexonic": 2
+          }
+        }
+      ]
+    },
+    {
+      "codigo": "eng",
+      "slug": "ingles",
+      "nome": "Inglês",
+      "idioma_en": "English",
+      "total_listas": 87,
+      "total_canais": 2626,
+      "paises": [
+        {
+          "codigo": "US",
+          "slug": "estados-unidos",
+          "nome": "Estados Unidos",
+          "bandeira": "🇺🇸",
+          "arquivo": "ingles-estados-unidos.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-estados-unidos.m3u",
+          "canais": 1320,
+          "publicos": 28,
+          "comunitarios": 1292,
+          "fontes": {
+            "free-tv": 28,
+            "iptv-org": 514,
+            "nexonic": 778
+          }
+        },
+        {
+          "codigo": "SE",
+          "slug": "suecia",
+          "nome": "Suécia",
+          "bandeira": "🇸🇪",
+          "arquivo": "ingles-suecia.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-suecia.m3u",
+          "canais": 222,
+          "publicos": 0,
+          "comunitarios": 222,
+          "fontes": {
+            "iptv-org": 213,
+            "nexonic": 9
+          }
+        },
+        {
+          "codigo": "GB",
+          "slug": "reino-unido",
+          "nome": "Reino Unido",
+          "bandeira": "🇬🇧",
+          "arquivo": "ingles-reino-unido.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-reino-unido.m3u",
+          "canais": 203,
+          "publicos": 52,
+          "comunitarios": 151,
+          "fontes": {
+            "free-tv": 52,
+            "iptv-org": 87,
+            "nexonic": 64
+          }
+        },
+        {
+          "codigo": "CA",
+          "slug": "canada",
+          "nome": "Canadá",
+          "bandeira": "🇨🇦",
+          "arquivo": "ingles-canada.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-canada.m3u",
+          "canais": 99,
+          "publicos": 0,
+          "comunitarios": 99,
+          "fontes": {
+            "iptv-org": 39,
+            "nexonic": 60
+          }
+        },
+        {
+          "codigo": "IN",
+          "slug": "india",
+          "nome": "Índia",
+          "bandeira": "🇮🇳",
+          "arquivo": "ingles-india.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-india.m3u",
+          "canais": 66,
+          "publicos": 0,
+          "comunitarios": 66,
+          "fontes": {
+            "iptv-org": 21,
+            "nexonic": 45
+          }
+        },
+        {
+          "codigo": "AU",
+          "slug": "australia",
+          "nome": "Austrália",
+          "bandeira": "🇦🇺",
+          "arquivo": "ingles-australia.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-australia.m3u",
+          "canais": 57,
+          "publicos": 25,
+          "comunitarios": 32,
+          "fontes": {
+            "free-tv": 25,
+            "iptv-org": 18,
+            "nexonic": 14
+          }
+        },
+        {
+          "codigo": "NG",
+          "slug": "nigeria",
+          "nome": "Nigéria",
+          "bandeira": "🇳🇬",
+          "arquivo": "ingles-nigeria.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-nigeria.m3u",
+          "canais": 54,
+          "publicos": 9,
+          "comunitarios": 45,
+          "fontes": {
+            "free-tv": 9,
+            "iptv-org": 26,
+            "nexonic": 19
+          }
+        },
+        {
+          "codigo": "DE",
+          "slug": "alemanha",
+          "nome": "Alemanha",
+          "bandeira": "🇩🇪",
+          "arquivo": "ingles-alemanha.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-alemanha.m3u",
+          "canais": 38,
+          "publicos": 0,
+          "comunitarios": 38,
+          "fontes": {
+            "iptv-org": 31,
+            "nexonic": 7
+          }
+        },
+        {
+          "codigo": "KE",
+          "slug": "quenia",
+          "nome": "Quênia",
+          "bandeira": "🇰🇪",
+          "arquivo": "ingles-quenia.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-quenia.m3u",
+          "canais": 33,
+          "publicos": 1,
+          "comunitarios": 32,
+          "fontes": {
+            "free-tv": 1,
+            "iptv-org": 27,
+            "nexonic": 5
+          }
+        },
+        {
+          "codigo": "FR",
+          "slug": "franca",
+          "nome": "França",
+          "bandeira": "🇫🇷",
+          "arquivo": "ingles-franca.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-franca.m3u",
+          "canais": 29,
+          "publicos": 0,
+          "comunitarios": 29,
+          "fontes": {
+            "iptv-org": 18,
+            "nexonic": 11
+          }
+        },
+        {
+          "codigo": "ZA",
+          "slug": "africa-do-sul",
+          "nome": "África do Sul",
+          "bandeira": "🇿🇦",
+          "arquivo": "ingles-africa-do-sul.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-africa-do-sul.m3u",
+          "canais": 25,
+          "publicos": 0,
+          "comunitarios": 25,
+          "fontes": {
+            "iptv-org": 9,
+            "nexonic": 16
+          }
+        },
+        {
+          "codigo": "PK",
+          "slug": "paquistao",
+          "nome": "Paquistão",
+          "bandeira": "🇵🇰",
+          "arquivo": "ingles-paquistao.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-paquistao.m3u",
+          "canais": 22,
+          "publicos": 0,
+          "comunitarios": 22,
+          "fontes": {
+            "iptv-org": 12,
+            "nexonic": 10
+          }
+        },
+        {
+          "codigo": "PL",
+          "slug": "polonia",
+          "nome": "Polônia",
+          "bandeira": "🇵🇱",
+          "arquivo": "ingles-polonia.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-polonia.m3u",
+          "canais": 20,
+          "publicos": 0,
+          "comunitarios": 20,
+          "fontes": {
+            "iptv-org": 13,
+            "nexonic": 7
+          }
+        },
+        {
+          "codigo": "UG",
+          "slug": "uganda",
+          "nome": "Uganda",
+          "bandeira": "🇺🇬",
+          "arquivo": "ingles-uganda.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-uganda.m3u",
+          "canais": 20,
+          "publicos": 0,
+          "comunitarios": 20,
+          "fontes": {
+            "iptv-org": 9,
+            "nexonic": 11
+          }
+        },
+        {
+          "codigo": "IE",
+          "slug": "irlanda",
+          "nome": "Irlanda",
+          "bandeira": "🇮🇪",
+          "arquivo": "ingles-irlanda.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-irlanda.m3u",
+          "canais": 19,
+          "publicos": 9,
+          "comunitarios": 10,
+          "fontes": {
+            "free-tv": 9,
+            "iptv-org": 3,
+            "nexonic": 7
+          }
+        },
+        {
+          "codigo": "TH",
+          "slug": "tailandia",
+          "nome": "Tailândia",
+          "bandeira": "🇹🇭",
+          "arquivo": "ingles-tailandia.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-tailandia.m3u",
+          "canais": 19,
+          "publicos": 0,
+          "comunitarios": 19,
+          "fontes": {
+            "iptv-org": 4,
+            "nexonic": 15
+          }
+        },
+        {
+          "codigo": "NL",
+          "slug": "paises-baixos",
+          "nome": "Países Baixos",
+          "bandeira": "🇳🇱",
+          "arquivo": "ingles-paises-baixos.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-paises-baixos.m3u",
+          "canais": 17,
+          "publicos": 0,
+          "comunitarios": 17,
+          "fontes": {
+            "iptv-org": 12,
+            "nexonic": 5
+          }
+        },
+        {
+          "codigo": "RO",
+          "slug": "romenia",
+          "nome": "Romênia",
+          "bandeira": "🇷🇴",
+          "arquivo": "ingles-romenia.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-romenia.m3u",
+          "canais": 17,
+          "publicos": 0,
+          "comunitarios": 17,
+          "fontes": {
+            "iptv-org": 14,
+            "nexonic": 3
+          }
+        },
+        {
+          "codigo": "EE",
+          "slug": "estonia",
+          "nome": "Estônia",
+          "bandeira": "🇪🇪",
+          "arquivo": "ingles-estonia.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-estonia.m3u",
+          "canais": 15,
+          "publicos": 0,
+          "comunitarios": 15,
+          "fontes": {
+            "iptv-org": 5,
+            "nexonic": 10
+          }
+        },
+        {
+          "codigo": "IT",
+          "slug": "italia",
+          "nome": "Itália",
+          "bandeira": "🇮🇹",
+          "arquivo": "ingles-italia.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-italia.m3u",
+          "canais": 15,
+          "publicos": 0,
+          "comunitarios": 15,
+          "fontes": {
+            "iptv-org": 5,
+            "nexonic": 10
+          }
+        },
+        {
+          "codigo": "PH",
+          "slug": "filipinas",
+          "nome": "Filipinas",
+          "bandeira": "🇵🇭",
+          "arquivo": "ingles-filipinas.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-filipinas.m3u",
+          "canais": 12,
+          "publicos": 0,
+          "comunitarios": 12,
+          "fontes": {
+            "iptv-org": 5,
+            "nexonic": 7
+          }
+        },
+        {
+          "codigo": "GH",
+          "slug": "gana",
+          "nome": "Gana",
+          "bandeira": "🇬🇭",
+          "arquivo": "ingles-gana.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-gana.m3u",
+          "canais": 12,
+          "publicos": 0,
+          "comunitarios": 12,
+          "fontes": {
+            "iptv-org": 7,
+            "nexonic": 5
+          }
+        },
+        {
+          "codigo": "RU",
+          "slug": "russia",
+          "nome": "Rússia",
+          "bandeira": "🇷🇺",
+          "arquivo": "ingles-russia.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-russia.m3u",
+          "canais": 12,
+          "publicos": 0,
+          "comunitarios": 12,
+          "fontes": {
+            "iptv-org": 10,
+            "nexonic": 2
+          }
+        },
+        {
+          "codigo": "SG",
+          "slug": "singapura",
+          "nome": "Singapura",
+          "bandeira": "🇸🇬",
+          "arquivo": "ingles-singapura.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-singapura.m3u",
+          "canais": 12,
+          "publicos": 0,
+          "comunitarios": 12,
+          "fontes": {
+            "iptv-org": 3,
+            "nexonic": 9
+          }
+        },
+        {
+          "codigo": "ES",
+          "slug": "espanha",
+          "nome": "Espanha",
+          "bandeira": "🇪🇸",
+          "arquivo": "ingles-espanha.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-espanha.m3u",
+          "canais": 11,
+          "publicos": 0,
+          "comunitarios": 11,
+          "fontes": {
+            "iptv-org": 8,
+            "nexonic": 3
+          }
+        },
+        {
+          "codigo": "NZ",
+          "slug": "nova-zelandia",
+          "nome": "Nova Zelândia",
+          "bandeira": "🇳🇿",
+          "arquivo": "ingles-nova-zelandia.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-nova-zelandia.m3u",
+          "canais": 11,
+          "publicos": 0,
+          "comunitarios": 11,
+          "fontes": {
+            "iptv-org": 7,
+            "nexonic": 4
+          }
+        },
+        {
+          "codigo": "AE",
+          "slug": "emirados-arabes-unidos",
+          "nome": "Emirados Árabes Unidos",
+          "bandeira": "🇦🇪",
+          "arquivo": "ingles-emirados-arabes-unidos.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-emirados-arabes-unidos.m3u",
+          "canais": 10,
+          "publicos": 0,
+          "comunitarios": 10,
+          "fontes": {
+            "iptv-org": 5,
+            "nexonic": 5
+          }
+        },
+        {
+          "codigo": "SA",
+          "slug": "arabia-saudita",
+          "nome": "Arábia Saudita",
+          "bandeira": "🇸🇦",
+          "arquivo": "ingles-arabia-saudita.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-arabia-saudita.m3u",
+          "canais": 9,
+          "publicos": 0,
+          "comunitarios": 9,
+          "fontes": {
+            "iptv-org": 2,
+            "nexonic": 7
+          }
+        },
+        {
+          "codigo": "KR",
+          "slug": "coreia-do-sul",
+          "nome": "Coreia do Sul",
+          "bandeira": "🇰🇷",
+          "arquivo": "ingles-coreia-do-sul.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-coreia-do-sul.m3u",
+          "canais": 8,
+          "publicos": 0,
+          "comunitarios": 8,
+          "fontes": {
+            "iptv-org": 3,
+            "nexonic": 5
+          }
+        },
+        {
+          "codigo": "HK",
+          "slug": "hong-kong",
+          "nome": "Hong Kong",
+          "bandeira": "🇭🇰",
+          "arquivo": "ingles-hong-kong.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-hong-kong.m3u",
+          "canais": 8,
+          "publicos": 0,
+          "comunitarios": 8,
+          "fontes": {
+            "iptv-org": 7,
+            "nexonic": 1
+          }
+        },
+        {
+          "codigo": "TT",
+          "slug": "trinidad-e-tobago",
+          "nome": "Trinidad e Tobago",
+          "bandeira": "🇹🇹",
+          "arquivo": "ingles-trinidad-e-tobago.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-trinidad-e-tobago.m3u",
+          "canais": 8,
+          "publicos": 0,
+          "comunitarios": 8,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 7
+          }
+        },
+        {
+          "codigo": "TR",
+          "slug": "turquia",
+          "nome": "Turquia",
+          "bandeira": "🇹🇷",
+          "arquivo": "ingles-turquia.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-turquia.m3u",
+          "canais": 8,
+          "publicos": 0,
+          "comunitarios": 8,
+          "fontes": {
+            "iptv-org": 4,
+            "nexonic": 4
+          }
+        },
+        {
+          "codigo": "AT",
+          "slug": "austria",
+          "nome": "Áustria",
+          "bandeira": "🇦🇹",
+          "arquivo": "ingles-austria.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-austria.m3u",
+          "canais": 8,
+          "publicos": 0,
+          "comunitarios": 8,
+          "fontes": {
+            "iptv-org": 3,
+            "nexonic": 5
+          }
+        },
+        {
+          "codigo": "AW",
+          "slug": "aruba",
+          "nome": "Aruba",
+          "bandeira": "🇦🇼",
+          "arquivo": "ingles-aruba.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-aruba.m3u",
+          "canais": 7,
+          "publicos": 0,
+          "comunitarios": 7,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 6
+          }
+        },
+        {
+          "codigo": "CM",
+          "slug": "camaroes",
+          "nome": "Camarões",
+          "bandeira": "🇨🇲",
+          "arquivo": "ingles-camaroes.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-camaroes.m3u",
+          "canais": 7,
+          "publicos": 0,
+          "comunitarios": 7,
+          "fontes": {
+            "iptv-org": 5,
+            "nexonic": 2
+          }
+        },
+        {
+          "codigo": "CN",
+          "slug": "china",
+          "nome": "China",
+          "bandeira": "🇨🇳",
+          "arquivo": "ingles-china.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-china.m3u",
+          "canais": 7,
+          "publicos": 0,
+          "comunitarios": 7,
+          "fontes": {
+            "iptv-org": 2,
+            "nexonic": 5
+          }
+        },
+        {
+          "codigo": "IL",
+          "slug": "israel",
+          "nome": "Israel",
+          "bandeira": "🇮🇱",
+          "arquivo": "ingles-israel.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-israel.m3u",
+          "canais": 7,
+          "publicos": 0,
+          "comunitarios": 7,
+          "fontes": {
+            "iptv-org": 5,
+            "nexonic": 2
+          }
+        },
+        {
+          "codigo": "JM",
+          "slug": "jamaica",
+          "nome": "Jamaica",
+          "bandeira": "🇯🇲",
+          "arquivo": "ingles-jamaica.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-jamaica.m3u",
+          "canais": 7,
+          "publicos": 0,
+          "comunitarios": 7,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 6
+          }
+        },
+        {
+          "codigo": "CH",
+          "slug": "suica",
+          "nome": "Suíça",
+          "bandeira": "🇨🇭",
+          "arquivo": "ingles-suica.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-suica.m3u",
+          "canais": 7,
+          "publicos": 0,
+          "comunitarios": 7,
+          "fontes": {
+            "iptv-org": 2,
+            "nexonic": 5
+          }
+        },
+        {
+          "codigo": "MV",
+          "slug": "maldivas",
+          "nome": "Maldivas",
+          "bandeira": "🇲🇻",
+          "arquivo": "ingles-maldivas.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-maldivas.m3u",
+          "canais": 6,
+          "publicos": 0,
+          "comunitarios": 6,
+          "fontes": {
+            "iptv-org": 5,
+            "nexonic": 1
+          }
+        },
+        {
+          "codigo": "PT",
+          "slug": "portugal",
+          "nome": "Portugal",
+          "bandeira": "🇵🇹",
+          "arquivo": "ingles-portugal.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-portugal.m3u",
+          "canais": 6,
+          "publicos": 0,
+          "comunitarios": 6,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 5
+          }
+        },
+        {
+          "codigo": "ID",
+          "slug": "indonesia",
+          "nome": "Indonésia",
+          "bandeira": "🇮🇩",
+          "arquivo": "ingles-indonesia.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-indonesia.m3u",
+          "canais": 5,
+          "publicos": 0,
+          "comunitarios": 5,
+          "fontes": {
+            "iptv-org": 2,
+            "nexonic": 3
+          }
+        },
+        {
+          "codigo": "IQ",
+          "slug": "iraque",
+          "nome": "Iraque",
+          "bandeira": "🇮🇶",
+          "arquivo": "ingles-iraque.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-iraque.m3u",
+          "canais": 5,
+          "publicos": 0,
+          "comunitarios": 5,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 4
+          }
+        },
+        {
+          "codigo": "PR",
+          "slug": "porto-rico",
+          "nome": "Porto Rico",
+          "bandeira": "🇵🇷",
+          "arquivo": "ingles-porto-rico.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-porto-rico.m3u",
+          "canais": 5,
+          "publicos": 0,
+          "comunitarios": 5,
+          "fontes": {
+            "iptv-org": 2,
+            "nexonic": 3
+          }
+        },
+        {
+          "codigo": "CZ",
+          "slug": "republica-tcheca",
+          "nome": "República Tcheca",
+          "bandeira": "🇨🇿",
+          "arquivo": "ingles-republica-tcheca.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-republica-tcheca.m3u",
+          "canais": 5,
+          "publicos": 0,
+          "comunitarios": 5,
+          "fontes": {
+            "iptv-org": 4,
+            "nexonic": 1
+          }
+        },
+        {
+          "codigo": "SX",
+          "slug": "sint-maarten",
+          "nome": "Sint Maarten",
+          "bandeira": "🇸🇽",
+          "arquivo": "ingles-sint-maarten.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-sint-maarten.m3u",
+          "canais": 5,
+          "publicos": 0,
+          "comunitarios": 5,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 4
+          }
+        },
+        {
+          "codigo": "BS",
+          "slug": "bahamas",
+          "nome": "Bahamas",
+          "bandeira": "🇧🇸",
+          "arquivo": "ingles-bahamas.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-bahamas.m3u",
+          "canais": 4,
+          "publicos": 0,
+          "comunitarios": 4,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 3
+          }
+        },
+        {
+          "codigo": "HU",
+          "slug": "hungria",
+          "nome": "Hungria",
+          "bandeira": "🇭🇺",
+          "arquivo": "ingles-hungria.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-hungria.m3u",
+          "canais": 4,
+          "publicos": 0,
+          "comunitarios": 4,
+          "fontes": {
+            "iptv-org": 4
+          }
+        },
+        {
+          "codigo": "MY",
+          "slug": "malasia",
+          "nome": "Malásia",
+          "bandeira": "🇲🇾",
+          "arquivo": "ingles-malasia.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-malasia.m3u",
+          "canais": 4,
+          "publicos": 0,
+          "comunitarios": 4,
+          "fontes": {
+            "iptv-org": 3,
+            "nexonic": 1
+          }
+        },
+        {
+          "codigo": "RW",
+          "slug": "ruanda",
+          "nome": "Ruanda",
+          "bandeira": "🇷🇼",
+          "arquivo": "ingles-ruanda.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-ruanda.m3u",
+          "canais": 4,
+          "publicos": 0,
+          "comunitarios": 4,
+          "fontes": {
+            "nexonic": 4
+          }
+        },
+        {
+          "codigo": "TZ",
+          "slug": "tanzania",
+          "nome": "Tanzânia",
+          "bandeira": "🇹🇿",
+          "arquivo": "ingles-tanzania.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-tanzania.m3u",
+          "canais": 4,
+          "publicos": 0,
+          "comunitarios": 4,
+          "fontes": {
+            "iptv-org": 3,
+            "nexonic": 1
+          }
+        },
+        {
+          "codigo": "AR",
+          "slug": "argentina",
+          "nome": "Argentina",
+          "bandeira": "🇦🇷",
+          "arquivo": "ingles-argentina.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-argentina.m3u",
+          "canais": 3,
+          "publicos": 0,
+          "comunitarios": 3,
+          "fontes": {
+            "nexonic": 3
+          }
+        },
+        {
+          "codigo": "CO",
+          "slug": "colombia",
+          "nome": "Colômbia",
+          "bandeira": "🇨🇴",
+          "arquivo": "ingles-colombia.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-colombia.m3u",
+          "canais": 3,
+          "publicos": 0,
+          "comunitarios": 3,
+          "fontes": {
+            "iptv-org": 2,
+            "nexonic": 1
+          }
+        },
+        {
+          "codigo": "CR",
+          "slug": "costa-rica",
+          "nome": "Costa Rica",
+          "bandeira": "🇨🇷",
+          "arquivo": "ingles-costa-rica.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-costa-rica.m3u",
+          "canais": 3,
+          "publicos": 0,
+          "comunitarios": 3,
+          "fontes": {
+            "iptv-org": 2,
+            "nexonic": 1
+          }
+        },
+        {
+          "codigo": "CW",
+          "slug": "curacao",
+          "nome": "Curaçao",
+          "bandeira": "🇨🇼",
+          "arquivo": "ingles-curacao.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-curacao.m3u",
+          "canais": 3,
+          "publicos": 0,
+          "comunitarios": 3,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 2
+          }
+        },
+        {
+          "codigo": "GY",
+          "slug": "guiana",
+          "nome": "Guiana",
+          "bandeira": "🇬🇾",
+          "arquivo": "ingles-guiana.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-guiana.m3u",
+          "canais": 3,
+          "publicos": 0,
+          "comunitarios": 3,
+          "fontes": {
+            "iptv-org": 2,
+            "nexonic": 1
+          }
+        },
+        {
+          "codigo": "IR",
+          "slug": "ira",
+          "nome": "Irã",
+          "bandeira": "🇮🇷",
+          "arquivo": "ingles-ira.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-ira.m3u",
+          "canais": 3,
+          "publicos": 0,
+          "comunitarios": 3,
+          "fontes": {
+            "iptv-org": 3
+          }
+        },
+        {
+          "codigo": "JP",
+          "slug": "japao",
+          "nome": "Japão",
+          "bandeira": "🇯🇵",
+          "arquivo": "ingles-japao.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-japao.m3u",
+          "canais": 3,
+          "publicos": 0,
+          "comunitarios": 3,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 2
+          }
+        },
+        {
+          "codigo": "LU",
+          "slug": "luxemburgo",
+          "nome": "Luxemburgo",
+          "bandeira": "🇱🇺",
+          "arquivo": "ingles-luxemburgo.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-luxemburgo.m3u",
+          "canais": 3,
+          "publicos": 0,
+          "comunitarios": 3,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 2
+          }
+        },
+        {
+          "codigo": "MT",
+          "slug": "malta",
+          "nome": "Malta",
+          "bandeira": "🇲🇹",
+          "arquivo": "ingles-malta.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-malta.m3u",
+          "canais": 3,
+          "publicos": 0,
+          "comunitarios": 3,
+          "fontes": {
+            "iptv-org": 3
+          }
+        },
+        {
+          "codigo": "MX",
+          "slug": "mexico",
+          "nome": "México",
+          "bandeira": "🇲🇽",
+          "arquivo": "ingles-mexico.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-mexico.m3u",
+          "canais": 3,
+          "publicos": 0,
+          "comunitarios": 3,
+          "fontes": {
+            "iptv-org": 3
+          }
+        },
+        {
+          "codigo": "NP",
+          "slug": "nepal",
+          "nome": "Nepal",
+          "bandeira": "🇳🇵",
+          "arquivo": "ingles-nepal.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-nepal.m3u",
+          "canais": 3,
+          "publicos": 0,
+          "comunitarios": 3,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 2
+          }
+        },
+        {
+          "codigo": "DO",
+          "slug": "republica-dominicana",
+          "nome": "República Dominicana",
+          "bandeira": "🇩🇴",
+          "arquivo": "ingles-republica-dominicana.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-republica-dominicana.m3u",
+          "canais": 3,
+          "publicos": 0,
+          "comunitarios": 3,
+          "fontes": {
+            "nexonic": 3
+          }
+        },
+        {
+          "codigo": "LK",
+          "slug": "sri-lanka",
+          "nome": "Sri Lanka",
+          "bandeira": "🇱🇰",
+          "arquivo": "ingles-sri-lanka.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-sri-lanka.m3u",
+          "canais": 3,
+          "publicos": 0,
+          "comunitarios": 3,
+          "fontes": {
+            "iptv-org": 2,
+            "nexonic": 1
+          }
+        },
+        {
+          "codigo": "KN",
+          "slug": "sao-cristovao-e-nevis",
+          "nome": "São Cristóvão e Névis",
+          "bandeira": "🇰🇳",
+          "arquivo": "ingles-sao-cristovao-e-nevis.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-sao-cristovao-e-nevis.m3u",
+          "canais": 3,
+          "publicos": 0,
+          "comunitarios": 3,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 2
+          }
+        },
+        {
+          "codigo": "UA",
+          "slug": "ucrania",
+          "nome": "Ucrânia",
+          "bandeira": "🇺🇦",
+          "arquivo": "ingles-ucrania.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-ucrania.m3u",
+          "canais": 3,
+          "publicos": 0,
+          "comunitarios": 3,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 2
+          }
+        },
+        {
+          "codigo": "VE",
+          "slug": "venezuela",
+          "nome": "Venezuela",
+          "bandeira": "🇻🇪",
+          "arquivo": "ingles-venezuela.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-venezuela.m3u",
+          "canais": 3,
+          "publicos": 0,
+          "comunitarios": 3,
+          "fontes": {
+            "nexonic": 3
+          }
+        },
+        {
+          "codigo": "DZ",
+          "slug": "argelia",
+          "nome": "Argélia",
+          "bandeira": "🇩🇿",
+          "arquivo": "ingles-argelia.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-argelia.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 1
+          }
+        },
+        {
+          "codigo": "BY",
+          "slug": "bielorrussia",
+          "nome": "Bielorrússia",
+          "bandeira": "🇧🇾",
+          "arquivo": "ingles-bielorrussia.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-bielorrussia.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 1
+          }
+        },
+        {
+          "codigo": "BO",
+          "slug": "bolivia",
+          "nome": "Bolívia",
+          "bandeira": "🇧🇴",
+          "arquivo": "ingles-bolivia.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-bolivia.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 1
+          }
+        },
+        {
+          "codigo": "BQ",
+          "slug": "bonaire",
+          "nome": "Bonaire",
+          "bandeira": "🇧🇶",
+          "arquivo": "ingles-bonaire.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-bonaire.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "nexonic": 2
+          }
+        },
+        {
+          "codigo": "BN",
+          "slug": "brunei",
+          "nome": "Brunei",
+          "bandeira": "🇧🇳",
+          "arquivo": "ingles-brunei.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-brunei.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "iptv-org": 2
+          }
+        },
+        {
+          "codigo": "BI",
+          "slug": "burundi",
+          "nome": "Burundi",
+          "bandeira": "🇧🇮",
+          "arquivo": "ingles-burundi.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-burundi.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "nexonic": 2
+          }
+        },
+        {
+          "codigo": "KZ",
+          "slug": "cazaquistao",
+          "nome": "Cazaquistão",
+          "bandeira": "🇰🇿",
+          "arquivo": "ingles-cazaquistao.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-cazaquistao.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 1
+          }
+        },
+        {
+          "codigo": "SK",
+          "slug": "eslovaquia",
+          "nome": "Eslováquia",
+          "bandeira": "🇸🇰",
+          "arquivo": "ingles-eslovaquia.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-eslovaquia.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 1
+          }
+        },
+        {
+          "codigo": "GU",
+          "slug": "guam",
+          "nome": "Guam",
+          "bandeira": "🇬🇺",
+          "arquivo": "ingles-guam.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-guam.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "nexonic": 2
+          }
+        },
+        {
+          "codigo": "HT",
+          "slug": "haiti",
+          "nome": "Haiti",
+          "bandeira": "🇭🇹",
+          "arquivo": "ingles-haiti.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-haiti.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 1
+          }
+        },
+        {
+          "codigo": "VG",
+          "slug": "ilhas-virgens-britanicas",
+          "nome": "Ilhas Virgens Britânicas",
+          "bandeira": "🇻🇬",
+          "arquivo": "ingles-ilhas-virgens-britanicas.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-ilhas-virgens-britanicas.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "nexonic": 2
+          }
+        },
+        {
+          "codigo": "KW",
+          "slug": "kuwait",
+          "nome": "Kuwait",
+          "bandeira": "🇰🇼",
+          "arquivo": "ingles-kuwait.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-kuwait.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 1
+          }
+        },
+        {
+          "codigo": "LB",
+          "slug": "libano",
+          "nome": "Líbano",
+          "bandeira": "🇱🇧",
+          "arquivo": "ingles-libano.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-libano.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "nexonic": 2
+          }
+        },
+        {
+          "codigo": "MM",
+          "slug": "mianmar",
+          "nome": "Mianmar",
+          "bandeira": "🇲🇲",
+          "arquivo": "ingles-mianmar.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-mianmar.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 1
+          }
+        },
+        {
+          "codigo": "MN",
+          "slug": "mongolia",
+          "nome": "Mongólia",
+          "bandeira": "🇲🇳",
+          "arquivo": "ingles-mongolia.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-mongolia.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 1
+          }
+        },
+        {
+          "codigo": "NA",
+          "slug": "namibia",
+          "nome": "Namíbia",
+          "bandeira": "🇳🇦",
+          "arquivo": "ingles-namibia.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-namibia.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 1
+          }
+        },
+        {
+          "codigo": "LC",
+          "slug": "santa-lucia",
+          "nome": "Santa Lúcia",
+          "bandeira": "🇱🇨",
+          "arquivo": "ingles-santa-lucia.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-santa-lucia.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 1
+          }
+        },
+        {
+          "codigo": "TW",
+          "slug": "taiwan",
+          "nome": "Taiwan",
+          "bandeira": "🇹🇼",
+          "arquivo": "ingles-taiwan.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-taiwan.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "iptv-org": 2
+          }
+        },
+        {
+          "codigo": "TM",
+          "slug": "turcomenistao",
+          "nome": "Turcomenistão",
+          "bandeira": "🇹🇲",
+          "arquivo": "ingles-turcomenistao.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-turcomenistao.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 1
+          }
+        },
+        {
+          "codigo": "VN",
+          "slug": "vietna",
+          "nome": "Vietnã",
+          "bandeira": "🇻🇳",
+          "arquivo": "ingles-vietna.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-vietna.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "nexonic": 2
+          }
+        }
+      ]
+    },
+    {
+      "codigo": "fra",
+      "slug": "frances",
+      "nome": "Francês",
+      "idioma_en": "French",
+      "total_listas": 34,
+      "total_canais": 462,
+      "paises": [
+        {
+          "codigo": "FR",
+          "slug": "franca",
+          "nome": "França",
+          "bandeira": "🇫🇷",
+          "arquivo": "frances-franca.m3u",
+          "caminho": "listas-prontas/internacional/frances/frances-franca.m3u",
+          "canais": 152,
+          "publicos": 22,
+          "comunitarios": 130,
+          "fontes": {
+            "free-tv": 22,
+            "iptv-org": 86,
+            "nexonic": 44
+          }
+        },
+        {
+          "codigo": "DE",
+          "slug": "alemanha",
+          "nome": "Alemanha",
+          "bandeira": "🇩🇪",
+          "arquivo": "frances-alemanha.m3u",
+          "caminho": "listas-prontas/internacional/frances/frances-alemanha.m3u",
+          "canais": 36,
+          "publicos": 0,
+          "comunitarios": 36,
+          "fontes": {
+            "iptv-org": 35,
+            "nexonic": 1
+          }
+        },
+        {
+          "codigo": "US",
+          "slug": "estados-unidos",
+          "nome": "Estados Unidos",
+          "bandeira": "🇺🇸",
+          "arquivo": "frances-estados-unidos.m3u",
+          "caminho": "listas-prontas/internacional/frances/frances-estados-unidos.m3u",
+          "canais": 32,
+          "publicos": 0,
+          "comunitarios": 32,
+          "fontes": {
+            "iptv-org": 23,
+            "nexonic": 9
+          }
+        },
+        {
+          "codigo": "CA",
+          "slug": "canada",
+          "nome": "Canadá",
+          "bandeira": "🇨🇦",
+          "arquivo": "frances-canada.m3u",
+          "caminho": "listas-prontas/internacional/frances/frances-canada.m3u",
+          "canais": 25,
+          "publicos": 0,
+          "comunitarios": 25,
+          "fontes": {
+            "iptv-org": 17,
+            "nexonic": 8
+          }
+        },
+        {
+          "codigo": "BE",
+          "slug": "belgica",
+          "nome": "Bélgica",
+          "bandeira": "🇧🇪",
+          "arquivo": "frances-belgica.m3u",
+          "caminho": "listas-prontas/internacional/frances/frances-belgica.m3u",
+          "canais": 22,
+          "publicos": 0,
+          "comunitarios": 22,
+          "fontes": {
+            "iptv-org": 12,
+            "nexonic": 10
+          }
+        },
+        {
+          "codigo": "CI",
+          "slug": "costa-do-marfim",
+          "nome": "Costa do Marfim",
+          "bandeira": "🇨🇮",
+          "arquivo": "frances-costa-do-marfim.m3u",
+          "caminho": "listas-prontas/internacional/frances/frances-costa-do-marfim.m3u",
+          "canais": 18,
+          "publicos": 0,
+          "comunitarios": 18,
+          "fontes": {
+            "iptv-org": 13,
+            "nexonic": 5
+          }
+        },
+        {
+          "codigo": "CD",
+          "slug": "republica-democratica-do-congo",
+          "nome": "República Democrática do Congo",
+          "bandeira": "🇨🇩",
+          "arquivo": "frances-republica-democratica-do-congo.m3u",
+          "caminho": "listas-prontas/internacional/frances/frances-republica-democratica-do-congo.m3u",
+          "canais": 18,
+          "publicos": 0,
+          "comunitarios": 18,
+          "fontes": {
+            "iptv-org": 14,
+            "nexonic": 4
+          }
+        },
+        {
+          "codigo": "CM",
+          "slug": "camaroes",
+          "nome": "Camarões",
+          "bandeira": "🇨🇲",
+          "arquivo": "frances-camaroes.m3u",
+          "caminho": "listas-prontas/internacional/frances/frances-camaroes.m3u",
+          "canais": 16,
+          "publicos": 0,
+          "comunitarios": 16,
+          "fontes": {
+            "iptv-org": 14,
+            "nexonic": 2
+          }
+        },
+        {
+          "codigo": "SN",
+          "slug": "senegal",
+          "nome": "Senegal",
+          "bandeira": "🇸🇳",
+          "arquivo": "frances-senegal.m3u",
+          "caminho": "listas-prontas/internacional/frances/frances-senegal.m3u",
+          "canais": 15,
+          "publicos": 0,
+          "comunitarios": 15,
+          "fontes": {
+            "iptv-org": 9,
+            "nexonic": 6
+          }
+        },
+        {
+          "codigo": "CH",
+          "slug": "suica",
+          "nome": "Suíça",
+          "bandeira": "🇨🇭",
+          "arquivo": "frances-suica.m3u",
+          "caminho": "listas-prontas/internacional/frances/frances-suica.m3u",
+          "canais": 13,
+          "publicos": 0,
+          "comunitarios": 13,
+          "fontes": {
+            "iptv-org": 6,
+            "nexonic": 7
+          }
+        },
+        {
+          "codigo": "BJ",
+          "slug": "benin",
+          "nome": "Benin",
+          "bandeira": "🇧🇯",
+          "arquivo": "frances-benin.m3u",
+          "caminho": "listas-prontas/internacional/frances/frances-benin.m3u",
+          "canais": 12,
+          "publicos": 0,
+          "comunitarios": 12,
+          "fontes": {
+            "iptv-org": 5,
+            "nexonic": 7
+          }
+        },
+        {
+          "codigo": "HT",
+          "slug": "haiti",
+          "nome": "Haiti",
+          "bandeira": "🇭🇹",
+          "arquivo": "frances-haiti.m3u",
+          "caminho": "listas-prontas/internacional/frances/frances-haiti.m3u",
+          "canais": 12,
+          "publicos": 0,
+          "comunitarios": 12,
+          "fontes": {
+            "iptv-org": 6,
+            "nexonic": 6
+          }
+        },
+        {
+          "codigo": "GN",
+          "slug": "guine",
+          "nome": "Guiné",
+          "bandeira": "🇬🇳",
+          "arquivo": "frances-guine.m3u",
+          "caminho": "listas-prontas/internacional/frances/frances-guine.m3u",
+          "canais": 10,
+          "publicos": 0,
+          "comunitarios": 10,
+          "fontes": {
+            "iptv-org": 6,
+            "nexonic": 4
+          }
+        },
+        {
+          "codigo": "TG",
+          "slug": "togo",
+          "nome": "Togo",
+          "bandeira": "🇹🇬",
+          "arquivo": "frances-togo.m3u",
+          "caminho": "listas-prontas/internacional/frances/frances-togo.m3u",
+          "canais": 10,
+          "publicos": 0,
+          "comunitarios": 10,
+          "fontes": {
+            "iptv-org": 8,
+            "nexonic": 2
+          }
+        },
+        {
+          "codigo": "GB",
+          "slug": "reino-unido",
+          "nome": "Reino Unido",
+          "bandeira": "🇬🇧",
+          "arquivo": "frances-reino-unido.m3u",
+          "caminho": "listas-prontas/internacional/frances/frances-reino-unido.m3u",
+          "canais": 8,
+          "publicos": 0,
+          "comunitarios": 8,
+          "fontes": {
+            "nexonic": 8
+          }
+        },
+        {
+          "codigo": "MA",
+          "slug": "marrocos",
+          "nome": "Marrocos",
+          "bandeira": "🇲🇦",
+          "arquivo": "frances-marrocos.m3u",
+          "caminho": "listas-prontas/internacional/frances/frances-marrocos.m3u",
+          "canais": 6,
+          "publicos": 0,
+          "comunitarios": 6,
+          "fontes": {
+            "iptv-org": 2,
+            "nexonic": 4
+          }
+        },
+        {
+          "codigo": "MQ",
+          "slug": "martinica",
+          "nome": "Martinica",
+          "bandeira": "🇲🇶",
+          "arquivo": "frances-martinica.m3u",
+          "caminho": "listas-prontas/internacional/frances/frances-martinica.m3u",
+          "canais": 6,
+          "publicos": 0,
+          "comunitarios": 6,
+          "fontes": {
+            "iptv-org": 3,
+            "nexonic": 3
+          }
+        },
+        {
+          "codigo": "BF",
+          "slug": "burkina-faso",
+          "nome": "Burkina Faso",
+          "bandeira": "🇧🇫",
+          "arquivo": "frances-burkina-faso.m3u",
+          "caminho": "listas-prontas/internacional/frances/frances-burkina-faso.m3u",
+          "canais": 5,
+          "publicos": 0,
+          "comunitarios": 5,
+          "fontes": {
+            "iptv-org": 3,
+            "nexonic": 2
+          }
+        },
+        {
+          "codigo": "GP",
+          "slug": "guadalupe",
+          "nome": "Guadalupe",
+          "bandeira": "🇬🇵",
+          "arquivo": "frances-guadalupe.m3u",
+          "caminho": "listas-prontas/internacional/frances/frances-guadalupe.m3u",
+          "canais": 5,
+          "publicos": 0,
+          "comunitarios": 5,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 4
+          }
+        },
+        {
+          "codigo": "CG",
+          "slug": "republica-do-congo",
+          "nome": "República do Congo",
+          "bandeira": "🇨🇬",
+          "arquivo": "frances-republica-do-congo.m3u",
+          "caminho": "listas-prontas/internacional/frances/frances-republica-do-congo.m3u",
+          "canais": 5,
+          "publicos": 0,
+          "comunitarios": 5,
+          "fontes": {
+            "iptv-org": 4,
+            "nexonic": 1
+          }
+        },
+        {
+          "codigo": "DZ",
+          "slug": "argelia",
+          "nome": "Argélia",
+          "bandeira": "🇩🇿",
+          "arquivo": "frances-argelia.m3u",
+          "caminho": "listas-prontas/internacional/frances/frances-argelia.m3u",
+          "canais": 4,
+          "publicos": 0,
+          "comunitarios": 4,
+          "fontes": {
+            "iptv-org": 3,
+            "nexonic": 1
+          }
+        },
+        {
+          "codigo": "IT",
+          "slug": "italia",
+          "nome": "Itália",
+          "bandeira": "🇮🇹",
+          "arquivo": "frances-italia.m3u",
+          "caminho": "listas-prontas/internacional/frances/frances-italia.m3u",
+          "canais": 4,
+          "publicos": 0,
+          "comunitarios": 4,
+          "fontes": {
+            "nexonic": 4
+          }
+        },
+        {
+          "codigo": "NE",
+          "slug": "niger",
+          "nome": "Níger",
+          "bandeira": "🇳🇪",
+          "arquivo": "frances-niger.m3u",
+          "caminho": "listas-prontas/internacional/frances/frances-niger.m3u",
+          "canais": 4,
+          "publicos": 0,
+          "comunitarios": 4,
+          "fontes": {
+            "iptv-org": 4
+          }
+        },
+        {
+          "codigo": "LU",
+          "slug": "luxemburgo",
+          "nome": "Luxemburgo",
+          "bandeira": "🇱🇺",
+          "arquivo": "frances-luxemburgo.m3u",
+          "caminho": "listas-prontas/internacional/frances/frances-luxemburgo.m3u",
+          "canais": 3,
+          "publicos": 0,
+          "comunitarios": 3,
+          "fontes": {
+            "iptv-org": 2,
+            "nexonic": 1
+          }
+        },
+        {
+          "codigo": "ML",
+          "slug": "mali",
+          "nome": "Mali",
+          "bandeira": "🇲🇱",
+          "arquivo": "frances-mali.m3u",
+          "caminho": "listas-prontas/internacional/frances/frances-mali.m3u",
+          "canais": 3,
+          "publicos": 0,
+          "comunitarios": 3,
+          "fontes": {
+            "iptv-org": 3
+          }
+        },
+        {
+          "codigo": "SA",
+          "slug": "arabia-saudita",
+          "nome": "Arábia Saudita",
+          "bandeira": "🇸🇦",
+          "arquivo": "frances-arabia-saudita.m3u",
+          "caminho": "listas-prontas/internacional/frances/frances-arabia-saudita.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "nexonic": 2
+          }
+        },
+        {
+          "codigo": "BI",
+          "slug": "burundi",
+          "nome": "Burundi",
+          "bandeira": "🇧🇮",
+          "arquivo": "frances-burundi.m3u",
+          "caminho": "listas-prontas/internacional/frances/frances-burundi.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "nexonic": 2
+          }
+        },
+        {
+          "codigo": "CN",
+          "slug": "china",
+          "nome": "China",
+          "bandeira": "🇨🇳",
+          "arquivo": "frances-china.m3u",
+          "caminho": "listas-prontas/internacional/frances/frances-china.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "nexonic": 2
+          }
+        },
+        {
+          "codigo": "IL",
+          "slug": "israel",
+          "nome": "Israel",
+          "bandeira": "🇮🇱",
+          "arquivo": "frances-israel.m3u",
+          "caminho": "listas-prontas/internacional/frances/frances-israel.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 1
+          }
+        },
+        {
+          "codigo": "MC",
+          "slug": "monaco",
+          "nome": "Mônaco",
+          "bandeira": "🇲🇨",
+          "arquivo": "frances-monaco.m3u",
+          "caminho": "listas-prontas/internacional/frances/frances-monaco.m3u",
+          "canais": 2,
+          "publicos": 2,
+          "comunitarios": 0,
+          "fontes": {
+            "free-tv": 2
+          }
+        },
+        {
+          "codigo": "RW",
+          "slug": "ruanda",
+          "nome": "Ruanda",
+          "bandeira": "🇷🇼",
+          "arquivo": "frances-ruanda.m3u",
+          "caminho": "listas-prontas/internacional/frances/frances-ruanda.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "nexonic": 2
+          }
+        },
+        {
+          "codigo": "RU",
+          "slug": "russia",
+          "nome": "Rússia",
+          "bandeira": "🇷🇺",
+          "arquivo": "frances-russia.m3u",
+          "caminho": "listas-prontas/internacional/frances/frances-russia.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 1
+          }
+        },
+        {
+          "codigo": "SX",
+          "slug": "sint-maarten",
+          "nome": "Sint Maarten",
+          "bandeira": "🇸🇽",
+          "arquivo": "frances-sint-maarten.m3u",
+          "caminho": "listas-prontas/internacional/frances/frances-sint-maarten.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 1
+          }
+        },
+        {
+          "codigo": "TM",
+          "slug": "turcomenistao",
+          "nome": "Turcomenistão",
+          "bandeira": "🇹🇲",
+          "arquivo": "frances-turcomenistao.m3u",
+          "caminho": "listas-prontas/internacional/frances/frances-turcomenistao.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 1
+          }
+        }
+      ]
+    },
+    {
+      "codigo": "deu",
+      "slug": "alemao",
+      "nome": "Alemão",
+      "idioma_en": "German",
+      "total_listas": 7,
+      "total_canais": 300,
+      "paises": [
+        {
+          "codigo": "DE",
+          "slug": "alemanha",
+          "nome": "Alemanha",
+          "bandeira": "🇩🇪",
+          "arquivo": "alemao-alemanha.m3u",
+          "caminho": "listas-prontas/internacional/alemao/alemao-alemanha.m3u",
+          "canais": 241,
+          "publicos": 34,
+          "comunitarios": 207,
+          "fontes": {
+            "free-tv": 34,
+            "iptv-org": 116,
+            "nexonic": 91
+          }
+        },
+        {
+          "codigo": "AT",
+          "slug": "austria",
+          "nome": "Áustria",
+          "bandeira": "🇦🇹",
+          "arquivo": "alemao-austria.m3u",
+          "caminho": "listas-prontas/internacional/alemao/alemao-austria.m3u",
+          "canais": 30,
+          "publicos": 9,
+          "comunitarios": 21,
+          "fontes": {
+            "free-tv": 9,
+            "iptv-org": 7,
+            "nexonic": 14
+          }
+        },
+        {
+          "codigo": "CH",
+          "slug": "suica",
+          "nome": "Suíça",
+          "bandeira": "🇨🇭",
+          "arquivo": "alemao-suica.m3u",
+          "caminho": "listas-prontas/internacional/alemao/alemao-suica.m3u",
+          "canais": 13,
+          "publicos": 0,
+          "comunitarios": 13,
+          "fontes": {
+            "iptv-org": 6,
+            "nexonic": 7
+          }
+        },
+        {
+          "codigo": "US",
+          "slug": "estados-unidos",
+          "nome": "Estados Unidos",
+          "bandeira": "🇺🇸",
+          "arquivo": "alemao-estados-unidos.m3u",
+          "caminho": "listas-prontas/internacional/alemao/alemao-estados-unidos.m3u",
+          "canais": 7,
+          "publicos": 0,
+          "comunitarios": 7,
+          "fontes": {
+            "iptv-org": 5,
+            "nexonic": 2
+          }
+        },
+        {
+          "codigo": "GB",
+          "slug": "reino-unido",
+          "nome": "Reino Unido",
+          "bandeira": "🇬🇧",
+          "arquivo": "alemao-reino-unido.m3u",
+          "caminho": "listas-prontas/internacional/alemao/alemao-reino-unido.m3u",
+          "canais": 4,
+          "publicos": 0,
+          "comunitarios": 4,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 3
+          }
+        },
+        {
+          "codigo": "IT",
+          "slug": "italia",
+          "nome": "Itália",
+          "bandeira": "🇮🇹",
+          "arquivo": "alemao-italia.m3u",
+          "caminho": "listas-prontas/internacional/alemao/alemao-italia.m3u",
+          "canais": 3,
+          "publicos": 0,
+          "comunitarios": 3,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 2
+          }
+        },
+        {
+          "codigo": "FR",
+          "slug": "franca",
+          "nome": "França",
+          "bandeira": "🇫🇷",
+          "arquivo": "alemao-franca.m3u",
+          "caminho": "listas-prontas/internacional/alemao/alemao-franca.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 1
+          }
+        }
+      ]
+    },
+    {
+      "codigo": "ita",
+      "slug": "italiano",
+      "nome": "Italiano",
+      "idioma_en": "Italian",
+      "total_listas": 8,
+      "total_canais": 563,
+      "paises": [
+        {
+          "codigo": "IT",
+          "slug": "italia",
+          "nome": "Itália",
+          "bandeira": "🇮🇹",
+          "arquivo": "italiano-italia.m3u",
+          "caminho": "listas-prontas/internacional/italiano/italiano-italia.m3u",
+          "canais": 511,
+          "publicos": 416,
+          "comunitarios": 95,
+          "fontes": {
+            "free-tv": 416,
+            "iptv-org": 59,
+            "nexonic": 36
+          }
+        },
+        {
+          "codigo": "DE",
+          "slug": "alemanha",
+          "nome": "Alemanha",
+          "bandeira": "🇩🇪",
+          "arquivo": "italiano-alemanha.m3u",
+          "caminho": "listas-prontas/internacional/italiano/italiano-alemanha.m3u",
+          "canais": 32,
+          "publicos": 0,
+          "comunitarios": 32,
+          "fontes": {
+            "iptv-org": 31,
+            "nexonic": 1
+          }
+        },
+        {
+          "codigo": "US",
+          "slug": "estados-unidos",
+          "nome": "Estados Unidos",
+          "bandeira": "🇺🇸",
+          "arquivo": "italiano-estados-unidos.m3u",
+          "caminho": "listas-prontas/internacional/italiano/italiano-estados-unidos.m3u",
+          "canais": 8,
+          "publicos": 0,
+          "comunitarios": 8,
+          "fontes": {
+            "iptv-org": 6,
+            "nexonic": 2
+          }
+        },
+        {
+          "codigo": "CH",
+          "slug": "suica",
+          "nome": "Suíça",
+          "bandeira": "🇨🇭",
+          "arquivo": "italiano-suica.m3u",
+          "caminho": "listas-prontas/internacional/italiano/italiano-suica.m3u",
+          "canais": 4,
+          "publicos": 0,
+          "comunitarios": 4,
+          "fontes": {
+            "nexonic": 4
+          }
+        },
+        {
+          "codigo": "ES",
+          "slug": "espanha",
+          "nome": "Espanha",
+          "bandeira": "🇪🇸",
+          "arquivo": "italiano-espanha.m3u",
+          "caminho": "listas-prontas/internacional/italiano/italiano-espanha.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "iptv-org": 2
+          }
+        },
+        {
+          "codigo": "FR",
+          "slug": "franca",
+          "nome": "França",
+          "bandeira": "🇫🇷",
+          "arquivo": "italiano-franca.m3u",
+          "caminho": "listas-prontas/internacional/italiano/italiano-franca.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 1
+          }
+        },
+        {
+          "codigo": "GB",
+          "slug": "reino-unido",
+          "nome": "Reino Unido",
+          "bandeira": "🇬🇧",
+          "arquivo": "italiano-reino-unido.m3u",
+          "caminho": "listas-prontas/internacional/italiano/italiano-reino-unido.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "nexonic": 2
+          }
+        },
+        {
+          "codigo": "SM",
+          "slug": "san-marino",
+          "nome": "San Marino",
+          "bandeira": "🇸🇲",
+          "arquivo": "italiano-san-marino.m3u",
+          "caminho": "listas-prontas/internacional/italiano/italiano-san-marino.m3u",
+          "canais": 2,
+          "publicos": 2,
+          "comunitarios": 0,
+          "fontes": {
+            "free-tv": 2
+          }
+        }
+      ]
+    },
+    {
+      "codigo": "nld",
+      "slug": "holandes",
+      "nome": "Holandês",
+      "idioma_en": "Dutch",
+      "total_listas": 7,
+      "total_canais": 175,
+      "paises": [
+        {
+          "codigo": "NL",
+          "slug": "paises-baixos",
+          "nome": "Países Baixos",
+          "bandeira": "🇳🇱",
+          "arquivo": "holandes-paises-baixos.m3u",
+          "caminho": "listas-prontas/internacional/holandes/holandes-paises-baixos.m3u",
+          "canais": 139,
+          "publicos": 13,
+          "comunitarios": 126,
+          "fontes": {
+            "free-tv": 13,
+            "iptv-org": 43,
+            "nexonic": 83
+          }
+        },
+        {
+          "codigo": "BE",
+          "slug": "belgica",
+          "nome": "Bélgica",
+          "bandeira": "🇧🇪",
+          "arquivo": "holandes-belgica.m3u",
+          "caminho": "listas-prontas/internacional/holandes/holandes-belgica.m3u",
+          "canais": 13,
+          "publicos": 0,
+          "comunitarios": 13,
+          "fontes": {
+            "iptv-org": 5,
+            "nexonic": 8
+          }
+        },
+        {
+          "codigo": "AW",
+          "slug": "aruba",
+          "nome": "Aruba",
+          "bandeira": "🇦🇼",
+          "arquivo": "holandes-aruba.m3u",
+          "caminho": "listas-prontas/internacional/holandes/holandes-aruba.m3u",
+          "canais": 9,
+          "publicos": 0,
+          "comunitarios": 9,
+          "fontes": {
+            "iptv-org": 2,
+            "nexonic": 7
+          }
+        },
+        {
+          "codigo": "BQ",
+          "slug": "bonaire",
+          "nome": "Bonaire",
+          "bandeira": "🇧🇶",
+          "arquivo": "holandes-bonaire.m3u",
+          "caminho": "listas-prontas/internacional/holandes/holandes-bonaire.m3u",
+          "canais": 5,
+          "publicos": 0,
+          "comunitarios": 5,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 4
+          }
+        },
+        {
+          "codigo": "CW",
+          "slug": "curacao",
+          "nome": "Curaçao",
+          "bandeira": "🇨🇼",
+          "arquivo": "holandes-curacao.m3u",
+          "caminho": "listas-prontas/internacional/holandes/holandes-curacao.m3u",
+          "canais": 5,
+          "publicos": 0,
+          "comunitarios": 5,
+          "fontes": {
+            "iptv-org": 2,
+            "nexonic": 3
+          }
+        },
+        {
+          "codigo": "SX",
+          "slug": "sint-maarten",
+          "nome": "Sint Maarten",
+          "bandeira": "🇸🇽",
+          "arquivo": "holandes-sint-maarten.m3u",
+          "caminho": "listas-prontas/internacional/holandes/holandes-sint-maarten.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "nexonic": 2
+          }
+        },
+        {
+          "codigo": "SR",
+          "slug": "suriname",
+          "nome": "Suriname",
+          "bandeira": "🇸🇷",
+          "arquivo": "holandes-suriname.m3u",
+          "caminho": "listas-prontas/internacional/holandes/holandes-suriname.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "nexonic": 2
+          }
+        }
+      ]
+    },
+    {
+      "codigo": "jpn",
+      "slug": "japones",
+      "nome": "Japonês",
+      "idioma_en": "Japanese",
+      "total_listas": 1,
+      "total_canais": 23,
+      "paises": [
+        {
+          "codigo": "JP",
+          "slug": "japao",
+          "nome": "Japão",
+          "bandeira": "🇯🇵",
+          "arquivo": "japones-japao.m3u",
+          "caminho": "listas-prontas/internacional/japones/japones-japao.m3u",
+          "canais": 23,
+          "publicos": 14,
+          "comunitarios": 9,
+          "fontes": {
+            "free-tv": 14,
+            "iptv-org": 4,
+            "nexonic": 5
+          }
+        }
+      ]
+    },
+    {
+      "codigo": "kor",
+      "slug": "coreano",
+      "nome": "Coreano",
+      "idioma_en": "Korean",
+      "total_listas": 3,
+      "total_canais": 88,
+      "paises": [
+        {
+          "codigo": "KR",
+          "slug": "coreia-do-sul",
+          "nome": "Coreia do Sul",
+          "bandeira": "🇰🇷",
+          "arquivo": "coreano-coreia-do-sul.m3u",
+          "caminho": "listas-prontas/internacional/coreano/coreano-coreia-do-sul.m3u",
+          "canais": 78,
+          "publicos": 17,
+          "comunitarios": 61,
+          "fontes": {
+            "free-tv": 17,
+            "iptv-org": 27,
+            "nexonic": 34
+          }
+        },
+        {
+          "codigo": "KP",
+          "slug": "coreia-do-norte",
+          "nome": "Coreia do Norte",
+          "bandeira": "🇰🇵",
+          "arquivo": "coreano-coreia-do-norte.m3u",
+          "caminho": "listas-prontas/internacional/coreano/coreano-coreia-do-norte.m3u",
+          "canais": 7,
+          "publicos": 3,
+          "comunitarios": 4,
+          "fontes": {
+            "free-tv": 3,
+            "iptv-org": 4
+          }
+        },
+        {
+          "codigo": "US",
+          "slug": "estados-unidos",
+          "nome": "Estados Unidos",
+          "bandeira": "🇺🇸",
+          "arquivo": "coreano-estados-unidos.m3u",
+          "caminho": "listas-prontas/internacional/coreano/coreano-estados-unidos.m3u",
+          "canais": 3,
+          "publicos": 0,
+          "comunitarios": 3,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 2
+          }
+        }
+      ]
+    },
+    {
+      "codigo": "ara",
+      "slug": "arabe",
+      "nome": "Árabe",
+      "idioma_en": "Arabic",
+      "total_listas": 27,
+      "total_canais": 395,
+      "paises": [
+        {
+          "codigo": "SA",
+          "slug": "arabia-saudita",
+          "nome": "Arábia Saudita",
+          "bandeira": "🇸🇦",
+          "arquivo": "arabe-arabia-saudita.m3u",
+          "caminho": "listas-prontas/internacional/arabe/arabe-arabia-saudita.m3u",
+          "canais": 64,
+          "publicos": 14,
+          "comunitarios": 50,
+          "fontes": {
+            "free-tv": 14,
+            "iptv-org": 18,
+            "nexonic": 32
+          }
+        },
+        {
+          "codigo": "AE",
+          "slug": "emirados-arabes-unidos",
+          "nome": "Emirados Árabes Unidos",
+          "bandeira": "🇦🇪",
+          "arquivo": "arabe-emirados-arabes-unidos.m3u",
+          "caminho": "listas-prontas/internacional/arabe/arabe-emirados-arabes-unidos.m3u",
+          "canais": 54,
+          "publicos": 35,
+          "comunitarios": 19,
+          "fontes": {
+            "free-tv": 35,
+            "iptv-org": 3,
+            "nexonic": 16
+          }
+        },
+        {
+          "codigo": "IQ",
+          "slug": "iraque",
+          "nome": "Iraque",
+          "bandeira": "🇮🇶",
+          "arquivo": "arabe-iraque.m3u",
+          "caminho": "listas-prontas/internacional/arabe/arabe-iraque.m3u",
+          "canais": 44,
+          "publicos": 15,
+          "comunitarios": 29,
+          "fontes": {
+            "free-tv": 15,
+            "iptv-org": 9,
+            "nexonic": 20
+          }
+        },
+        {
+          "codigo": "LB",
+          "slug": "libano",
+          "nome": "Líbano",
+          "bandeira": "🇱🇧",
+          "arquivo": "arabe-libano.m3u",
+          "caminho": "listas-prontas/internacional/arabe/arabe-libano.m3u",
+          "canais": 33,
+          "publicos": 15,
+          "comunitarios": 18,
+          "fontes": {
+            "free-tv": 15,
+            "iptv-org": 7,
+            "nexonic": 11
+          }
+        },
+        {
+          "codigo": "QA",
+          "slug": "catar",
+          "nome": "Catar",
+          "bandeira": "🇶🇦",
+          "arquivo": "arabe-catar.m3u",
+          "caminho": "listas-prontas/internacional/arabe/arabe-catar.m3u",
+          "canais": 22,
+          "publicos": 12,
+          "comunitarios": 10,
+          "fontes": {
+            "free-tv": 12,
+            "iptv-org": 4,
+            "nexonic": 6
+          }
+        },
+        {
+          "codigo": "US",
+          "slug": "estados-unidos",
+          "nome": "Estados Unidos",
+          "bandeira": "🇺🇸",
+          "arquivo": "arabe-estados-unidos.m3u",
+          "caminho": "listas-prontas/internacional/arabe/arabe-estados-unidos.m3u",
+          "canais": 21,
+          "publicos": 0,
+          "comunitarios": 21,
+          "fontes": {
+            "iptv-org": 2,
+            "nexonic": 19
+          }
+        },
+        {
+          "codigo": "PS",
+          "slug": "palestina",
+          "nome": "Palestina",
+          "bandeira": "🇵🇸",
+          "arquivo": "arabe-palestina.m3u",
+          "caminho": "listas-prontas/internacional/arabe/arabe-palestina.m3u",
+          "canais": 20,
+          "publicos": 0,
+          "comunitarios": 20,
+          "fontes": {
+            "iptv-org": 6,
+            "nexonic": 14
+          }
+        },
+        {
+          "codigo": "EG",
+          "slug": "egito",
+          "nome": "Egito",
+          "bandeira": "🇪🇬",
+          "arquivo": "arabe-egito.m3u",
+          "caminho": "listas-prontas/internacional/arabe/arabe-egito.m3u",
+          "canais": 19,
+          "publicos": 12,
+          "comunitarios": 7,
+          "fontes": {
+            "free-tv": 12,
+            "iptv-org": 4,
+            "nexonic": 3
+          }
+        },
+        {
+          "codigo": "JO",
+          "slug": "jordania",
+          "nome": "Jordânia",
+          "bandeira": "🇯🇴",
+          "arquivo": "arabe-jordania.m3u",
+          "caminho": "listas-prontas/internacional/arabe/arabe-jordania.m3u",
+          "canais": 18,
+          "publicos": 0,
+          "comunitarios": 18,
+          "fontes": {
+            "iptv-org": 7,
+            "nexonic": 11
+          }
+        },
+        {
+          "codigo": "GB",
+          "slug": "reino-unido",
+          "nome": "Reino Unido",
+          "bandeira": "🇬🇧",
+          "arquivo": "arabe-reino-unido.m3u",
+          "caminho": "listas-prontas/internacional/arabe/arabe-reino-unido.m3u",
+          "canais": 12,
+          "publicos": 0,
+          "comunitarios": 12,
+          "fontes": {
+            "iptv-org": 2,
+            "nexonic": 10
+          }
+        },
+        {
+          "codigo": "KW",
+          "slug": "kuwait",
+          "nome": "Kuwait",
+          "bandeira": "🇰🇼",
+          "arquivo": "arabe-kuwait.m3u",
+          "caminho": "listas-prontas/internacional/arabe/arabe-kuwait.m3u",
+          "canais": 10,
+          "publicos": 0,
+          "comunitarios": 10,
+          "fontes": {
+            "iptv-org": 4,
+            "nexonic": 6
+          }
+        },
+        {
+          "codigo": "MA",
+          "slug": "marrocos",
+          "nome": "Marrocos",
+          "bandeira": "🇲🇦",
+          "arquivo": "arabe-marrocos.m3u",
+          "caminho": "listas-prontas/internacional/arabe/arabe-marrocos.m3u",
+          "canais": 10,
+          "publicos": 0,
+          "comunitarios": 10,
+          "fontes": {
+            "iptv-org": 5,
+            "nexonic": 5
+          }
+        },
+        {
+          "codigo": "SY",
+          "slug": "siria",
+          "nome": "Síria",
+          "bandeira": "🇸🇾",
+          "arquivo": "arabe-siria.m3u",
+          "caminho": "listas-prontas/internacional/arabe/arabe-siria.m3u",
+          "canais": 10,
+          "publicos": 0,
+          "comunitarios": 10,
+          "fontes": {
+            "iptv-org": 10
+          }
+        },
+        {
+          "codigo": "TR",
+          "slug": "turquia",
+          "nome": "Turquia",
+          "bandeira": "🇹🇷",
+          "arquivo": "arabe-turquia.m3u",
+          "caminho": "listas-prontas/internacional/arabe/arabe-turquia.m3u",
+          "canais": 7,
+          "publicos": 0,
+          "comunitarios": 7,
+          "fontes": {
+            "iptv-org": 2,
+            "nexonic": 5
+          }
+        },
+        {
+          "codigo": "DZ",
+          "slug": "argelia",
+          "nome": "Argélia",
+          "bandeira": "🇩🇿",
+          "arquivo": "arabe-argelia.m3u",
+          "caminho": "listas-prontas/internacional/arabe/arabe-argelia.m3u",
+          "canais": 6,
+          "publicos": 0,
+          "comunitarios": 6,
+          "fontes": {
+            "iptv-org": 5,
+            "nexonic": 1
+          }
+        },
+        {
+          "codigo": "IR",
+          "slug": "ira",
+          "nome": "Irã",
+          "bandeira": "🇮🇷",
+          "arquivo": "arabe-ira.m3u",
+          "caminho": "listas-prontas/internacional/arabe/arabe-ira.m3u",
+          "canais": 6,
+          "publicos": 0,
+          "comunitarios": 6,
+          "fontes": {
+            "iptv-org": 3,
+            "nexonic": 3
+          }
+        },
+        {
+          "codigo": "TN",
+          "slug": "tunisia",
+          "nome": "Tunísia",
+          "bandeira": "🇹🇳",
+          "arquivo": "arabe-tunisia.m3u",
+          "caminho": "listas-prontas/internacional/arabe/arabe-tunisia.m3u",
+          "canais": 6,
+          "publicos": 0,
+          "comunitarios": 6,
+          "fontes": {
+            "iptv-org": 2,
+            "nexonic": 4
+          }
+        },
+        {
+          "codigo": "BH",
+          "slug": "bahrein",
+          "nome": "Bahrein",
+          "bandeira": "🇧🇭",
+          "arquivo": "arabe-bahrein.m3u",
+          "caminho": "listas-prontas/internacional/arabe/arabe-bahrein.m3u",
+          "canais": 5,
+          "publicos": 0,
+          "comunitarios": 5,
+          "fontes": {
+            "iptv-org": 2,
+            "nexonic": 3
+          }
+        },
+        {
+          "codigo": "OM",
+          "slug": "oma",
+          "nome": "Omã",
+          "bandeira": "🇴🇲",
+          "arquivo": "arabe-oma.m3u",
+          "caminho": "listas-prontas/internacional/arabe/arabe-oma.m3u",
+          "canais": 5,
+          "publicos": 0,
+          "comunitarios": 5,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 4
+          }
+        },
+        {
+          "codigo": "YE",
+          "slug": "iemen",
+          "nome": "Iêmen",
+          "bandeira": "🇾🇪",
+          "arquivo": "arabe-iemen.m3u",
+          "caminho": "listas-prontas/internacional/arabe/arabe-iemen.m3u",
+          "canais": 4,
+          "publicos": 0,
+          "comunitarios": 4,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 3
+          }
+        },
+        {
+          "codigo": "LY",
+          "slug": "libia",
+          "nome": "Líbia",
+          "bandeira": "🇱🇾",
+          "arquivo": "arabe-libia.m3u",
+          "caminho": "listas-prontas/internacional/arabe/arabe-libia.m3u",
+          "canais": 4,
+          "publicos": 0,
+          "comunitarios": 4,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 3
+          }
+        },
+        {
+          "codigo": "SD",
+          "slug": "sudao",
+          "nome": "Sudão",
+          "bandeira": "🇸🇩",
+          "arquivo": "arabe-sudao.m3u",
+          "caminho": "listas-prontas/internacional/arabe/arabe-sudao.m3u",
+          "canais": 4,
+          "publicos": 0,
+          "comunitarios": 4,
+          "fontes": {
+            "iptv-org": 2,
+            "nexonic": 2
+          }
+        },
+        {
+          "codigo": "IL",
+          "slug": "israel",
+          "nome": "Israel",
+          "bandeira": "🇮🇱",
+          "arquivo": "arabe-israel.m3u",
+          "caminho": "listas-prontas/internacional/arabe/arabe-israel.m3u",
+          "canais": 3,
+          "publicos": 0,
+          "comunitarios": 3,
+          "fontes": {
+            "nexonic": 3
+          }
+        },
+        {
+          "codigo": "CN",
+          "slug": "china",
+          "nome": "China",
+          "bandeira": "🇨🇳",
+          "arquivo": "arabe-china.m3u",
+          "caminho": "listas-prontas/internacional/arabe/arabe-china.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "nexonic": 2
+          }
+        },
+        {
+          "codigo": "CY",
+          "slug": "chipre",
+          "nome": "Chipre",
+          "bandeira": "🇨🇾",
+          "arquivo": "arabe-chipre.m3u",
+          "caminho": "listas-prontas/internacional/arabe/arabe-chipre.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "nexonic": 2
+          }
+        },
+        {
+          "codigo": "PK",
+          "slug": "paquistao",
+          "nome": "Paquistão",
+          "bandeira": "🇵🇰",
+          "arquivo": "arabe-paquistao.m3u",
+          "caminho": "listas-prontas/internacional/arabe/arabe-paquistao.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "iptv-org": 2
+          }
+        },
+        {
+          "codigo": "TM",
+          "slug": "turcomenistao",
+          "nome": "Turcomenistão",
+          "bandeira": "🇹🇲",
+          "arquivo": "arabe-turcomenistao.m3u",
+          "caminho": "listas-prontas/internacional/arabe/arabe-turcomenistao.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 1
+          }
+        }
+      ]
+    },
+    {
+      "codigo": "hin",
+      "slug": "hindi",
+      "nome": "Hindi",
+      "idioma_en": "Hindi",
+      "total_listas": 6,
+      "total_canais": 322,
+      "paises": [
+        {
+          "codigo": "IN",
+          "slug": "india",
+          "nome": "Índia",
+          "bandeira": "🇮🇳",
+          "arquivo": "hindi-india.m3u",
+          "caminho": "listas-prontas/internacional/hindi/hindi-india.m3u",
+          "canais": 301,
+          "publicos": 0,
+          "comunitarios": 301,
+          "fontes": {
+            "iptv-org": 69,
+            "nexonic": 232
+          }
+        },
+        {
+          "codigo": "US",
+          "slug": "estados-unidos",
+          "nome": "Estados Unidos",
+          "bandeira": "🇺🇸",
+          "arquivo": "hindi-estados-unidos.m3u",
+          "caminho": "listas-prontas/internacional/hindi/hindi-estados-unidos.m3u",
+          "canais": 7,
+          "publicos": 0,
+          "comunitarios": 7,
+          "fontes": {
+            "iptv-org": 5,
+            "nexonic": 2
+          }
+        },
+        {
+          "codigo": "GB",
+          "slug": "reino-unido",
+          "nome": "Reino Unido",
+          "bandeira": "🇬🇧",
+          "arquivo": "hindi-reino-unido.m3u",
+          "caminho": "listas-prontas/internacional/hindi/hindi-reino-unido.m3u",
+          "canais": 6,
+          "publicos": 0,
+          "comunitarios": 6,
+          "fontes": {
+            "iptv-org": 3,
+            "nexonic": 3
+          }
+        },
+        {
+          "codigo": "CA",
+          "slug": "canada",
+          "nome": "Canadá",
+          "bandeira": "🇨🇦",
+          "arquivo": "hindi-canada.m3u",
+          "caminho": "listas-prontas/internacional/hindi/hindi-canada.m3u",
+          "canais": 4,
+          "publicos": 0,
+          "comunitarios": 4,
+          "fontes": {
+            "nexonic": 4
+          }
+        },
+        {
+          "codigo": "PK",
+          "slug": "paquistao",
+          "nome": "Paquistão",
+          "bandeira": "🇵🇰",
+          "arquivo": "hindi-paquistao.m3u",
+          "caminho": "listas-prontas/internacional/hindi/hindi-paquistao.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "iptv-org": 2
+          }
+        },
+        {
+          "codigo": "RO",
+          "slug": "romenia",
+          "nome": "Romênia",
+          "bandeira": "🇷🇴",
+          "arquivo": "hindi-romenia.m3u",
+          "caminho": "listas-prontas/internacional/hindi/hindi-romenia.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "iptv-org": 2
+          }
+        }
+      ]
+    },
+    {
+      "codigo": "rus",
+      "slug": "russo",
+      "nome": "Russo",
+      "idioma_en": "Russian",
+      "total_listas": 14,
+      "total_canais": 544,
+      "paises": [
+        {
+          "codigo": "RU",
+          "slug": "russia",
+          "nome": "Rússia",
+          "bandeira": "🇷🇺",
+          "arquivo": "russo-russia.m3u",
+          "caminho": "listas-prontas/internacional/russo/russo-russia.m3u",
+          "canais": 463,
+          "publicos": 36,
+          "comunitarios": 427,
+          "fontes": {
+            "free-tv": 36,
+            "iptv-org": 259,
+            "nexonic": 168
+          }
+        },
+        {
+          "codigo": "BY",
+          "slug": "bielorrussia",
+          "nome": "Bielorrússia",
+          "bandeira": "🇧🇾",
+          "arquivo": "russo-bielorrussia.m3u",
+          "caminho": "listas-prontas/internacional/russo/russo-bielorrussia.m3u",
+          "canais": 17,
+          "publicos": 0,
+          "comunitarios": 17,
+          "fontes": {
+            "iptv-org": 11,
+            "nexonic": 6
+          }
+        },
+        {
+          "codigo": "KG",
+          "slug": "quirguistao",
+          "nome": "Quirguistão",
+          "bandeira": "🇰🇬",
+          "arquivo": "russo-quirguistao.m3u",
+          "caminho": "listas-prontas/internacional/russo/russo-quirguistao.m3u",
+          "canais": 14,
+          "publicos": 0,
+          "comunitarios": 14,
+          "fontes": {
+            "iptv-org": 11,
+            "nexonic": 3
+          }
+        },
+        {
+          "codigo": "UA",
+          "slug": "ucrania",
+          "nome": "Ucrânia",
+          "bandeira": "🇺🇦",
+          "arquivo": "russo-ucrania.m3u",
+          "caminho": "listas-prontas/internacional/russo/russo-ucrania.m3u",
+          "canais": 14,
+          "publicos": 0,
+          "comunitarios": 14,
+          "fontes": {
+            "iptv-org": 12,
+            "nexonic": 2
+          }
+        },
+        {
+          "codigo": "KZ",
+          "slug": "cazaquistao",
+          "nome": "Cazaquistão",
+          "bandeira": "🇰🇿",
+          "arquivo": "russo-cazaquistao.m3u",
+          "caminho": "listas-prontas/internacional/russo/russo-cazaquistao.m3u",
+          "canais": 10,
+          "publicos": 0,
+          "comunitarios": 10,
+          "fontes": {
+            "iptv-org": 3,
+            "nexonic": 7
+          }
+        },
+        {
+          "codigo": "EE",
+          "slug": "estonia",
+          "nome": "Estônia",
+          "bandeira": "🇪🇪",
+          "arquivo": "russo-estonia.m3u",
+          "caminho": "listas-prontas/internacional/russo/russo-estonia.m3u",
+          "canais": 6,
+          "publicos": 0,
+          "comunitarios": 6,
+          "fontes": {
+            "iptv-org": 3,
+            "nexonic": 3
+          }
+        },
+        {
+          "codigo": "MD",
+          "slug": "moldavia",
+          "nome": "Moldávia",
+          "bandeira": "🇲🇩",
+          "arquivo": "russo-moldavia.m3u",
+          "caminho": "listas-prontas/internacional/russo/russo-moldavia.m3u",
+          "canais": 4,
+          "publicos": 0,
+          "comunitarios": 4,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 3
+          }
+        },
+        {
+          "codigo": "US",
+          "slug": "estados-unidos",
+          "nome": "Estados Unidos",
+          "bandeira": "🇺🇸",
+          "arquivo": "russo-estados-unidos.m3u",
+          "caminho": "listas-prontas/internacional/russo/russo-estados-unidos.m3u",
+          "canais": 3,
+          "publicos": 0,
+          "comunitarios": 3,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 2
+          }
+        },
+        {
+          "codigo": "FR",
+          "slug": "franca",
+          "nome": "França",
+          "bandeira": "🇫🇷",
+          "arquivo": "russo-franca.m3u",
+          "caminho": "listas-prontas/internacional/russo/russo-franca.m3u",
+          "canais": 3,
+          "publicos": 0,
+          "comunitarios": 3,
+          "fontes": {
+            "iptv-org": 2,
+            "nexonic": 1
+          }
+        },
+        {
+          "codigo": "CA",
+          "slug": "canada",
+          "nome": "Canadá",
+          "bandeira": "🇨🇦",
+          "arquivo": "russo-canada.m3u",
+          "caminho": "listas-prontas/internacional/russo/russo-canada.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "iptv-org": 2
+          }
+        },
+        {
+          "codigo": "IL",
+          "slug": "israel",
+          "nome": "Israel",
+          "bandeira": "🇮🇱",
+          "arquivo": "russo-israel.m3u",
+          "caminho": "listas-prontas/internacional/russo/russo-israel.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "nexonic": 2
+          }
+        },
+        {
+          "codigo": "LV",
+          "slug": "letonia",
+          "nome": "Letônia",
+          "bandeira": "🇱🇻",
+          "arquivo": "russo-letonia.m3u",
+          "caminho": "listas-prontas/internacional/russo/russo-letonia.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "iptv-org": 2
+          }
+        },
+        {
+          "codigo": "PT",
+          "slug": "portugal",
+          "nome": "Portugal",
+          "bandeira": "🇵🇹",
+          "arquivo": "russo-portugal.m3u",
+          "caminho": "listas-prontas/internacional/russo/russo-portugal.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "nexonic": 2
+          }
+        },
+        {
+          "codigo": "TM",
+          "slug": "turcomenistao",
+          "nome": "Turcomenistão",
+          "bandeira": "🇹🇲",
+          "arquivo": "russo-turcomenistao.m3u",
+          "caminho": "listas-prontas/internacional/russo/russo-turcomenistao.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 1
+          }
+        }
+      ]
+    },
+    {
+      "codigo": "zho",
+      "slug": "chines",
+      "nome": "Chinês",
+      "idioma_en": "Chinese",
+      "total_listas": 9,
+      "total_canais": 214,
+      "paises": [
+        {
+          "codigo": "CN",
+          "slug": "china",
+          "nome": "China",
+          "bandeira": "🇨🇳",
+          "arquivo": "chines-china.m3u",
+          "caminho": "listas-prontas/internacional/chines/chines-china.m3u",
+          "canais": 152,
+          "publicos": 19,
+          "comunitarios": 133,
+          "fontes": {
+            "free-tv": 19,
+            "iptv-org": 100,
+            "nexonic": 33
+          }
+        },
+        {
+          "codigo": "TW",
+          "slug": "taiwan",
+          "nome": "Taiwan",
+          "bandeira": "🇹🇼",
+          "arquivo": "chines-taiwan.m3u",
+          "caminho": "listas-prontas/internacional/chines/chines-taiwan.m3u",
+          "canais": 21,
+          "publicos": 0,
+          "comunitarios": 21,
+          "fontes": {
+            "iptv-org": 14,
+            "nexonic": 7
+          }
+        },
+        {
+          "codigo": "HK",
+          "slug": "hong-kong",
+          "nome": "Hong Kong",
+          "bandeira": "🇭🇰",
+          "arquivo": "chines-hong-kong.m3u",
+          "caminho": "listas-prontas/internacional/chines/chines-hong-kong.m3u",
+          "canais": 13,
+          "publicos": 3,
+          "comunitarios": 10,
+          "fontes": {
+            "free-tv": 3,
+            "iptv-org": 9,
+            "nexonic": 1
+          }
+        },
+        {
+          "codigo": "US",
+          "slug": "estados-unidos",
+          "nome": "Estados Unidos",
+          "bandeira": "🇺🇸",
+          "arquivo": "chines-estados-unidos.m3u",
+          "caminho": "listas-prontas/internacional/chines/chines-estados-unidos.m3u",
+          "canais": 12,
+          "publicos": 0,
+          "comunitarios": 12,
+          "fontes": {
+            "iptv-org": 3,
+            "nexonic": 9
+          }
+        },
+        {
+          "codigo": "MO",
+          "slug": "macau",
+          "nome": "Macau",
+          "bandeira": "🇲🇴",
+          "arquivo": "chines-macau.m3u",
+          "caminho": "listas-prontas/internacional/chines/chines-macau.m3u",
+          "canais": 7,
+          "publicos": 5,
+          "comunitarios": 2,
+          "fontes": {
+            "free-tv": 5,
+            "iptv-org": 2
+          }
+        },
+        {
+          "codigo": "MY",
+          "slug": "malasia",
+          "nome": "Malásia",
+          "bandeira": "🇲🇾",
+          "arquivo": "chines-malasia.m3u",
+          "caminho": "listas-prontas/internacional/chines/chines-malasia.m3u",
+          "canais": 3,
+          "publicos": 0,
+          "comunitarios": 3,
+          "fontes": {
+            "iptv-org": 3
+          }
+        },
+        {
+          "codigo": "CA",
+          "slug": "canada",
+          "nome": "Canadá",
+          "bandeira": "🇨🇦",
+          "arquivo": "chines-canada.m3u",
+          "caminho": "listas-prontas/internacional/chines/chines-canada.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "iptv-org": 2
+          }
+        },
+        {
+          "codigo": "PK",
+          "slug": "paquistao",
+          "nome": "Paquistão",
+          "bandeira": "🇵🇰",
+          "arquivo": "chines-paquistao.m3u",
+          "caminho": "listas-prontas/internacional/chines/chines-paquistao.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "iptv-org": 2
+          }
+        },
+        {
+          "codigo": "SG",
+          "slug": "singapura",
+          "nome": "Singapura",
+          "bandeira": "🇸🇬",
+          "arquivo": "chines-singapura.m3u",
+          "caminho": "listas-prontas/internacional/chines/chines-singapura.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 1
+          }
+        }
+      ]
+    },
+    {
+      "codigo": "tur",
+      "slug": "turco",
+      "nome": "Turco",
+      "idioma_en": "Turkish",
+      "total_listas": 6,
+      "total_canais": 171,
+      "paises": [
+        {
+          "codigo": "TR",
+          "slug": "turquia",
+          "nome": "Turquia",
+          "bandeira": "🇹🇷",
+          "arquivo": "turco-turquia.m3u",
+          "caminho": "listas-prontas/internacional/turco/turco-turquia.m3u",
+          "canais": 155,
+          "publicos": 16,
+          "comunitarios": 139,
+          "fontes": {
+            "free-tv": 16,
+            "iptv-org": 23,
+            "nexonic": 116
+          }
+        },
+        {
+          "codigo": "FR",
+          "slug": "franca",
+          "nome": "França",
+          "bandeira": "🇫🇷",
+          "arquivo": "turco-franca.m3u",
+          "caminho": "listas-prontas/internacional/turco/turco-franca.m3u",
+          "canais": 5,
+          "publicos": 0,
+          "comunitarios": 5,
+          "fontes": {
+            "iptv-org": 4,
+            "nexonic": 1
+          }
+        },
+        {
+          "codigo": "DE",
+          "slug": "alemanha",
+          "nome": "Alemanha",
+          "bandeira": "🇩🇪",
+          "arquivo": "turco-alemanha.m3u",
+          "caminho": "listas-prontas/internacional/turco/turco-alemanha.m3u",
+          "canais": 3,
+          "publicos": 0,
+          "comunitarios": 3,
+          "fontes": {
+            "nexonic": 3
+          }
+        },
+        {
+          "codigo": "CA",
+          "slug": "canada",
+          "nome": "Canadá",
+          "bandeira": "🇨🇦",
+          "arquivo": "turco-canada.m3u",
+          "caminho": "listas-prontas/internacional/turco/turco-canada.m3u",
+          "canais": 3,
+          "publicos": 0,
+          "comunitarios": 3,
+          "fontes": {
+            "iptv-org": 2,
+            "nexonic": 1
+          }
+        },
+        {
+          "codigo": "CY",
+          "slug": "chipre",
+          "nome": "Chipre",
+          "bandeira": "🇨🇾",
+          "arquivo": "turco-chipre.m3u",
+          "caminho": "listas-prontas/internacional/turco/turco-chipre.m3u",
+          "canais": 3,
+          "publicos": 0,
+          "comunitarios": 3,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 2
+          }
+        },
+        {
+          "codigo": "IQ",
+          "slug": "iraque",
+          "nome": "Iraque",
+          "bandeira": "🇮🇶",
+          "arquivo": "turco-iraque.m3u",
+          "caminho": "listas-prontas/internacional/turco/turco-iraque.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "iptv-org": 2
+          }
+        }
+      ]
+    },
+    {
+      "codigo": "pol",
+      "slug": "polones",
+      "nome": "Polonês",
+      "idioma_en": "Polish",
+      "total_listas": 1,
+      "total_canais": 169,
+      "paises": [
+        {
+          "codigo": "PL",
+          "slug": "polonia",
+          "nome": "Polônia",
+          "bandeira": "🇵🇱",
+          "arquivo": "polones-polonia.m3u",
+          "caminho": "listas-prontas/internacional/polones/polones-polonia.m3u",
+          "canais": 169,
+          "publicos": 139,
+          "comunitarios": 30,
+          "fontes": {
+            "free-tv": 139,
+            "iptv-org": 25,
+            "nexonic": 5
+          }
+        }
+      ]
+    },
+    {
+      "codigo": "ukr",
+      "slug": "ucraniano",
+      "nome": "Ucraniano",
+      "idioma_en": "Ukrainian",
+      "total_listas": 3,
+      "total_canais": 149,
+      "paises": [
+        {
+          "codigo": "UA",
+          "slug": "ucrania",
+          "nome": "Ucrânia",
+          "bandeira": "🇺🇦",
+          "arquivo": "ucraniano-ucrania.m3u",
+          "caminho": "listas-prontas/internacional/ucraniano/ucraniano-ucrania.m3u",
+          "canais": 145,
+          "publicos": 46,
+          "comunitarios": 99,
+          "fontes": {
+            "free-tv": 46,
+            "iptv-org": 81,
+            "nexonic": 18
+          }
+        },
+        {
+          "codigo": "EE",
+          "slug": "estonia",
+          "nome": "Estônia",
+          "bandeira": "🇪🇪",
+          "arquivo": "ucraniano-estonia.m3u",
+          "caminho": "listas-prontas/internacional/ucraniano/ucraniano-estonia.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "iptv-org": 2
+          }
+        },
+        {
+          "codigo": "RU",
+          "slug": "russia",
+          "nome": "Rússia",
+          "bandeira": "🇷🇺",
+          "arquivo": "ucraniano-russia.m3u",
+          "caminho": "listas-prontas/internacional/ucraniano/ucraniano-russia.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 1
+          }
+        }
+      ]
+    },
+    {
+      "codigo": "vie",
+      "slug": "vietnamita",
+      "nome": "Vietnamita",
+      "idioma_en": "Vietnamese",
+      "total_listas": 3,
+      "total_canais": 67,
+      "paises": [
+        {
+          "codigo": "VN",
+          "slug": "vietna",
+          "nome": "Vietnã",
+          "bandeira": "🇻🇳",
+          "arquivo": "vietnamita-vietna.m3u",
+          "caminho": "listas-prontas/internacional/vietnamita/vietnamita-vietna.m3u",
+          "canais": 58,
+          "publicos": 0,
+          "comunitarios": 58,
+          "fontes": {
+            "iptv-org": 16,
+            "nexonic": 42
+          }
+        },
+        {
+          "codigo": "US",
+          "slug": "estados-unidos",
+          "nome": "Estados Unidos",
+          "bandeira": "🇺🇸",
+          "arquivo": "vietnamita-estados-unidos.m3u",
+          "caminho": "listas-prontas/internacional/vietnamita/vietnamita-estados-unidos.m3u",
+          "canais": 6,
+          "publicos": 0,
+          "comunitarios": 6,
+          "fontes": {
+            "nexonic": 6
+          }
+        },
+        {
+          "codigo": "LA",
+          "slug": "laos",
+          "nome": "Laos",
+          "bandeira": "🇱🇦",
+          "arquivo": "vietnamita-laos.m3u",
+          "caminho": "listas-prontas/internacional/vietnamita/vietnamita-laos.m3u",
+          "canais": 3,
+          "publicos": 0,
+          "comunitarios": 3,
+          "fontes": {
+            "nexonic": 3
+          }
+        }
+      ]
+    },
+    {
+      "codigo": "tha",
+      "slug": "tailandes",
+      "nome": "Tailandês",
+      "idioma_en": "Thai",
+      "total_listas": 2,
+      "total_canais": 70,
+      "paises": [
+        {
+          "codigo": "TH",
+          "slug": "tailandia",
+          "nome": "Tailândia",
+          "bandeira": "🇹🇭",
+          "arquivo": "tailandes-tailandia.m3u",
+          "caminho": "listas-prontas/internacional/tailandes/tailandes-tailandia.m3u",
+          "canais": 68,
+          "publicos": 0,
+          "comunitarios": 68,
+          "fontes": {
+            "iptv-org": 28,
+            "nexonic": 40
+          }
+        },
+        {
+          "codigo": "US",
+          "slug": "estados-unidos",
+          "nome": "Estados Unidos",
+          "bandeira": "🇺🇸",
+          "arquivo": "tailandes-estados-unidos.m3u",
+          "caminho": "listas-prontas/internacional/tailandes/tailandes-estados-unidos.m3u",
+          "canais": 2,
+          "publicos": 0,
+          "comunitarios": 2,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 1
+          }
+        }
+      ]
+    },
+    {
+      "codigo": "ind",
+      "slug": "indonesio",
+      "nome": "Indonésio",
+      "idioma_en": "Indonesian",
+      "total_listas": 1,
+      "total_canais": 167,
+      "paises": [
+        {
+          "codigo": "ID",
+          "slug": "indonesia",
+          "nome": "Indonésia",
+          "bandeira": "🇮🇩",
+          "arquivo": "indonesio-indonesia.m3u",
+          "caminho": "listas-prontas/internacional/indonesio/indonesio-indonesia.m3u",
+          "canais": 167,
+          "publicos": 3,
+          "comunitarios": 164,
+          "fontes": {
+            "free-tv": 3,
+            "iptv-org": 130,
+            "nexonic": 34
+          }
+        }
+      ]
+    },
+    {
+      "codigo": "ben",
+      "slug": "bengali",
+      "nome": "Bengali",
+      "idioma_en": "Bengali",
+      "total_listas": 4,
+      "total_canais": 86,
+      "paises": [
+        {
+          "codigo": "IN",
+          "slug": "india",
+          "nome": "Índia",
+          "bandeira": "🇮🇳",
+          "arquivo": "bengali-india.m3u",
+          "caminho": "listas-prontas/internacional/bengali/bengali-india.m3u",
+          "canais": 49,
+          "publicos": 0,
+          "comunitarios": 49,
+          "fontes": {
+            "iptv-org": 9,
+            "nexonic": 40
+          }
+        },
+        {
+          "codigo": "BD",
+          "slug": "bangladesh",
+          "nome": "Bangladesh",
+          "bandeira": "🇧🇩",
+          "arquivo": "bengali-bangladesh.m3u",
+          "caminho": "listas-prontas/internacional/bengali/bengali-bangladesh.m3u",
+          "canais": 27,
+          "publicos": 0,
+          "comunitarios": 27,
+          "fontes": {
+            "iptv-org": 18,
+            "nexonic": 9
+          }
+        },
+        {
+          "codigo": "CA",
+          "slug": "canada",
+          "nome": "Canadá",
+          "bandeira": "🇨🇦",
+          "arquivo": "bengali-canada.m3u",
+          "caminho": "listas-prontas/internacional/bengali/bengali-canada.m3u",
+          "canais": 5,
+          "publicos": 0,
+          "comunitarios": 5,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 4
+          }
+        },
+        {
+          "codigo": "GB",
+          "slug": "reino-unido",
+          "nome": "Reino Unido",
+          "bandeira": "🇬🇧",
+          "arquivo": "bengali-reino-unido.m3u",
+          "caminho": "listas-prontas/internacional/bengali/bengali-reino-unido.m3u",
+          "canais": 5,
+          "publicos": 0,
+          "comunitarios": 5,
+          "fontes": {
+            "iptv-org": 1,
+            "nexonic": 4
+          }
+        }
+      ]
+    }
+  ]
+}

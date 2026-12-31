@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="ducktv.sk@SD" tvg-name="ducktv" tvg-logo="https://i.imgur.com/gRFQ35W.png" group-title="Inglês · Eslováquia" tvg-language="English" tvg-country="SK" idioma="Inglês" pais="Eslováquia" tipo="comunitario" fonte="nexonic",ducktv
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=13168
+#EXTINF:-1 tvg-id="ducktv.sk@HD" tvg-name="ducktv HD" tvg-logo="https://i.imgur.com/gRFQ35W.png" group-title="Inglês · Eslováquia" tvg-language="English" tvg-country="SK" idioma="Inglês" pais="Eslováquia" tipo="comunitario" fonte="iptv-org",ducktv HD
+https://dash3.antik.sk/live/duck_tv/index.m3u8

@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="meWATCHLIVE1.sg@SD" tvg-name="meWATCH LIVE 1" tvg-logo="https://i.imgur.com/ppxUDxB.png" group-title="Chinês · Singapura" tvg-language="Chinese" tvg-country="SG" idioma="Chinês" pais="Singapura" tipo="comunitario" fonte="nexonic",meWATCH LIVE 1
+https://tglmp04.akamaized.net/out/v1/898b1cbac7c747e3b1f3deb460e9b67e/manifest.mpd
+#EXTINF:-1 tvg-id="TechStorm.sg@SD" tvg-name="TechStorm" tvg-logo="https://i.imgur.com/fAprFBJ.png" group-title="Chinês · Singapura" tvg-language="Chinese" tvg-country="SG" idioma="Chinês" pais="Singapura" tipo="comunitario" fonte="iptv-org",TechStorm
+https://cdn-telkomsel-01.akamaized.net/Content/HLS/Live/channel(abe4ead2-1a88-4330-9f41-382fcf94bba2)/index.m3u8

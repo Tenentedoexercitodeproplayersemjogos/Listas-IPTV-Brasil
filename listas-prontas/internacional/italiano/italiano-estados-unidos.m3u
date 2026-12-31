@@ -1,0 +1,17 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="FailArmy.us@Italy" tvg-name="FailArmy (Italy)" tvg-logo="https://i.imgur.com/VIpQJxL.png" group-title="Italiano · Estados Unidos" tvg-language="Italian" tvg-country="US" idioma="Italiano" pais="Estados Unidos" tipo="comunitario" fonte="nexonic",FailArmy (Italy)
+https://failarmy-international-it.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ThePetCollective.us@Italy" tvg-name="The Pet Collective (Italy)" tvg-logo="https://i.imgur.com/yH7n2dF.png" group-title="Italiano · Estados Unidos" tvg-language="Italian" tvg-country="US" idioma="Italiano" pais="Estados Unidos" tipo="comunitario" fonte="nexonic",The Pet Collective (Italy)
+https://the-pet-collective-international-it.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Andromeda.us@Italy" tvg-name="Andromeda Italy" tvg-logo="https://i.imgur.com/6ot2lmd.png" group-title="Italiano · Estados Unidos" tvg-language="Italian" tvg-country="US" idioma="Italiano" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Andromeda Italy
+https://jmp2.uk/plu-60802d37ee238e0007c94e64.m3u8
+#EXTINF:-1 tvg-id="IlBancodeiPugni.us@Italy" tvg-name="Il Banco dei Pugni" tvg-logo="https://i.imgur.com/NZDUlME.png" group-title="Italiano · Estados Unidos" tvg-language="Italian" tvg-country="US" idioma="Italiano" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Il Banco dei Pugni
+https://jmp2.uk/plu-60e4507a06171800072339a3.m3u8
+#EXTINF:-1 tvg-id="LesorelleMcLeod.us@Italy" tvg-name="Le sorelle McLeod" tvg-logo="https://i.imgur.com/OkGiH9a.png" group-title="Italiano · Estados Unidos" tvg-language="Italian" tvg-country="US" idioma="Italiano" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Le sorelle McLeod
+https://jmp2.uk/plu-60a2837f8154ab0007c4dcdf.m3u8
+#EXTINF:-1 tvg-id="SuperiCarly.us@Italy" tvg-name="Super! iCarly" tvg-logo="https://i.imgur.com/IWcQfF2.png" group-title="Italiano · Estados Unidos" tvg-language="Italian" tvg-country="US" idioma="Italiano" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Super! iCarly
+https://jmp2.uk/plu-609401db8cf51c00084b592e.m3u8
+#EXTINF:-1 tvg-id="SuperPop.us@Italy" tvg-name="Super! Pop" tvg-logo="https://i.imgur.com/2FfREQE.png" group-title="Italiano · Estados Unidos" tvg-language="Italian" tvg-country="US" idioma="Italiano" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Super! Pop
+https://jmp2.uk/plu-6093f7b5bb49b90007cecaad.m3u8
+#EXTINF:-1 tvg-id="SuperSpongeBob.us@Italy" tvg-name="Super! SpongeBob" tvg-logo="https://i.imgur.com/65wxNn4.png" group-title="Italiano · Estados Unidos" tvg-language="Italian" tvg-country="US" idioma="Italiano" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Super! SpongeBob
+https://jmp2.uk/plu-6093f9281db477000759fce0.m3u8

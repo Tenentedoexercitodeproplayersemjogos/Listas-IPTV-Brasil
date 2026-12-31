@@ -1,0 +1,31 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="A2iMusic.sn@SD" tvg-name="A2i Music" tvg-logo="https://i.imgur.com/Fykhzxh.jpg" group-title="Francês · Senegal" tvg-language="French" tvg-country="SN" idioma="Francês" pais="Senegal" tipo="comunitario" fonte="nexonic",A2i Music
+https://stream.sen-gt.com/A2iMusic/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="A2iReligion.sn@SD" tvg-name="A2i Religion" tvg-logo="https://i.imgur.com/54WrwyN.jpg" group-title="Francês · Senegal" tvg-language="French" tvg-country="SN" idioma="Francês" pais="Senegal" tipo="comunitario" fonte="nexonic",A2i Religion
+https://stream.sen-gt.com/A2iReligion/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="AhlouSunnahTV.sn@SD" tvg-name="Ahlou Sunnah TV" tvg-logo="https://sunnahmediagroupe.com/logo.webp" group-title="Francês · Senegal" tvg-language="French" tvg-country="SN" idioma="Francês" pais="Senegal" tipo="comunitario" fonte="nexonic",Ahlou Sunnah TV
+https://tv.sunnahmediagroupe.com/index.m3u8
+#EXTINF:-1 tvg-id="GMSTV.sn@SD" tvg-name="GMS TV" tvg-logo="https://i.imgur.com/Ue02CIH.png" group-title="Francês · Senegal" tvg-language="French" tvg-country="SN" idioma="Francês" pais="Senegal" tipo="comunitario" fonte="nexonic",GMS TV
+https://acasmedia6.acangroup.org/gmstv/gmstv_output/playlist.m3u8
+#EXTINF:-1 tvg-id="LougaTV.sn@SD" tvg-name="Louga TV" tvg-logo="https://i.ibb.co/xXZ5kFy/unnamed.jpg" group-title="Francês · Senegal" tvg-language="French" tvg-country="SN" idioma="Francês" pais="Senegal" tipo="comunitario" fonte="nexonic",Louga TV
+https://stream.sen-gt.com/Mbacke/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="SenJeunesTV.sn@SD" tvg-name="SenJeunes TV" tvg-logo="https://i.imgur.com/MeCSPsI.jpg" group-title="Francês · Senegal" tvg-language="French" tvg-country="SN" idioma="Francês" pais="Senegal" tipo="comunitario" fonte="nexonic",SenJeunes TV
+https://stream.sen-gt.com/senjeunestv/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="A2iNaija.sn@SD" tvg-name="A2i Naija" tvg-logo="https://i.imgur.com/yq7ghPE.jpg" group-title="Francês · Senegal" tvg-language="French" tvg-country="SN" idioma="Francês" pais="Senegal" tipo="comunitario" fonte="iptv-org",A2i Naija
+https://stream.sen-gt.com/A2iNaija/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="AmaniTV.sn@SD" tvg-name="Amani TV" tvg-logo="https://i.imgur.com/0cY4K7G.png" group-title="Francês · Senegal" tvg-language="French" tvg-country="SN" idioma="Francês" pais="Senegal" tipo="comunitario" fonte="iptv-org",Amani TV
+https://goccn.cloud/hls/amanitv/index.m3u8
+#EXTINF:-1 tvg-id="ChabibaTV.sn@SD" tvg-name="Chabiba TV" tvg-logo="https://i.imgur.com/qVTOklV.png" group-title="Francês · Senegal" tvg-language="French" tvg-country="SN" idioma="Francês" pais="Senegal" tipo="comunitario" fonte="iptv-org",Chabiba TV
+https://endour.net/hls/RUgLAPCbPdF5oPSTX2Hvl/index.m3u8
+#EXTINF:-1 tvg-id="CNMTV.sn@SD" tvg-name="CNM TV" tvg-logo="https://i.ibb.co/0cfdGKv/1630802325205.jpg" group-title="Francês · Senegal" tvg-language="French" tvg-country="SN" idioma="Francês" pais="Senegal" tipo="comunitario" fonte="iptv-org",CNM TV
+https://stream.sen-gt.com/cnmtv/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="Diaspora24.sn@SD" tvg-name="Diaspora 24" tvg-logo="https://i.imgur.com/4devfx1.png" group-title="Francês · Senegal" tvg-language="French" tvg-country="SN" idioma="Francês" pais="Senegal" tipo="comunitario" fonte="iptv-org",Diaspora 24
+https://vdo3.pro-fhi.net:3218/stream/play.m3u8
+#EXTINF:-1 tvg-id="OneNationTV.sn@SD" tvg-name="One Nation TV" tvg-logo="https://i.imgur.com/RGHbkZU.png" group-title="Francês · Senegal" tvg-language="French" tvg-country="SN" idioma="Francês" pais="Senegal" tipo="comunitario" fonte="iptv-org",One Nation TV
+https://endour.net/hls/One_nationtv/index.m3u8
+#EXTINF:-1 tvg-id="SenewebTV.sn@SD" tvg-name="Seneweb TV" tvg-logo="https://i.imgur.com/i9P2qjs.png" group-title="Francês · Senegal" tvg-language="French" tvg-country="SN" idioma="Francês" pais="Senegal" tipo="comunitario" fonte="iptv-org",Seneweb TV
+https://vdo2.pro-fhi.net:3297/stream/play.m3u8
+#EXTINF:-1 tvg-id="SunuLabelTV.sn@SD" tvg-name="SunuLabel TV" tvg-logo="https://i.imgur.com/Ibp7IBk.jpeg" group-title="Francês · Senegal" tvg-language="French" tvg-country="SN" idioma="Francês" pais="Senegal" tipo="comunitario" fonte="iptv-org",SunuLabel TV
+https://live3.acangroup.org:1929/publiclive/sunulabel/playlist.m3u8
+#EXTINF:-1 tvg-id="TeleMusikSenegal.sn@SD" tvg-name="TeleMusik Senegal" tvg-logo="https://i.imgur.com/dPAPLsd.png" group-title="Francês · Senegal" tvg-language="French" tvg-country="SN" idioma="Francês" pais="Senegal" tipo="comunitario" fonte="iptv-org",TeleMusik Senegal
+https://58c04fb1d143f.streamlock.net/rezopropartner_1_live/rezopropartner_1_live/playlist.m3u8

@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="CGTNSpanish.cn@SD" tvg-name="CGTN Spanish" group-title="Espanhol · China" tvg-language="Spanish" tvg-country="CN" idioma="Espanhol" pais="China" tipo="comunitario" fonte="nexonic",CGTN Spanish
+https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8
+#EXTINF:-1 tvg-id="ChinaenVivo.cn@SD" tvg-name="China en Vivo" tvg-logo="https://i.imgur.com/xN3thUv.png" group-title="Espanhol · China" tvg-language="Spanish" tvg-country="CN" idioma="Espanhol" pais="China" tipo="comunitario" fonte="nexonic",China en Vivo
+https://fastlive.cctvplus.com/out/v1/e5288609a5e946c2882c797ef969b826/index.m3u8

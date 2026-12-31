@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="FinestTV.de@SD" tvg-name="Finest TV" group-title="Turco · Alemanha" tvg-language="Turkish" tvg-country="DE" idioma="Turco" pais="Alemanha" tipo="comunitario" fonte="nexonic",Finest TV
+https://media.finest.tv/hls/live.m3u8
+#EXTINF:-1 tvg-id="YOLTV.de@SD" tvg-name="YOL TV" group-title="Turco · Alemanha" tvg-language="Turkish" tvg-country="DE" idioma="Turco" pais="Alemanha" tipo="comunitario" fonte="nexonic",YOL TV
+https://live.yoltv.com/hls/stream.m3u8
+#EXTINF:-1 tvg-id="MCTV.de@HD" tvg-name="MC TV" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/c/ca/MC_TV_logosu.png" group-title="Turco · Alemanha" tvg-language="Turkish" tvg-country="DE" idioma="Turco" pais="Alemanha" tipo="comunitario" fonte="nexonic",MC TV
+https://rrr.sz.xlcdn.com/?account=mceutv&file=mc2&output=playlist.m3u8&protocol=https&service=wowza&type=live

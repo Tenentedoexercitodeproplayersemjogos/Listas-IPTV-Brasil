@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="EuropaEuropa.ar@SD" tvg-name="Europa Europa" tvg-logo="https://i.imgur.com/w5SOfyJ.png" group-title="Inglês · Argentina" tvg-language="English" tvg-country="AR" idioma="Inglês" pais="Argentina" tipo="comunitario" fonte="nexonic",Europa Europa
+https://iptv.bitred.cl/EUROPAEUROPA_HD/index.m3u8
+#EXTINF:-1 tvg-id="KpopMix.ar@SD" tvg-name="Kpop Mix" tvg-logo="https://tvomix.com/Logos/Kpopmix.png" group-title="Inglês · Argentina" tvg-language="English" tvg-country="AR" idioma="Inglês" pais="Argentina" tipo="comunitario" fonte="nexonic",Kpop Mix
+https://cloud.tvomix.com/KPOPMIX/index.m3u8
+#EXTINF:-1 tvg-id="PowerHD.ar@SD" tvg-name="PowerHD" tvg-logo="https://i.imgur.com/15gMDG0.png" group-title="Inglês · Argentina" tvg-language="English" tvg-country="AR" idioma="Inglês" pais="Argentina" tipo="comunitario" fonte="nexonic",PowerHD
+https://live2.tensila.com/1-1-1.power-tv/hls/master.m3u8

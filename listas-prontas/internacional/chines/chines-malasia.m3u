@@ -1,0 +1,10 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="BeritaRTM.my@SD" tvg-name="Berita RTM" tvg-logo="https://i.imgur.com/1Xzxsgl.png" group-title="Chinês · Malásia" tvg-language="Chinese" tvg-country="MY" idioma="Chinês" pais="Malásia" tipo="comunitario" fonte="iptv-org",Berita RTM
+#EXTVLCOPT:http-referrer=https://rtm-player.glueapi.io/
+https://d25tgymtnqzu8s.cloudfront.net/smil:berita/playlist.m3u8?id=5
+#EXTINF:-1 tvg-id="Okey.my@SD" tvg-name="Okey" tvg-logo="https://i.imgur.com/V2jREQ5.png" group-title="Chinês · Malásia" tvg-language="Chinese" tvg-country="MY" idioma="Chinês" pais="Malásia" tipo="comunitario" fonte="iptv-org",Okey
+#EXTVLCOPT:http-referrer=https://rtm-player.glueapi.io/
+https://d25tgymtnqzu8s.cloudfront.net/smil:okey/playlist.m3u8?id=3
+#EXTINF:-1 tvg-id="TV2.my@SD" tvg-name="TV2 (Malaysia)" tvg-logo="https://i.imgur.com/LGEdeyJ.png" group-title="Chinês · Malásia" tvg-language="Chinese" tvg-country="MY" idioma="Chinês" pais="Malásia" tipo="comunitario" fonte="iptv-org",TV2 (Malaysia)
+#EXTVLCOPT:http-referrer=https://rtm-player.glueapi.io/
+https://d25tgymtnqzu8s.cloudfront.net/smil:tv2/playlist.m3u8?id=2

@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="BabyFirst.us@US" tvg-name="BabyFirst" tvg-logo="https://i.imgur.com/WxLHBwu.png" group-title="Português · Estados Unidos" tvg-language="Portuguese" tvg-country="US" idioma="Português" pais="Estados Unidos" tipo="comunitario" fonte="nexonic",BabyFirst
+https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
+#EXTINF:-1 tvg-id="SBNTVGlobal.us@SD" tvg-name="SBN TV Global" tvg-logo="https://i.imgur.com/NJu6oYB.png" group-title="Português · Estados Unidos" tvg-language="Portuguese" tvg-country="US" idioma="Português" pais="Estados Unidos" tipo="comunitario" fonte="nexonic",SBN TV Global
+https://watch.sardius.media/channels/Ea867F3e1F56B06/site_8D363D13Eb/live.m3u8

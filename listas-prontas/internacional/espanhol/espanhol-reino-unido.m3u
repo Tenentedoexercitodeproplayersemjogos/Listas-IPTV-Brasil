@@ -1,0 +1,19 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="BBCDrama.uk@Spain" tvg-name="BBC Drama" tvg-logo="https://i.imgur.com/HctHhLL.png" group-title="Espanhol · Reino Unido" tvg-language="Spanish" tvg-country="GB" idioma="Espanhol" pais="Reino Unido" tipo="comunitario" fonte="nexonic",BBC Drama
+https://amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ENTChannel.uk@HD" tvg-name="ENT Channel" tvg-logo="https://static.elektamedia.com/ch/entch.png" group-title="Espanhol · Reino Unido" tvg-language="Spanish" tvg-country="GB" idioma="Espanhol" pais="Reino Unido" tipo="comunitario" fonte="nexonic",ENT Channel
+https://cdn.global.elektamedia.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-id="ENTFamily.uk@HD" tvg-name="ENT Family" tvg-logo="https://static.elektamedia.com/ch/entf.png" group-title="Espanhol · Reino Unido" tvg-language="Spanish" tvg-country="GB" idioma="Espanhol" pais="Reino Unido" tipo="comunitario" fonte="nexonic",ENT Family
+https://cdn.global.elektamedia.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-id="FIFAPlus.uk@Spain" tvg-name="FIFA+ (Spain)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9c/FIFA%2B_%282025%29.svg" group-title="Espanhol · Reino Unido" tvg-language="Spanish" tvg-country="GB" idioma="Espanhol" pais="Reino Unido" tipo="comunitario" fonte="nexonic",FIFA+ (Spain)
+https://d63fabad.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWVzX0ZJRkFQbHVzU3BhbmlzaF9ITFM/playlist.m3u8
+#EXTINF:-1 tvg-id="MrBeanAnimated.uk@ES" tvg-name="Mr Bean Animated (ES)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png" group-title="Espanhol · Reino Unido" tvg-language="Spanish" tvg-country="GB" idioma="Espanhol" pais="Reino Unido" tipo="comunitario" fonte="nexonic",Mr Bean Animated (ES)
+https://amg00627-amg00627c30-rakuten-es-3990.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanescc-rakutenes/playlist.m3u8
+#EXTINF:-1 tvg-id="Totalmusic.uk@HD" tvg-name="Totalmusic" tvg-logo="https://static.elektamedia.com/ch/tmc_main.png" group-title="Espanhol · Reino Unido" tvg-language="Spanish" tvg-country="GB" idioma="Espanhol" pais="Reino Unido" tipo="comunitario" fonte="nexonic",Totalmusic
+https://cdn.global.elektamedia.com/live/c7eds/Totalmusic/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-id="Totalmusic2000s.uk@HD" tvg-name="Totalmusic 2000s" group-title="Espanhol · Reino Unido" tvg-language="Spanish" tvg-country="GB" idioma="Espanhol" pais="Reino Unido" tipo="comunitario" fonte="nexonic",Totalmusic 2000s
+https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-id="Totalmusic80s.uk@HD" tvg-name="Totalmusic 80s" tvg-logo="https://static.elektamedia.com/ch/tmc_80s.png" group-title="Espanhol · Reino Unido" tvg-language="Spanish" tvg-country="GB" idioma="Espanhol" pais="Reino Unido" tipo="comunitario" fonte="nexonic",Totalmusic 80s
+https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-id="FIFAPlus.uk@HispanicAmerica" tvg-name="FIFA+ Hispanic America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="Espanhol · Reino Unido" tvg-language="Spanish" tvg-country="GB" idioma="Espanhol" pais="Reino Unido" tipo="comunitario" fonte="iptv-org",FIFA+ Hispanic America
+https://6c849fb3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctbXhfRklGQVBsdXNTcGFuaXNoLTFfSExT/playlist.m3u8

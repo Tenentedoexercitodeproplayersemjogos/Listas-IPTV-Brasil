@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="EnergiaTV.bq@SD" tvg-name="Energia TV" tvg-logo="https://i.imgur.com/GVKjI5c.jpeg" group-title="Inglês · Bonaire" tvg-language="English" tvg-country="BQ" idioma="Inglês" pais="Bonaire" tipo="comunitario" fonte="nexonic",Energia TV
+https://sincerecloud.stream/loadbalancer/public/actMdyoE.m3u8
+#EXTINF:-1 tvg-id="Live99FM.bq@SD" tvg-name="Live99FM" tvg-logo="https://i.imgur.com/U43UrQT.png" group-title="Inglês · Bonaire" tvg-language="English" tvg-country="BQ" idioma="Inglês" pais="Bonaire" tipo="comunitario" fonte="nexonic",Live99FM
+https://media.streambrothers.com:1936/8014/8014/playlist.m3u8

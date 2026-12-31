@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="HopeChannelPROYECTOJA.cr@SD" tvg-name="Hope Channel PROYECTO JA" tvg-logo="https://i.imgur.com/VDyf36C.png" group-title="Inglês · Costa Rica" tvg-language="English" tvg-country="CR" idioma="Inglês" pais="Costa Rica" tipo="comunitario" fonte="nexonic",Hope Channel PROYECTO JA
+https://edge1-us-miami.picarto.tv/stream/hls/golive%2bXSTUDIOCODE/0_1/index.m3u8
+#EXTINF:-1 tvg-id="Enlace.cr@SD" tvg-name="Enlace" tvg-logo="https://i.imgur.com/YwUVTmS.png" group-title="Inglês · Costa Rica" tvg-language="English" tvg-country="CR" idioma="Inglês" pais="Costa Rica" tipo="comunitario" fonte="iptv-org",Enlace
+http://45.5.117.57:8999/play/a01c/index.m3u8
+#EXTINF:-1 tvg-id="GexTV.cr@HD" tvg-name="Gex TV" tvg-logo="https://gextv.com/LOGO-WHITE.png" group-title="Inglês · Costa Rica" tvg-language="English" tvg-country="CR" idioma="Inglês" pais="Costa Rica" tipo="comunitario" fonte="iptv-org",Gex TV
+https://live20.bozztv.com/akamaissh101/ssh101/gextvaccess/playlist.m3u8

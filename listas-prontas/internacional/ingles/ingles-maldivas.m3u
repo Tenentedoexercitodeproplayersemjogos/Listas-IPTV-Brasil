@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="MMTV.mv@SD" tvg-name="MMTV" tvg-logo="https://i.imgur.com/21tpl5b.png" group-title="Inglês · Maldivas" tvg-language="English" tvg-country="MV" idioma="Inglês" pais="Maldivas" tipo="comunitario" fonte="nexonic",MMTV
+https://sendlive.online/hls/mmtv.m3u8
+#EXTINF:-1 tvg-id="MaldivesTV.mv@SD" tvg-name="Maldives TV" tvg-logo="https://i.imgur.com/Zl2FmFC.png" group-title="Inglês · Maldivas" tvg-language="English" tvg-country="MV" idioma="Inglês" pais="Maldivas" tipo="comunitario" fonte="iptv-org",Maldives TV
+https://lana.psm.mv/live/mtv.m3u8
+#EXTINF:-1 tvg-id="Munnaaru.mv@SD" tvg-name="Munnaaru" tvg-logo="https://i.imgur.com/Adhr5xq.png" group-title="Inglês · Maldivas" tvg-language="English" tvg-country="MV" idioma="Inglês" pais="Maldivas" tipo="comunitario" fonte="iptv-org",Munnaaru
+https://customer-ujex1meek7koqd9x.cloudflarestream.com/6a46f90ca384c7419efdbef3ff1892a9/manifest/video.m3u8
+#EXTINF:-1 tvg-id="PSMNews.mv@SD" tvg-name="PSM News" tvg-logo="https://i.imgur.com/mGuBbPv.png" group-title="Inglês · Maldivas" tvg-language="English" tvg-country="MV" idioma="Inglês" pais="Maldivas" tipo="comunitario" fonte="iptv-org",PSM News
+https://customer-ujex1meek7koqd9x.cloudflarestream.com/21262545317dadfa20dab4f9bd37c7c2/manifest/video.m3u8
+#EXTINF:-1 tvg-id="RaajjeTV.mv@SD" tvg-name="Raajje TV" tvg-logo="https://i.imgur.com/QxdkiCZ.png" group-title="Inglês · Maldivas" tvg-language="English" tvg-country="MV" idioma="Inglês" pais="Maldivas" tipo="comunitario" fonte="iptv-org",Raajje TV
+https://raajjetv.yarr-myn.workers.dev/RaajjeTv.m3u8
+#EXTINF:-1 tvg-id="TVMaldives.mv@SD" tvg-name="TV Maldives" tvg-logo="https://i.imgur.com/1c7rFKC.png" group-title="Inglês · Maldivas" tvg-language="English" tvg-country="MV" idioma="Inglês" pais="Maldivas" tipo="comunitario" fonte="iptv-org",TV Maldives
+https://customer-ujex1meek7koqd9x.cloudflarestream.com/9e93379c0d46ee588b99263d95bd9c42/manifest/video.m3u8

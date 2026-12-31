@@ -1,0 +1,11 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="Channel8.iq@SD" tvg-name="Channel8" group-title="Inglês · Iraque" tvg-language="English" tvg-country="IQ" idioma="Inglês" pais="Iraque" tipo="comunitario" fonte="nexonic",Channel8
+https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8
+#EXTINF:-1 tvg-id="DijlahTV.iq@SD" tvg-name="Dijlah TV" tvg-logo="https://i.imgur.com/kyzH3G5.png" group-title="Inglês · Iraque" tvg-language="English" tvg-country="IQ" idioma="Inglês" pais="Iraque" tipo="comunitario" fonte="nexonic",Dijlah TV
+https://ghaasiflu.online/Dijlah/index.m3u8
+#EXTINF:-1 tvg-id="ImamHusseinTV3English.iq@SD" tvg-name="Imam Hussein TV3 English" tvg-logo="https://i.imgur.com/emQRHQZ.png" group-title="Inglês · Iraque" tvg-language="English" tvg-country="IQ" idioma="Inglês" pais="Iraque" tipo="comunitario" fonte="nexonic",Imam Hussein TV3 English
+http://en.imamhossaintv.com/live/ih3.m3u8
+#EXTINF:-1 tvg-id="MarjaeyatTVEnglish.iq@SD" tvg-name="Marjaeyat TV English" tvg-logo="https://i.imgur.com/Dvf61Jp.png" group-title="Inglês · Iraque" tvg-language="English" tvg-country="IQ" idioma="Inglês" pais="Iraque" tipo="comunitario" fonte="nexonic",Marjaeyat TV English
+https://livefa.marjaeyattv.com/mtv_en/playlist.m3u8
+#EXTINF:-1 tvg-id="AfaqTV.iq@SD" tvg-name="Afaq TV" tvg-logo="https://i.imgur.com/t7CaTu3.png" group-title="Inglês · Iraque" tvg-language="English" tvg-country="IQ" idioma="Inglês" pais="Iraque" tipo="comunitario" fonte="iptv-org",Afaq TV
+https://stream.afaq.iq/live/channel/afaqtv/playlist.m3u8

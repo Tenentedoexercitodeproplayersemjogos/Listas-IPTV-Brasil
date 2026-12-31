@@ -1,0 +1,17 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="SwamijiTVAmerican.at@SD" tvg-name="Swamiji TV American" group-title="Inglês · Áustria" tvg-language="English" tvg-country="AT" idioma="Inglês" pais="Áustria" tipo="comunitario" fonte="nexonic",Swamiji TV American
+https://stream.swamiji.tv/YogaIPTV/smil:YogaStreamUS.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="SwamijiTVAustralian.at@SD" tvg-name="Swamiji TV Australian" group-title="Inglês · Áustria" tvg-language="English" tvg-country="AT" idioma="Inglês" pais="Áustria" tipo="comunitario" fonte="nexonic",Swamiji TV Australian
+https://stream.swamiji.tv/YogaIPTV/smil:YogaStreamAU.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="SwamijiTVEuropean.at@SD" tvg-name="Swamiji TV European" group-title="Inglês · Áustria" tvg-language="English" tvg-country="AT" idioma="Inglês" pais="Áustria" tipo="comunitario" fonte="nexonic",Swamiji TV European
+https://stream.swamiji.tv/YogaIPTV/smil:YogaStream.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="RedBullTV.at@EUMENA" tvg-name="Red Bull TV" tvg-logo="https://i.postimg.cc/8c78JM28/image.png" group-title="Inglês · Áustria" tvg-language="English" tvg-country="AT" idioma="Inglês" pais="Áustria" tipo="comunitario" fonte="nexonic",Red Bull TV
+https://76b17ec8b2424026b8e1523836cc90e7.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-641-WORBEUENFAST-WHALETVPLUS/641/whaletvplus/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="RedBullTV.at@AU" tvg-name="Red Bull TV (AU)" tvg-logo="https://i.postimg.cc/8c78JM28/image.png" group-title="Inglês · Áustria" tvg-language="English" tvg-country="AT" idioma="Inglês" pais="Áustria" tipo="comunitario" fonte="nexonic",Red Bull TV (AU)
+https://db34cc6127ac459db55cab5f97cd66b9.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-680-WORBAUENFAST-WHALETVPLUS/680/whaletvplus/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="RedBullTV.at@SD" tvg-name="Red Bull TV SD" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="Inglês · Áustria" tvg-language="English" tvg-country="AT" idioma="Inglês" pais="Áustria" tipo="comunitario" fonte="iptv-org",Red Bull TV SD
+https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
+#EXTINF:-1 tvg-id="RedBullTV.at@UK" tvg-name="Red Bull TV UK" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="Inglês · Áustria" tvg-language="English" tvg-country="AT" idioma="Inglês" pais="Áustria" tipo="comunitario" fonte="iptv-org",Red Bull TV UK
+https://1a3566cb46914c5499fbc86fbc4ac87e.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-932-WORBUKENFAST-WHALETVPLUS/932/whaletvplus/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="RedBullTV.at@US" tvg-name="Red Bull TV US" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="Inglês · Áustria" tvg-language="English" tvg-country="AT" idioma="Inglês" pais="Áustria" tipo="comunitario" fonte="iptv-org",Red Bull TV US
+https://0b73ace69ebb45eaa249bb87837cb958.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-644-WORBUSENFAST-LG_US/644/lgtv/hls/master/playlist.m3u8

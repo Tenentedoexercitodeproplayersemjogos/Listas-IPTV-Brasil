@@ -6,6 +6,8 @@ Estrutura validada:
 - Padrão (raiz de listas-prontas/ e por-categoria/): #EXTM3U sem EPG no cabeçalho.
 - com-epg/ (espelhando a raiz e por-categoria/): mesmas entradas, cabeçalho com URL do EPG.
 - Radios-PT-BR.m3u: apenas versão padrão (rádios não têm EPG).
+- internacional/: área separada de outras línguas, por idioma/país, sem EPG,
+  classificada por tipo de fonte (publico ou comunitario).
 
 Uso:
     python3 scripts/validar_saida.py
@@ -24,6 +26,8 @@ LISTAS = ROOT / "listas-prontas"
 POR_CATEGORIA = LISTAS / "por-categoria"
 COM_EPG = LISTAS / "com-epg"
 COM_EPG_CATEGORIA = COM_EPG / "por-categoria"
+INTERNACIONAL = LISTAS / "internacional"
+INDICE_INTL = ROOT / "dados" / "internacional.json"
 
 MINIMOS = {
     "Brasil-PT-BR-Oficial-Publico.m3u": 20,
@@ -89,6 +93,93 @@ def validar_par(padrao: Path, com_epg: Path, minimo: int = 1) -> list[str]:
     return erros
 
 
+def validar_internacional() -> tuple[list[str], int, int]:
+    """Valida a área separada de outras línguas usando o índice dados/internacional.json."""
+    erros: list[str] = []
+    total_listas = total_canais = 0
+    if not INDICE_INTL.is_file():
+        return (["dados/internacional.json não existe"], 0, 0)
+    try:
+        indice = json.loads(INDICE_INTL.read_text(encoding="utf-8"))
+    except (OSError, ValueError) as exc:
+        return ([f"dados/internacional.json inválido: {exc}"], 0, 0)
+
+    idiomas = indice.get("idiomas") or []
+    if not idiomas:
+        erros.append("dados/internacional.json: nenhum idioma")
+    vistos: set[Path] = set()
+    for lang in idiomas:
+        lang_nome = lang.get("nome", "")
+        lang_slug = lang.get("slug", "")
+        if not lang_nome or not lang_slug:
+            erros.append("dados/internacional.json: idioma sem nome/slug")
+            continue
+        if lang.get("total_listas") != len(lang.get("paises") or []):
+            erros.append(f"dados/internacional.json: total_listas inconsistente em {lang_nome}")
+        soma_lang = 0
+        for pais in lang.get("paises") or []:
+            rel = pais.get("caminho", "")
+            caminho = ROOT / rel
+            if caminho in vistos:
+                erros.append(f"dados/internacional.json: lista repetida {rel}")
+                continue
+            vistos.add(caminho)
+            if caminho.parent != INTERNACIONAL / lang_slug:
+                erros.append(f"{rel}: fora da pasta do idioma {lang_slug}")
+            if caminho.name != f"{lang_slug}-{pais.get('slug')}.m3u":
+                erros.append(f"{rel}: nome de arquivo fora do padrão")
+            erros += validar_lista(caminho, 1, proibir_epg=True)
+            if not caminho.is_file():
+                continue
+            entradas = m.parse_m3u_file(caminho)
+            if len(entradas) != pais.get("canais"):
+                erros.append(f"{rel}: índice diz {pais.get('canais')} canais, arquivo tem {len(entradas)}")
+            esperado_grupo = f"{lang_nome} · {pais.get('nome')}"
+            pub = com = 0
+            for e in entradas:
+                if e.get("idioma") != lang_nome:
+                    erros.append(f"{rel}: entrada sem idioma={lang_nome} ({e.name})")
+                if e.get("pais") != pais.get("nome"):
+                    erros.append(f"{rel}: entrada sem pais={pais.get('nome')} ({e.name})")
+                if e.get("group-title") != esperado_grupo:
+                    erros.append(f"{rel}: group-title inesperado em {e.name} ({e.get('group-title')})")
+                tipo = e.get("tipo")
+                if tipo == "publico":
+                    pub += 1
+                elif tipo == "comunitario":
+                    com += 1
+                else:
+                    erros.append(f"{rel}: tipo de fonte inválido/ausente em {e.name} ({tipo})")
+                if not e.get("fonte"):
+                    erros.append(f"{rel}: entrada sem fonte ({e.name})")
+                if not e.url.lower().startswith(("http://", "https://")):
+                    erros.append(f"{rel}: URL inválida em {e.name}")
+            if pub != pais.get("publicos") or com != pais.get("comunitarios"):
+                erros.append(f"{rel}: contagem de tipos diverge do índice")
+            soma_lang += len(entradas)
+            total_listas += 1
+            total_canais += len(entradas)
+        if lang.get("total_canais") != soma_lang:
+            erros.append(f"dados/internacional.json: total_canais inconsistente em {lang_nome}")
+
+    if indice.get("total_listas") != total_listas:
+        erros.append("dados/internacional.json: total_listas geral inconsistente")
+    if indice.get("total_canais") != total_canais:
+        erros.append("dados/internacional.json: total_canais geral inconsistente")
+
+    if INTERNACIONAL.is_dir():
+        no_disco = {p.resolve() for p in INTERNACIONAL.rglob("*.m3u")}
+        esperados = {p.resolve() for p in vistos if p.is_file()}
+        for p in sorted(no_disco - esperados):
+            erros.append(f"{p.relative_to(ROOT)}: lista internacional sem registro no índice")
+        for p in sorted(esperados - no_disco):
+            erros.append(f"{p.relative_to(ROOT)}: lista do índice ausente no disco")
+        for p in list(INTERNACIONAL.iterdir()) if INTERNACIONAL.is_dir() else []:
+            if not p.is_dir():
+                erros.append(f"listas-prontas/internacional/{p.name}: arquivo inesperado na raiz")
+    return erros, total_listas, total_canais
+
+
 def main() -> int:
     erros: list[str] = []
 
@@ -131,6 +222,17 @@ def main() -> int:
                     erros.append(f"listas.json: {item.get('arquivo')} sem url_com_epg_raw")
                 if not item.get("url_raw"):
                     erros.append(f"listas.json: {item.get('arquivo')} sem url_raw")
+        intl = dados.get("listas_internacionais")
+        if not intl or not intl.get("idiomas"):
+            erros.append("listas.json: campo listas_internacionais ausente/vazio")
+        else:
+            faltando_url = 0
+            for lang in intl.get("idiomas", []):
+                for pais in lang.get("paises", []):
+                    if not pais.get("url_raw"):
+                        faltando_url += 1
+            if faltando_url:
+                erros.append(f"listas.json: {faltando_url} listas internacionais sem url_raw")
     except (OSError, ValueError) as exc:
         erros.append(f"listas.json inválido: {exc}")
 
@@ -143,6 +245,11 @@ def main() -> int:
             erros.append("index.html não contém o link do EPG")
         if "Lista Completa" not in html:
             erros.append("index.html não menciona a Lista Completa")
+        if "Outras línguas" not in html or 'id="internacional"' not in html:
+            erros.append("index.html não tem a seção de outras línguas")
+
+    erros_intl, n_intl_listas, n_intl_canais = validar_internacional()
+    erros += erros_intl
 
     if erros:
         print("VALIDAÇÃO FALHOU:")
@@ -153,6 +260,7 @@ def main() -> int:
         return 1
     total = sum(len(m.parse_m3u_file(LISTAS / n)) for n in MINIMOS)
     print(f"OK: validação passou ({len(MINIMOS)} listas principais, {len(categorias)} categorias, {total} entradas principais; padrão sem EPG + com-epg conferem)")
+    print(f"OK: área internacional validada ({n_intl_listas} listas, {n_intl_canais} canais; sem EPG, classificadas por idioma/país/tipo)")
     return 0
 
 

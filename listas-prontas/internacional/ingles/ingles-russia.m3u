@@ -1,0 +1,25 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="DanceHits80.ru@SD" tvg-name="DanceHits80" group-title="Inglês · Rússia" tvg-language="English" tvg-country="RU" idioma="Inglês" pais="Rússia" tipo="comunitario" fonte="nexonic",DanceHits80
+http://dancehits80.denvs.ru:8080/index.m3u8
+#EXTINF:-1 tvg-id="MMATVcom.ru@SD" tvg-name="MMA-TV.com" tvg-logo="https://i.imgur.com/QhdxNsB.png" group-title="Inglês · Rússia" tvg-language="English" tvg-country="RU" idioma="Inglês" pais="Rússia" tipo="comunitario" fonte="nexonic",MMA-TV.com
+https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8
+#EXTINF:-1 tvg-id="A1.ru@SD" tvg-name="A1" tvg-logo="https://i.imgur.com/2pAHdAi.png" group-title="Inglês · Rússia" tvg-language="English" tvg-country="RU" idioma="Inglês" pais="Rússia" tipo="comunitario" fonte="iptv-org",A1
+http://58.147.140.106:8000/play/a0ji/index.m3u8
+#EXTINF:-1 tvg-id="EnglishClass.ru@SD" tvg-name="English Class" tvg-logo="https://i.imgur.com/gst7wW7.png" group-title="Inglês · Rússia" tvg-language="English" tvg-country="RU" idioma="Inglês" pais="Rússia" tipo="comunitario" fonte="iptv-org",English Class
+http://31.148.48.15/English_club_TV_HD/index.m3u8
+#EXTINF:-1 tvg-id="FashionLifeStyle.ru@SD" tvg-name="Fashion&LifeStyle" tvg-logo="https://i.imgur.com/ETmpllL.png" group-title="Inglês · Rússia" tvg-language="English" tvg-country="RU" idioma="Inglês" pais="Rússia" tipo="comunitario" fonte="iptv-org",Fashion&LifeStyle
+http://31.148.48.15/Fashion_One_HD/index.m3u8
+#EXTINF:-1 tvg-id="NVKSakha.ru@SD" tvg-name="NVK Sakha" tvg-logo="https://i.imgur.com/LwXNUhf.png" group-title="Inglês · Rússia" tvg-language="English" tvg-country="RU" idioma="Inglês" pais="Rússia" tipo="comunitario" fonte="iptv-org",NVK Sakha
+https://live-saha.cdnvideo.ru/saha/saha/playlist.m3u8
+#EXTINF:-1 tvg-id="Okhotairybalka.ru@SD" tvg-name="Okhota i rybalka" tvg-logo="https://i.imgur.com/nZwBaeW.png" group-title="Inglês · Rússia" tvg-language="English" tvg-country="RU" idioma="Inglês" pais="Rússia" tipo="comunitario" fonte="iptv-org",Okhota i rybalka
+http://185.121.1.163:8083/OhotaRybalka/index.m3u8
+#EXTINF:-1 tvg-id="RT.ru@SD" tvg-name="RT" tvg-logo="https://dtil.tmsimg.com/assets/s142401_ld_h15_aa.png?lock=720x540" group-title="Inglês · Rússia" tvg-language="English" tvg-country="RU" idioma="Inglês" pais="Rússia" tipo="comunitario" fonte="iptv-org",RT
+http://212.5.144.156:8080/rt/index.m3u8
+#EXTINF:-1 tvg-id="RT.ru@HD" tvg-name="RT HD" tvg-logo="https://dtil.tmsimg.com/assets/s142401_ld_h15_aa.png?lock=720x540" group-title="Inglês · Rússia" tvg-language="English" tvg-country="RU" idioma="Inglês" pais="Rússia" tipo="comunitario" fonte="iptv-org",RT HD
+http://31.148.48.15/RT_HD/index.m3u8
+#EXTINF:-1 tvg-id="RTDocumentary.ru@English" tvg-name="RT Documentary" tvg-logo="https://i.imgur.com/aeu5zIC.png" group-title="Inglês · Rússia" tvg-language="English" tvg-country="RU" idioma="Inglês" pais="Rússia" tipo="comunitario" fonte="iptv-org",RT Documentary
+https://rt-rtd.rttv.com/dvr/rtdoc/playlist.m3u8
+#EXTINF:-1 tvg-id="RTGTV.ru@SD" tvg-name="RTG TV" tvg-logo="https://i.imgur.com/ZMKPAho.png" group-title="Inglês · Rússia" tvg-language="English" tvg-country="RU" idioma="Inglês" pais="Rússia" tipo="comunitario" fonte="iptv-org",RTG TV
+http://31.148.48.15/RTG_HD/index.m3u8
+#EXTINF:-1 tvg-id="RTRPlaneta.ru@US" tvg-name="RTR-Planeta US" tvg-logo="https://i.imgur.com/0YEahxs.png" group-title="Inglês · Rússia" tvg-language="English" tvg-country="RU" idioma="Inglês" pais="Rússia" tipo="comunitario" fonte="iptv-org",RTR-Planeta US
+https://stream.smotrim.ru/hls/planeta_rtr_usa/playlist.m3u8?entity=channel&id=513&sign=3ac5d8e2db71ef7fc3d4becbff7512d8

@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="BrianTV.la@SD" tvg-name="Brian TV" tvg-logo="https://i.imgur.com/zG1WNgU.jpg" group-title="Vietnamita · Laos" tvg-language="Vietnamese" tvg-country="LA" idioma="Vietnamita" pais="Laos" tipo="comunitario" fonte="nexonic",Brian TV
+https://livefta.malimarcdn.com/ftaedge00/briantv.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="ISTV.la@SD" tvg-name="ISTV" tvg-logo="https://i.imgur.com/TGAKFcV.jpg" group-title="Vietnamita · Laos" tvg-language="Vietnamese" tvg-country="LA" idioma="Vietnamita" pais="Laos" tipo="comunitario" fonte="nexonic",ISTV
+https://livefta.malimarcdn.com/ftaedge00/ichannel.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="OhMuangLaoTV.la@SD" tvg-name="Oh Muang Lao TV" tvg-logo="https://i.imgur.com/SdB3Vyr.jpg" group-title="Vietnamita · Laos" tvg-language="Vietnamese" tvg-country="LA" idioma="Vietnamita" pais="Laos" tipo="comunitario" fonte="nexonic",Oh Muang Lao TV
+https://livefta.malimarcdn.com/ftaedge00/ohmuanglao.stream/playlist.m3u8

@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="EuronewsRussian.fr@SD" tvg-name="Euronews Russian" group-title="Russo · França" tvg-language="Russian" tvg-country="FR" idioma="Russo" pais="França" tipo="comunitario" fonte="nexonic",Euronews Russian
+https://cdn-euronews.akamaized.net/live/eds/euronews-ru/25071/index.m3u8
+#EXTINF:-1 tvg-id="ChassePeche.fr@SD" tvg-name="Chasse & Peche (540p)" tvg-logo="https://i.imgur.com/ZIS2ZQ1.png" group-title="Russo · França" tvg-language="Russian" tvg-country="FR" idioma="Russo" pais="França" tipo="comunitario" fonte="iptv-org",Chasse & Peche (540p)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/chasse_et_peche/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="MyZenTV.fr@SD" tvg-name="MyZen TV" tvg-logo="https://i.imgur.com/fIi8o0C.png" group-title="Russo · França" tvg-language="Russian" tvg-country="FR" idioma="Russo" pais="França" tipo="comunitario" fonte="iptv-org",MyZen TV
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/myzen_tv/live.livx/playlist.m3u8

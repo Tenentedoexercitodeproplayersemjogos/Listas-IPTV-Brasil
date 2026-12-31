@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="LuxembourgGlobalRadioTV.lu@HD" tvg-name="Luxembourg Global Radio TV" group-title="Inglês · Luxemburgo" tvg-language="English" tvg-country="LU" idioma="Inglês" pais="Luxemburgo" tipo="comunitario" fonte="nexonic",Luxembourg Global Radio TV
+https://stream.globalradio.lu/lgr/index.m3u8
+#EXTINF:-1 tvg-id="TodayRadio.lu@SD" tvg-name="Today Radio" group-title="Inglês · Luxemburgo" tvg-language="English" tvg-country="LU" idioma="Inglês" pais="Luxemburgo" tipo="comunitario" fonte="nexonic",Today Radio
+https://stream.rtl.lu/data/live/tele/rtltodayradio/playlist.m3u8
+#EXTINF:-1 tvg-id="LuxeTV.lu@SD" tvg-name="Luxe TV" tvg-logo="https://i.imgur.com/24ehonx.png" group-title="Inglês · Luxemburgo" tvg-language="English" tvg-country="LU" idioma="Inglês" pais="Luxemburgo" tipo="comunitario" fonte="iptv-org",Luxe TV
+http://103.154.3.101:5001/live/1736.m3u8

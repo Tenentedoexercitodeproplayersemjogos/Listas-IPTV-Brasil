@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="AL24News.dz@SD" tvg-name="AL24 News" tvg-logo="https://i.imgur.com/vyVEXYL.png" group-title="Inglês · Argélia" tvg-language="English" tvg-country="DZ" idioma="Inglês" pais="Argélia" tipo="comunitario" fonte="nexonic",AL24 News
+https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_240p/chunks.m3u8
+#EXTINF:-1 tvg-id="TV2.dz@SD" tvg-name="TV2 (Algeria)" tvg-logo="https://i.imgur.com/VEb631f.png" group-title="Inglês · Argélia" tvg-language="English" tvg-country="DZ" idioma="Inglês" pais="Argélia" tipo="comunitario" fonte="iptv-org",TV2 (Algeria)
+http://185.9.2.18/chid_347/index.m3u8

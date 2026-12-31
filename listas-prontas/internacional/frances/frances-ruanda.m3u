@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="KC2.rw@SD" tvg-name="KC2" tvg-logo="https://i.imgur.com/PsYPzNc.png" group-title="Francês · Ruanda" tvg-language="French" tvg-country="RW" idioma="Francês" pais="Ruanda" tipo="comunitario" fonte="nexonic",KC2
+https://5c46fa289c89f.streamlock.net/kc2/kc2/chunklist.m3u8
+#EXTINF:-1 tvg-id="RwandaTV.rw@SD" tvg-name="Rwanda TV" tvg-logo="https://i.imgur.com/4nbGvxW.png" group-title="Francês · Ruanda" tvg-language="French" tvg-country="RW" idioma="Francês" pais="Ruanda" tipo="comunitario" fonte="nexonic",Rwanda TV
+https://5c46fa289c89f.streamlock.net/rtv25/rtv/playlist.m3u8

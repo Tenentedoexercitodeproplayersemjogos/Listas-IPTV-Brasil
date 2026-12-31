@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="NATTV.us@SD" tvg-name="NAT TV" tvg-logo="https://i.imgur.com/a7tNaD5.png" group-title="Tailandês · Estados Unidos" tvg-language="Thai" tvg-country="US" idioma="Tailandês" pais="Estados Unidos" tipo="comunitario" fonte="nexonic",NAT TV
+https://livefta.malimarcdn.com/ftaedge00/nat.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="GlobalBuddhistNetwork.us@SD" tvg-name="Global Buddhist Network" tvg-logo="https://i.imgur.com/fU0ZhKD.png" group-title="Tailandês · Estados Unidos" tvg-language="Thai" tvg-country="US" idioma="Tailandês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Global Buddhist Network
+https://github.com/BellezaEmporium/IPTV_Exception/raw/master/channels/us/gbnus.m3u8

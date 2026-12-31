@@ -1,0 +1,15 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="BabyFirst.us@US" tvg-name="BabyFirst" tvg-logo="https://i.imgur.com/WxLHBwu.png" group-title="Alemão · Estados Unidos" tvg-language="German" tvg-country="US" idioma="Alemão" pais="Estados Unidos" tipo="comunitario" fonte="nexonic",BabyFirst
+https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
+#EXTINF:-1 tvg-id="Strongman.us@Germany" tvg-name="Strongman" tvg-logo="https://i.imgur.com/bVQBF6R.png" group-title="Alemão · Estados Unidos" tvg-language="German" tvg-country="US" idioma="Alemão" pais="Estados Unidos" tipo="comunitario" fonte="nexonic",Strongman
+https://rightsboosterltd-scl-2-eu.rakuten.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ChaosCity.us@Germany" tvg-name="Chaos City" tvg-logo="https://i.imgur.com/1UZNdRH.png" group-title="Alemão · Estados Unidos" tvg-language="German" tvg-country="US" idioma="Alemão" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Chaos City
+https://jmp2.uk/plu-60afbad343e3840007164348.m3u8
+#EXTINF:-1 tvg-id="IcePilots.us@Germany" tvg-name="Ice Pilots" tvg-logo="https://i.imgur.com/F8GBYq3.png" group-title="Alemão · Estados Unidos" tvg-language="German" tvg-country="US" idioma="Alemão" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Ice Pilots
+https://jmp2.uk/plu-5ce40f42ba7f7f5ea9518fe1.m3u8
+#EXTINF:-1 tvg-id="Moviedome.us@Germany" tvg-name="Moviedome" tvg-logo="https://i.imgur.com/8c54ycg.png" group-title="Alemão · Estados Unidos" tvg-language="German" tvg-country="US" idioma="Alemão" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Moviedome
+https://jmp2.uk/plu-615c1e5ce3039400070a0547.m3u8
+#EXTINF:-1 tvg-id="Naruto.us@Germany" tvg-name="Naruto Germany" tvg-logo="https://i.imgur.com/M8X3Kvc.png" group-title="Alemão · Estados Unidos" tvg-language="German" tvg-country="US" idioma="Alemão" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Naruto Germany
+https://jmp2.uk/plu-65d5fc39a25d5e00082895c4.m3u8
+#EXTINF:-1 tvg-id="WorldPokerTour.us@Germany" tvg-name="World Poker Tour Germany" tvg-logo="https://i.imgur.com/98kLMjj.png" group-title="Alemão · Estados Unidos" tvg-language="German" tvg-country="US" idioma="Alemão" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",World Poker Tour Germany
+https://jmp2.uk/plu-5ad9b7aae738977e2c312132.m3u8

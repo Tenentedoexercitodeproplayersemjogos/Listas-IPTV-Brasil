@@ -1,0 +1,11 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="YachtingTV.cz@SD" tvg-name="Yachting TV" tvg-logo="https://i.imgur.com/YxO60B1.png" group-title="Inglês · República Tcheca" tvg-language="English" tvg-country="CZ" idioma="Inglês" pais="República Tcheca" tipo="comunitario" fonte="nexonic",Yachting TV
+https://streams2.sofast.tv/vglive-sk-461164/index.m3u8
+#EXTINF:-1 tvg-id="MinimaxCEE.cz@SD" tvg-name="Minimax CEE" tvg-logo="https://i.imgur.com/WWOlm1x.png" group-title="Inglês · República Tcheca" tvg-language="English" tvg-country="CZ" idioma="Inglês" pais="República Tcheca" tipo="comunitario" fonte="iptv-org",Minimax CEE
+http://88.212.15.50/live/test_minimax/playlist.m3u8
+#EXTINF:-1 tvg-id="MusicBoxClassic.cz@SD" tvg-name="Music Box Classic" tvg-logo="https://musicboxclassic.com/music_box_classic_logo.png" group-title="Inglês · República Tcheca" tvg-language="English" tvg-country="CZ" idioma="Inglês" pais="República Tcheca" tipo="comunitario" fonte="iptv-org",Music Box Classic
+http://88.212.15.50/live/mb_classic/index.m3u8
+#EXTINF:-1 tvg-id="MusicBoxDance.cz@SD" tvg-name="Music Box Dance" tvg-logo="https://musicboxdance.com/music_box_dance_logo.png" group-title="Inglês · República Tcheca" tvg-language="English" tvg-country="CZ" idioma="Inglês" pais="República Tcheca" tipo="comunitario" fonte="iptv-org",Music Box Dance
+http://88.212.15.50/live/mb_dance/index.m3u8
+#EXTINF:-1 tvg-id="MusicBoxHits.cz@SD" tvg-name="Music Box Hits" tvg-logo="https://musicboxhits.com/music_box_hits_logo.png" group-title="Inglês · República Tcheca" tvg-language="English" tvg-country="CZ" idioma="Inglês" pais="República Tcheca" tipo="comunitario" fonte="iptv-org",Music Box Hits
+http://88.212.15.50/live/mb_hits/index.m3u8

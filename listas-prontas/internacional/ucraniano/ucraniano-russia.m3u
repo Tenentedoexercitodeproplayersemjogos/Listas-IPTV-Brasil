@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="ZaTV.ru@SD" tvg-name="Za! TV" tvg-logo="https://i.imgur.com/pVPTl8J.png" group-title="Ucraniano · Rússia" tvg-language="Ukrainian" tvg-country="RU" idioma="Ucraniano" pais="Rússia" tipo="comunitario" fonte="nexonic",Za! TV
+https://streaming.televizor-24-tochka.ru/live/25.m3u8
+#EXTINF:-1 tvg-id="MuzykaPervogo.ru@SD" tvg-name="Muzyka Pervogo" tvg-logo="https://i.imgur.com/U0vKj3P.png" group-title="Ucraniano · Rússia" tvg-language="Ukrainian" tvg-country="RU" idioma="Ucraniano" pais="Rússia" tipo="comunitario" fonte="iptv-org",Muzyka Pervogo
+http://88.212.15.50/live/test_muzyka_pervogo/playlist.m3u8

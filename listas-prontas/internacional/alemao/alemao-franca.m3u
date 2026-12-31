@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="EuronewsGerman.fr@SD" tvg-name="Euronews Deutsch" group-title="Alemão · França" tvg-language="German" tvg-country="FR" idioma="Alemão" pais="França" tipo="comunitario" fonte="nexonic",Euronews Deutsch
+https://cdn-euronews.akamaized.net/live/eds/euronews-de/25027/index.m3u8
+#EXTINF:-1 tvg-id="EuronewsGerman.fr@SD" tvg-name="Euronews German" tvg-logo="https://staticcyl.euronews.com/wp-content/uploads/2023/03/Logo_Euronews_white-on-neon_german_RGB.png" group-title="Alemão · França" tvg-language="German" tvg-country="FR" idioma="Alemão" pais="França" tipo="comunitario" fonte="iptv-org",Euronews German
+https://jmp2.uk/plu-6639d7d4b18d700008da5316.m3u8

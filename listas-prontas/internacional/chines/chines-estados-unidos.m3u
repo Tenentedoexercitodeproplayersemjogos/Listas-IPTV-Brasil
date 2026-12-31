@@ -1,0 +1,25 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="NTDTVAsiaPacific.us@SD" tvg-name="NTD TV Asia-Pacific" group-title="Chinês · Estados Unidos" tvg-language="Chinese" tvg-country="US" idioma="Chinês" pais="Estados Unidos" tipo="comunitario" fonte="nexonic",NTD TV Asia-Pacific
+https://live.ntdtv.com/aplive200/playlist.m3u8
+#EXTINF:-1 tvg-id="NTDTVCanada.us@East" tvg-name="NTD TV Canada" group-title="Chinês · Estados Unidos" tvg-language="Chinese" tvg-country="US" idioma="Chinês" pais="Estados Unidos" tipo="comunitario" fonte="nexonic",NTD TV Canada
+https://live.ntdtv.com/mllive860/playlist.m3u8
+#EXTINF:-1 tvg-id="NTDTVChina.us@SD" tvg-name="NTD TV China" group-title="Chinês · Estados Unidos" tvg-language="Chinese" tvg-country="US" idioma="Chinês" pais="Estados Unidos" tipo="comunitario" fonte="nexonic",NTD TV China
+https://live.ntdtv.com/cnlive900/playlist.m3u8
+#EXTINF:-1 tvg-id="ABNChina.us@SD" tvg-name="ABN China" tvg-logo="https://i.imgur.com/zagVLQH.png" group-title="Chinês · Estados Unidos" tvg-language="Chinese" tvg-country="US" idioma="Chinês" pais="Estados Unidos" tipo="comunitario" fonte="nexonic",ABN China
+https://mediaserver.abnvideos.com/streams/abnchina.m3u8
+#EXTINF:-1 tvg-id="BabyFirst.us@US" tvg-name="BabyFirst" tvg-logo="https://i.imgur.com/WxLHBwu.png" group-title="Chinês · Estados Unidos" tvg-language="Chinese" tvg-country="US" idioma="Chinês" pais="Estados Unidos" tipo="comunitario" fonte="nexonic",BabyFirst
+https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
+#EXTINF:-1 tvg-id="GuangdongTVAmerica.us@SD" tvg-name="Guangdong TV America" tvg-logo="https://i.imgur.com/7J4qGjA.png" group-title="Chinês · Estados Unidos" tvg-language="Chinese" tvg-country="US" idioma="Chinês" pais="Estados Unidos" tipo="comunitario" fonte="nexonic",Guangdong TV America
+https://h5cul1yar48um3t.wcetv.com/hls/gdtv.m3u8
+#EXTINF:-1 tvg-id="NTDTV.us@East" tvg-name="NTD TV" tvg-logo="https://i.imgur.com/QtFM5Oo.png" group-title="Chinês · Estados Unidos" tvg-language="Chinese" tvg-country="US" idioma="Chinês" pais="Estados Unidos" tipo="comunitario" fonte="nexonic",NTD TV
+https://ntd02.akamaized.net/HD-NY/index.m3u8
+#EXTINF:-1 tvg-id="NTDTV.us@West" tvg-name="NTD TV (West)" tvg-logo="https://i.imgur.com/QtFM5Oo.png" group-title="Chinês · Estados Unidos" tvg-language="Chinese" tvg-country="US" idioma="Chinês" pais="Estados Unidos" tipo="comunitario" fonte="nexonic",NTD TV (West)
+https://ntd02.akamaized.net/HD-LA/index.m3u8
+#EXTINF:-1 tvg-id="WCETVDigitalChannel318.us@SD" tvg-name="WCETV Digital Channel 31.8" tvg-logo="https://i.imgur.com/l0UO27k.png" group-title="Chinês · Estados Unidos" tvg-language="Chinese" tvg-country="US" idioma="Chinês" pais="Estados Unidos" tipo="comunitario" fonte="nexonic",WCETV Digital Channel 31.8
+https://h5cul1yar48um3t.wcetv.com/hls/wcetv318.m3u8
+#EXTINF:-1 tvg-id="CreaTVChannel15.us@SD" tvg-name="CreaTV Channel 15" tvg-logo="https://i.imgur.com/Lwzio0H.png" group-title="Chinês · Estados Unidos" tvg-language="Chinese" tvg-country="US" idioma="Chinês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",CreaTV Channel 15
+https://reflect-creatv.cablecast.tv/live-13/live/stream-1/live.m3u8
+#EXTINF:-1 tvg-id="LLBNTVChinese.us@SD" tvg-name="LLBN TV Chinese" tvg-logo="https://i.imgur.com/C0jUDMn.png" group-title="Chinês · Estados Unidos" tvg-language="Chinese" tvg-country="US" idioma="Chinês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",LLBN TV Chinese
+https://brightstar-chinese-pull-secure.akamaized.net/brightstarchinese/stream.m3u8
+#EXTINF:-1 tvg-id="NTDTVCanada.us@West" tvg-name="NTD TV Canada West" tvg-logo="https://i.imgur.com/iyFXcDy.png" group-title="Chinês · Estados Unidos" tvg-language="Chinese" tvg-country="US" idioma="Chinês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",NTD TV Canada West
+https://live.ntdtv.com/cwlive220/playlist.m3u8

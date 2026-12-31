@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="ArubaTV.aw@SD" tvg-name="Aruba.TV" tvg-logo="https://i.imgur.com/9fWY09U.png" group-title="Espanhol · Aruba" tvg-language="Spanish" tvg-country="AW" idioma="Espanhol" pais="Aruba" tipo="comunitario" fonte="nexonic",Aruba.TV
+https://cdn01.setar.aw/Canal49/canal49/playlist.m3u8
+#EXTINF:-1 tvg-id="Telearuba.aw@SD" tvg-name="Telearuba" tvg-logo="https://i.imgur.com/PY3P0aM.png" group-title="Espanhol · Aruba" tvg-language="Spanish" tvg-country="AW" idioma="Espanhol" pais="Aruba" tipo="comunitario" fonte="nexonic",Telearuba
+https://cdn01.setar.aw/Telearuba/telearuba/playlist.m3u8

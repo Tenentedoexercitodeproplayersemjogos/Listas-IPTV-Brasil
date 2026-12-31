@@ -1,0 +1,38 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="INFAST.nl@SD" tvg-name="INFAST" tvg-logo="https://cdn.uc.assets.prezly.com/1b9c9500-cb43-449b-9eb6-9579640ec904/InFast_portrait-red.png" group-title="Inglês · Países Baixos" tvg-language="English" tvg-country="NL" idioma="Inglês" pais="Países Baixos" tipo="comunitario" fonte="nexonic",INFAST
+https://lifestyle-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="INTRAVEL.nl@Philippines" tvg-name="INTRAVEL" tvg-logo="https://cdn.uc.assets.prezly.com/394f887e-bb39-4228-b126-93914e375b13/-/preview/2000x2000/-/resize/1600/INTRAVEL_PortraitColor.png" group-title="Inglês · Países Baixos" tvg-language="English" tvg-country="NL" idioma="Inglês" pais="Países Baixos" tipo="comunitario" fonte="nexonic",INTRAVEL
+https://amg00861-terncloud-amg00861c10-samsung-gb-2298.playouts.now.amagi.tv/playlist/amg00861-terninternationalfast-intravelsamsunguk-samsunggb/playlist.m3u8
+#EXTINF:-1 tvg-id="InTrouble.nl@SD" tvg-name="InTrouble" tvg-logo="https://cdn.uc.assets.prezly.com/28ebc4a6-cfda-4bb1-9b9c-14e2c3da67a8/InTrouble_portraitOrange.png" group-title="Inglês · Países Baixos" tvg-language="English" tvg-country="NL" idioma="Inglês" pais="Países Baixos" tipo="comunitario" fonte="nexonic",InTrouble
+https://amg00861-amg00861c6-stirr-us-8229.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="INWILD.nl@SD" tvg-name="INWILD" tvg-logo="https://cdn.uc.assets.prezly.com/92770c71-9d6f-400f-8311-38e9cfec52c2/InWild_landscape-green.png" group-title="Inglês · Países Baixos" tvg-language="English" tvg-country="NL" idioma="Inglês" pais="Países Baixos" tipo="comunitario" fonte="nexonic",INWILD
+https://amg00861-terninternation-inwild-samsunguk-w5wic.amagi.tv/playlist/amg00861-terninternation-inwild-samsunguk/playlist.m3u8
+#EXTINF:-1 tvg-id="InWonder.nl@SD" tvg-name="InWonder" tvg-logo="https://cdn.uc.assets.prezly.com/1e0b2617-b145-4489-9d63-ba8438489f26/InWonder_portrait-black.png" group-title="Inglês · Países Baixos" tvg-language="English" tvg-country="NL" idioma="Inglês" pais="Países Baixos" tipo="comunitario" fonte="nexonic",InWonder
+https://amg00861-terninternation-inwonderushd-samsungus-gqtpa.amagi.tv/playlist/amg00861-terninternation-inwonderushd-samsungus/playlist.m3u8
+#EXTINF:-1 tvg-id="360TuneBox.nl@SD" tvg-name="360TuneBox" tvg-logo="https://i.imgur.com/1Fyezng.png" group-title="Inglês · Países Baixos" tvg-language="English" tvg-country="NL" idioma="Inglês" pais="Países Baixos" tipo="comunitario" fonte="iptv-org",360TuneBox
+https://dash3.antik.sk/live/test_360_tunebox_medium_atk/playlist.m3u8
+#EXTINF:-1 tvg-id="BTLTV.nl@SD" tvg-name="BTL TV (Netherlands)" tvg-logo="https://yt3.googleusercontent.com/ytc/APkrFKZYgQTsDhkbaqmPRCPZIf0UgZqF1wa6aG2eo8ti=s176-c-k-c0x00ffffff-no-rj-mo" group-title="Inglês · Países Baixos" tvg-language="English" tvg-country="NL" idioma="Inglês" pais="Países Baixos" tipo="comunitario" fonte="iptv-org",BTL TV (Netherlands)
+https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8
+#EXTINF:-1 tvg-id="DocuBox.nl@SD" tvg-name="DocuBox" tvg-logo="https://i.imgur.com/pX4U9OG.png" group-title="Inglês · Países Baixos" tvg-language="English" tvg-country="NL" idioma="Inglês" pais="Países Baixos" tipo="comunitario" fonte="iptv-org",DocuBox
+https://dash3.antik.sk/live/test_docubox_medium_atk/playlist.m3u8
+#EXTINF:-1 tvg-id="FashionBox.nl@SD" tvg-name="FashionBox" tvg-logo="https://i.imgur.com/Taqj4yi.png" group-title="Inglês · Países Baixos" tvg-language="English" tvg-country="NL" idioma="Inglês" pais="Países Baixos" tipo="comunitario" fonte="iptv-org",FashionBox
+https://dash2.antik.sk/live/test_fashionbox_medium_atk/playlist.m3u8
+#EXTINF:-1 tvg-id="FastFunBox.nl@SD" tvg-name="Fast&FunBox" tvg-logo="https://i.imgur.com/a9ZtP17.png" group-title="Inglês · Países Baixos" tvg-language="English" tvg-country="NL" idioma="Inglês" pais="Países Baixos" tipo="comunitario" fonte="iptv-org",Fast&FunBox
+https://dash3.antik.sk/live/test_fast_and_funbox_medium_atk/playlist.m3u8
+#EXTINF:-1 tvg-id="FightBox.nl@SD" tvg-name="FightBox" tvg-logo="https://i.imgur.com/mRsnztA.png" group-title="Inglês · Países Baixos" tvg-language="English" tvg-country="NL" idioma="Inglês" pais="Países Baixos" tipo="comunitario" fonte="iptv-org",FightBox
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
+https://webtvstream.bhtelecom.ba/fightbox.m3u8
+#EXTINF:-1 tvg-id="FightBox.nl@HD" tvg-name="FightBox HD" tvg-logo="https://i.imgur.com/mRsnztA.png" group-title="Inglês · Países Baixos" tvg-language="English" tvg-country="NL" idioma="Inglês" pais="Países Baixos" tipo="comunitario" fonte="iptv-org",FightBox HD
+https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8
+#EXTINF:-1 tvg-id="FunBoxUHD.nl@SD" tvg-name="FunBox UHD SD" tvg-logo="https://i.imgur.com/9FJct9o.png" group-title="Inglês · Países Baixos" tvg-language="English" tvg-country="NL" idioma="Inglês" pais="Países Baixos" tipo="comunitario" fonte="iptv-org",FunBox UHD SD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
+https://webtvstream.bhtelecom.ba/funbox.m3u8
+#EXTINF:-1 tvg-id="Gametoon.nl@SD" tvg-name="Gametoon" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/b/b6/Gametoon_HD_logo.png" group-title="Inglês · Países Baixos" tvg-language="English" tvg-country="NL" idioma="Inglês" pais="Países Baixos" tipo="comunitario" fonte="iptv-org",Gametoon
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+https://webtvstream.bhtelecom.ba/gametoon.m3u8
+#EXTINF:-1 tvg-id="HypeVisualRadio.nl@SD" tvg-name="Hype Visual Radio" tvg-logo="https://cdn.onlineradiobox.com/img/fblogo/1/97371.v21.png" group-title="Inglês · Países Baixos" tvg-language="English" tvg-country="NL" idioma="Inglês" pais="Países Baixos" tipo="comunitario" fonte="iptv-org",Hype Visual Radio
+https://streammix.alsolnet.com/hyperadio/live/playlist.m3u8
+#EXTINF:-1 tvg-id="RadioStaddenHaag.nl@SD" tvg-name="Radio Stad den Haag" tvg-logo="https://i.imgur.com/ANK36EQ.png" group-title="Inglês · Países Baixos" tvg-language="English" tvg-country="NL" idioma="Inglês" pais="Países Baixos" tipo="comunitario" fonte="iptv-org",Radio Stad den Haag
+https://rsdh.cloud-streams.com/rsdh/rsdh/playlist.m3u8
+#EXTINF:-1 tvg-id="Rararadio.nl@SD" tvg-name="Rararadio" tvg-logo="https://i.imgur.com/vTpfxUG.png" group-title="Inglês · Países Baixos" tvg-language="English" tvg-country="NL" idioma="Inglês" pais="Países Baixos" tipo="comunitario" fonte="iptv-org",Rararadio
+https://58c04fb1d143f.streamlock.net/rararadio/rararadio/playlist.m3u8

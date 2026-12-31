@@ -1,0 +1,9 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="ApnaPunjabTV.ca@SD" tvg-name="Apna Punjab TV" tvg-logo="https://i.imgur.com/IM4D8Wz.png" group-title="Hindi · Canadá" tvg-language="Hindi" tvg-country="CA" idioma="Hindi" pais="Canadá" tipo="comunitario" fonte="nexonic",Apna Punjab TV
+https://plus.gigabitcdn.net/live-stream/apna-punjab-H3sE/playlist.m3u8
+#EXTINF:-1 tvg-id="GurSikhSabhaTV.ca@SD" tvg-name="GurSikh Sabha TV" tvg-logo="https://i.imgur.com/2EKCtQm.png" group-title="Hindi · Canadá" tvg-language="Hindi" tvg-country="CA" idioma="Hindi" pais="Canadá" tipo="comunitario" fonte="nexonic",GurSikh Sabha TV
+http://cdn12.henico.net:8080/live/gsctv/index.m3u8
+#EXTINF:-1 tvg-id="HyderTV.ca@SD" tvg-name="Hyder TV" tvg-logo="https://i.imgur.com/reHjjRZ.png" group-title="Hindi · Canadá" tvg-language="Hindi" tvg-country="CA" idioma="Hindi" pais="Canadá" tipo="comunitario" fonte="nexonic",Hyder TV
+https://cdn.live247stream.com/hyder/tv/playlist.m3u8
+#EXTINF:-1 tvg-id="TAGTV.ca@SD" tvg-name="TAG TV" tvg-logo="https://i.imgur.com/4PA2adF.png" group-title="Hindi · Canadá" tvg-language="Hindi" tvg-country="CA" idioma="Hindi" pais="Canadá" tipo="comunitario" fonte="nexonic",TAG TV
+http://cdn11.live247stream.com/tag/tv/playlist.m3u8

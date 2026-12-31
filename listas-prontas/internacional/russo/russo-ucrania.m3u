@@ -1,0 +1,32 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="Simon.ua@SD" tvg-name="Simon" group-title="Russo · Ucrânia" tvg-language="Russian" tvg-country="UA" idioma="Russo" pais="Ucrânia" tipo="comunitario" fonte="nexonic",Simon
+https://hls.simon.ua/live-HD/live/playlist.m3u8
+#EXTINF:-1 tvg-id="RadaTV.ua@SD" tvg-name="Rada TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Rada_TV_%282021%29.svg/960px-Rada_TV_%282021%29.svg.png" group-title="Russo · Ucrânia" tvg-language="Russian" tvg-country="UA" idioma="Russo" pais="Ucrânia" tipo="comunitario" fonte="nexonic",Rada TV
+https://cdn15.live-tv.cloud/ua_infinitas_tv/rada-abr/playlist.m3u8
+#EXTINF:-1 tvg-id="100NEWS.ua@SD" tvg-name="100% NEWS" tvg-logo="https://i.imgur.com/bSXKdK5.png" group-title="Russo · Ucrânia" tvg-language="Russian" tvg-country="UA" idioma="Russo" pais="Ucrânia" tipo="comunitario" fonte="iptv-org",100% NEWS
+http://85.238.112.40:8810/hls_sec/239.33.16.32-.m3u8
+#EXTINF:-1 tvg-id="ATR.ua@SD" tvg-name="ATR" tvg-logo="https://i.imgur.com/lRJAXC7.png" group-title="Russo · Ucrânia" tvg-language="Russian" tvg-country="UA" idioma="Russo" pais="Ucrânia" tipo="comunitario" fonte="iptv-org",ATR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:97.0) Gecko/20100101 Firefox/97.0
+https://atr-live.cdn-01.cosmonova.net.ua/hls/atr_ua_hi/index.m3u8
+#EXTINF:-1 tvg-id="BlackSeaTV.ua@SD" tvg-name="Black Sea TV" tvg-logo="https://i.imgur.com/D8YJzHV.png" group-title="Russo · Ucrânia" tvg-language="Russian" tvg-country="UA" idioma="Russo" pais="Ucrânia" tipo="comunitario" fonte="iptv-org",Black Sea TV
+#EXTVLCOPT:http-user-agent=curl/8.16.0
+https://ext.cdn.nashnet.tv/228.0.0.136/index.m3u8
+#EXTINF:-1 tvg-id="Dacha.ua@SD" tvg-name="Dacha" tvg-logo="https://i.imgur.com/xq6p9BZ.png" group-title="Russo · Ucrânia" tvg-language="Russian" tvg-country="UA" idioma="Russo" pais="Ucrânia" tipo="comunitario" fonte="iptv-org",Dacha
+https://dash2.antik.sk/live/test_dacha_tv_atktv/playlist.m3u8
+#EXTINF:-1 tvg-id="FilmUADrama.ua@SD" tvg-name="FilmUADrama" tvg-logo="https://i.imgur.com/Hnwsh5d.png" group-title="Russo · Ucrânia" tvg-language="Russian" tvg-country="UA" idioma="Russo" pais="Ucrânia" tipo="comunitario" fonte="iptv-org",FilmUADrama
+https://dash2.antik.sk/live/test_film_drama_atktv/playlist.m3u8
+#EXTINF:-1 tvg-id="FREEDOM.ua@SD" tvg-name="FREEDOM" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/FreeDOMUAlogo.svg/960px-FreeDOMUAlogo.svg.png" group-title="Russo · Ucrânia" tvg-language="Russian" tvg-country="UA" idioma="Russo" pais="Ucrânia" tipo="comunitario" fonte="iptv-org",FREEDOM
+https://dash4.antik.sk/live/test_uatv/playlist.m3u8
+#EXTINF:-1 tvg-id="InterPlus.ua@HD" tvg-name="Inter+ HD" tvg-logo="https://i.imgur.com/Y392Hh4.png" group-title="Russo · Ucrânia" tvg-language="Russian" tvg-country="UA" idioma="Russo" pais="Ucrânia" tipo="comunitario" fonte="iptv-org",Inter+ HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://op-flashcon-digdayahd-1.dens.tv/h/h305/stream.m3u8
+#EXTINF:-1 tvg-id="Lugansk24.ua@SD" tvg-name="Lugansk 24" tvg-logo="https://i.imgur.com/AihoVc0.png" group-title="Russo · Ucrânia" tvg-language="Russian" tvg-country="UA" idioma="Russo" pais="Ucrânia" tipo="comunitario" fonte="iptv-org",Lugansk 24
+https://streaming.televizor-24-tochka.ru/live/29.m3u8
+#EXTINF:-1 tvg-id="NovosilkyTV.ua@SD" tvg-name="Novosilky TV" tvg-logo="https://i.postimg.cc/13kpSHfR/91d432dd-b9c5-40de-a711-7e8c7349abae.jpg" group-title="Russo · Ucrânia" tvg-language="Russian" tvg-country="UA" idioma="Russo" pais="Ucrânia" tipo="comunitario" fonte="iptv-org",Novosilky TV
+https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8
+#EXTINF:-1 tvg-id="ObshchestvennoeNezavisimoeTelevidenie.ua@SD" tvg-name="Obshchestvennoe Nezavisimoe Televidenie" tvg-logo="https://i.imgur.com/jFP50g2.png" group-title="Russo · Ucrânia" tvg-language="Russian" tvg-country="UA" idioma="Russo" pais="Ucrânia" tipo="comunitario" fonte="iptv-org",Obshchestvennoe Nezavisimoe Televidenie
+http://85.238.112.40:8810/hls_sec/239.33.75.33-.m3u8
+#EXTINF:-1 tvg-id="PervyygorodskoyOdessa.ua@SD" tvg-name="Pervyy gorodskoy. Odessa" tvg-logo="https://i.imgur.com/8qdc6aO.png" group-title="Russo · Ucrânia" tvg-language="Russian" tvg-country="UA" idioma="Russo" pais="Ucrânia" tipo="comunitario" fonte="iptv-org",Pervyy gorodskoy. Odessa
+http://91.194.79.46:8081/stream2/channel2/playlist.m3u8
+#EXTINF:-1 tvg-id="RAZ3International.ua@SD" tvg-name="RAZ 3 International" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bb/Raz_3_%282026%29.png" group-title="Russo · Ucrânia" tvg-language="Russian" tvg-country="UA" idioma="Russo" pais="Ucrânia" tipo="comunitario" fonte="iptv-org",RAZ 3 International
+https://dash2.antik.sk/live/kvartal_tv/playlist.m3u8

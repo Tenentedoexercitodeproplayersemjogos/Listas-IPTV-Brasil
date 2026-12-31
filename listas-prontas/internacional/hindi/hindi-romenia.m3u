@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="BollywoodClassic.ro@Romania" tvg-name="Bollywood Classic Romania" tvg-logo="https://i.imgur.com/ugPo6ca.png" group-title="Hindi · Romênia" tvg-language="Hindi" tvg-country="RO" idioma="Hindi" pais="Romênia" tipo="comunitario" fonte="iptv-org",Bollywood Classic Romania
+https://hls02ns.antenaplay.ro/hls/bollywood-sd/index.m3u8
+#EXTINF:-1 tvg-id="BollywoodHD.ro@Russia" tvg-name="Bollywood HD Russia" tvg-logo="https://i.imgur.com/scDKOLS.png" group-title="Hindi · Romênia" tvg-language="Hindi" tvg-country="RO" idioma="Hindi" pais="Romênia" tipo="comunitario" fonte="iptv-org",Bollywood HD Russia
+https://xykt-fix.github.io/cinerama_edge01/hls/BOLLYWOOD_RU/Movie009.m3u8

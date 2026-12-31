@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="CGTNArabic.cn@SD" tvg-name="CGTN Arabic" group-title="Árabe · China" tvg-language="Arabic" tvg-country="CN" idioma="Árabe" pais="China" tipo="comunitario" fonte="nexonic",CGTN Arabic
+https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8
+#EXTINF:-1 tvg-id="CloseUpChina.cn@SD" tvg-name="Close-Up China" tvg-logo="https://i.imgur.com/Erol9gj.png" group-title="Árabe · China" tvg-language="Arabic" tvg-country="CN" idioma="Árabe" pais="China" tipo="comunitario" fonte="nexonic",Close-Up China
+https://fastlive.cctvplus.com/out/v1/8b4721e0e55f41c0b6dc1f62a79f4a2d/index.m3u8

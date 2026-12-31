@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="StingrayClassica.ca@SD" tvg-name="Stingray Classica" group-title="Espanhol · Canadá" tvg-language="Spanish" tvg-country="CA" idioma="Espanhol" pais="Canadá" tipo="comunitario" fonte="nexonic",Stingray Classica
+https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="NatureTime.ca@ES" tvg-name="NatureTime (ES)" tvg-logo="https://i.imgur.com/72JmyjM.png" group-title="Espanhol · Canadá" tvg-language="Spanish" tvg-country="CA" idioma="Espanhol" pais="Canadá" tipo="comunitario" fonte="nexonic",NatureTime (ES)
+https://amg00090-amgnaturetimeemea-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="LoveNature.ca@SD" tvg-name="Love Nature" tvg-logo="https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png" group-title="Espanhol · Canadá" tvg-language="Spanish" tvg-country="CA" idioma="Espanhol" pais="Canadá" tipo="comunitario" fonte="iptv-org",Love Nature
+https://jmp2.uk/plu-66df8a29b25d2b0008fc5fe0.m3u8
+#EXTINF:-1 tvg-id="LoveNature.ca@HD" tvg-name="Love Nature HD" tvg-logo="https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png" group-title="Espanhol · Canadá" tvg-language="Spanish" tvg-country="CA" idioma="Espanhol" pais="Canadá" tipo="comunitario" fonte="iptv-org",Love Nature HD
+https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
+#EXTINF:-1 tvg-id="NatureTime.ca@LATAM" tvg-name="NatureTime LATAM (684p)" tvg-logo="https://i.imgur.com/72JmyjM.png" group-title="Espanhol · Canadá" tvg-language="Spanish" tvg-country="CA" idioma="Espanhol" pais="Canadá" tipo="comunitario" fonte="iptv-org",NatureTime LATAM (684p)
+https://jmp2.uk/plu-681ba2729624e6275efe0044.m3u8
+#EXTINF:-1 tvg-id="StingrayiConcerts.ca@HD" tvg-name="Stingray iConcerts HD" tvg-logo="https://i.imgur.com/GKc7RFz.png" group-title="Espanhol · Canadá" tvg-language="Spanish" tvg-country="CA" idioma="Espanhol" pais="Canadá" tipo="comunitario" fonte="iptv-org",Stingray iConcerts HD
+https://dash4.antik.sk/live/test_stingray_iconcerts_hd_hevc50/playlist.m3u8

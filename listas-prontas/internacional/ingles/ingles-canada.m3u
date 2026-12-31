@@ -1,0 +1,200 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="CityNewsCalgary.ca@SD" tvg-name="CityNews Calgary" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",CityNews Calgary
+https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/master.m3u8
+#EXTINF:-1 tvg-id="CityNewsEdmonton.ca@SD" tvg-name="CityNews Edmonton" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",CityNews Edmonton
+https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/Video-2Mbps.m3u8
+#EXTINF:-1 tvg-id="CityNewsToronto.ca@SD" tvg-name="CityNews Toronto" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",CityNews Toronto
+https://citynewsregional.akamaized.net/hls/live/1024052/Regional_Live_7/master.m3u8
+#EXTINF:-1 tvg-id="CityNewsVancouver.ca@SD" tvg-name="CityNews Vancouver" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",CityNews Vancouver
+https://citynewsregional.akamaized.net/hls/live/1024054/Regional_Live_9/master.m3u8
+#EXTINF:-1 tvg-id="PamirTV.ca@SD" tvg-name="Pamir TV" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",Pamir TV
+http://live.stream.cdn.pamirtv.com/ptv/d0dbe915091d400bd8ee7f27f0791303.sdp/index.m3u8
+#EXTINF:-1 tvg-id="StingrayClassica.ca@SD" tvg-name="Stingray Classica" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",Stingray Classica
+https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="StingrayDJAZZ.ca@SD" tvg-name="Stingray DJAZZ" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",Stingray DJAZZ
+https://lotus.stingray.com/manifest/djazz-djaads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="StingrayEverything80s.ca@SD" tvg-name="Stingray Everything '80s" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",Stingray Everything '80s
+https://lotus.stingray.com/manifest/ose-128ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="StingrayHitList.ca@SD" tvg-name="Stingray Hit List" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",Stingray Hit List
+https://lotus.stingray.com/manifest/ose-107ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="StingrayHolidayscapes.ca@HD" tvg-name="Stingray Holidayscapes" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",Stingray Holidayscapes
+https://lotus.stingray.com/manifest/holidayscapes-hol001ads_hol001-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="StingrayKaraoke.ca@SD" tvg-name="Stingray Karaoke" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",Stingray Karaoke
+https://lotus.stingray.com/manifest/karaoke-kar000-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="StingrayNaturescape.ca@SD" tvg-name="Stingray Naturescape" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",Stingray Naturescape
+https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="StingrayNothinBut90s.ca@SD" tvg-name="Stingray Nothin' But 90s" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",Stingray Nothin' But 90s
+https://lotus.stingray.com/manifest/ose-142ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="StingraySmoothJazz.ca@SD" tvg-name="Stingray Smooth Jazz" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",Stingray Smooth Jazz
+https://lotus.stingray.com/manifest/ose-140ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="StingraySoulStorm.ca@SD" tvg-name="Stingray Soul Storm" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",Stingray Soul Storm
+https://lotus.stingray.com/manifest/ose-134ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="StingrayTheSpa.ca@SD" tvg-name="Stingray The Spa" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",Stingray The Spa
+https://lotus.stingray.com/manifest/ose-122ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="StingrayTodaysKPop.ca@SD" tvg-name="Stingray Today's K-Pop" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",Stingray Today's K-Pop
+https://lotus.stingray.com/manifest/ose-317ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="ZenLIFEbyStingray.ca@HD" tvg-name="ZenLIFE by Stingray" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",ZenLIFE by Stingray
+https://lotus.stingray.com/manifest/zenlife-zen001-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="3ABNCanada.ca@SD" tvg-name="3ABN Canada" tvg-logo="https://i.imgur.com/U99CsEc.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",3ABN Canada
+https://3abn.bozztv.com/3abncanada/3ABN/master.m3u8
+#EXTINF:-1 tvg-id="CanadaOne.ca@SD" tvg-name="Canada One" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",Canada One
+http://cdn8.live247stream.com/canadaone/tv/playlist.m3u8
+#EXTINF:-1 tvg-id="CBCNewsNetwork.ca@SD" tvg-name="CBC News Network" tvg-logo="https://i.imgur.com/SjTdhvJ.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",CBC News Network
+https://d2ny9lo79ujali.cloudfront.net/CBC_News_International.m3u8
+#EXTINF:-1 tvg-id="CKNOFM.ca@SD" tvg-name="CKNO-FM" tvg-logo="https://i.imgur.com/sF2g7KE.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",CKNO-FM
+https://videostream.jpbgdigital.com/NOWTV.m3u8
+#EXTINF:-1 tvg-id="EETTV.ca@SD" tvg-name="EET TV" tvg-logo="https://i.imgur.com/rntSEDZ.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",EET TV
+https://eu.streamjo.com/eetlive/eettv.m3u8
+#EXTINF:-1 tvg-id="FEVATV.ca@SD" tvg-name="FEVA TV" tvg-logo="https://i.imgur.com/QSi0YTS.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",FEVA TV
+https://d3c1w351ahk83d.cloudfront.net/scheduler/scheduleMaster/416.m3u8
+#EXTINF:-1 tvg-id="GTNCanada.ca@SD" tvg-name="GTN Canada" tvg-logo="https://i.imgur.com/7bQPJOd.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",GTN Canada
+https://streamer12.vdn.dstreamone.net/carishowtime/showtime/chunks.m3u8
+#EXTINF:-1 tvg-id="GustoTV.ca@SD" tvg-name="Gusto TV" tvg-logo="https://i.imgur.com/swUX3hQ.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",Gusto TV
+https://gusto-xumo.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="HardKnocks.ca@SD" tvg-name="Hard Knocks" tvg-logo="https://i.imgur.com/nt9B6jx.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",Hard Knocks
+https://d3uyzhwvmemdyf.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/HardKnocks-PLEX/121.m3u8
+#EXTINF:-1 tvg-id="HauntTV.ca@SD" tvg-name="HauntTV" tvg-logo="https://haunt-tv.com/wp-content/uploads/2022/09/haunt-tv-logo.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",HauntTV
+https://d1ak5jijks54h1.cloudfront.net/Haunt_TV.m3u8
+#EXTINF:-1 tvg-id="Homeful.ca@US" tvg-name="Homeful" tvg-logo="https://www.homefultv.com/wp-content/uploads/2023/03/Homeful_Logo_MintWhite.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",Homeful
+https://dn8a6xbnfncub.cloudfront.net/Homeful_US.m3u8
+#EXTINF:-1 tvg-id="IIPCTV.ca@SD" tvg-name="IIPC TV" tvg-logo="https://i.imgur.com/mIih39Y.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",IIPC TV
+https://rpn.bozztv.com/dvrfl03/iipctv/index.m3u8
+#EXTINF:-1 tvg-id="KnowledgeNetwork.ca@SD" tvg-name="Knowledge Network" tvg-logo="https://i.imgur.com/VfofmZZ.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",Knowledge Network
+https://d1wal6k3d7ssin.cloudfront.net/out/v1/ea91db0906c847a4931b46a9ec36e77b/index.m3u8
+#EXTINF:-1 tvg-id="LegislativeAssemblyofOntario.ca@SD" tvg-name="Legislative Assembly of Ontario" tvg-logo="https://i.imgur.com/n24MrsX.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",Legislative Assembly of Ontario
+https://origin-http-delivery.isilive.ca/live/_definst_/ontla/house-fr/playlist.m3u8
+#EXTINF:-1 tvg-id="MHZ.ca@SD" tvg-name="MHZ" tvg-logo="https://i.imgur.com/a5fw83n.jpg" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",MHZ
+https://mhz-samsung-linear-ca.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="MontrealGreekTV.ca@SD" tvg-name="Montreal Greek TV" tvg-logo="https://i.imgur.com/Y5YnUit.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",Montreal Greek TV
+http://live.greektv.ca/hls1/greektv.m3u8
+#EXTINF:-1 tvg-id="MovieMusicbyStingray.ca@HD" tvg-name="Movie Music by Stingray" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2CSpCdAxnLpqebMLZh6h7vMPk6LYpdqkVHA&s" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",Movie Music by Stingray
+https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="NatureTime.ca@AU" tvg-name="NatureTime (AU)" tvg-logo="https://i.imgur.com/72JmyjM.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",NatureTime (AU)
+https://amg00090-blueantllc-lovenatureau-samsungnz-r3iaz.amagi.tv/playlist/amg00090-blueantllc-lovenatureau-samsungnz/playlist.m3u8
+#EXTINF:-1 tvg-id="NatureTime.ca@UK" tvg-name="NatureTime" tvg-logo="https://i.imgur.com/72JmyjM.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",NatureTime
+https://amg01515-amg01515c43-samsung-gb-9038.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="PardesiTV.ca@SD" tvg-name="Pardesi TV" tvg-logo="https://i.imgur.com/CwAdPpZ.jpg" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",Pardesi TV
+http://stream.pardesitv.online/pardesi/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="QelloConcertsbyStingray.ca@SD" tvg-name="Qello Concerts by Stingray" tvg-logo="https://i.imgur.com/IRyFTWq.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",Qello Concerts by Stingray
+https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="QuoVadisTV.ca@SD" tvg-name="Quo Vadis TV" tvg-logo="https://i.imgur.com/pEqDDHl.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",Quo Vadis TV
+https://tgn.bozztv.com/qvtv/qvtv-web/playlist.m3u8
+#EXTINF:-1 tvg-id="StingrayAlternative.ca@SD" tvg-name="Stingray Alternative" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",Stingray Alternative
+https://lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="StingrayCityscapes.ca@HD" tvg-name="Stingray Cityscapes" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZlXPCl4ze9lr2DnadYazKxuyyEEWmgO1O1Q&s" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",Stingray Cityscapes
+https://aka-live1050.delivery.roku.com/7572d640-7373-4137-8b14-a3afff395349/t2-origin/out/v1/live.m3u8
+#EXTINF:-1 tvg-id="StingrayClassicRock.ca@SD" tvg-name="Stingray Classic Rock" tvg-logo="https://i.imgur.com/FBgu8yB.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",Stingray Classic Rock
+https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="StingrayCozyCafe.ca@HD" tvg-name="Stingray Cozy Cafe" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-PtqqxxfI0SgHcNO5YJqxdufqnVtPFwpDvQ&s" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",Stingray Cozy Cafe
+https://aka-live1050.delivery.roku.com/372c813e-1fb9-41d4-a4d0-5fbd803659c5/t2-origin/out/v1/live.m3u8
+#EXTINF:-1 tvg-id="StingrayEasyListening.ca@SD" tvg-name="Stingray Easy Listening" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",Stingray Easy Listening
+https://lotus.stingray.com/manifest/ose-137ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="StingrayFlashback70s.ca@SD" tvg-name="Stingray Flashback 70's" tvg-logo="https://i.imgur.com/jf5C9QF.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",Stingray Flashback 70's
+https://lotus.stingray.com/manifest/ose-115ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="StingrayGreatestHits.ca@Poland" tvg-name="Stingray Greatest Hits" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",Stingray Greatest Hits
+https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883053
+#EXTINF:-1 tvg-id="StingrayHolidayHits.ca@SD" tvg-name="Stingray Holiday Hits" tvg-logo="https://i.imgur.com/4xVVKH8.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",Stingray Holiday Hits
+https://lotus.stingray.com/manifest/ose-155ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="StingrayJukeboxOldies.ca@SD" tvg-name="Stingray Jukebox Oldies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",Stingray Jukebox Oldies
+https://lotus.stingray.com/manifest/ose-021ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="StingrayRememberthe80s.ca@SD" tvg-name="Stingray Remember the 80s" tvg-logo="https://i.imgur.com/duwc8E8.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",Stingray Remember the 80s
+https://d39g1vxj2ef6in.cloudfront.net/v1/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/68cc5f97-cf6c-4ff7-9125-f56f272dbcb6/1.m3u8
+#EXTINF:-1 tvg-id="StingrayRomanceLatino.ca@SD" tvg-name="Stingray Romance Latino" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",Stingray Romance Latino
+https://lotus.stingray.com/manifest/ose-202ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="StingrayStargaze.ca@HD" tvg-name="Stingray Stargaze" tvg-logo="https://www.stingray.com/wp-content/uploads/2026/01/stargaze_logo_200x98.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",Stingray Stargaze
+https://aka-live1050.delivery.roku.com/e315a33c-9101-4e32-b6ee-34fdc2988e17/t2-origin/out/v1/live.m3u8
+#EXTINF:-1 tvg-id="StingrayTikTokRadio.ca@HD" tvg-name="Stingray TikTok Radio" tvg-logo="https://www.stingray.com/wp-content/uploads/2024/12/tiktok-radio_logo-new2.svg" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",Stingray TikTok Radio
+https://d3f4oii5n0oeqi.cloudfront.net/11701/88814594/hls/master.m3u8?ads.xumo_channelId=88814594
+#EXTINF:-1 tvg-id="StingrayTodaysLatinPop.ca@SD" tvg-name="Stingray Today's Latin Pop" tvg-logo="https://i.imgur.com/Os3kRRP.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",Stingray Today's Latin Pop
+https://lotus.stingray.com/manifest/ose-190ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="TheCowboyChannelCanada.ca@SD" tvg-name="The Cowboy Channel Canada" tvg-logo="https://i.imgur.com/xwntWOP.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",The Cowboy Channel Canada
+https://amg17292-amg17292c1-distrotv-us-4170.playouts.now.amagi.tv/playlist/amg17292-tetonridgellc-tetonridgefast-distrotvus/playlist.m3u8
+#EXTINF:-1 tvg-id="TLN.ca@KQSL" tvg-name="TLN (KQSL)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/TLN_2015.png/500px-TLN_2015.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",TLN (KQSL)
+https://uni01rtmp.tulix.tv/kqsltv/kqsltv/playlist.m3u8
+#EXTINF:-1 tvg-id="Toronto360TV.ca@SD" tvg-name="Toronto 360 TV" tvg-logo="https://i.imgur.com/YJYdHKO.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",Toronto 360 TV
+http://cdn3.toronto360.tv:8081/toronto360/hd/playlist.m3u8
+#EXTINF:-1 tvg-id="TSC.ca@SD" tvg-name="TSC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/TSC_logo.svg/960px-TSC_logo.svg.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",TSC
+https://tscstreaming-lh.akamaihd.net/i/TSCLiveStreaming_1@91031/master.m3u8
+#EXTINF:-1 tvg-id="TSNTheOcho.ca@SD" tvg-name="TSN The Ocho" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400003R3_20240709T002034SQUARE.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",TSN The Ocho
+https://d3pnbvng3bx2nj.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rds8g35qfqrnv/TSN_The_Ocho.m3u8
+#EXTINF:-1 tvg-id="WildTV.ca@SD" tvg-name="Wild TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/a/a7/Wild_TV_logo_2020.png/960px-Wild_TV_logo_2020.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="nexonic",Wild TV
+https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8
+#EXTINF:-1 tvg-id="AmazingDiscoveriesTV.ca@SD" tvg-name="Amazing Discoveries TV" tvg-logo="https://i.imgur.com/I0oPFTj.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="iptv-org",Amazing Discoveries TV
+https://uni01rtmp.tulix.tv/amazingdtv/amazingdtv/playlist.m3u8
+#EXTINF:-1 tvg-id="BNNBloomberg.ca@SD" tvg-name="BNN Bloomberg" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/BNN_Bloomberg.svg/960px-BNN_Bloomberg.svg.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="iptv-org",BNN Bloomberg
+https://pe-ak-lp01a-9c9media.akamaized.net/live/News1BNNDigi/p/dash/00000001/1bba52dc66e4c68e/manifest.mpd
+#EXTINF:-1 tvg-id="CBCTelevision.ca@CBATDT" tvg-name="CBC Television CBAT-DT" tvg-logo="https://i.imgur.com/xflShTG.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="iptv-org",CBC Television CBAT-DT
+https://cbcrclinear-tor.akamaized.net/hls/live/2042757/CBCRCLINEAR_TOR_3/master5.m3u8
+#EXTINF:-1 tvg-id="CBCTelevision.ca@CBCTDT" tvg-name="CBC Television CBCT-DT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/CBCT-DT_2017.svg/960px-CBCT-DT_2017.svg.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="iptv-org",CBC Television CBCT-DT
+https://cbcrclinear-tor.akamaized.net/hls/live/2042756/CBCRCLINEAR_TOR_2/master5.m3u8
+#EXTINF:-1 tvg-id="CBCTelevision.ca@CBETDT" tvg-name="CBC Television CBET-DT" tvg-logo="https://i.imgur.com/NFts1uU.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="iptv-org",CBC Television CBET-DT
+https://cbcrclinear-tor.akamaized.net/hls/live/2042759/CBCRCLINEAR_TOR_5/master5.m3u8
+#EXTINF:-1 tvg-id="CBCTelevision.ca@CBHTDT" tvg-name="CBC Television CBHT-DT" tvg-logo="https://i.imgur.com/jdlYY4t.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="iptv-org",CBC Television CBHT-DT
+https://cbcrclinear-tor.akamaized.net/hls/live/2042758/CBCRCLINEAR_TOR_4/master5.m3u8
+#EXTINF:-1 tvg-id="CBCTelevision.ca@CBKTDT" tvg-name="CBC Television CBKT-DT" tvg-logo="https://i.imgur.com/PWGVjsg.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="iptv-org",CBC Television CBKT-DT
+https://cbcrclinear-tor.akamaized.net/hls/live/2042764/CBCRCLINEAR_TOR_10/master5.m3u8
+#EXTINF:-1 tvg-id="CBCTelevision.ca@CBLTDT" tvg-name="CBC Television CBLT-DT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/CBC_Logo_1992-Present.svg/960px-CBC_Logo_1992-Present.svg.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="iptv-org",CBC Television CBLT-DT
+https://cbcrclinear-tor.akamaized.net/hls/live/2042760/CBCRCLINEAR_TOR_6/master5.m3u8
+#EXTINF:-1 tvg-id="CBCTelevision.ca@CBMTDT" tvg-name="CBC Television CBMT-DT" tvg-logo="https://i.imgur.com/OiiM6Mz.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="iptv-org",CBC Television CBMT-DT
+https://cbcrclinear-tor.akamaized.net/hls/live/2042761/CBCRCLINEAR_TOR_7/master5.m3u8
+#EXTINF:-1 tvg-id="CBCTelevision.ca@CBNTDT" tvg-name="CBC Television CBNT-DT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/CBNT-DT_2017.svg/960px-CBNT-DT_2017.svg.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="iptv-org",CBC Television CBNT-DT
+https://cbcrclinear-tor.akamaized.net/hls/live/2042755/CBCRCLINEAR_TOR_1/master5.m3u8
+#EXTINF:-1 tvg-id="CBCTelevision.ca@CBRTDT" tvg-name="CBC Television CBRT-DT" tvg-logo="https://i.imgur.com/ocq1x2B.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="iptv-org",CBC Television CBRT-DT
+https://cbcrclinear-tor.akamaized.net/hls/live/2042763/CBCRCLINEAR_TOR_9/master5.m3u8
+#EXTINF:-1 tvg-id="CBCTelevision.ca@CBUTDT" tvg-name="CBC Television CBUT-DT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1a/CBUT_Logo_%28cleaned_up_ver%29.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="iptv-org",CBC Television CBUT-DT
+https://cbcrclinear-tor.akamaized.net/hls/live/2042768/CBCRCLINEAR_TOR_14/master5.m3u8
+#EXTINF:-1 tvg-id="CBCTelevision.ca@CBWTDT" tvg-name="CBC Television CBWT-DT" tvg-logo="https://i.imgur.com/aWNHg5z.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="iptv-org",CBC Television CBWT-DT
+https://cbcrclinear-tor.akamaized.net/hls/live/2042767/CBCRCLINEAR_TOR_13/master5.m3u8
+#EXTINF:-1 tvg-id="CBCTelevision.ca@CBXTDT" tvg-name="CBC Television CBXT-DT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/CBC_Logo_1992-Present.svg/960px-CBC_Logo_1992-Present.svg.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="iptv-org",CBC Television CBXT-DT
+https://cbcrclinear-tor.akamaized.net/hls/live/2042765/CBCRCLINEAR_TOR_11/master5.m3u8
+#EXTINF:-1 tvg-id="CBCTelevision.ca@CFYKDT" tvg-name="CBC Television CFYK-DT" tvg-logo="https://i.imgur.com/EHGOQhj.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="iptv-org",CBC Television CFYK-DT
+https://cbcrclinear-tor.akamaized.net/hls/live/2042766/CBCRCLINEAR_TOR_12/master5.m3u8
+#EXTINF:-1 tvg-id="CHCOTV.ca@SD" tvg-name="CHCO-TV" tvg-logo="https://i.imgur.com/EpMawIy.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="iptv-org",CHCO-TV
+https://temp4.isilive.ca/live/CHCOTV/live/index.m3u8
+#EXTINF:-1 tvg-id="CPACEnglish.ca@SD" tvg-name="CPAC English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/2016_CPAC_logo.svg/960px-2016_CPAC_logo.svg.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="iptv-org",CPAC English
+https://d7z3qjdsxbwoq.cloudfront.net/groupa/live/f9809cea-1e07-47cd-a94d-2ddd3e1351db/live.isml/.m3u8
+#EXTINF:-1 tvg-id="FightNetwork.ca@SD" tvg-name="Fight Network" tvg-logo="https://i.imgur.com/vlKPZHR.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="iptv-org",Fight Network
+https://d12a2vxqkkh1bo.cloudfront.net/hls/main.m3u8
+#EXTINF:-1 tvg-id="GamePlus.ca@SD" tvg-name="Game+" tvg-logo="https://i.imgur.com/Lj69WbR.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="iptv-org",Game+
+https://a-cdn.klowdtv.com/live2/fntsy_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="HauntTV.ca@CA" tvg-name="HauntTV CA" tvg-logo="https://images.pluto.tv/channels/63934c218ef524000757b122/colorLogoPNG.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="iptv-org",HauntTV CA
+https://jmp2.uk/plu-63934c218ef524000757b122.m3u8
+#EXTINF:-1 tvg-id="Homeful.ca@US" tvg-name="Homeful US" tvg-logo="https://www.homefultv.com/wp-content/uploads/2023/03/Homeful_Logo_MintWhite.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="iptv-org",Homeful US
+https://amg00090-blueantcanada-amg00090c4-samsung-au-819.playouts.now.amagi.tv/playlist/amg00090-blueantfast-homefulworldwide-samsungau/playlist.m3u8
+#EXTINF:-1 tvg-id="KidoodleTV.ca@SD" tvg-name="Kidoodle.TV" tvg-logo="https://i.imgur.com/MaFtbM5.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="iptv-org",Kidoodle.TV
+https://amg07653-apmc-amg07653c9-samsung-us-8740.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="LegislativeAssemblyofBritishColumbia.ca@SD" tvg-name="Legislative Assembly of British Columbia" tvg-logo="https://i.imgur.com/5QGxHhh.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="iptv-org",Legislative Assembly of British Columbia
+https://cdn3.wowza.com/5/YldIU1hsTlljRWZF/hbs-prim-house-httpo/HouseP.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="LegislativeAssemblyofBritishColumbiaCommitteeA.ca@SD" tvg-name="Legislative Assembly of British Columbia Committee A" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="iptv-org",Legislative Assembly of British Columbia Committee A
+https://cdn3.wowza.com/5/YldIU1hsTlljRWZF/hbs-prim-dougfir-httpo/DougFirP.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="LegislativeAssemblyTVNunavut.ca@SD" tvg-name="Legislative Assembly TV Nunavut" tvg-logo="https://i.imgur.com/wY9WhYS.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="iptv-org",Legislative Assembly TV Nunavut
+http://temp2.isilive.ca/live/nunavut/live-eng/index.m3u8
+#EXTINF:-1 tvg-id="LoveNature.ca@SD" tvg-name="Love Nature" tvg-logo="https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="iptv-org",Love Nature
+https://jmp2.uk/plu-66df8a29b25d2b0008fc5fe0.m3u8
+#EXTINF:-1 tvg-id="LoveNature.ca@4K" tvg-name="Love Nature 4K (2160p)" tvg-logo="https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="iptv-org",Love Nature 4K (2160p)
+https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8
+#EXTINF:-1 tvg-id="LoveNature.ca@HD" tvg-name="Love Nature HD" tvg-logo="https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="iptv-org",Love Nature HD
+https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
+#EXTINF:-1 tvg-id="LovePets.ca@US" tvg-name="Love Pets" tvg-logo="https://lovepetstv.com/wp-content/uploads/2022/12/LovePets_Logo_SecondaryColor.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="iptv-org",Love Pets
+https://amg01576-blueskyeenterta-lovepetsemea-samsungse-ctamh.amagi.tv/playlist/amg01576-blueskyeenterta-lovepetsemea-samsungse/playlist.m3u8
+#EXTINF:-1 tvg-id="NACTV.ca@SD" tvg-name="NACTV" tvg-logo="https://i.imgur.com/FzM95rH.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="iptv-org",NACTV
+https://stream2.pivotalelements.com/memfs/2d2e1038-9eb2-44df-a9b9-109de5752f3b_output_0.m3u8
+#EXTINF:-1 tvg-id="NTV.ca@CJONDT" tvg-name="NTV (Canada)" tvg-logo="https://i.imgur.com/KQtQg5y.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="iptv-org",NTV (Canada)
+https://2-fss-1.streamhoster.com/pl_122/201748-1431018-1/playlist.m3u8
+#EXTINF:-1 tvg-id="NTVPlus.ca@SD" tvg-name="NTV+" tvg-logo="https://i.imgur.com/YEUhPBv.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="iptv-org",NTV+
+https://2-fss-1.streamhoster.com/pl_122/201748-1431018-1/chunklist.m3u8
+#EXTINF:-1 tvg-id="SardariTV.ca@SD" tvg-name="Sardari TV" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="iptv-org",Sardari TV
+http://158.69.124.9:1935/sardaritv/sardaritv/playlist.m3u8
+#EXTINF:-1 tvg-id="StingrayHotCountry.ca@SD" tvg-name="Stingray Hot Country" tvg-logo="https://i.imgur.com/PZhxyIT.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="iptv-org",Stingray Hot Country
+https://lotus.stingray.com/manifest/ose-108ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="StingrayiConcerts.ca@HD" tvg-name="Stingray iConcerts HD" tvg-logo="https://i.imgur.com/GKc7RFz.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="iptv-org",Stingray iConcerts HD
+https://dash4.antik.sk/live/test_stingray_iconcerts_hd_hevc50/playlist.m3u8
+#EXTINF:-1 tvg-id="TheWeatherNetwork.ca@SD" tvg-name="The Weather Network" tvg-logo="https://i.imgur.com/V6ZUwUY.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="iptv-org",The Weather Network
+https://jmp2.uk/plu-63da370e2e477400081cf8b6.m3u8
+#EXTINF:-1 tvg-id="TV16Toronto.ca@SD" tvg-name="TV 16 Toronto" tvg-logo="https://i.imgur.com/c4lLchb.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="iptv-org",TV 16 Toronto
+http://rtmp.smartstream.video:1935/capco/tv29/playlist.m3u8
+#EXTINF:-1 tvg-id="TVOKids.ca@SD" tvg-name="TVOKids" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Tvokids-logo.svg/960px-Tvokids-logo.svg.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="iptv-org",TVOKids
+https://fastly.live.brightcove.com/6369851620112/us-east-1/15364602001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoicGZncmlmLmVncmVzcy50N2M3emwiLCJhY2NvdW50X2lkIjoiMTUzNjQ2MDIwMDEiLCJlaG4iOiJmYXN0bHkubGl2ZS5icmlnaHRjb3ZlLmNvbSIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiMTUzNjQ2MDIwMDEiXSwianRpIjoiNjM2OTg1MTYyMDExMiJ9.zRE6fD9JwdbNLUIK5zgvlTAvXCQ3HeeE5p0yH0Pd3-Q/playlist-hls.m3u8
+#EXTINF:-1 tvg-id="UvagutTV.ca@SD" tvg-name="Uvagut TV" tvg-logo="https://i.imgur.com/RR7ATr2.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="iptv-org",Uvagut TV
+#EXTVLCOPT:http-referrer=https://www.uvagut.tv/
+https://hls.uvagut.tv/hls/uvagut/playlist.m3u8

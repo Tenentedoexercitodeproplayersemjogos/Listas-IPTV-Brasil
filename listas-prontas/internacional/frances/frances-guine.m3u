@@ -1,0 +1,21 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="CaviTV.gn@SD" tvg-name="Cavi TV" tvg-logo="https://i.imgur.com/kwXzUwd.png" group-title="Francês · Guiné" tvg-language="French" tvg-country="GN" idioma="Francês" pais="Guiné" tipo="comunitario" fonte="nexonic",Cavi TV
+https://broadlio.com/hls/tv/cavi-tv.m3u8
+#EXTINF:-1 tvg-id="GMDTV.gn@SD" tvg-name="GMD TV" tvg-logo="https://i.imgur.com/RpBi6GM.png" group-title="Francês · Guiné" tvg-language="French" tvg-country="GN" idioma="Francês" pais="Guiné" tipo="comunitario" fonte="nexonic",GMD TV
+https://srv1964792.hstgr.cloud/tv/index.m3u8
+#EXTINF:-1 tvg-id="IBMSoulTV.gn@SD" tvg-name="IBM Soul TV" tvg-logo="https://i.imgur.com/k8QBM5W.png" group-title="Francês · Guiné" tvg-language="French" tvg-country="GN" idioma="Francês" pais="Guiné" tipo="comunitario" fonte="nexonic",IBM Soul TV
+https://playtv4k.live/live/ibmsoultv/index.m3u8
+#EXTINF:-1 tvg-id="KabackTV.gn@SD" tvg-name="Kaback TV" tvg-logo="https://i.imgur.com/oIe98p4.png" group-title="Francês · Guiné" tvg-language="French" tvg-country="GN" idioma="Francês" pais="Guiné" tipo="comunitario" fonte="nexonic",Kaback TV
+https://broadlio.com/hls/tv/kaback-tv.m3u8
+#EXTINF:-1 tvg-id="AfrikInfoTV.gn@SD" tvg-name="Afrik Info TV" tvg-logo="https://i.imgur.com/hz2LOD8.jpeg" group-title="Francês · Guiné" tvg-language="French" tvg-country="GN" idioma="Francês" pais="Guiné" tipo="comunitario" fonte="iptv-org",Afrik Info TV
+https://kali.vdopanel.com:3119/hybrid/play.m3u8
+#EXTINF:-1 tvg-id="ATV.gn@SD" tvg-name="ATV (Guinea) (400p)" tvg-logo="https://i.imgur.com/YkJPCfR.jpeg" group-title="Francês · Guiné" tvg-language="French" tvg-country="GN" idioma="Francês" pais="Guiné" tipo="comunitario" fonte="iptv-org",ATV (Guinea) (400p)
+https://guineetvdirect.online:3320/live/atvguineelive.m3u8
+#EXTINF:-1 tvg-id="EspaceTV.gn@SD" tvg-name="Espace TV" tvg-logo="https://i.imgur.com/R5tbzFI.png" group-title="Francês · Guiné" tvg-language="French" tvg-country="GN" idioma="Francês" pais="Guiné" tipo="comunitario" fonte="iptv-org",Espace TV
+https://edge11.vedge.infomaniak.com/livecast/ik:espacetv/manifest.m3u8
+#EXTINF:-1 tvg-id="EvasionTV.gn@SD" tvg-name="Evasion TV" tvg-logo="https://i.imgur.com/TTWl2Iy.png" group-title="Francês · Guiné" tvg-language="French" tvg-country="GN" idioma="Francês" pais="Guiné" tipo="comunitario" fonte="iptv-org",Evasion TV
+https://kali.vdopanel.com:3788/hybrid/play.m3u8
+#EXTINF:-1 tvg-id="GuineeTV1.gn@SD" tvg-name="Guinee TV1" tvg-logo="https://i.imgur.com/X1AUjHr.png" group-title="Francês · Guiné" tvg-language="French" tvg-country="GN" idioma="Francês" pais="Guiné" tipo="comunitario" fonte="iptv-org",Guinee TV1
+https://playtv4k.live/live/gtv1/index.m3u8
+#EXTINF:-1 tvg-id="KalacTV.gn@SD" tvg-name="Kalac TV" tvg-logo="https://i.imgur.com/FgKJiHZ.png" group-title="Francês · Guiné" tvg-language="French" tvg-country="GN" idioma="Francês" pais="Guiné" tipo="comunitario" fonte="iptv-org",Kalac TV
+https://edge13.vedge.infomaniak.com/livecast/ik:kalactv/chunklist_w280736538.m3u8

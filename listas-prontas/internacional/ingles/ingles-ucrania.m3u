@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="HappyRadioTV.ua@HD" tvg-name="Happy Radio TV" tvg-logo="https://i.imgur.com/PAw36qJ.png" group-title="Inglês · Ucrânia" tvg-language="English" tvg-country="UA" idioma="Inglês" pais="Ucrânia" tipo="comunitario" fonte="nexonic",Happy Radio TV
+https://tv.mediacp.eu:8081/happyradio/index.m3u8
+#EXTINF:-1 tvg-id="RadaTV.ua@SD" tvg-name="Rada TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Rada_TV_%282021%29.svg/960px-Rada_TV_%282021%29.svg.png" group-title="Inglês · Ucrânia" tvg-language="English" tvg-country="UA" idioma="Inglês" pais="Ucrânia" tipo="comunitario" fonte="nexonic",Rada TV
+https://cdn15.live-tv.cloud/ua_infinitas_tv/rada-abr/playlist.m3u8
+#EXTINF:-1 tvg-id="ViasatKino.ua@Balkan" tvg-name="Viasat Kino (Ukraine) Balkan" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2b/Viasat_Kino_Logo_2025.svg" group-title="Inglês · Ucrânia" tvg-language="English" tvg-country="UA" idioma="Inglês" pais="Ucrânia" tipo="comunitario" fonte="iptv-org",Viasat Kino (Ukraine) Balkan
+http://176.61.157.250/TV1000/index.m3u8

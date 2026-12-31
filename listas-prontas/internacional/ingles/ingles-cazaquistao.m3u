@@ -1,0 +1,6 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="SilkWay.kz@SD" tvg-name="Silk Way" tvg-logo="https://i.imgur.com/SJNDksF.png" group-title="Inglês · Cazaquistão" tvg-language="English" tvg-country="KZ" idioma="Inglês" pais="Cazaquistão" tipo="comunitario" fonte="nexonic",Silk Way
+https://hlspackager.akamaized.net/live/DB/SILKWAY/SILKWAY/SILKWAY.m3u8
+#EXTINF:-1 tvg-id="MuzzOne.kz@SD" tvg-name="MuzzOne" tvg-logo="https://i.imgur.com/nHVABXh.png" group-title="Inglês · Cazaquistão" tvg-language="English" tvg-country="KZ" idioma="Inglês" pais="Cazaquistão" tipo="comunitario" fonte="iptv-org",MuzzOne
+#EXTVLCOPT:http-referrer=https://muzzone.tv/
+https://streams.adapto.kz/hls/live/muzzone/main_stream.m3u8

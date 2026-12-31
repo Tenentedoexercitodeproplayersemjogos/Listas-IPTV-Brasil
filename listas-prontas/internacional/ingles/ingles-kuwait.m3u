@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="KTV2.kw@SD" tvg-name="KTV 2" tvg-logo="https://i.imgur.com/hB57mNh.png" group-title="Inglês · Kuwait" tvg-language="English" tvg-country="KW" idioma="Inglês" pais="Kuwait" tipo="comunitario" fonte="nexonic",KTV 2
+https://kwtktv2ta.cdn.mangomolo.com/ktv2/smil:ktv2.stream.smil/chunklist_b3500000_t64MTA4MHA=.m3u8
+#EXTINF:-1 tvg-id="KTVSport.kw@SD" tvg-name="KTV Sport" tvg-logo="https://i.imgur.com/R1hGX1d.png" group-title="Inglês · Kuwait" tvg-language="English" tvg-country="KW" idioma="Inglês" pais="Kuwait" tipo="comunitario" fonte="iptv-org",KTV Sport
+https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist_b3500000_t64MTA4MHA=.m3u8

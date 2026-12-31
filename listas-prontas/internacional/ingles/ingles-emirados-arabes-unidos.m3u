@@ -1,0 +1,21 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="AjmanTV.ae@SD" tvg-name="Ajman TV" tvg-logo="https://i.imgur.com/hVNIwgE.png" group-title="Inglês · Emirados Árabes Unidos" tvg-language="English" tvg-country="AE" idioma="Inglês" pais="Emirados Árabes Unidos" tipo="comunitario" fonte="nexonic",Ajman TV
+https://cdn1.logichost.in/ajmantv/live/playlist.m3u8
+#EXTINF:-1 tvg-id="MBCBollywood.ae@SD" tvg-name="MBC Bollywood" tvg-logo="https://i.imgur.com/TTAGFHG.png" group-title="Inglês · Emirados Árabes Unidos" tvg-language="English" tvg-country="AE" idioma="Inglês" pais="Emirados Árabes Unidos" tipo="comunitario" fonte="nexonic",MBC Bollywood
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
+#EXTINF:-1 tvg-id="MBCFM.ae@SD" tvg-name="MBC FM" tvg-logo="https://i.imgur.com/lF8UxvR.png" group-title="Inglês · Emirados Árabes Unidos" tvg-language="English" tvg-country="AE" idioma="Inglês" pais="Emirados Árabes Unidos" tipo="comunitario" fonte="nexonic",MBC FM
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-fm/3f36f7db6086acf058dc51681c87f8ad/index.m3u8
+#EXTINF:-1 tvg-id="PeaceTVEnglish.ae@SD" tvg-name="Peace TV English" tvg-logo="https://i.imgur.com/rjgCM2B.png" group-title="Inglês · Emirados Árabes Unidos" tvg-language="English" tvg-country="AE" idioma="Inglês" pais="Emirados Árabes Unidos" tipo="comunitario" fonte="nexonic",Peace TV English
+https://dzkyvlfyge.erbvr.com/PeaceTvEnglish/index.m3u8
+#EXTINF:-1 tvg-id="Pulse95Radio.ae@SD" tvg-name="Pulse95 Radio" tvg-logo="https://maraya.faulio.com/storage/mediagallery/60/26/fullhd_d5c3c81b0562a76bc63f073a5e0947f309b0215b.png" group-title="Inglês · Emirados Árabes Unidos" tvg-language="English" tvg-country="AE" idioma="Inglês" pais="Emirados Árabes Unidos" tipo="comunitario" fonte="nexonic",Pulse95 Radio
+https://svs.itworkscdn.net/pulse95live/pulse96/playlist.m3u8
+#EXTINF:-1 tvg-id="MBC2.ae@SD" tvg-name="MBC 2" tvg-logo="https://i.imgur.com/n9mSHuP.png" group-title="Inglês · Emirados Árabes Unidos" tvg-language="English" tvg-country="AE" idioma="Inglês" pais="Emirados Árabes Unidos" tipo="comunitario" fonte="iptv-org",MBC 2
+http://185.9.2.18/chid_375/index.m3u8
+#EXTINF:-1 tvg-id="MBCAction.ae@SD" tvg-name="MBC Action" tvg-logo="https://i.imgur.com/OWZAghw.png" group-title="Inglês · Emirados Árabes Unidos" tvg-language="English" tvg-country="AE" idioma="Inglês" pais="Emirados Árabes Unidos" tipo="comunitario" fonte="iptv-org",MBC Action
+http://185.9.2.18/chid_378/index.m3u8
+#EXTINF:-1 tvg-id="NicktoonsArabia.ae@SD" tvg-name="Nicktoons Arabia (1080i)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d8/Nicktoons_UK_Logo_2014.png" group-title="Inglês · Emirados Árabes Unidos" tvg-language="English" tvg-country="AE" idioma="Inglês" pais="Emirados Árabes Unidos" tipo="comunitario" fonte="iptv-org",Nicktoons Arabia (1080i)
+http://85.237.89.159:3342/ar-s/OSN-Nick-Toons-HD/index.m3u8
+#EXTINF:-1 tvg-id="SharjahSports.ae@SD" tvg-name="Sharjah Sports" tvg-logo="https://i.imgur.com/CsEElsJ.png" group-title="Inglês · Emirados Árabes Unidos" tvg-language="English" tvg-country="AE" idioma="Inglês" pais="Emirados Árabes Unidos" tipo="comunitario" fonte="iptv-org",Sharjah Sports
+https://svs.itworkscdn.net/smc4sportslive/smc4tv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="StarWorldMiddleEast.ae@SD" tvg-name="Star World Middle East" tvg-logo="https://i.imgur.com/TD8d1eQ.png" group-title="Inglês · Emirados Árabes Unidos" tvg-language="English" tvg-country="AE" idioma="Inglês" pais="Emirados Árabes Unidos" tipo="comunitario" fonte="iptv-org",Star World Middle East
+http://85.237.89.159:3342/ar-s/STAR-World-HD/index.m3u8

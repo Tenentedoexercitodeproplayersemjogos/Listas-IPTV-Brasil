@@ -1,0 +1,23 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="POPWorldTV.es@SD" tvg-name="POP World TV" tvg-logo="https://i.imgur.com/LQB6G3s.jpg" group-title="Inglês · Espanha" tvg-language="English" tvg-country="ES" idioma="Inglês" pais="Espanha" tipo="comunitario" fonte="nexonic",POP World TV
+https://janus.xpbroadcasting.com:8443/hls/popworld.m3u8
+#EXTINF:-1 tvg-id="RealMadridTVEnglish.es@SD" tvg-name="Real Madrid TV English" tvg-logo="https://i.imgur.com/5pMo7dL.png" group-title="Inglês · Espanha" tvg-language="English" tvg-country="ES" idioma="Inglês" pais="Espanha" tipo="comunitario" fonte="nexonic",Real Madrid TV English
+https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/bitrate_3.m3u8
+#EXTINF:-1 tvg-id="SpektraTV.es@SD" tvg-name="SpektraTV" tvg-logo="https://i.imgur.com/0zCt8e4.png" group-title="Inglês · Espanha" tvg-language="English" tvg-country="ES" idioma="Inglês" pais="Espanha" tipo="comunitario" fonte="nexonic",SpektraTV
+https://cloudvideo.servers10.com:8081/8026/tracks-v1a1/index.m3u8
+#EXTINF:-1 tvg-id="LoveThePlanet.es@EN" tvg-name="Love The Planet" tvg-logo="https://i.imgur.com/RBcD49X.png" group-title="Inglês · Espanha" tvg-language="English" tvg-country="ES" idioma="Inglês" pais="Espanha" tipo="comunitario" fonte="iptv-org",Love The Planet
+https://amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk-apopw.amagi.tv/playlist/amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk/playlist.m3u8
+#EXTINF:-1 tvg-id="RealMadridTVEnglish.es@HD" tvg-name="Real Madrid TV English HD" tvg-logo="https://i.imgur.com/5pMo7dL.png" group-title="Inglês · Espanha" tvg-language="English" tvg-country="ES" idioma="Inglês" pais="Espanha" tipo="comunitario" fonte="iptv-org",Real Madrid TV English HD
+https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8
+#EXTINF:-1 tvg-id="Trailers.es@UK" tvg-name="Trailers UK" tvg-logo="https://i.imgur.com/RwZ1hCN.png" group-title="Inglês · Espanha" tvg-language="English" tvg-country="ES" idioma="Inglês" pais="Espanha" tipo="comunitario" fonte="iptv-org",Trailers UK
+https://amg01821-lovetvchannels-lovemagazineuk-samsungse-p1sf1.amagi.tv/playlist/amg01821-lovetvchannels-lovemagazineuk-samsungse/playlist.m3u8
+#EXTINF:-1 tvg-id="TVEInternacionalEurope.es@SD" tvg-name="TVE Internacional Europe" tvg-logo="https://i.ibb.co/RpKLCMvp/tve.png" group-title="Inglês · Espanha" tvg-language="English" tvg-country="ES" idioma="Inglês" pais="Espanha" tipo="comunitario" fonte="iptv-org",TVE Internacional Europe
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tve/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="TVEInternacionalEurope.es@HD" tvg-name="TVE Internacional Europe HD" tvg-logo="https://i.ibb.co/RpKLCMvp/tve.png" group-title="Inglês · Espanha" tvg-language="English" tvg-country="ES" idioma="Inglês" pais="Espanha" tipo="comunitario" fonte="iptv-org",TVE Internacional Europe HD
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_eu_main_1080.m3u8
+#EXTINF:-1 tvg-id="XPTV1.es@SD" tvg-name="XPTV1" tvg-logo="https://i.imgur.com/Ty7GkoN.png" group-title="Inglês · Espanha" tvg-language="English" tvg-country="ES" idioma="Inglês" pais="Espanha" tipo="comunitario" fonte="iptv-org",XPTV1
+https://janus.xpbroadcasting.com:8443/hls/xptv1.m3u8
+#EXTINF:-1 tvg-id="XPTV2.es@SD" tvg-name="XPTV2" tvg-logo="https://i.imgur.com/74Z8ATB.png" group-title="Inglês · Espanha" tvg-language="English" tvg-country="ES" idioma="Inglês" pais="Espanha" tipo="comunitario" fonte="iptv-org",XPTV2
+https://janus.xpbroadcasting.com:8443/hls/xptv2.m3u8
+#EXTINF:-1 tvg-id="XPTVUS.es@SD" tvg-name="XPTV US" tvg-logo="https://i.imgur.com/1m7kDmc.png" group-title="Inglês · Espanha" tvg-language="English" tvg-country="ES" idioma="Inglês" pais="Espanha" tipo="comunitario" fonte="iptv-org",XPTV US
+https://janus.xpbroadcasting.com:8443/hls/xptvUS.m3u8

@@ -1,0 +1,11 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="CDMInternacional.pr@SD" tvg-name="CDM Internacional" tvg-logo="https://i.imgur.com/N7IneVk.png" group-title="Inglês · Porto Rico" tvg-language="English" tvg-country="PR" idioma="Inglês" pais="Porto Rico" tipo="comunitario" fonte="nexonic",CDM Internacional
+https://627bb251f23c7.streamlock.net:444/CDMInternacional/CDMInternacional/playlist.m3u8
+#EXTINF:-1 tvg-id="DeFianceMedia.pr@SD" tvg-name="DeFiance Media" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5e6HtuC9SEacvU98D5CWN9eBhERsc_WU73KZAyKHaePqMkJloAQ1lGfSGHqg-W_j5Z2g&usqp=CAU" group-title="Inglês · Porto Rico" tvg-language="English" tvg-country="PR" idioma="Inglês" pais="Porto Rico" tipo="comunitario" fonte="nexonic",DeFiance Media
+https://amg01529-defiancetv-defiancemedia-glewed-tre8x.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="TheRetroChannel.pr@HD" tvg-name="The Retro Channel" tvg-logo="https://i.imgur.com/t3i1HtE.jpg" group-title="Inglês · Porto Rico" tvg-language="English" tvg-country="PR" idioma="Inglês" pais="Porto Rico" tipo="comunitario" fonte="nexonic",The Retro Channel
+https://583ed2f226ac2.streamlock.net/theretrochannel/stream/playlist.m3u8
+#EXTINF:-1 tvg-id="CAtv.pr@SD" tvg-name="CAtv" tvg-logo="https://caribbeanadvantage.com/images/CAtv-logo-512.png" group-title="Inglês · Porto Rico" tvg-language="English" tvg-country="PR" idioma="Inglês" pais="Porto Rico" tipo="comunitario" fonte="iptv-org",CAtv
+https://video2.getstreamhosting.com:19360/8216/8216.m3u8
+#EXTINF:-1 tvg-id="WIMNTV.pr@SD" tvg-name="WIMN-TV" tvg-logo="https://i.imgur.com/5ntmgEg.png" group-title="Inglês · Porto Rico" tvg-language="English" tvg-country="PR" idioma="Inglês" pais="Porto Rico" tipo="comunitario" fonte="iptv-org",WIMN-TV
+https://video2.getstreamhosting.com:1936/8040/8040/playlist.m3u8

@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="ASports.pk@SD" tvg-name="A Sports" tvg-logo="https://i.imgur.com/EVJuFRs.png" group-title="Hindi · Paquistão" tvg-language="Hindi" tvg-country="PK" idioma="Hindi" pais="Paquistão" tipo="comunitario" fonte="iptv-org",A Sports
+https://live.msnetworks.net/a-sports/master.m3u8
+#EXTINF:-1 tvg-id="GodStandsTV.pk@Hindi" tvg-name="God Stands TV Hindi" tvg-logo="https://i.imgur.com/EO6cYUI.png" group-title="Hindi · Paquistão" tvg-language="Hindi" tvg-country="PK" idioma="Hindi" pais="Paquistão" tipo="comunitario" fonte="iptv-org",God Stands TV Hindi
+https://online.godstands.tv:5443/WebRTCApp/streams/HindiStreaming.m3u8

@@ -1,0 +1,59 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="DW.de@Espanol" tvg-name="DW Español" group-title="Espanhol · Alemanha" tvg-language="Spanish" tvg-country="DE" idioma="Espanhol" pais="Alemanha" tipo="comunitario" fonte="nexonic",DW Español
+https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
+#EXTINF:-1 tvg-id="PlutoTVZombies.de@ES" tvg-name="Pluto TV Zombies" tvg-logo="https://images.pluto.tv/channels/65786888b228b7000843ad9a/colorLogoPNG.png" group-title="Espanhol · Alemanha" tvg-language="Spanish" tvg-country="DE" idioma="Espanhol" pais="Alemanha" tipo="comunitario" fonte="nexonic",Pluto TV Zombies
+https://jmp2.uk/plu-65786888b228b7000843ad9a.m3u8
+#EXTINF:-1 tvg-id="SophiaTVEspanol.de@SD" tvg-name="Sophia TV Espanol" tvg-logo="https://i.imgur.com/T2JPCq2.png" group-title="Espanhol · Alemanha" tvg-language="Spanish" tvg-country="DE" idioma="Espanhol" pais="Alemanha" tipo="comunitario" fonte="nexonic",Sophia TV Espanol
+https://bild-und-ton.stream/sophiatv-es/smil:sophia-tv-es.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="BobEsponja.de@ES" tvg-name="Bob Esponja" tvg-logo="https://images.pluto.tv/channels/5f1aca0b4e448e00075e7c5e/colorLogoPNG.png" group-title="Espanhol · Alemanha" tvg-language="Spanish" tvg-country="DE" idioma="Espanhol" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Bob Esponja
+https://jmp2.uk/plu-5f1aca0b4e448e00075e7c5e.m3u8
+#EXTINF:-1 tvg-id="ComediaalobestiadePlutoTV.de@ES" tvg-name="Comedia a lo bestia de Pluto TV" tvg-logo="https://images.pluto.tv/channels/68de3db35fc0afe85de0b843/colorLogoPNG_1759402494389.png" group-title="Espanhol · Alemanha" tvg-language="Spanish" tvg-country="DE" idioma="Espanhol" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Comedia a lo bestia de Pluto TV
+https://jmp2.uk/plu-68de3db35fc0afe85de0b843.m3u8
+#EXTINF:-1 tvg-id="Medium.de@ES" tvg-name="Medium (Germany)" tvg-logo="https://images.pluto.tv/channels/6578808014fbe400086e21bc/colorLogoPNG.png" group-title="Espanhol · Alemanha" tvg-language="Spanish" tvg-country="DE" idioma="Espanhol" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Medium (Germany)
+https://jmp2.uk/plu-6578808014fbe400086e21bc.m3u8
+#EXTINF:-1 tvg-id="PlutoTVAnimales.de@ES" tvg-name="Pluto TV Animales" tvg-logo="https://images.pluto.tv/channels/600ae6a78d801e0007117d21/colorLogoPNG.png" group-title="Espanhol · Alemanha" tvg-language="Spanish" tvg-country="DE" idioma="Espanhol" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Animales
+https://jmp2.uk/plu-600ae6a78d801e0007117d21.m3u8
+#EXTINF:-1 tvg-id="PlutoTVCatastrofes.de@ES" tvg-name="Pluto TV Catastrofes" tvg-logo="https://images.pluto.tv/channels/645a309c5a0cd5000873f609/colorLogoPNG.png" group-title="Espanhol · Alemanha" tvg-language="Spanish" tvg-country="DE" idioma="Espanhol" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Catastrofes
+https://jmp2.uk/plu-645a309c5a0cd5000873f609.m3u8
+#EXTINF:-1 tvg-id="PlutoTVCineComedia.de@ES" tvg-name="Pluto TV Cine Comedia (Germany)" tvg-logo="https://images.pluto.tv/channels/5f1ac8099c49f600076579b2/colorLogoPNG_1769092378955.png" group-title="Espanhol · Alemanha" tvg-language="Spanish" tvg-country="DE" idioma="Espanhol" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Cine Comedia (Germany)
+https://jmp2.uk/plu-5f1ac8099c49f600076579b2.m3u8
+#EXTINF:-1 tvg-id="PlutoTVCinedeautor.de@ES" tvg-name="Pluto TV Cine de autor" tvg-logo="https://images.pluto.tv/channels/60cc807324d60a0007708dc8/colorLogoPNG.png" group-title="Espanhol · Alemanha" tvg-language="Spanish" tvg-country="DE" idioma="Espanhol" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Cine de autor
+https://jmp2.uk/plu-60cc807324d60a0007708dc8.m3u8
+#EXTINF:-1 tvg-id="PlutoTVCineRomantico.de@ES" tvg-name="Pluto TV Cine Romantico" tvg-logo="https://images.pluto.tv/channels/5f1ac9a2d3611d0007a844bb/colorLogoPNG_1747044085204.png" group-title="Espanhol · Alemanha" tvg-language="Spanish" tvg-country="DE" idioma="Espanhol" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Cine Romantico
+https://jmp2.uk/plu-5f1ac9a2d3611d0007a844bb.m3u8
+#EXTINF:-1 tvg-id="PlutoTVCocina.de@ES" tvg-name="Pluto TV Cocina" tvg-logo="https://images.pluto.tv/channels/5f1acdaa8ba90f0007d5e760/colorLogoPNG.png" group-title="Espanhol · Alemanha" tvg-language="Spanish" tvg-country="DE" idioma="Espanhol" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Cocina
+https://jmp2.uk/plu-5f1acdaa8ba90f0007d5e760.m3u8
+#EXTINF:-1 tvg-id="PlutoTVComediamadeinSpain.de@ES" tvg-name="Pluto TV Comedia made in Spain" tvg-logo="https://images.pluto.tv/channels/5f1abce155a03d0007718834/colorLogoPNG.png" group-title="Espanhol · Alemanha" tvg-language="Spanish" tvg-country="DE" idioma="Espanhol" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Comedia made in Spain
+https://jmp2.uk/plu-5f1abce155a03d0007718834.m3u8
+#EXTINF:-1 tvg-id="PlutoTVComediasRomanticas.de@ES" tvg-name="Pluto TV Comedias Romanticas" tvg-logo="https://images.pluto.tv/channels/655b5d865812e80008843bd1/colorLogoPNG_1747044085522.png" group-title="Espanhol · Alemanha" tvg-language="Spanish" tvg-country="DE" idioma="Espanhol" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Comedias Romanticas
+https://jmp2.uk/plu-655b5d865812e80008843bd1.m3u8
+#EXTINF:-1 tvg-id="PlutoTVDiseno.de@ES" tvg-name="Pluto TV Diseno" tvg-logo="https://images.pluto.tv/channels/64db2e0835425100080f2f5a/colorLogoPNG.png" group-title="Espanhol · Alemanha" tvg-language="Spanish" tvg-country="DE" idioma="Espanhol" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Diseno
+https://jmp2.uk/plu-64db2e0835425100080f2f5a.m3u8
+#EXTINF:-1 tvg-id="PlutoTVGasolina.de@ES" tvg-name="Pluto TV Gasolina" tvg-logo="https://images.pluto.tv/channels/65bd0f53dc10a40008e68b96/colorLogoPNG_1747382175081.png" group-title="Espanhol · Alemanha" tvg-language="Spanish" tvg-country="DE" idioma="Espanhol" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Gasolina
+https://jmp2.uk/plu-65bd0f53dc10a40008e68b96.m3u8
+#EXTINF:-1 tvg-id="PlutoTVGoreSlasher.de@ES" tvg-name="Pluto TV Gore & Slasher" tvg-logo="https://images.pluto.tv/channels/66b0dfa1d512590008bfa7fd/colorLogoPNG.png" group-title="Espanhol · Alemanha" tvg-language="Spanish" tvg-country="DE" idioma="Espanhol" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Gore & Slasher
+https://jmp2.uk/plu-66b0dfa1d512590008bfa7fd.m3u8
+#EXTINF:-1 tvg-id="PlutoTVHistoria.de@ES" tvg-name="Pluto TV Historia (Germany)" tvg-logo="https://images.pluto.tv/channels/61cd7b49543066000713b620/colorLogoPNG.png" group-title="Espanhol · Alemanha" tvg-language="Spanish" tvg-country="DE" idioma="Espanhol" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Historia (Germany)
+https://jmp2.uk/plu-61cd7b49543066000713b620.m3u8
+#EXTINF:-1 tvg-id="PlutoTVImpacto.de@ES" tvg-name="Pluto TV Impacto" tvg-logo="https://images.pluto.tv/channels/68adc697116b783a33f99e6c/colorLogoPNG_1760448745473.png" group-title="Espanhol · Alemanha" tvg-language="Spanish" tvg-country="DE" idioma="Espanhol" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Impacto
+https://jmp2.uk/plu-68adc697116b783a33f99e6c.m3u8
+#EXTINF:-1 tvg-id="PlutoTVInvasionAlien.de@ES" tvg-name="Pluto TV Invasion Alien" tvg-logo="https://images.pluto.tv/channels/654a35ce346f420008d5c36e/colorLogoPNG.png" group-title="Espanhol · Alemanha" tvg-language="Spanish" tvg-country="DE" idioma="Espanhol" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Invasion Alien
+https://jmp2.uk/plu-654a35ce346f420008d5c36e.m3u8
+#EXTINF:-1 tvg-id="PlutoTVKDrama.de@ES" tvg-name="Pluto TV K-Drama" tvg-logo="https://images.pluto.tv/channels/6475bfec536e0c0008858e9f/colorLogoPNG.png" group-title="Espanhol · Alemanha" tvg-language="Spanish" tvg-country="DE" idioma="Espanhol" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV K-Drama
+https://jmp2.uk/plu-6475bfec536e0c0008858e9f.m3u8
+#EXTINF:-1 tvg-id="PlutoTVKidsClassics.de@ES" tvg-name="Pluto TV Kids Classics" tvg-logo="https://images.pluto.tv/channels/609e7e423e9173000706a681/colorLogoPNG_1750147033956.png" group-title="Espanhol · Alemanha" tvg-language="Spanish" tvg-country="DE" idioma="Espanhol" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Kids Classics
+https://jmp2.uk/plu-609e7e423e9173000706a681.m3u8
+#EXTINF:-1 tvg-id="PlutoTVMotor.de@ES" tvg-name="Pluto TV Motor (Germany)" tvg-logo="https://images.pluto.tv/channels/6080345ebb49b90007ce0baf/colorLogoPNG.png" group-title="Espanhol · Alemanha" tvg-language="Spanish" tvg-country="DE" idioma="Espanhol" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Motor (Germany)
+https://jmp2.uk/plu-6080345ebb49b90007ce0baf.m3u8
+#EXTINF:-1 tvg-id="PlutoTVPsycho.de@ES" tvg-name="Pluto TV Psycho" tvg-logo="https://images.pluto.tv/channels/65ce480a78df2200131c597b/colorLogoPNG.png" group-title="Espanhol · Alemanha" tvg-language="Spanish" tvg-country="DE" idioma="Espanhol" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Psycho
+https://jmp2.uk/plu-65ce480a78df2200131c597b.m3u8
+#EXTINF:-1 tvg-id="PlutoTVTeen.de@ES" tvg-name="Pluto TV Teen" tvg-logo="https://images.pluto.tv/channels/63eb944dc111bc0008fe7021/colorLogoPNG_1761820520562.png" group-title="Espanhol · Alemanha" tvg-language="Spanish" tvg-country="DE" idioma="Espanhol" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Teen
+https://jmp2.uk/plu-63eb944dc111bc0008fe7021.m3u8
+#EXTINF:-1 tvg-id="PlutoTVTelenovelasClasicas.de@ES" tvg-name="Pluto TV Telenovelas Clasicas" tvg-logo="https://images.pluto.tv/channels/662a69daa0a74e00087a1c72/colorLogoPNG.png" group-title="Espanhol · Alemanha" tvg-language="Spanish" tvg-country="DE" idioma="Espanhol" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Telenovelas Clasicas
+https://jmp2.uk/plu-662a69daa0a74e00087a1c72.m3u8
+#EXTINF:-1 tvg-id="PlutoTVWestern.de@ES" tvg-name="Pluto TV Western ES" tvg-logo="https://images.pluto.tv/channels/630dd3b2605f140007e002f5/colorLogoPNG_1732030684562.png" group-title="Espanhol · Alemanha" tvg-language="Spanish" tvg-country="DE" idioma="Espanhol" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Western ES
+https://jmp2.uk/plu-6385e82900ab2e000768a058.m3u8
+#EXTINF:-1 tvg-id="SensaCineTVxPluto.de@ES" tvg-name="SensaCine TV x Pluto" tvg-logo="https://images.pluto.tv/channels/676e7b4a4bd636000819c6a7/colorLogoPNG_1748957675934.png" group-title="Espanhol · Alemanha" tvg-language="Spanish" tvg-country="DE" idioma="Espanhol" pais="Alemanha" tipo="comunitario" fonte="iptv-org",SensaCine TV x Pluto
+https://jmp2.uk/plu-676e7b4a4bd636000819c6a7.m3u8
+#EXTINF:-1 tvg-id="SouthParkVersionOriginal.de@ES" tvg-name="South Park Version Original" tvg-logo="https://images.pluto.tv/channels/63d7a8e5a9957100086bfc23/colorLogoPNG.png" group-title="Espanhol · Alemanha" tvg-language="Spanish" tvg-country="DE" idioma="Espanhol" pais="Alemanha" tipo="comunitario" fonte="iptv-org",South Park Version Original
+https://jmp2.uk/plu-63d7a8e5a9957100086bfc23.m3u8

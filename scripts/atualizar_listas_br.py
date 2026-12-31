@@ -588,12 +588,13 @@ def generate_readme_br(listas: dict):
     n_completa = len(listas["Brasil-PT-BR-Completa"])
     n_radios = len(listas["Radios-PT-BR"])
     lines = [
-        "# Listas IPTV - Brasil (PT-BR apenas)",
+        "# Listas IPTV - Brasil (foco PT-BR) + Outras línguas",
         "",
         f"**Última atualização:** {DATA_COLETA}",
         "",
         "Coleção organizada de listas M3U com canais em **português do Brasil (PT-BR)**, ",
-        "separadas por origem e com listas prontas para uso direto.",
+        "separadas por origem e com listas prontas para uso direto. O foco é o Brasil; ",
+        "há também uma área separada com listas de **outras línguas**, organizadas por idioma e país.",
         "",
         "## Estrutura",
         "",
@@ -608,8 +609,9 @@ def generate_readme_br(listas: dict):
         f"│   ├── Brasil-PT-BR-Completa.m3u               # Lista completa: TV (Oficial + comunitárias/regionais filtradas) + rádios ({n_completa} entradas)",
         f"│   ├── Radios-PT-BR.m3u                        # Apenas rádios PT-BR ({n_radios} entradas)",
         "│   ├── por-categoria/                          # Lista Completa por gênero (Filmes, Esportes, Notícias, Rádios, etc.) — padrão sem EPG",
-        "│   └── com-epg/                                # Versões opcionais das listas de TV com o EPG do projeto embutido no cabeçalho",
-        "├── scripts/              # Pipeline das listas e gerador do EPG (gerar_epg_br.py)",
+        "│   ├── com-epg/                                # Versões opcionais das listas de TV com o EPG do projeto embutido no cabeçalho",
+        "│   └── internacional/                          # Área separada de outras línguas: <idioma>/<idioma>-<pais>.m3u (sem EPG)",
+        "├── scripts/              # Pipeline das listas (atualizar_listas_br.py, atualizar_internacional.py) e do EPG (gerar_epg_br.py)",
         "├── epg/                  # EPG gerado no deploy (não versionado): brasil.xml(.gz) e cobertura.json",
         "├── ferramentas/          # Catálogo de ferramentas de gestão/validação (NÃO players)",
         "├── dados/                # Cache, manifestos, relatórios",

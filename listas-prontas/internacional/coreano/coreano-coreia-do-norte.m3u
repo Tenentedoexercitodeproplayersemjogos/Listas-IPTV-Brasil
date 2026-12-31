@@ -1,0 +1,17 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="KCTV.kp" tvg-name="KCTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Logo_of_the_Korean_Central_Television.svg/500px-Logo_of_the_Korean_Central_Television.svg.png" group-title="Coreano · Coreia do Norte" tvg-language="Korean" tvg-country="KP" idioma="Coreano" pais="Coreia do Norte" tipo="publico" fonte="free-tv",KCTV
+https://kctv.koryofront.org/stream/index.m3u8
+#EXTINF:-1 tvg-id="RyongnamsanTV.kp" tvg-name="Ryongnamsan TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/RyongnamsanTV_DPRK.png/500px-RyongnamsanTV_DPRK.png" group-title="Coreano · Coreia do Norte" tvg-language="Korean" tvg-country="KP" idioma="Coreano" pais="Coreia do Norte" tipo="publico" fonte="free-tv",Ryongnamsan TV
+https://kctv.koryofront.org/stream/ryongnamsan/index.m3u8
+#EXTINF:-1 tvg-id="SportsTelevision.kp" tvg-name="Sports Television (not 24/7, Sat/Sun 18:00-22:00 KST)" tvg-logo="https://i.imgur.com/HvFpGeH.png" group-title="Coreano · Coreia do Norte" tvg-language="Korean" tvg-country="KP" idioma="Coreano" pais="Coreia do Norte" tipo="publico" fonte="free-tv",Sports Television (not 24/7, Sat/Sun 18:00-22:00 KST)
+https://live.koryocdn.org/sports/index.m3u8
+#EXTINF:-1 tvg-id="KoreanCentralTelevision.kp@HD" tvg-name="Korean Central Television" tvg-logo="https://i.imgur.com/p02AEOF.png" group-title="Coreano · Coreia do Norte" tvg-language="Korean" tvg-country="KP" idioma="Coreano" pais="Coreia do Norte" tipo="comunitario" fonte="iptv-org",Korean Central Television
+https://live.koryocdn.org/kctv/index.m3u8
+#EXTINF:-1 tvg-id="KoreanCentralTelevision.kp@SD" tvg-name="Korean Central Television SD" tvg-logo="https://i.imgur.com/p02AEOF.png" group-title="Coreano · Coreia do Norte" tvg-language="Korean" tvg-country="KP" idioma="Coreano" pais="Coreia do Norte" tipo="comunitario" fonte="iptv-org",Korean Central Television SD
+#EXTVLCOPT:http-referrer=https://kcnawatch.org/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
+https://streamer.nknews.org/tvdash/stream.mpd
+#EXTINF:-1 tvg-id="MansudaeTelevision.kp@HD" tvg-name="Mansudae Television" tvg-logo="https://i.imgur.com/7xowUs2.png" group-title="Coreano · Coreia do Norte" tvg-language="Korean" tvg-country="KP" idioma="Coreano" pais="Coreia do Norte" tipo="comunitario" fonte="iptv-org",Mansudae Television
+https://live.koryocdn.org/mansudae/89132171/video.m3u8
+#EXTINF:-1 tvg-id="RyongnamsanTelevision.kp@HD" tvg-name="Ryongnamsan Television (1080i)" tvg-logo="https://i.imgur.com/1BHJjY4.png" group-title="Coreano · Coreia do Norte" tvg-language="Korean" tvg-country="KP" idioma="Coreano" pais="Coreia do Norte" tipo="comunitario" fonte="iptv-org",Ryongnamsan Television (1080i)
+https://live.koryocdn.org/ryongnamsan/index.m3u8

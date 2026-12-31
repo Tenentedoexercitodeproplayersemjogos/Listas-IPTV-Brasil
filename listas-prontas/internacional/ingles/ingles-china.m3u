@@ -1,0 +1,15 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="CGTN.cn@SD" tvg-name="CGTN" group-title="Inglês · China" tvg-language="English" tvg-country="CN" idioma="Inglês" pais="China" tipo="comunitario" fonte="nexonic",CGTN
+https://english-livebkali.cgtn.com/live/encgtn.m3u8
+#EXTINF:-1 tvg-id="CGTNDocumentary.cn@SD" tvg-name="CGTN Documentary" group-title="Inglês · China" tvg-language="English" tvg-country="CN" idioma="Inglês" pais="China" tipo="comunitario" fonte="nexonic",CGTN Documentary
+https://english-livebkali.cgtn.com/live/doccgtn.m3u8
+#EXTINF:-1 tvg-id="CCTV4America.cn@SD" tvg-name="CCTV-4 America" tvg-logo="https://i.imgur.com/gBbLyqh.png" group-title="Inglês · China" tvg-language="English" tvg-country="CN" idioma="Inglês" pais="China" tipo="comunitario" fonte="nexonic",CCTV-4 America
+https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8
+#EXTINF:-1 tvg-id="CGTNGlobalBiz.cn@SD" tvg-name="CGTN Global Biz" tvg-logo="https://i.imgur.com/qBmomnF.png" group-title="Inglês · China" tvg-language="English" tvg-country="CN" idioma="Inglês" pais="China" tipo="comunitario" fonte="nexonic",CGTN Global Biz
+https://fastlive.cctvplus.com/out/v1/2b3d8a0c805d437f9dc85b764c2ac599/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveringChina.cn@SD" tvg-name="Discovering China" tvg-logo="https://i.imgur.com/wr2bLaA.png" group-title="Inglês · China" tvg-language="English" tvg-country="CN" idioma="Inglês" pais="China" tipo="comunitario" fonte="nexonic",Discovering China
+https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8
+#EXTINF:-1 tvg-id="CCTV4Asia.cn@SD" tvg-name="CCTV-4 Asia" tvg-logo="https://i.imgur.com/tWt4Wou.png" group-title="Inglês · China" tvg-language="English" tvg-country="CN" idioma="Inglês" pais="China" tipo="comunitario" fonte="iptv-org",CCTV-4 Asia
+http://74.91.26.218:82/live/cctv4hd.m3u8
+#EXTINF:-1 tvg-id="CCTV4Europe.cn@SD" tvg-name="CCTV-4 Europe" tvg-logo="https://i.imgur.com/HGLFdfk.png" group-title="Inglês · China" tvg-language="English" tvg-country="CN" idioma="Inglês" pais="China" tipo="comunitario" fonte="iptv-org",CCTV-4 Europe
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8

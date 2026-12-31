@@ -1,0 +1,15 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="MojTV.tr@SD" tvg-name="Moj TV" group-title="Árabe · Turquia" tvg-language="Arabic" tvg-country="TR" idioma="Árabe" pais="Turquia" tipo="comunitario" fonte="nexonic",Moj TV
+https://mojhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="TRTArabi.tr@SD" tvg-name="TRT Arabi" group-title="Árabe · Turquia" tvg-language="Arabic" tvg-country="TR" idioma="Árabe" pais="Turquia" tipo="comunitario" fonte="nexonic",TRT Arabi
+https://tv-trtarabi.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="AlmahriahTV.tr@SD" tvg-name="Almahriah TV" tvg-logo="https://i.imgur.com/GgEeTNr.png" group-title="Árabe · Turquia" tvg-language="Arabic" tvg-country="TR" idioma="Árabe" pais="Turquia" tipo="comunitario" fonte="nexonic",Almahriah TV
+https://starmenajo.com/hls/almahriah/index.m3u8
+#EXTINF:-1 tvg-id="ElsharqTV.tr@SD" tvg-name="Elsharq TV" tvg-logo="https://i.imgur.com/8vmfZb5.png" group-title="Árabe · Turquia" tvg-language="Arabic" tvg-country="TR" idioma="Árabe" pais="Turquia" tipo="comunitario" fonte="nexonic",Elsharq TV
+https://mn-nl.mncdn.com/elsharq_live/live/playlist.m3u8
+#EXTINF:-1 tvg-id="MekameleenTV.tr@SD" tvg-name="Mekameleen TV" tvg-logo="https://i.imgur.com/q7iVchl.png" group-title="Árabe · Turquia" tvg-language="Arabic" tvg-country="TR" idioma="Árabe" pais="Turquia" tipo="comunitario" fonte="nexonic",Mekameleen TV
+https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="AlRafidainTV.tr@SD" tvg-name="Al-Rafidain TV" tvg-logo="https://i.imgur.com/rjXDCN5.png" group-title="Árabe · Turquia" tvg-language="Arabic" tvg-country="TR" idioma="Árabe" pais="Turquia" tipo="comunitario" fonte="iptv-org",Al-Rafidain TV
+https://arrafidain.tvplayer.online/arrafidaintv/source/playlist.m3u8
+#EXTINF:-1 tvg-id="ThaqalaynTV.tr@SD" tvg-name="Thaqalayn TV" tvg-logo="https://i.imgur.com/u02FSgI.png" group-title="Árabe · Turquia" tvg-language="Arabic" tvg-country="TR" idioma="Árabe" pais="Turquia" tipo="comunitario" fonte="iptv-org",Thaqalayn TV
+http://62.60.207.173:8080/hls/thaqalayn/index.m3u8
