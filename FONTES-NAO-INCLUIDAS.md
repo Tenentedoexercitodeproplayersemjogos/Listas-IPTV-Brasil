@@ -47,16 +47,3 @@ Fontes (repositórios, listas e EPGs) avaliadas durante a coleta e **excluídas*
 
 - `joaoguidugli/FTA-IPTV-Brasil` (MIT, arquivado 2021) — 101 canais FTA.
 - `jrgmayo/m3u_Links/BRASIL_PLUTO.m3u` (2022) — 58 canais Pluto TV (URLs `stitcher-ipv4.pluto.tv` dão 403; `jmp2.uk` funciona).
-
-<!-- PORTAIS:INICIO -->
-## Portais e Diretórios — observações e limitações
-
-- **LG Channels**: a lineup Brasil tem 226 canais em 11 categorias, mas a API pública web não expõe `mediaStaticUrl`; o portal entra como link oficial (`tipo=portal`).
-- **VidKS TV**: o site apresentou bloqueio Cloudflare (403/limite) durante a coleta; os canais listados na página inicial entram como link do player oficial e o stream oficial da Band News (AMAGI) foi incluído como TV (backup nxplay descartado).
-- **CXTv**: das 724 páginas de canal listadas, 103 responderam 200 e 621 responderam 403 durante a coleta; canais com stream direto entram como TV e os demais como link da página do canal.
-- **Streema**: coletadas as 600 primeiras estações brasileiras (20 páginas); o site limitou as páginas seguintes. O diretório completo tem 14.816 estações do Brasil.
-- **myTuner Radio**: coletadas as 900 primeiras estações (15 páginas de 60) das 7.059 do diretório Brasil; o restante continua disponível no portal.
-- **Runtime**: URLs OTTera/AMAGI tiveram parâmetros de IP/dispositivo removidos.
-- **Links de portais**: SBT, MinasPlay, A12/TV Aparecida, Canção Nova, Rede Vida, LG Channels e parte de VidKS/CXTv entram como link oficial/player, não como stream direto.
-- **Disponibilidade**: streams de agregadores podem mudar ou sair do ar sem aviso; a curadoria remove marcas pagas em agregadores, conteúdo adulto, credenciais e hosts bloqueados conhecidos.
-<!-- PORTAIS:FIM -->

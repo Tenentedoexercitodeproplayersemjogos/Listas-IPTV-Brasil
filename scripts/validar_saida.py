@@ -17,12 +17,10 @@ from __future__ import annotations
 import json
 import sys
 import zipfile
-from collections import Counter
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import m3u_core as m  # noqa: E402
-from filtros import BLOCKED_HOSTS  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 LISTAS = ROOT / "listas-prontas"
@@ -31,14 +29,6 @@ COM_EPG = LISTAS / "com-epg"
 COM_EPG_CATEGORIA = COM_EPG / "por-categoria"
 INTERNACIONAL = LISTAS / "internacional"
 INDICE_INTL = ROOT / "dados" / "internacional.json"
-PORTAIS = LISTAS / "portais"
-CATEGORIAS_PORTAIS = [
-    "tv-ao-vivo", "radios", "filmes-e-series", "noticias", "esportes",
-    "infantil-e-animacao", "documentarios-e-ciencia", "musica", "religiao",
-    "cultura-e-educacao", "variedades-e-entretenimento", "tv-aberta-e-local",
-    "links-oficiais",
-]
-INDICE_PORTAIS = ROOT / "dados" / "portais.json"
 
 MINIMOS = {
     "Brasil-PT-BR-Oficial-Publico.m3u": 20,
@@ -257,181 +247,6 @@ def validar_internacional() -> tuple[list[str], int, int]:
     return erros, total_listas, total_canais
 
 
-def _validar_entradas_portal(rel: str, entradas: list, portal: dict, tipo_esperado: str | None = None) -> list[str]:
-    erros: list[str] = []
-    pid = portal.get("id", "")
-    for e in entradas:
-        tipo = e.get("tipo")
-        if tipo not in ("tv", "radio", "portal"):
-            erros.append(f"{rel}: tipo inválido/ausente em {e.name} ({tipo})")
-        if tipo_esperado and tipo != tipo_esperado:
-            erros.append(f"{rel}: tipo {tipo} inesperado em {e.name} (esperado {tipo_esperado})")
-        if e.get("portal") != portal.get("nome"):
-            erros.append(f"{rel}: portal divergente em {e.name} ({e.get('portal')})")
-        if e.get("fonte") != f"portal-{pid}":
-            erros.append(f"{rel}: fonte divergente em {e.name} ({e.get('fonte')})")
-        if not e.get("group-title"):
-            erros.append(f"{rel}: entrada sem group-title ({e.name})")
-        if not e.url.lower().startswith(("http://", "https://")):
-            erros.append(f"{rel}: URL inválida em {e.name}")
-        host = m.url_host(e.url)
-        if host in BLOCKED_HOSTS or host.endswith("nxplay.com.br"):
-            erros.append(f"{rel}: host bloqueado em {e.name} ({host})")
-    return erros
-
-
-def validar_portais() -> tuple[list[str], int, int]:
-    """Valida a área de portais/diretórios usando o índice dados/portais.json."""
-    erros: list[str] = []
-    if not INDICE_PORTAIS.is_file():
-        return (["dados/portais.json não existe"], 0, 0)
-    try:
-        indice = json.loads(INDICE_PORTAIS.read_text(encoding="utf-8"))
-    except (OSError, ValueError) as exc:
-        return ([f"dados/portais.json inválido: {exc}"], 0, 0)
-
-    portais = indice.get("portais") or []
-    if len(portais) != 22:
-        erros.append(f"dados/portais.json: esperado 22 portais, encontrado {len(portais)}")
-    if indice.get("total_portais") != len(portais):
-        erros.append("dados/portais.json: total_portais inconsistente")
-    vistos: set[Path] = set()
-    soma_total = soma_tv = soma_radio = soma_link = 0
-    for portal in portais:
-        pid = portal.get("id", "")
-        rel = portal.get("caminho", "")
-        if not pid or not rel:
-            erros.append("dados/portais.json: portal sem id/caminho")
-            continue
-        caminho = ROOT / rel
-        if not caminho.is_file():
-            erros.append(f"{rel} não existe")
-            continue
-        vistos.add(caminho.resolve())
-        if caminho.parent != PORTAIS / pid:
-            erros.append(f"{rel}: fora da pasta do portal {pid}")
-        if caminho.name != f"{pid}-completa.m3u":
-            erros.append(f"{rel}: nome de arquivo fora do padrão")
-        if (portal.get("arquivos") or {}).get("completa") != rel:
-            erros.append(f"dados/portais.json: arquivos.completa divergente em {pid}")
-        erros += validar_lista(caminho, 1, proibir_epg=True)
-        entradas = m.parse_m3u_file(caminho)
-        if len(entradas) != portal.get("canais"):
-            erros.append(f"{rel}: índice diz {portal.get('canais')} entradas, arquivo tem {len(entradas)}")
-        erros += _validar_entradas_portal(rel, entradas, portal)
-        tipos = Counter(e.get("tipo") for e in entradas)
-        for chave, tipo in (("tv", "tv"), ("radios", "radio"), ("links", "portal")):
-            esperado = portal.get(chave, 0)
-            if tipos.get(tipo, 0) != esperado:
-                erros.append(f"{rel}: contagem de {chave} diverge do índice")
-        rel_var = (portal.get("arquivos") or {}).get("tv")
-        rel_radio = (portal.get("arquivos") or {}).get("radios")
-        rel_link = (portal.get("arquivos") or {}).get("links")
-        for chave, rel_arquivo, tipo in (("tv", rel_var, "tv"), ("radios", rel_radio, "radio"), ("links", rel_link, "portal")):
-            esperado = portal.get(chave, 0)
-            if not rel_arquivo:
-                if esperado:
-                    erros.append(f"dados/portais.json: {pid} tem {esperado} {chave} mas não lista o arquivo")
-                continue
-            cv = ROOT / rel_arquivo
-            if not cv.is_file():
-                erros.append(f"{rel_arquivo} não existe")
-                continue
-            vistos.add(cv.resolve())
-            if cv.name != f"{pid}-{'radios' if chave == 'radios' else chave}.m3u":
-                erros.append(f"{rel_arquivo}: nome de arquivo fora do padrão")
-            erros += validar_lista(cv, 1, proibir_epg=True)
-            ev = m.parse_m3u_file(cv)
-            if len(ev) != esperado:
-                erros.append(f"{rel_arquivo}: {len(ev)} entradas (índice diz {esperado})")
-            erros += _validar_entradas_portal(rel_arquivo, ev, portal, tipo_esperado=tipo)
-        soma_total += portal.get("canais", 0)
-        soma_tv += portal.get("tv", 0)
-        soma_radio += portal.get("radios", 0)
-        soma_link += portal.get("links", 0)
-
-    for campo, soma in (("total_entradas", soma_total), ("total_tv", soma_tv),
-                        ("total_radios", soma_radio), ("total_links", soma_link)):
-        if indice.get(campo) != soma:
-            erros.append(f"dados/portais.json: {campo} inconsistente ({indice.get(campo)} != {soma})")
-
-    categorias = indice.get("categorias") or []
-    slugs = [c.get("slug") for c in categorias]
-    if sorted(slugs) != sorted(CATEGORIAS_PORTAIS):
-        erros.append(f"dados/portais.json: categorias divergentes ({slugs})")
-    for cat in categorias:
-        rel = cat.get("caminho", "")
-        if not rel:
-            erros.append("dados/portais.json: categoria sem caminho")
-            continue
-        caminho = ROOT / rel
-        if not caminho.is_file():
-            erros.append(f"{rel} não existe")
-            continue
-        vistos.add(caminho.resolve())
-        if caminho.parent != PORTAIS / "por-categoria":
-            erros.append(f"{rel}: fora de portais/por-categoria")
-        if caminho.name != f"portais-{cat.get('slug')}.m3u":
-            erros.append(f"{rel}: nome de arquivo fora do padrão")
-        erros += validar_lista(caminho, 1, proibir_epg=True)
-        entradas = m.parse_m3u_file(caminho)
-        if len(entradas) != cat.get("canais"):
-            erros.append(f"{rel}: índice diz {cat.get('canais')} entradas, arquivo tem {len(entradas)}")
-
-    rel_todos = indice.get("caminho_todos", "")
-    if not rel_todos:
-        erros.append("dados/portais.json: caminho_todos ausente")
-    else:
-        caminho_todos = ROOT / rel_todos
-        if not caminho_todos.is_file():
-            erros.append(f"{rel_todos} não existe")
-        else:
-            vistos.add(caminho_todos.resolve())
-            erros += validar_lista(caminho_todos, 1, proibir_epg=True)
-            entradas_todas = m.parse_m3u_file(caminho_todos)
-            if len(entradas_todas) != indice.get("total_unicos"):
-                erros.append(f"{rel_todos}: total_unicos inconsistente com o arquivo ({len(entradas_todas)})")
-
-    if PORTAIS.is_dir():
-        no_disco = {p.resolve() for p in PORTAIS.rglob("*.m3u")}
-        for p in sorted(no_disco - vistos):
-            erros.append(f"{p.relative_to(ROOT)}: lista de portal sem registro no índice")
-        for p in sorted(vistos - no_disco):
-            erros.append(f"{p.relative_to(ROOT)}: lista do índice ausente no disco")
-
-    rel_zip = indice.get("caminho_zip", "")
-    if not rel_zip:
-        erros.append("dados/portais.json: caminho_zip ausente")
-    else:
-        caminho_zip = ROOT / rel_zip
-        if not caminho_zip.is_file():
-            erros.append(f"{rel_zip} não existe")
-        else:
-            if indice.get("tamanho_zip_bytes") != caminho_zip.stat().st_size:
-                erros.append(f"{rel_zip}: tamanho diverge do índice")
-            try:
-                with zipfile.ZipFile(caminho_zip) as zf:
-                    nomes = set(zf.namelist())
-                    if "LEIA-ME.txt" not in nomes:
-                        erros.append(f"{rel_zip}: sem LEIA-ME.txt")
-                    if "portais.json" not in nomes:
-                        erros.append(f"{rel_zip}: sem portais.json")
-                    no_zip = {n for n in nomes if n.endswith(".m3u")}
-                    esperado_zip = {
-                        "portais/" + p.relative_to(PORTAIS).as_posix()
-                        for p in PORTAIS.rglob("*.m3u")
-                    }
-                    if no_zip != esperado_zip:
-                        erros.append(f"{rel_zip}: conteúdo de M3Us diverge das listas geradas")
-                    ruims = [n for n in nomes if n.endswith(".m3u") and zf.read(n).splitlines()[:1] != [b"#EXTM3U"]]
-                    if ruims:
-                        erros.append(f"{rel_zip}: {len(ruims)} M3U(s) sem cabeçalho #EXTM3U puro")
-            except zipfile.BadZipFile as exc:
-                erros.append(f"{rel_zip}: ZIP inválido ({exc})")
-    total_unicos = len(m.parse_m3u_file(ROOT / rel_todos)) if rel_todos and (ROOT / rel_todos).is_file() else 0
-    return erros, len(portais), total_unicos
-
-
 def main() -> int:
     erros: list[str] = []
 
@@ -491,22 +306,6 @@ def main() -> int:
             for lang in intl.get("idiomas", []):
                 if not lang.get("url_completo_raw"):
                     erros.append(f"listas.json: idioma {lang.get('nome')} sem url_completo_raw")
-        pt = dados.get("listas_portais")
-        if not pt or not pt.get("portais"):
-            erros.append("listas.json: campo listas_portais ausente/vazio")
-        else:
-            for campo in ("url_zip_pagina", "url_zip_raw", "url_todos_raw", "url_todos_pagina"):
-                if not pt.get(campo):
-                    erros.append(f"listas.json: listas_portais sem {campo}")
-            for portal in pt.get("portais", []):
-                if not portal.get("url_completa_raw"):
-                    erros.append(f"listas.json: portal {portal.get('id')} sem url_completa_raw")
-                for v in portal.get("variantes", []):
-                    if not v.get("url_raw"):
-                        erros.append(f"listas.json: portal {portal.get('id')} com variante sem url_raw")
-            for cat in pt.get("categorias", []):
-                if not cat.get("url_raw"):
-                    erros.append(f"listas.json: categoria de portal {cat.get('slug')} sem url_raw")
     except (OSError, ValueError) as exc:
         erros.append(f"listas.json inválido: {exc}")
 
@@ -525,17 +324,9 @@ def main() -> int:
                        "todas-as-linguas.m3u", "Baixar M3U do idioma"):
             if trecho not in html:
                 erros.append(f"index.html não contém o atalho de download: {trecho}")
-        if 'id="portais"' not in html or "Portais e diretórios" not in html:
-            erros.append("index.html não tem a seção de portais e diretórios")
-        for trecho in ("Baixar pacote de portais (.zip)", "downloads/portais-completo.zip",
-                       "todos-os-portais.m3u"):
-            if trecho not in html:
-                erros.append(f"index.html não contém o atalho de download de portais: {trecho}")
 
     erros_intl, n_intl_listas, n_intl_canais = validar_internacional()
     erros += erros_intl
-    erros_portais, n_portais, n_portais_unicos = validar_portais()
-    erros += erros_portais
 
     if erros:
         print("VALIDAÇÃO FALHOU:")
@@ -547,7 +338,6 @@ def main() -> int:
     total = sum(len(m.parse_m3u_file(LISTAS / n)) for n in MINIMOS)
     print(f"OK: validação passou ({len(MINIMOS)} listas principais, {len(categorias)} categorias, {total} entradas principais; padrão sem EPG + com-epg conferem)")
     print(f"OK: área internacional validada ({n_intl_listas} listas, {n_intl_canais} canais; sem EPG, classificadas por idioma/país/tipo)")
-    print(f"OK: área de portais validada ({n_portais} portais, {n_portais_unicos} entradas únicas no M3U geral; 13 categorias; sem EPG)")
     return 0
 
 

@@ -1,5 +1,0 @@
-#EXTM3U
-#EXTINF:-1 tvg-id="a12-player-oficial" tvg-name="A12 (player oficial)" group-title="TV aberta, local e WebTV" tvg-language="Portuguese" tvg-country="BR" fonte="portal-a12" portal="A12 / TV Aparecida" grupo-original="TV Aberta, Religiosos" tipo="portal",A12 (player oficial)
-https://a12.com/tv/player/
-#EXTINF:-1 tvg-id="tv-aparecida-a12-ao-vivo" tvg-name="TV Aparecida / A12 (ao vivo)" group-title="TV aberta, local e WebTV" tvg-language="Portuguese" tvg-country="BR" fonte="portal-a12" portal="A12 / TV Aparecida" grupo-original="TV Aberta, Religiosos" tipo="portal",TV Aparecida / A12 (ao vivo)
-https://www.youtube.com/@tvaparecida/live

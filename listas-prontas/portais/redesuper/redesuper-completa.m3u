@@ -1,5 +1,0 @@
-#EXTM3U
-#EXTINF:-1 tvg-id="rede-super" tvg-name="Rede Super" group-title="TV aberta, local e WebTV" tvg-language="Portuguese" tvg-country="BR" fonte="portal-redesuper" portal="Rede Super" grupo-original="TV Aberta, Religiosos" tipo="tv",Rede Super
-https://tv01.zas.media:1936/redesuper/redesuper/playlist.m3u8
-#EXTINF:-1 tvg-id="radio-super-100-5-fm" tvg-name="Rádio Super 100.5 FM" tvg-logo="https://www.redesuper.com.br/wp-content/uploads/sites/29/2026/10/radio.jpg" group-title="Variedades e entretenimento" tvg-language="Portuguese" tvg-country="BR" fonte="portal-redesuper" portal="Rede Super" grupo-original="Rádio, Música" tipo="radio",Rádio Super 100.5 FM
-https://servidor32.brlogic.com:8200/live
