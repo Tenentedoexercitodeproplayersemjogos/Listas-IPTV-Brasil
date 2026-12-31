@@ -32,6 +32,14 @@
     border: 1px solid #0c4a6e88; border-radius: 999px; padding: 2px 8px; }
   .file { margin: 6px 0 12px; color: var(--muted); font-size: 0.78rem; word-break: break-all; }
   .actions { display: flex; gap: 8px; flex-wrap: wrap; }
+  .urlbox { display: flex; gap: 8px; align-items: center; background: #0b1322;
+    border: 1px solid var(--line); border-radius: 9px; padding: 7px 8px 7px 10px; margin-top: 8px; }
+  .urltext { flex: 1; min-width: 0; }
+  .urltag { display: block; font-size: 0.68rem; text-transform: uppercase; letter-spacing: .04em;
+    color: var(--muted); margin-bottom: 2px; }
+  .urlbox code { display: block; background: transparent; border: 0; padding: 0;
+    font-size: 0.72rem; line-height: 1.35; color: #cbd5e1; word-break: break-all; user-select: all; }
+  .urlbox .btn { flex-shrink: 0; padding: 6px 9px; font-size: 0.78rem; }
   .btn { appearance: none; border: 1px solid var(--line); background: #162033; color: var(--txt);
     padding: 8px 11px; border-radius: 9px; font-size: 0.84rem; cursor: pointer; text-decoration: none;
     display: inline-flex; align-items: center; gap: 6px; }
@@ -52,7 +60,7 @@
 <main>
   <header>
     <h1>📺 Listas IPTV Brasil <span aria-hidden="true">🇧🇷</span></h1>
-    <p>Listas M3U prontas com canais e rádios em português do Brasil. Copie o link direto (raw) e cole no campo <strong>M3U URL / Playlist URL</strong> do seu app de IPTV.</p>
+    <p>Listas M3U prontas com canais e rádios em português do Brasil. Use o botão <strong>Copiar</strong> (ou selecione o link na caixa) e cole no campo <strong>M3U URL / Playlist URL</strong> do seu app de IPTV.</p>
     <div class="pill">
       <span>📡 483 canais nas listas principais</span>
       <span>🗂️ 4 listas principais</span>
@@ -69,13 +77,13 @@
           <span class="badge">32 canais</span>
         </div>
         <p class="file">Brasil-PT-BR-Oficial-Publico.m3u · 11 KB</p>
-        <div class="actions">
-          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Brasil-PT-BR-Oficial-Publico.m3u">Copiar M3U com EPG</button>
-          <a class="btn" href="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Brasil-PT-BR-Oficial-Publico.m3u" target="_blank" rel="noopener">Abrir .m3u</a>
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">Com EPG</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Brasil-PT-BR-Oficial-Publico.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Brasil-PT-BR-Oficial-Publico.m3u">Copiar</button>
         </div>
-        <div class="actions" style="margin-top:8px">
-          <button class="btn" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Oficial-Publico.m3u">Copiar M3U sem EPG</button>
-          <a class="btn" href="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Oficial-Publico.m3u" target="_blank" rel="noopener">Abrir sem EPG</a>
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">Sem EPG</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Oficial-Publico.m3u</code></div>
+          <button class="btn" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Oficial-Publico.m3u">Copiar</button>
         </div>
       </article>
       <article class="card">
@@ -84,13 +92,13 @@
           <span class="badge">84 canais</span>
         </div>
         <p class="file">Brasil-PT-BR-Portais-Oficiais.m3u · 22 KB</p>
-        <div class="actions">
-          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Brasil-PT-BR-Portais-Oficiais.m3u">Copiar M3U com EPG</button>
-          <a class="btn" href="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Brasil-PT-BR-Portais-Oficiais.m3u" target="_blank" rel="noopener">Abrir .m3u</a>
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">Com EPG</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Brasil-PT-BR-Portais-Oficiais.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Brasil-PT-BR-Portais-Oficiais.m3u">Copiar</button>
         </div>
-        <div class="actions" style="margin-top:8px">
-          <button class="btn" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Portais-Oficiais.m3u">Copiar M3U sem EPG</button>
-          <a class="btn" href="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Portais-Oficiais.m3u" target="_blank" rel="noopener">Abrir sem EPG</a>
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">Sem EPG</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Portais-Oficiais.m3u</code></div>
+          <button class="btn" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Portais-Oficiais.m3u">Copiar</button>
         </div>
       </article>
       <article class="card">
@@ -99,13 +107,13 @@
           <span class="badge">362 canais</span>
         </div>
         <p class="file">Brasil-PT-BR-Ampliada.m3u · 124 KB</p>
-        <div class="actions">
-          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Brasil-PT-BR-Ampliada.m3u">Copiar M3U com EPG</button>
-          <a class="btn" href="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Brasil-PT-BR-Ampliada.m3u" target="_blank" rel="noopener">Abrir .m3u</a>
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">Com EPG</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Brasil-PT-BR-Ampliada.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Brasil-PT-BR-Ampliada.m3u">Copiar</button>
         </div>
-        <div class="actions" style="margin-top:8px">
-          <button class="btn" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada.m3u">Copiar M3U sem EPG</button>
-          <a class="btn" href="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada.m3u" target="_blank" rel="noopener">Abrir sem EPG</a>
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">Sem EPG</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada.m3u</code></div>
+          <button class="btn" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada.m3u">Copiar</button>
         </div>
       </article>
       <article class="card">
@@ -114,9 +122,9 @@
           <span class="badge">5 canais</span>
         </div>
         <p class="file">Radios-PT-BR.m3u · 2 KB</p>
-        <div class="actions">
-          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Radios-PT-BR.m3u">Copiar link M3U</button>
-          <a class="btn" href="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Radios-PT-BR.m3u" target="_blank" rel="noopener">Abrir .m3u</a>
+        <div class="urlbox">
+          <div class="urltext"><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Radios-PT-BR.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Radios-PT-BR.m3u">Copiar</button>
         </div>
       </article>
   </section>
@@ -129,13 +137,13 @@
           <span class="badge">12 canais</span>
         </div>
         <p class="file">Brasil-PT-BR-Ampliada-document-rios-e-natureza.m3u · 5 KB</p>
-        <div class="actions">
-          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-document-rios-e-natureza.m3u">Copiar M3U com EPG</button>
-          <a class="btn" href="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-document-rios-e-natureza.m3u" target="_blank" rel="noopener">Abrir .m3u</a>
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">Com EPG</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-document-rios-e-natureza.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-document-rios-e-natureza.m3u">Copiar</button>
         </div>
-        <div class="actions" style="margin-top:8px">
-          <button class="btn" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-document-rios-e-natureza.m3u">Copiar M3U sem EPG</button>
-          <a class="btn" href="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-document-rios-e-natureza.m3u" target="_blank" rel="noopener">Abrir sem EPG</a>
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">Sem EPG</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-document-rios-e-natureza.m3u</code></div>
+          <button class="btn" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-document-rios-e-natureza.m3u">Copiar</button>
         </div>
       </article>
       <article class="card">
@@ -144,13 +152,13 @@
           <span class="badge">159 canais</span>
         </div>
         <p class="file">Brasil-PT-BR-Ampliada-entretenimento-e-variedades.m3u · 52 KB</p>
-        <div class="actions">
-          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-entretenimento-e-variedades.m3u">Copiar M3U com EPG</button>
-          <a class="btn" href="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-entretenimento-e-variedades.m3u" target="_blank" rel="noopener">Abrir .m3u</a>
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">Com EPG</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-entretenimento-e-variedades.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-entretenimento-e-variedades.m3u">Copiar</button>
         </div>
-        <div class="actions" style="margin-top:8px">
-          <button class="btn" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-entretenimento-e-variedades.m3u">Copiar M3U sem EPG</button>
-          <a class="btn" href="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-entretenimento-e-variedades.m3u" target="_blank" rel="noopener">Abrir sem EPG</a>
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">Sem EPG</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-entretenimento-e-variedades.m3u</code></div>
+          <button class="btn" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-entretenimento-e-variedades.m3u">Copiar</button>
         </div>
       </article>
       <article class="card">
@@ -159,13 +167,13 @@
           <span class="badge">11 canais</span>
         </div>
         <p class="file">Brasil-PT-BR-Ampliada-esportes.m3u · 4 KB</p>
-        <div class="actions">
-          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-esportes.m3u">Copiar M3U com EPG</button>
-          <a class="btn" href="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-esportes.m3u" target="_blank" rel="noopener">Abrir .m3u</a>
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">Com EPG</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-esportes.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-esportes.m3u">Copiar</button>
         </div>
-        <div class="actions" style="margin-top:8px">
-          <button class="btn" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-esportes.m3u">Copiar M3U sem EPG</button>
-          <a class="btn" href="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-esportes.m3u" target="_blank" rel="noopener">Abrir sem EPG</a>
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">Sem EPG</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-esportes.m3u</code></div>
+          <button class="btn" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-esportes.m3u">Copiar</button>
         </div>
       </article>
       <article class="card">
@@ -174,13 +182,13 @@
           <span class="badge">61 canais</span>
         </div>
         <p class="file">Brasil-PT-BR-Ampliada-filmes-e-s-ries.m3u · 22 KB</p>
-        <div class="actions">
-          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-filmes-e-s-ries.m3u">Copiar M3U com EPG</button>
-          <a class="btn" href="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-filmes-e-s-ries.m3u" target="_blank" rel="noopener">Abrir .m3u</a>
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">Com EPG</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-filmes-e-s-ries.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-filmes-e-s-ries.m3u">Copiar</button>
         </div>
-        <div class="actions" style="margin-top:8px">
-          <button class="btn" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-filmes-e-s-ries.m3u">Copiar M3U sem EPG</button>
-          <a class="btn" href="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-filmes-e-s-ries.m3u" target="_blank" rel="noopener">Abrir sem EPG</a>
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">Sem EPG</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-filmes-e-s-ries.m3u</code></div>
+          <button class="btn" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-filmes-e-s-ries.m3u">Copiar</button>
         </div>
       </article>
       <article class="card">
@@ -189,13 +197,13 @@
           <span class="badge">23 canais</span>
         </div>
         <p class="file">Brasil-PT-BR-Ampliada-infantil-e-anima-o.m3u · 8 KB</p>
-        <div class="actions">
-          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-infantil-e-anima-o.m3u">Copiar M3U com EPG</button>
-          <a class="btn" href="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-infantil-e-anima-o.m3u" target="_blank" rel="noopener">Abrir .m3u</a>
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">Com EPG</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-infantil-e-anima-o.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-infantil-e-anima-o.m3u">Copiar</button>
         </div>
-        <div class="actions" style="margin-top:8px">
-          <button class="btn" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-infantil-e-anima-o.m3u">Copiar M3U sem EPG</button>
-          <a class="btn" href="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-infantil-e-anima-o.m3u" target="_blank" rel="noopener">Abrir sem EPG</a>
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">Sem EPG</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-infantil-e-anima-o.m3u</code></div>
+          <button class="btn" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-infantil-e-anima-o.m3u">Copiar</button>
         </div>
       </article>
       <article class="card">
@@ -204,13 +212,13 @@
           <span class="badge">6 canais</span>
         </div>
         <p class="file">Brasil-PT-BR-Ampliada-m-sica.m3u · 2 KB</p>
-        <div class="actions">
-          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-m-sica.m3u">Copiar M3U com EPG</button>
-          <a class="btn" href="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-m-sica.m3u" target="_blank" rel="noopener">Abrir .m3u</a>
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">Com EPG</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-m-sica.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-m-sica.m3u">Copiar</button>
         </div>
-        <div class="actions" style="margin-top:8px">
-          <button class="btn" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-m-sica.m3u">Copiar M3U sem EPG</button>
-          <a class="btn" href="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-m-sica.m3u" target="_blank" rel="noopener">Abrir sem EPG</a>
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">Sem EPG</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-m-sica.m3u</code></div>
+          <button class="btn" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-m-sica.m3u">Copiar</button>
         </div>
       </article>
       <article class="card">
@@ -219,13 +227,13 @@
           <span class="badge">18 canais</span>
         </div>
         <p class="file">Brasil-PT-BR-Ampliada-not-cias.m3u · 6 KB</p>
-        <div class="actions">
-          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-not-cias.m3u">Copiar M3U com EPG</button>
-          <a class="btn" href="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-not-cias.m3u" target="_blank" rel="noopener">Abrir .m3u</a>
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">Com EPG</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-not-cias.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-not-cias.m3u">Copiar</button>
         </div>
-        <div class="actions" style="margin-top:8px">
-          <button class="btn" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-not-cias.m3u">Copiar M3U sem EPG</button>
-          <a class="btn" href="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-not-cias.m3u" target="_blank" rel="noopener">Abrir sem EPG</a>
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">Sem EPG</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-not-cias.m3u</code></div>
+          <button class="btn" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-not-cias.m3u">Copiar</button>
         </div>
       </article>
       <article class="card">
@@ -234,13 +242,13 @@
           <span class="badge">8 canais</span>
         </div>
         <p class="file">Brasil-PT-BR-Ampliada-outros.m3u · 3 KB</p>
-        <div class="actions">
-          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-outros.m3u">Copiar M3U com EPG</button>
-          <a class="btn" href="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-outros.m3u" target="_blank" rel="noopener">Abrir .m3u</a>
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">Com EPG</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-outros.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-outros.m3u">Copiar</button>
         </div>
-        <div class="actions" style="margin-top:8px">
-          <button class="btn" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-outros.m3u">Copiar M3U sem EPG</button>
-          <a class="btn" href="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-outros.m3u" target="_blank" rel="noopener">Abrir sem EPG</a>
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">Sem EPG</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-outros.m3u</code></div>
+          <button class="btn" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-outros.m3u">Copiar</button>
         </div>
       </article>
       <article class="card">
@@ -249,13 +257,13 @@
           <span class="badge">27 canais</span>
         </div>
         <p class="file">Brasil-PT-BR-Ampliada-religioso.m3u · 9 KB</p>
-        <div class="actions">
-          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-religioso.m3u">Copiar M3U com EPG</button>
-          <a class="btn" href="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-religioso.m3u" target="_blank" rel="noopener">Abrir .m3u</a>
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">Com EPG</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-religioso.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-religioso.m3u">Copiar</button>
         </div>
-        <div class="actions" style="margin-top:8px">
-          <button class="btn" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-religioso.m3u">Copiar M3U sem EPG</button>
-          <a class="btn" href="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-religioso.m3u" target="_blank" rel="noopener">Abrir sem EPG</a>
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">Sem EPG</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-religioso.m3u</code></div>
+          <button class="btn" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-religioso.m3u">Copiar</button>
         </div>
       </article>
       <article class="card">
@@ -264,13 +272,13 @@
           <span class="badge">14 canais</span>
         </div>
         <p class="file">Brasil-PT-BR-Ampliada-tv-aberta-regional-e-comunit-ria.m3u · 5 KB</p>
-        <div class="actions">
-          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-tv-aberta-regional-e-comunit-ria.m3u">Copiar M3U com EPG</button>
-          <a class="btn" href="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-tv-aberta-regional-e-comunit-ria.m3u" target="_blank" rel="noopener">Abrir .m3u</a>
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">Com EPG</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-tv-aberta-regional-e-comunit-ria.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-tv-aberta-regional-e-comunit-ria.m3u">Copiar</button>
         </div>
-        <div class="actions" style="margin-top:8px">
-          <button class="btn" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-tv-aberta-regional-e-comunit-ria.m3u">Copiar M3U sem EPG</button>
-          <a class="btn" href="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-tv-aberta-regional-e-comunit-ria.m3u" target="_blank" rel="noopener">Abrir sem EPG</a>
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">Sem EPG</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-tv-aberta-regional-e-comunit-ria.m3u</code></div>
+          <button class="btn" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-tv-aberta-regional-e-comunit-ria.m3u">Copiar</button>
         </div>
       </article>
       <article class="card">
@@ -279,13 +287,13 @@
           <span class="badge">7 canais</span>
         </div>
         <p class="file">Brasil-PT-BR-Ampliada-tv-legislativa-e-justi-a.m3u · 3 KB</p>
-        <div class="actions">
-          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-tv-legislativa-e-justi-a.m3u">Copiar M3U com EPG</button>
-          <a class="btn" href="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-tv-legislativa-e-justi-a.m3u" target="_blank" rel="noopener">Abrir .m3u</a>
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">Com EPG</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-tv-legislativa-e-justi-a.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-tv-legislativa-e-justi-a.m3u">Copiar</button>
         </div>
-        <div class="actions" style="margin-top:8px">
-          <button class="btn" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-tv-legislativa-e-justi-a.m3u">Copiar M3U sem EPG</button>
-          <a class="btn" href="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-tv-legislativa-e-justi-a.m3u" target="_blank" rel="noopener">Abrir sem EPG</a>
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">Sem EPG</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-tv-legislativa-e-justi-a.m3u</code></div>
+          <button class="btn" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-tv-legislativa-e-justi-a.m3u">Copiar</button>
         </div>
       </article>
       <article class="card">
@@ -294,23 +302,25 @@
           <span class="badge">16 canais</span>
         </div>
         <p class="file">Brasil-PT-BR-Ampliada-tv-p-blica-educativa-e-cultura.m3u · 6 KB</p>
-        <div class="actions">
-          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-tv-p-blica-educativa-e-cultura.m3u">Copiar M3U com EPG</button>
-          <a class="btn" href="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-tv-p-blica-educativa-e-cultura.m3u" target="_blank" rel="noopener">Abrir .m3u</a>
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">Com EPG</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-tv-p-blica-educativa-e-cultura.m3u</code></div>
+          <button class="btn primary" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/por-categoria/Brasil-PT-BR-Ampliada-tv-p-blica-educativa-e-cultura.m3u">Copiar</button>
         </div>
-        <div class="actions" style="margin-top:8px">
-          <button class="btn" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-tv-p-blica-educativa-e-cultura.m3u">Copiar M3U sem EPG</button>
-          <a class="btn" href="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-tv-p-blica-educativa-e-cultura.m3u" target="_blank" rel="noopener">Abrir sem EPG</a>
+        <div class="urlbox">
+          <div class="urltext"><span class="urltag">Sem EPG</span><code>https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-tv-p-blica-educativa-e-cultura.m3u</code></div>
+          <button class="btn" data-copy="https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/sem-epg/Brasil-PT-BR-Ampliada-tv-p-blica-educativa-e-cultura.m3u">Copiar</button>
         </div>
       </article>
   </section>
 
   <h2>📺 EPG (guia de programação)</h2>
   <section class="como">
-    <p style="margin-top:0;color:#cbd5e1"><strong>154/362</strong> entradas da Lista Ampliada (147 IDs únicos) têm grade pública, com <strong>8109</strong> programas. Fontes: pluto (75), mi.tv (42), samsung (22), plex (5), ebc (1), seculo21 (1), tvufop (1). Atualizado em <code>2026-12-31T06:05:11Z</code>.</p>
-    <div class="actions">
-      <a class="btn primary" href="https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/brasil.xml" target="_blank" rel="noopener">Abrir XMLTV</a>
-      <button class="btn" data-copy="https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/brasil.xml">Copiar URL do EPG</button>
+    <p style="margin-top:0;color:#cbd5e1"><strong>154/362</strong> entradas da Lista Ampliada (147 IDs únicos) têm grade pública, com <strong>8139</strong> programas. Fontes: pluto (75), mi.tv (42), samsung (22), plex (5), ebc (1), seculo21 (1), tvufop (1). Atualizado em <code>2026-12-31T06:54:27Z</code>.</p>
+    <div class="urlbox">
+      <div class="urltext"><span class="urltag">XMLTV (URL do EPG)</span><code>https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/brasil.xml</code></div>
+      <button class="btn primary" data-copy="https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/brasil.xml">Copiar</button>
+    </div>
+    <div class="actions" style="margin-top:12px">
       <a class="btn" href="https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/brasil.xml.gz" target="_blank" rel="noopener">XMLTV .gz</a>
       <a class="btn" href="https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/cobertura.json" target="_blank" rel="noopener">Cobertura JSON</a>
     </div>
@@ -320,7 +330,7 @@
   <section class="como">
     <strong>Como usar</strong>
     <ol>
-      <li>Escolha a versão: <em>Copiar M3U com EPG</em> usa o guia do projeto já embutido no cabeçalho; <em>Copiar M3U sem EPG</em> deixa o guia em branco para você configurar o seu próprio.</li>
+      <li>Escolha a versão: <em>Com EPG</em> usa o guia do projeto já embutido no cabeçalho; <em>Sem EPG</em> deixa o guia em branco para você configurar o seu próprio.</li>
       <li>No seu player (IPTV Smarters, TiviMate, xCloudTv, VLC etc.), escolha <em>Adicionar playlist</em> → <em>M3U URL / Link</em> e cole o link.</li>
       <li>Aguarde carregar os canais. Se o app pedir a URL do EPG, use a URL do XMLTV mostrada na seção de EPG acima.</li>
       <li>Para listas completas de IPTV, confira as <a href="#tb">listas da comunidade</a> abaixo.</li>

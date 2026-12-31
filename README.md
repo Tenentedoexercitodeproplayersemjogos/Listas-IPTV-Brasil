@@ -6,19 +6,43 @@ Coleção organizada de listas M3U com canais em **português do Brasil (PT-BR)*
 separadas por origem e com listas prontas para uso direto.
 
 <!-- LISTAS:INICIO -->
-## 🔗 Links públicos (M3U)
+## 🔗 Links prontos para copiar
 
-🌐 **Página com todos os links (clone, copie, use):** https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/
+Copie o link da lista e cole no campo **M3U URL / Playlist URL** do seu player.
 
-| Lista | Canais | Link direto (raw) |
-|---|---:|---|
-| Brasil — Canais Públicos/Oficiais | 32 | [abrir](https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Brasil-PT-BR-Oficial-Publico.m3u) |
-| Brasil — Portais Oficiais | 84 | [abrir](https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Brasil-PT-BR-Portais-Oficiais.m3u) |
-| Brasil — Lista Ampliada | 362 | [abrir](https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Brasil-PT-BR-Ampliada.m3u) |
-| Rádios PT-BR | 5 | [abrir](https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Radios-PT-BR.m3u) |
+🌐 **Página com todos os links e botões de copiar:** https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/
 
-- **Por categoria** (12 listas): veja na [página](https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/) ou em [`listas.json`](listas.json).
-- **Índice JSON:** https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas.json
+### Brasil — Canais Públicos/Oficiais (32 canais)
+
+```text
+https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Brasil-PT-BR-Oficial-Publico.m3u
+```
+
+### Brasil — Portais Oficiais (84 canais)
+
+```text
+https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Brasil-PT-BR-Portais-Oficiais.m3u
+```
+
+### Brasil — Lista Ampliada (362 canais)
+
+```text
+https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Brasil-PT-BR-Ampliada.m3u
+```
+
+### Rádios PT-BR (5 canais)
+
+```text
+https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Radios-PT-BR.m3u
+```
+
+### Por categoria (12 listas)
+
+As versões por categoria e as versões sem EPG no cabeçalho estão na página acima e no índice JSON:
+
+```text
+https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas.json
+```
 
 <!-- LISTAS:FIM -->
 
@@ -55,24 +79,34 @@ Listas-IPTV-Brasil/
 
 ## 📺 EPG (Guia de Programação)
 
-O projeto gera um EPG XMLTV próprio no deploy do GitHub Pages (e localmente com `python3 scripts/gerar_epg_br.py`):
+O projeto gera um EPG XMLTV próprio, atualizado automaticamente (e localmente com `python3 scripts/gerar_epg_br.py`).
 
-- **XMLTV completo:** https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/brasil.xml
-- **XMLTV compactado (gzip):** https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/brasil.xml.gz
-- **Cobertura (canais com/sem grade):** https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/cobertura.json
+**XMLTV completo (cole no seu player):**
+
+```text
+https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/brasil.xml
+```
+
+**XMLTV compactado (gzip):**
+
+```text
+https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/brasil.xml.gz
+```
+
+**Cobertura (canais com/sem grade):**
+
+```text
+https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/cobertura.json
+```
+
 - **Fontes e detalhes técnicos:** `ferramentas/EPG-E-RECURSOS.md`
 - **Sem EPG no cabeçalho (para usar o seu próprio guia):** `listas-prontas/sem-epg/`
 
 As listas de TV já trazem `url-tvg` e `x-tvg-url` no cabeçalho `#EXTM3U` apontando para o XMLTV, e os `<channel id>` do EPG são exatamente os `tvg-id` das listas. Só são usadas fontes públicas, gratuitas e legais (EBC/TV Brasil, Rede Século 21, TV UFOP, mi.tv, Pluto TV BR, Samsung TV Plus BR e Plex), filtradas pelos canais já presentes nas listas. Canais sem grade pública ficam de fora e aparecem em `cobertura.json`; entradas com o mesmo `tvg-id` compartilham a mesma grade.
 
-## 🔄 Atualização automática
+## ⏰ Atualização
 
-O workflow `.github/workflows/pages.yml` roda no GitHub Actions todos os dias, pelo horário de Brasília (UTC-3):
-
-- **23:59** (`cron: 59 2 * * *` em UTC): baixa as fontes externas, reconstrói as listas IPTV, gera o EPG e republica o site.
-- **06:00** (`cron: 0 9 * * *` em UTC): repete a rotina completa.
-
-A cada push no `main` o site é republicado e o EPG é regerado (sem baixar fontes) e também é possível disparar manualmente em **Actions → Atualizar listas e EPG e publicar site → Run workflow**. Se uma fonte falhar, o cache anterior é mantido; se o EPG falhar, o último EPG publicado é reaproveitado.
+As listas e o EPG são atualizados automaticamente **todos os dias às 23:59 e às 06:00** (horário de Brasília).
 
 ## Fontes Principais
 

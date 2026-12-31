@@ -163,27 +163,31 @@ def kb(n: int) -> str:
 
 def card_html(item: dict) -> str:
     e = html.escape
+
+    def urlbox(label: str, url: str, primary: bool = False) -> str:
+        cls = "btn primary" if primary else "btn"
+        tag = f'<span class="urltag">{e(label)}</span>' if label else ""
+        return (
+            '        <div class="urlbox">\n'
+            f'          <div class="urltext">{tag}<code>{e(url)}</code></div>\n'
+            f'          <button class="{cls}" data-copy="{e(url)}">Copiar</button>\n'
+            '        </div>'
+        )
+
     if item.get("url_sem_epg_raw"):
-        acoes = f"""        <div class="actions">
-          <button class="btn primary" data-copy="{e(item["url_raw"])}">Copiar M3U com EPG</button>
-          <a class="btn" href="{e(item["url_raw"])}" target="_blank" rel="noopener">Abrir .m3u</a>
-        </div>
-        <div class="actions" style="margin-top:8px">
-          <button class="btn" data-copy="{e(item["url_sem_epg_raw"])}">Copiar M3U sem EPG</button>
-          <a class="btn" href="{e(item["url_sem_epg_raw"])}" target="_blank" rel="noopener">Abrir sem EPG</a>
-        </div>"""
+        caixas = "\n".join([
+            urlbox("Com EPG", item["url_raw"], primary=True),
+            urlbox("Sem EPG", item["url_sem_epg_raw"]),
+        ])
     else:
-        acoes = f"""        <div class="actions">
-          <button class="btn primary" data-copy="{e(item["url_raw"])}">Copiar link M3U</button>
-          <a class="btn" href="{e(item["url_raw"])}" target="_blank" rel="noopener">Abrir .m3u</a>
-        </div>"""
+        caixas = urlbox("", item["url_raw"], primary=True)
     return f"""      <article class="card">
         <div class="card-top">
           <h3>{e(item["nome"])}</h3>
           <span class="badge">{item["canais"]} canais</span>
         </div>
         <p class="file">{e(item["arquivo"])} · {kb(item["bytes"])}</p>
-{acoes}
+{caixas}
       </article>"""
 
 
@@ -245,6 +249,14 @@ def gerar_html(principais: list[dict], categorias: list[dict], epg: dict) -> Non
     border: 1px solid #0c4a6e88; border-radius: 999px; padding: 2px 8px; }}
   .file {{ margin: 6px 0 12px; color: var(--muted); font-size: 0.78rem; word-break: break-all; }}
   .actions {{ display: flex; gap: 8px; flex-wrap: wrap; }}
+  .urlbox {{ display: flex; gap: 8px; align-items: center; background: #0b1322;
+    border: 1px solid var(--line); border-radius: 9px; padding: 7px 8px 7px 10px; margin-top: 8px; }}
+  .urltext {{ flex: 1; min-width: 0; }}
+  .urltag {{ display: block; font-size: 0.68rem; text-transform: uppercase; letter-spacing: .04em;
+    color: var(--muted); margin-bottom: 2px; }}
+  .urlbox code {{ display: block; background: transparent; border: 0; padding: 0;
+    font-size: 0.72rem; line-height: 1.35; color: #cbd5e1; word-break: break-all; user-select: all; }}
+  .urlbox .btn {{ flex-shrink: 0; padding: 6px 9px; font-size: 0.78rem; }}
   .btn {{ appearance: none; border: 1px solid var(--line); background: #162033; color: var(--txt);
     padding: 8px 11px; border-radius: 9px; font-size: 0.84rem; cursor: pointer; text-decoration: none;
     display: inline-flex; align-items: center; gap: 6px; }}
@@ -265,7 +277,7 @@ def gerar_html(principais: list[dict], categorias: list[dict], epg: dict) -> Non
 <main>
   <header>
     <h1>📺 Listas IPTV Brasil <span aria-hidden="true">🇧🇷</span></h1>
-    <p>Listas M3U prontas com canais e rádios em português do Brasil. Copie o link direto (raw) e cole no campo <strong>M3U URL / Playlist URL</strong> do seu app de IPTV.</p>
+    <p>Listas M3U prontas com canais e rádios em português do Brasil. Use o botão <strong>Copiar</strong> (ou selecione o link na caixa) e cole no campo <strong>M3U URL / Playlist URL</strong> do seu app de IPTV.</p>
     <div class="pill">
       <span>📡 {total_canais} canais nas listas principais</span>
       <span>🗂️ {len(principais)} listas principais</span>
@@ -287,9 +299,11 @@ def gerar_html(principais: list[dict], categorias: list[dict], epg: dict) -> Non
   <h2>📺 EPG (guia de programação)</h2>
   <section class="como">
     {cobertura_html}
-    <div class="actions">
-      <a class="btn primary" href="{EPG_URL}" target="_blank" rel="noopener">Abrir XMLTV</a>
-      <button class="btn" data-copy="{EPG_URL}">Copiar URL do EPG</button>
+    <div class="urlbox">
+      <div class="urltext"><span class="urltag">XMLTV (URL do EPG)</span><code>{EPG_URL}</code></div>
+      <button class="btn primary" data-copy="{EPG_URL}">Copiar</button>
+    </div>
+    <div class="actions" style="margin-top:12px">
       <a class="btn" href="{EPG_GZ_URL}" target="_blank" rel="noopener">XMLTV .gz</a>
       <a class="btn" href="{EPG_COBERTURA_URL}" target="_blank" rel="noopener">Cobertura JSON</a>
     </div>
@@ -299,7 +313,7 @@ def gerar_html(principais: list[dict], categorias: list[dict], epg: dict) -> Non
   <section class="como">
     <strong>Como usar</strong>
     <ol>
-      <li>Escolha a versão: <em>Copiar M3U com EPG</em> usa o guia do projeto já embutido no cabeçalho; <em>Copiar M3U sem EPG</em> deixa o guia em branco para você configurar o seu próprio.</li>
+      <li>Escolha a versão: <em>Com EPG</em> usa o guia do projeto já embutido no cabeçalho; <em>Sem EPG</em> deixa o guia em branco para você configurar o seu próprio.</li>
       <li>No seu player (IPTV Smarters, TiviMate, xCloudTv, VLC etc.), escolha <em>Adicionar playlist</em> → <em>M3U URL / Link</em> e cole o link.</li>
       <li>Aguarde carregar os canais. Se o app pedir a URL do EPG, use a URL do XMLTV mostrada na seção de EPG acima.</li>
       <li>Para listas completas de IPTV, confira as <a href="#tb">listas da comunidade</a> abaixo.</li>
@@ -355,21 +369,30 @@ def gerar_readme(principais: list[dict], categorias: list[dict]) -> None:
     conteudo = readme.read_text(encoding="utf-8")
     linhas = [
         "<!-- LISTAS:INICIO -->",
-        "## 🔗 Links públicos (M3U)",
+        "## 🔗 Links prontos para copiar",
         "",
-        f"🌐 **Página com todos os links (clone, copie, use):** {PAGES_URL}",
+        "Copie o link da lista e cole no campo **M3U URL / Playlist URL** do seu player.",
         "",
-        "| Lista | Canais | Link direto (raw) |",
-        "|---|---:|---|",
+        f"🌐 **Página com todos os links e botões de copiar:** {PAGES_URL}",
+        "",
     ]
     for item in principais:
-        linhas.append(
-            f"| {item['nome']} | {item['canais']} | [abrir]({item['url_raw']}) |"
-        )
+        linhas += [
+            f"### {item['nome']} ({item['canais']} canais)",
+            "",
+            "```text",
+            item["url_raw"],
+            "```",
+            "",
+        ]
     linhas += [
+        f"### Por categoria ({len(categorias)} listas)",
         "",
-        f"- **Por categoria** ({len(categorias)} listas): veja na [página]({PAGES_URL}) ou em [`listas.json`](listas.json).",
-        f"- **Índice JSON:** {RAW_BASE}listas.json",
+        "As versões por categoria e as versões sem EPG no cabeçalho estão na página acima e no índice JSON:",
+        "",
+        "```text",
+        f"{PAGES_URL}listas.json",
+        "```",
         "",
         "<!-- LISTAS:FIM -->",
     ]
