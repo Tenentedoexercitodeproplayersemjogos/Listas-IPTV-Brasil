@@ -1,0 +1,3800 @@
+{
+ "id": "wowtv",
+ "coletado_em": "2026-12-31",
+ "entradas": [
+  {
+   "name": "24h News",
+   "url": "https://origin-nxtv.b-cdn.net/24H_NEWS/tracks-v1a1/mono.m3u8",
+   "kind": "tv",
+   "categories": [
+    "noticias"
+   ],
+   "raw_categories": [
+    "Notícias"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/24h-news"
+  },
+  {
+   "name": "38 News",
+   "url": "https://cdn.jmvstream.com/w/LVW-8503/LVW8503_d0V5oduFlK/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Local"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/38-news"
+  },
+  {
+   "name": "40 Graus TV",
+   "url": "https://tv.nuvemplay.live/hls/40gtv/stream.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Turismo"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/40-graus-tv"
+  },
+  {
+   "name": "7 TVs",
+   "url": "https://stmv1.samcast.com.br/beatpapo/beatpapo/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/7-tvs"
+  },
+  {
+   "name": "Acesso Channel",
+   "url": "https://cdn.live.br1.jmvstream.com/webtv/tvacessochannel/playlist/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/acesso-channel"
+  },
+  {
+   "name": "Adesso TV",
+   "url": "https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/adesso-tv"
+  },
+  {
+   "name": "Adrenalina Pura TV",
+   "url": "https://amg00740-sofa-amg00740c7-tcl-us-7126.playouts.now.amagi.tv/1080p-cc/index.m3u8",
+   "kind": "tv",
+   "categories": [
+    "filmes"
+   ],
+   "raw_categories": [
+    "Filmes"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/adrenalina-pura-tv"
+  },
+  {
+   "name": "Alpha Channel",
+   "url": "https://isaocorp.cloudecast.com/alphachannel/index.fmp4.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/alpha-channel"
+  },
+  {
+   "name": "Alternativa WebTV",
+   "url": "https://stmv2.samcast.com.br/alternativatvivainova/alternativatvivainova/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/alternativa-webtv"
+  },
+  {
+   "name": "Anime TV",
+   "url": "https://stmv2.painelvideocast.com.br/animetv/animetv/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "infantil"
+   ],
+   "raw_categories": [
+    "Desenhos"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/anime-tv"
+  },
+  {
+   "name": "Araruna TV",
+   "url": "https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Local"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/araruna-tv"
+  },
+  {
+   "name": "Auge Esportes",
+   "url": "https://video04.logicahost.com.br/augeesportes/augeesportes/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "esportes"
+   ],
+   "raw_categories": [
+    "Esportes"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/auge-esportes"
+  },
+  {
+   "name": "Auge TV",
+   "url": "https://video01.logicahost.com.br/canalaugetv/canalaugetv/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/auge-tv"
+  },
+  {
+   "name": "AWTV",
+   "url": "https://awtv.nuvemplay.live/hls/stream.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/awtv"
+  },
+  {
+   "name": "Band",
+   "url": "https://hplay.tv/augetv/12396547488/131.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Aberta"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/band"
+  },
+  {
+   "name": "Band News",
+   "url": "https://hplay.tv/augetv/12396547488/1300.m3u8",
+   "kind": "tv",
+   "categories": [
+    "noticias"
+   ],
+   "raw_categories": [
+    "Notícias"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/band-news"
+  },
+  {
+   "name": "BS TV",
+   "url": "https://video05.logicahost.com.br/gbsstudio/gbsstudio/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/bs-tv"
+  },
+  {
+   "name": "Cabo Frio TV",
+   "url": "https://video05.logicahost.com.br/ararutv/ararutv/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Local"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/cabo-frio-tv"
+  },
+  {
+   "name": "Canal 25",
+   "url": "https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/canal-25"
+  },
+  {
+   "name": "Canal 29",
+   "url": "https://stmv1.srvif.com/canal29/canal29/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "series"
+   ],
+   "raw_categories": [
+    "Séries"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/canal-29"
+  },
+  {
+   "name": "Canal BS TV",
+   "url": "https://br5093.streamingdevideo.com.br/bstv/bstv/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/canal-bs-tv"
+  },
+  {
+   "name": "Canal do Criador",
+   "url": "https://607d2a1a47b1f.streamlock.net/crur/smil:canaldocriador/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Agropecuária"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/canal-do-criador"
+  },
+  {
+   "name": "Canal Notícias do Araguaia",
+   "url": "https://stmv1.samcast.com.br/nilsonalmir7713/nilsonalmir7713/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Local"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/canal-noticias-do-araguaia"
+  },
+  {
+   "name": "Canal Ricos",
+   "url": "https://a.cdni.live/tvcanalricos/tvcanalricos/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/canal-ricos"
+  },
+  {
+   "name": "Canal Saúde",
+   "url": "https://cdn.eduplay.rnp.br/route/CFwapWdsWCYQ/index.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/canal-saude"
+  },
+  {
+   "name": "Canal Start",
+   "url": "https://srv5.zcast.com.br/canalstart/canalstart/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/canal-start"
+  },
+  {
+   "name": "Canal TV Rio",
+   "url": "https://cdn.live.br1.jmvstream.com/webtv/canaltvrio/playlist/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/canal-tv-rio"
+  },
+  {
+   "name": "Caravana Play",
+   "url": "https://stmv2.voxtvhd.com.br/keynni6990/keynni6990/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/caravana-play"
+  },
+  {
+   "name": "Caravelas TV",
+   "url": "https://video01.logicahost.com.br/dantetvbrasil/dantetvbrasil/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/caravelas-tv"
+  },
+  {
+   "name": "Catve",
+   "url": "https://5b33b873179a2.streamlock.net:1443/live/livestream/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "noticias"
+   ],
+   "raw_categories": [
+    "Notícias"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/catve"
+  },
+  {
+   "name": "CazéTV",
+   "url": "https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "esportes"
+   ],
+   "raw_categories": [
+    "Esportes"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/cazetv"
+  },
+  {
+   "name": "Cine Trianon TV",
+   "url": "https://amogonetworx-grjngo-1-eu.plex.wurl.tv/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "filmes"
+   ],
+   "raw_categories": [
+    "Filmes"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/cine-trianon-tv"
+  },
+  {
+   "name": "Classique TV",
+   "url": "https://stmv1.srvif.com/classique/classique/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "filmes"
+   ],
+   "raw_categories": [
+    "Filmes"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/classique-tv"
+  },
+  {
+   "name": "Classique TV Western",
+   "url": "https://stmv2.painelvideocast.com.br/classiquew/classiquew/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "filmes"
+   ],
+   "raw_categories": [
+    "Filmes"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/classique-tv-western"
+  },
+  {
+   "name": "Clouding TV",
+   "url": "https://stmv7.voxtvhd.com.br/clouding/clouding/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/clouding-tv"
+  },
+  {
+   "name": "CNN Brasil",
+   "url": "https://hplay.tv/augetv/12396547488/902.m3u8",
+   "kind": "tv",
+   "categories": [
+    "noticias"
+   ],
+   "raw_categories": [
+    "Notícias"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/cnn-brasil"
+  },
+  {
+   "name": "CNN Brasil Money",
+   "url": "https://fast-channels-t.b-cdn.net/9978b7063e297d84e1cd5f21af3a88b1/cnnmoney/aovivo_abr/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Finanças"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/cnn-brasil-money"
+  },
+  {
+   "name": "COM Brasil",
+   "url": "https://br5093.streamingdevideo.com.br/abc/abc/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "cultura"
+   ],
+   "raw_categories": [
+    "Educação"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/com-brasil"
+  },
+  {
+   "name": "ConecTV",
+   "url": "https://stream01.msolutionbrasil.com.br/hls/conectv/live.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/conectv"
+  },
+  {
+   "name": "Curta!",
+   "url": "https://video05.logicahost.com.br/curta03/curta03/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "documentarios"
+   ],
+   "raw_categories": [
+    "Documentários"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/curta"
+  },
+  {
+   "name": "CWB TV",
+   "url": "https://59d39900ebfb8.streamlock.net/cwbtv/cwbtv/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Local"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/cwb-tv"
+  },
+  {
+   "name": "Darkflix TV",
+   "url": "https://darkflix.play.cportal.com.br/live/live/1/stream.m3u8",
+   "kind": "tv",
+   "categories": [
+    "filmes"
+   ],
+   "raw_categories": [
+    "Filmes"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/darkflix-tv"
+  },
+  {
+   "name": "Demais TV",
+   "url": "https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/demais-tv"
+  },
+  {
+   "name": "Domi Kids",
+   "url": "https://stream.ads.ottera.tv/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "infantil"
+   ],
+   "raw_categories": [
+    "Infantil"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/domi-kids"
+  },
+  {
+   "name": "Entorno Sul WebTV",
+   "url": "https://video01.kshost.com.br/manoel2072/manoel2072/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/entorno-sul-webtv"
+  },
+  {
+   "name": "Esportes Brasília TV",
+   "url": "https://a.cdni.live/radioesporte/radioesporte/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "esportes"
+   ],
+   "raw_categories": [
+    "Esportes"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/esportes-brasilia-tv"
+  },
+  {
+   "name": "Face TV",
+   "url": "https://video10.logicahost.com.br/formosa/formosa/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/face-tv"
+  },
+  {
+   "name": "Fala Litoral WebTV",
+   "url": "https://5c483b9d1019c.streamlock.net/falalitoraltv/falalitoraltv/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/fala-litoral-webtv"
+  },
+  {
+   "name": "Fonte TV",
+   "url": "https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "religiao"
+   ],
+   "raw_categories": [
+    "Religiosos"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/fonte-tv"
+  },
+  {
+   "name": "Geekdot",
+   "url": "https://stream.ichibantv.com:3764/hybrid/play.m3u8",
+   "kind": "tv",
+   "categories": [
+    "infantil"
+   ],
+   "raw_categories": [
+    "Desenhos"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/geekdot"
+  },
+  {
+   "name": "Giro TV News",
+   "url": "https://video09.logicahost.com.br/giroserra/giroserra/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "noticias"
+   ],
+   "raw_categories": [
+    "Notícias"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/giro-tv-news"
+  },
+  {
+   "name": "GLN TV",
+   "url": "https://stmv8.samcast.com.br/glnfilmes/glnfilmes/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "infantil"
+   ],
+   "raw_categories": [
+    "Desenhos"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/gln-tv"
+  },
+  {
+   "name": "GMC TV",
+   "url": "https://video04.logicahost.com.br/motionbrasiltv/motionbrasiltv/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/gmc-tv"
+  },
+  {
+   "name": "Gospel Cartoon",
+   "url": "https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "infantil"
+   ],
+   "raw_categories": [
+    "Desenhos"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/gospel-cartoon"
+  },
+  {
+   "name": "Gospel Movie TV",
+   "url": "https://stmv1.srvif.com/gospelf/gospelf/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "filmes"
+   ],
+   "raw_categories": [
+    "Filmes"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/gospel-movie-tv"
+  },
+  {
+   "name": "Guia TV",
+   "url": "https://video05.logicahost.com.br/guiatvpombal/guiatvpombal/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/guia-tv"
+  },
+  {
+   "name": "ISTV",
+   "url": "https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/istv"
+  },
+  {
+   "name": "J3News TV",
+   "url": "https://video01.kshost.com.br:4443/terceira7669/terceira7669/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/j3news-tv"
+  },
+  {
+   "name": "Jovem Pan News",
+   "url": "https://hplay.tv/augetv/12396547488/42.m3u8",
+   "kind": "tv",
+   "categories": [
+    "noticias"
+   ],
+   "raw_categories": [
+    "Notícias"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/jovem-pan-news"
+  },
+  {
+   "name": "KE TV",
+   "url": "https://stmv1.srvif.com/ketv/ketv/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/ke-tv"
+  },
+  {
+   "name": "Kuriakos Kids",
+   "url": "https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "infantil"
+   ],
+   "raw_categories": [
+    "Infantil"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/kuriakos-kids"
+  },
+  {
+   "name": "Lagoa TV",
+   "url": "https://cdn-giovane959.ciclano.io:1443/giovane959/giovane959/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Local"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/lagoa-tv"
+  },
+  {
+   "name": "Lavras TV",
+   "url": "https://stmv1.srvstm.com/igor8605/igor8605/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/lavras-tv"
+  },
+  {
+   "name": "LivreTV",
+   "url": "https://video02.logicahost.com.br/livretv/livretv/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/livretv"
+  },
+  {
+   "name": "Lucas TV",
+   "url": "https://stmv1.srvif.com/lucastv/lucastv/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/lucas-tv"
+  },
+  {
+   "name": "Miguel Junior TV",
+   "url": "https://stmv1.samcast.com.br/migueljunior2043/migueljunior2043/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/miguel-junior-tv"
+  },
+  {
+   "name": "Ministério Infantil TV",
+   "url": "https://stmv4.voxtvhd.com.br/1990/1990/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "infantil"
+   ],
+   "raw_categories": [
+    "Infantil"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/ministerio-infantil-tv"
+  },
+  {
+   "name": "Mkk WebTV",
+   "url": "https://video01.logicahost.com.br/mkkwebtv/mkkwebtv/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "cultura"
+   ],
+   "raw_categories": [
+    "Cultura"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/mkk-webtv"
+  },
+  {
+   "name": "MultiCanais",
+   "url": "https://stmv2.painelvideocast.com.br/multicanais/multicanais/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/multicanais"
+  },
+  {
+   "name": "MyTime Movie Network",
+   "url": "https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "filmes"
+   ],
+   "raw_categories": [
+    "Filmes"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/mytime-movie-network"
+  },
+  {
+   "name": "News Rondônia TV",
+   "url": "https://video01.logicahost.com.br/newsrondonia/newsrondonia/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "noticias"
+   ],
+   "raw_categories": [
+    "Notícias"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/news-rondonia-tv"
+  },
+  {
+   "name": "Nossa TV",
+   "url": "https://cdn.livespanel.com/nossatv/nossatv/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/nossa-tv"
+  },
+  {
+   "name": "Nova Era TV",
+   "url": "https://5a2b083e9f360.streamlock.net/novaeratv/novaeratv.sdp/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/nova-era-tv"
+  },
+  {
+   "name": "Nova TV Vale",
+   "url": "https://stmv7.samcast.com.br/alexandreantonio2863/alexandreantonio2863/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/nova-tv-vale"
+  },
+  {
+   "name": "Novo Tempo",
+   "url": "https://stream.live.novotempo.com/tv/smil:tvnovotempo.smil/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "religiao"
+   ],
+   "raw_categories": [
+    "Religiosos"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/novo-tempo"
+  },
+  {
+   "name": "O Fato Maringá",
+   "url": "https://video04.logicahost.com.br/ofatomaringa/ofatomaringa/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Local"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/o-fato-maringa"
+  },
+  {
+   "name": "Opinião Play",
+   "url": "https://video04.logicahost.com.br/tvpopular/tvpopular/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/opiniao-play"
+  },
+  {
+   "name": "Os Jetsons TV",
+   "url": "https://stmv1.srvif.com/jetsontv/jetsontv/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "24 horas"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/os-jetsons-tv"
+  },
+  {
+   "name": "Paraná Turismo",
+   "url": "https://aovivo.paranaeducativa.pr.gov.br/hls/tve.m3u8",
+   "kind": "tv",
+   "categories": [
+    "cultura"
+   ],
+   "raw_categories": [
+    "Educação"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/parana-turismo"
+  },
+  {
+   "name": "Play TV",
+   "url": "https://isaocorp.cloudecast.com/playtv/index.fmp4.m3u8",
+   "kind": "tv",
+   "categories": [
+    "cultura"
+   ],
+   "raw_categories": [
+    "Cultura"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/play-tv"
+  },
+  {
+   "name": "Play TV Horse",
+   "url": "https://video04.logicahost.com.br/playtvhorse/playtvhorse/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "esportes"
+   ],
+   "raw_categories": [
+    "Esportes"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/play-tv-horse"
+  },
+  {
+   "name": "Plena TV",
+   "url": "https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/plena-tv"
+  },
+  {
+   "name": "POA News",
+   "url": "https://srv2.tvmais.net.br/hls/tvlitoral/index.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Local"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/poa-news"
+  },
+  {
+   "name": "Polidoro TV",
+   "url": "https://srv5.zcast.com.br/yeeaah/yeeaah/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/polidoro-tv"
+  },
+  {
+   "name": "Pop TV",
+   "url": "https://rtisoluctions.com.br/hls/test.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/pop-tv"
+  },
+  {
+   "name": "QTal? Channel",
+   "url": "https://s1.tvr.ovh/video13340/video13340/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "filmes"
+   ],
+   "raw_categories": [
+    "Filmes"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/qtal-channel"
+  },
+  {
+   "name": "RBATV",
+   "url": "https://5cf4a2c2512a2.streamlock.net/rbatv/rbatv/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Aberta"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/rbatv"
+  },
+  {
+   "name": "RCTV Brasil",
+   "url": "https://tv03.zas.media:1936/mbc/mbc/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/rctv-brasil"
+  },
+  {
+   "name": "Real Madrid TV",
+   "url": "https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8",
+   "kind": "tv",
+   "categories": [
+    "esportes"
+   ],
+   "raw_categories": [
+    "Esportes"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/real-madrid-tv"
+  },
+  {
+   "name": "Record TV",
+   "url": "https://xnn--d2ma04s8hp20.cloudfronte.lat/zzstream/recordsp.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Aberta"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/record-tv"
+  },
+  {
+   "name": "Record TV Goiás",
+   "url": "https://cdn.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Aberta"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/record-tv-goias"
+  },
+  {
+   "name": "Rede Aurora",
+   "url": "https://stream.skyspace.com.br:3743/stream/play.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/rede-aurora"
+  },
+  {
+   "name": "Rede Brasil",
+   "url": "https://video09.logicahost.com.br/redebrasiloficial/redebrasiloficial/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Aberta"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/rede-brasil"
+  },
+  {
+   "name": "Rede Família",
+   "url": "https://tv03.zas.media:1936/rftv/rftv/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Aberta"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/rede-familia"
+  },
+  {
+   "name": "Rede Gospel",
+   "url": "https://cdn.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/chunklist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "religiao"
+   ],
+   "raw_categories": [
+    "Religiosos"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/rede-gospel"
+  },
+  {
+   "name": "Rede Metrópole",
+   "url": "https://isaocorp.cloudecast.com/metropole/tracks-v1a1/mono.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/rede-metropole"
+  },
+  {
+   "name": "Rede Minas",
+   "url": "https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "cultura"
+   ],
+   "raw_categories": [
+    "Educação"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/rede-minas"
+  },
+  {
+   "name": "Rede Mundo TV",
+   "url": "https://video03.logicahost.com.br/redemundotvsat/redemundotvsat/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/rede-mundo-tv"
+  },
+  {
+   "name": "Rede NGT",
+   "url": "https://isaocorp.cloudecast.com/ngt/index.fmp4.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/rede-ngt"
+  },
+  {
+   "name": "Rede Smart",
+   "url": "https://5ffab78b24f94.streamlock.net/smart/smart/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Local"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/rede-smart"
+  },
+  {
+   "name": "Rede SPTV",
+   "url": "https://video01.logicahost.com.br/websptv/websptv/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/rede-sptv"
+  },
+  {
+   "name": "Rede Super",
+   "url": "https://tv02.zas.media:1936/redesuper/redesuper/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "religiao"
+   ],
+   "raw_categories": [
+    "Religiosos"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/rede-super"
+  },
+  {
+   "name": "Rede TVS",
+   "url": "https://video01.kshost.com.br:4443/rede1250/rede1250/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/rede-tvs"
+  },
+  {
+   "name": "Rede UTV",
+   "url": "https://utvsite.acessaradios.com.br/utvsite/utvsite.stream/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Local"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/rede-utv"
+  },
+  {
+   "name": "Rede Vida",
+   "url": "https://d12e4o88jd8gex.cloudfront.net/out/v1/cea3de0b76ac4e82ab8ee0fd3f17ce12/index.m3u8",
+   "kind": "tv",
+   "categories": [
+    "religiao"
+   ],
+   "raw_categories": [
+    "Religiosos"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/rede-vida"
+  },
+  {
+   "name": "Rede Web TV",
+   "url": "https://cdn.live.br1.jmvstream.com/webtv/AVJ-15086/playlist/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Local"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/rede-web-tv"
+  },
+  {
+   "name": "RedeTV Mais",
+   "url": "https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Aberta"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/redetv-mais"
+  },
+  {
+   "name": "RedeTV! Paraná",
+   "url": "https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Aberta"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/redetv-parana"
+  },
+  {
+   "name": "RedeTV! Rondônia",
+   "url": "https://5b33b873179a2.streamlock.net:1443/canal17/livestream/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Aberta"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/redetv-rondonia"
+  },
+  {
+   "name": "Reisen Clube TV",
+   "url": "https://pop.uniquetv.com.br/reisenclubetv/index.fmp4.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Turismo"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/reisen-clube-tv"
+  },
+  {
+   "name": "Retrô Cartoon",
+   "url": "https://stmv1.video.brstream.com.br/retrotv/retrotv/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "infantil"
+   ],
+   "raw_categories": [
+    "Desenhos"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/retro-cartoon"
+  },
+  {
+   "name": "Retrô Cartoon 2",
+   "url": "https://stmv2.painelvideocast.com.br/retrotv/retrotv/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "infantil"
+   ],
+   "raw_categories": [
+    "Desenhos"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/retro-cartoon-2"
+  },
+  {
+   "name": "Reviva TV",
+   "url": "https://stmv.webtvninjas.com.br/webtvni1/webtvni1/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "series"
+   ],
+   "raw_categories": [
+    "Séries"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/reviva-tv"
+  },
+  {
+   "name": "RS News Sports",
+   "url": "https://video07.logicahost.com.br/rssports01/rssports01/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "esportes"
+   ],
+   "raw_categories": [
+    "Esportes"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/rs-news-sports"
+  },
+  {
+   "name": "RS News WebTV",
+   "url": "https://video07.logicahost.com.br/rsnews01/rsnews01/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "esportes"
+   ],
+   "raw_categories": [
+    "Esportes"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/rs-news-webtv"
+  },
+  {
+   "name": "SBT Interior",
+   "url": "https://live.tvinterior.com.br/hls/stream.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Aberta"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/sbt-interior"
+  },
+  {
+   "name": "SBT SP",
+   "url": "https://aovivo.maissbt.com/channel_1080.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Aberta"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/sbt-sp"
+  },
+  {
+   "name": "SE Connection",
+   "url": "https://video01.logicahost.com.br/sergio/sergio/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/se-connection"
+  },
+  {
+   "name": "Sesc TV",
+   "url": "https://hqf6tcxuhk.singularcdn.net.br/live/0195ede1-c23c-7078-8f2a-25f982a9fc91/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "cultura"
+   ],
+   "raw_categories": [
+    "Cultura"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/sesc-tv"
+  },
+  {
+   "name": "Seven TV",
+   "url": "https://stmv1.srvif.com/seventv/seventv/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/seven-tv"
+  },
+  {
+   "name": "SFT Combat",
+   "url": "https://hrm-sftc.otteravision.com/hrm/sftc/sftc.m3u8",
+   "kind": "tv",
+   "categories": [
+    "esportes"
+   ],
+   "raw_categories": [
+    "Esportes"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/sft-combat"
+  },
+  {
+   "name": "SIC TV",
+   "url": "https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Aberta"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/sic-tv"
+  },
+  {
+   "name": "Sim Notícias",
+   "url": "https://5cf4a2c2512a2.streamlock.net/8016/8016/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "noticias"
+   ],
+   "raw_categories": [
+    "Notícias"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/sim-noticias"
+  },
+  {
+   "name": "Sulina TV",
+   "url": "https://stmv8.samcast.com.br/sulinatv/sulinatv/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/sulina-tv"
+  },
+  {
+   "name": "SWT WebTV",
+   "url": "https://stmv8.samcast.com.br/edgard8922/edgard8922/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/swt-webtv"
+  },
+  {
+   "name": "Tastemade Brasil",
+   "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00047-tastemade-tastemadept16intl-24i-ono/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Culinária"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tastemade-brasil"
+  },
+  {
+   "name": "TCM 10 HD",
+   "url": "https://live.tcm10.com.br/tcm10hd/stream.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tcm-10-hd"
+  },
+  {
+   "name": "Tela Brasil TV",
+   "url": "https://stmv.webtvninjas.com.br/mailson6054/mailson6054/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "series"
+   ],
+   "raw_categories": [
+    "Séries"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tela-brasil-tv"
+  },
+  {
+   "name": "Teleweb TV",
+   "url": "https://video01.kshost.com.br/acessweb7837/acessweb7837/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "infantil"
+   ],
+   "raw_categories": [
+    "Desenhos"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/teleweb-tv"
+  },
+  {
+   "name": "Top Demais TV",
+   "url": "https://stmv.webtvninjas.com.br/gustavo2585/gustavo2585/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/top-demais-tv"
+  },
+  {
+   "name": "Top TV On",
+   "url": "https://video05.logicahost.com.br/toptvonbrasil/toptvonbrasil/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/top-tv-on"
+  },
+  {
+   "name": "TV A Folha",
+   "url": "https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "cultura"
+   ],
+   "raw_categories": [
+    "Cultura"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-a-folha"
+  },
+  {
+   "name": "TV ABC Brasil",
+   "url": "https://stmv1.srvstm.com/abc7891/abc7891/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-abc-brasil"
+  },
+  {
+   "name": "TV Aberta",
+   "url": "https://br5093.streamingdevideo.com.br/tvaberto/tvaberto/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-aberta"
+  },
+  {
+   "name": "TV Alcance",
+   "url": "https://srv6.zcast.com.br/isac3023/isac3023/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-alcance"
+  },
+  {
+   "name": "TV Aliança Catarinense",
+   "url": "https://video05.logicahost.com.br/lifesctv/lifesctv/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Local"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-alianca-catarinense"
+  },
+  {
+   "name": "TV Allegro",
+   "url": "https://video05.logicahost.com.br/allegrowebtv/allegrowebtv/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-allegro"
+  },
+  {
+   "name": "TV Alternativa",
+   "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-alternativa"
+  },
+  {
+   "name": "TV AM",
+   "url": "https://stmv1.srvsite.com/tvam/tvam/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-am"
+  },
+  {
+   "name": "TV Amplitude Juína",
+   "url": "https://cdn.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Aberta"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-amplitude-juina"
+  },
+  {
+   "name": "TV Aracati",
+   "url": "https://video04.logicahost.com.br/tvaracati/tvaracati/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-aracati"
+  },
+  {
+   "name": "TV Araguaia",
+   "url": "https://stmv1.samcast.com.br/cezaraugusto5116/cezaraugusto5116/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Agropecuária"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-araguaia"
+  },
+  {
+   "name": "TV Arapuan",
+   "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Aberta"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-arapuan"
+  },
+  {
+   "name": "TV Avant",
+   "url": "https://video04.logicahost.com.br/tvavant/tvavant/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-avant"
+  },
+  {
+   "name": "TV Beltrão",
+   "url": "https://video04.logicahost.com.br/tvbeltrao/tvbeltrao/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "cultura"
+   ],
+   "raw_categories": [
+    "Educação"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-beltrao"
+  },
+  {
+   "name": "TV Biguaçu",
+   "url": "https://59f1cbe63db89.streamlock.net:1443/biguawebtv/_definst_/biguawebtv/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-biguacu"
+  },
+  {
+   "name": "TV Brasil Central",
+   "url": "https://5a1c76baf08c0.streamlock.net/tbc/tbc/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "cultura"
+   ],
+   "raw_categories": [
+    "Educação"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-brasil-central"
+  },
+  {
+   "name": "TV Brasil Esperança",
+   "url": "https://stmv1.samcast.com.br/junior5083/junior5083/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "cultura"
+   ],
+   "raw_categories": [
+    "Educação"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-brasil-esperanca"
+  },
+  {
+   "name": "TV Brasil Oeste",
+   "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-brasil-oeste"
+  },
+  {
+   "name": "TV Brusque",
+   "url": "https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/_definst_/5d880199c902eb4a1e8df00d/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-brusque"
+  },
+  {
+   "name": "TV Camaragibe Agora",
+   "url": "https://5c483b9d1019c.streamlock.net/camaragibeagoratv/camaragibeagoratv/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Local"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-camaragibe-agora"
+  },
+  {
+   "name": "TV Candidés",
+   "url": "https://cdn.jmvstream.com/w/LVW-8067/ngrp:LVW8067_ZffQjxn7UC_all/chunklist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-candides"
+  },
+  {
+   "name": "TV Capital",
+   "url": "https://stmv7.samcast.com.br/raimundoanselmolimamororo9090/raimundoanselmolimamororo9090/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Local"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-capital"
+  },
+  {
+   "name": "TV Caravelas",
+   "url": "https://video09.logicahost.com.br/tvcaravelas/tvcaravelas/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-caravelas"
+  },
+  {
+   "name": "TV Carioca",
+   "url": "https://video04.logicahost.com.br/cariocainternacional/cariocainternacional/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-carioca"
+  },
+  {
+   "name": "TV CEI",
+   "url": "https://stmv7.samcast.com.br/eduardo6272/eduardo6272/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-cei"
+  },
+  {
+   "name": "TV Centro Sul",
+   "url": "https://5c483b9d1019c.streamlock.net/tvcentrosul/tvcentrosul/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Local"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-centro-sul"
+  },
+  {
+   "name": "TV Channel Network",
+   "url": "https://tvchannel.tvr.ovh/video28392/video28392/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "series"
+   ],
+   "raw_categories": [
+    "Séries"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-channel-network"
+  },
+  {
+   "name": "TV Cidade",
+   "url": "https://video08.logicahost.com.br/tvc21/tvc21/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Aberta"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-cidade"
+  },
+  {
+   "name": "TV Cidade Bahia",
+   "url": "https://cdn.live.br1.jmvstream.com/webtv/ifulrbjz/playlist/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Local"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-cidade-bahia"
+  },
+  {
+   "name": "TV Cidade Verde",
+   "url": "https://stmv1.transmissaodigital.com/cidadeverdenovo/cidadeverdenovo/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Aberta"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-cidade-verde"
+  },
+  {
+   "name": "TV CINEC",
+   "url": "https://video07.logicahost.com.br/tvcinec/tvcinec/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-cinec"
+  },
+  {
+   "name": "TV Clássicos do Cinema",
+   "url": "https://live20.bozztv.com/giatvplayout7/giatv-208272/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "series"
+   ],
+   "raw_categories": [
+    "Séries"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-classicos-do-cinema"
+  },
+  {
+   "name": "TV Clube Web",
+   "url": "https://5c483b9d1019c.streamlock.net/8186/8186/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-clube-web"
+  },
+  {
+   "name": "TV Comunitária DF",
+   "url": "https://5b7f3c45ab7c2.streamlock.net/8008/ngrp:8008/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "cultura"
+   ],
+   "raw_categories": [
+    "Cultura"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-comunitaria-df"
+  },
+  {
+   "name": "TV Conectada",
+   "url": "https://5cf4a2c2512a2.streamlock.net/tvconectada/tvconectada/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-conectada"
+  },
+  {
+   "name": "TV Correio do Amanhã",
+   "url": "https://video01.logicahost.com.br/tvc16/tvc16/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Local"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-correio-do-amanha"
+  },
+  {
+   "name": "TV Cultura",
+   "url": "https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8",
+   "kind": "tv",
+   "categories": [
+    "cultura"
+   ],
+   "raw_categories": [
+    "Educação"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-cultura"
+  },
+  {
+   "name": "TV da Pesca",
+   "url": "https://isaocorp.cloudecast.com/tvdapesca/index.m3u8",
+   "kind": "tv",
+   "categories": [
+    "esportes"
+   ],
+   "raw_categories": [
+    "Esportes"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-da-pesca"
+  },
+  {
+   "name": "TV das Artes",
+   "url": "https://stmv7.samcast.com.br/luca8510/luca8510/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-das-artes"
+  },
+  {
+   "name": "TV Destaque Nacional",
+   "url": "https://5c483b9d1019c.streamlock.net/tvdestaquenacional/tvdestaquenacional/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-destaque-nacional"
+  },
+  {
+   "name": "TV Diário do Sertão",
+   "url": "https://5ffab78b24f94.streamlock.net/pdsertaotv/pdsertaotv/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-diario-do-sertao"
+  },
+  {
+   "name": "TV Difusora",
+   "url": "https://stream.amsolution.net.br:8443/live/66db1cf131d45/index.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Aberta"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-difusora"
+  },
+  {
+   "name": "TV Diversidade",
+   "url": "https://cdn.jmvstream.com/w/AVJ-12928/playlist/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-diversidade"
+  },
+  {
+   "name": "TV do Carro",
+   "url": "https://tv03.zas.media:1936/tvdocarro/tvdocarro/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Comércio"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-do-carro"
+  },
+  {
+   "name": "TV do Povo",
+   "url": "https://video01.logicahost.com.br/tvdopovo1/tvdopovo1/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "cultura"
+   ],
+   "raw_categories": [
+    "Cultura"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-do-povo"
+  },
+  {
+   "name": "TV Empire no ar",
+   "url": "https://5d82644094cc0.streamlock.net/empiremagazinetv/empiremagazinetv/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-empire-no-ar"
+  },
+  {
+   "name": "TV Estilo",
+   "url": "https://stmv8.samcast.com.br/tvestilo/tvestilo/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-estilo"
+  },
+  {
+   "name": "TV Evangelizar",
+   "url": "https://tvevangelizar.brasilstream.com.br/hls/tvevangelizar/index.m3u8",
+   "kind": "tv",
+   "categories": [
+    "religiao"
+   ],
+   "raw_categories": [
+    "Religiosos"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-evangelizar"
+  },
+  {
+   "name": "TV Galega",
+   "url": "https://cdn.jmvstream.com/w/LVW-8538/LVW8538_KBtZ9UMIZn/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-galega"
+  },
+  {
+   "name": "TV Gallo",
+   "url": "https://5c483b9d1019c.streamlock.net/8202/8202/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Local"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-gallo"
+  },
+  {
+   "name": "TV Gazeta",
+   "url": "https://hplay.tv/augetv/12396547488/6576.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Aberta"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-gazeta"
+  },
+  {
+   "name": "TV Gazin",
+   "url": "https://caikron.com.br:19360/floripa/canal2.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-gazin"
+  },
+  {
+   "name": "TV Gideões",
+   "url": "https://tv01.zas.media:1936/gideoes/gideoes/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "religiao"
+   ],
+   "raw_categories": [
+    "Religiosos"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-gideoes"
+  },
+  {
+   "name": "TV Gru Web",
+   "url": "https://stmv7.samcast.com.br/rogerio1505/rogerio1505/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Local"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-gru-web"
+  },
+  {
+   "name": "TV Guajará",
+   "url": "https://video05.logicahost.com.br/tvguajara/tvguajara/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Aberta"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-guajara"
+  },
+  {
+   "name": "TV Guará",
+   "url": "https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "noticias"
+   ],
+   "raw_categories": [
+    "Notícias"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-guara"
+  },
+  {
+   "name": "TV Guarapari",
+   "url": "https://ikki.hubcloud.tv.br/TVGuarapari/index.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Local"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-guarapari"
+  },
+  {
+   "name": "TV História",
+   "url": "https://video10.logicahost.com.br/tvhistoria/tvhistoria/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "documentarios"
+   ],
+   "raw_categories": [
+    "Documentários"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-historia"
+  },
+  {
+   "name": "TV Ibiapabana",
+   "url": "https://stmv1.duvoxtv.com.br/gamer/gamer/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-ibiapabana"
+  },
+  {
+   "name": "TV Iracema",
+   "url": "https://stmv1.srvif.com/tviracema/tviracema/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Local"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-iracema"
+  },
+  {
+   "name": "TV J.SID",
+   "url": "https://video05.logicahost.com.br/tvjsid/tvjsid/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-jsid"
+  },
+  {
+   "name": "TV Jundiaí Hoje",
+   "url": "https://stmv2.samcast.com.br/rosanaa9913/rosanaa9913/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-jundiai-hoje"
+  },
+  {
+   "name": "TV Lagoa Dantas",
+   "url": "https://srv3.zcast.com.br/tvlagoadantas/tvlagoadantas/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-lagoa-dantas"
+  },
+  {
+   "name": "TV Liberdade",
+   "url": "https://stmv1.paineldevideo.com.br/liberdaderadioetv/liberdaderadioetv/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Local"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-liberdade"
+  },
+  {
+   "name": "TV Maceió Agora",
+   "url": "https://srv5.zcast.com.br/paulo4100/paulo4100/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-maceio-agora"
+  },
+  {
+   "name": "TV Mais Brasil",
+   "url": "https://stmv8.samcast.com.br/tvmaisbrasil/tvmaisbrasil/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-mais-brasil"
+  },
+  {
+   "name": "TV Mais Maricá",
+   "url": "https://5cf4a2c2512a2.streamlock.net/tvmaismarica/tvmaismarica/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-mais-marica"
+  },
+  {
+   "name": "TV Mais Pet",
+   "url": "https://stmv5.samcast.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "documentarios"
+   ],
+   "raw_categories": [
+    "Natureza"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-mais-pet"
+  },
+  {
+   "name": "TV Master",
+   "url": "https://a.cdni.live/tvmaster/tvmaster/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-master"
+  },
+  {
+   "name": "TV MAX Rio",
+   "url": "https://5cf4a2c2512a2.streamlock.net/tvmax/tvmax/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-max-rio"
+  },
+  {
+   "name": "TV Meio",
+   "url": "https://video08.logicahost.com.br/lidertvssp/lidertvssp/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-meio"
+  },
+  {
+   "name": "TV Metrópole",
+   "url": "https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "cultura"
+   ],
+   "raw_categories": [
+    "Educação"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-metropole"
+  },
+  {
+   "name": "TV Metropolitana Rio",
+   "url": "https://stmv5.samcast.com.br/claudio8701/claudio8701/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-metropolitana-rio"
+  },
+  {
+   "name": "TV Mon HD",
+   "url": "https://video10.logicahost.com.br/tvmon/tvmon/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Local"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-mon-hd"
+  },
+  {
+   "name": "TV NBN",
+   "url": "https://cdn.jmvstream.com/w/LVW-8410/LVW8410_uiZOVm6vz1/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-nbn"
+  },
+  {
+   "name": "TV NBT",
+   "url": "https://stmv2.srvif.com/nortebrtv/nortebrtv/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Local"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-nbt"
+  },
+  {
+   "name": "TV Nostalgia",
+   "url": "https://stmv3.webtvninjas.com.br/lucas5554/lucas5554/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-nostalgia"
+  },
+  {
+   "name": "TV Notícias Agrícolas",
+   "url": "https://video09.logicahost.com.br/tvnoticiasagricolas/tvnoticiasagricolas/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Agropecuária"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-noticias-agricolas"
+  },
+  {
+   "name": "TV Nova Esperança",
+   "url": "https://5cf4a2c2512a2.streamlock.net/tvnovaesperanca/tvnovaesperanca/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "religiao"
+   ],
+   "raw_categories": [
+    "Religiosos"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-nova-esperanca"
+  },
+  {
+   "name": "TV Nova Juarez",
+   "url": "https://stmv2.webtvninjas.com.br/tvnovajuarez/tvnovajuarez/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-nova-juarez"
+  },
+  {
+   "name": "TV Nova Nordeste",
+   "url": "https://acesso.ecast.site:3675/live/novatvlive.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Local"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-nova-nordeste"
+  },
+  {
+   "name": "TV Omindaré",
+   "url": "https://video01.kshost.com.br/lourdes52007/lourdes52007/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-omindare"
+  },
+  {
+   "name": "TV Ondas Play",
+   "url": "https://stmv5.samcast.com.br/portalondasdemarica/portalondasdemarica/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-ondas-play"
+  },
+  {
+   "name": "TV One",
+   "url": "https://video02.logicahost.com.br/tvone/tvone/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-one"
+  },
+  {
+   "name": "TV Onix",
+   "url": "https://tv02.zas.media:1936/tvonix/tvonix/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Local"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-onix"
+  },
+  {
+   "name": "TV Osório News",
+   "url": "https://stmv1.srvstm.com/demo2573/demo2573/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-osorio-news"
+  },
+  {
+   "name": "TV Otimista",
+   "url": "https://5a7bcfb834237.directradios.net/otimista/livestream/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-otimista"
+  },
+  {
+   "name": "TV Pai Eterno",
+   "url": "https://video09.logicahost.com.br/paieterno/paieterno/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "religiao"
+   ],
+   "raw_categories": [
+    "Religiosos"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-pai-eterno"
+  },
+  {
+   "name": "TV Pampa",
+   "url": "https://video04.logicahost.com.br/tvpampa/tvpampa/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Aberta"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-pampa"
+  },
+  {
+   "name": "TV Pantanal",
+   "url": "https://5a2b083e9f360.streamlock.net/tvpantanal/tvpantanal.sdp/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Local"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-pantanal"
+  },
+  {
+   "name": "TV Pantanal MS",
+   "url": "https://59d39900ebfb8.streamlock.net/tvpantanalms/tvpantanalms/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-pantanal-ms"
+  },
+  {
+   "name": "TV Passo Fundo",
+   "url": "https://5a57bda70564a.streamlock.net/tvpasso/tvpasso.sdp/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-passo-fundo"
+  },
+  {
+   "name": "TV Petrópolis",
+   "url": "https://video02.logicahost.com.br/tvpetropolis/tvpetropolis/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-petropolis"
+  },
+  {
+   "name": "TV Poços",
+   "url": "https://video01.logicahost.com.br/tvpocos/tvpocos/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "cultura"
+   ],
+   "raw_categories": [
+    "Educação"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-pocos"
+  },
+  {
+   "name": "TV Pombal",
+   "url": "https://a.cdni.live/alex6065/alex6065/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-pombal"
+  },
+  {
+   "name": "TV Ponta da Serra",
+   "url": "https://ikki.hubcloud.tv.br/PontadaSerra/index.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-ponta-da-serra"
+  },
+  {
+   "name": "TV Precabura",
+   "url": "https://srv1.zcast.com.br/webtvprecabura/webtvprecabura/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-precabura"
+  },
+  {
+   "name": "TV Preve",
+   "url": "https://video01.kshost.com.br:4443/paulispar7372/paulispar7372/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "cultura"
+   ],
+   "raw_categories": [
+    "Educação"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-preve"
+  },
+  {
+   "name": "TV RBC",
+   "url": "https://5fb29de4928ea.streamlock.net/id2515/id2515/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-rbc"
+  },
+  {
+   "name": "TV Rio Madeira",
+   "url": "https://stmv1.srvif.com/tvriomadeira/tvriomadeira/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Local"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-rio-madeira"
+  },
+  {
+   "name": "TV Sepiol",
+   "url": "https://5a57bda70564a.streamlock.net/tvsepiol/tvsepiol.sdp/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "religiao"
+   ],
+   "raw_categories": [
+    "Religiosos"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-sepiol"
+  },
+  {
+   "name": "TV Séries",
+   "url": "https://stmv2.painelvideocast.com.br/tvseries/tvseries/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "series"
+   ],
+   "raw_categories": [
+    "Séries"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-series"
+  },
+  {
+   "name": "TV Sonata",
+   "url": "https://video04.logicahost.com.br/isonata/isonata/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-sonata"
+  },
+  {
+   "name": "TV Sul de Minas",
+   "url": "https://5cf4a2c2512a2.streamlock.net/tvsuldeminas/tvsuldeminas/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-sul-de-minas"
+  },
+  {
+   "name": "TV Thaity",
+   "url": "https://cdn-grupo-10049.ciclano.io:1443/grupo-10049/grupo-10049/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Local"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-thaity"
+  },
+  {
+   "name": "TV Ti Vejo",
+   "url": "https://stmv1.srvif.com/ddacostenaro/ddacostenaro/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-ti-vejo"
+  },
+  {
+   "name": "TV TodoDia",
+   "url": "https://br5093.streamingdevideo.com.br/dehujsezdd/dehujsezdd/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-tododia"
+  },
+  {
+   "name": "TV Tropical",
+   "url": "https://video08.logicahost.com.br/portaldatropical02/portaldatropical02/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Aberta"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-tropical"
+  },
+  {
+   "name": "TV Velhos Tempos",
+   "url": "https://srv1.zcast.com.br/joaodepaula5617/joaodepaula5617/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-velhos-tempos"
+  },
+  {
+   "name": "TV Vila Real",
+   "url": "https://5a2b083e9f360.streamlock.net/tvmt/tvmt.sdp/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Aberta"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-vila-real"
+  },
+  {
+   "name": "TV Vitória PE",
+   "url": "https://5c483b9d1019c.streamlock.net/tvvitoriape/tvvitoriape/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "religiao"
+   ],
+   "raw_categories": [
+    "Religiosos"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-vitoria-pe"
+  },
+  {
+   "name": "TV WTJ Minas",
+   "url": "https://video02.logicahost.com.br/wtjtvminas/wtjtvminas/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-wtj-minas"
+  },
+  {
+   "name": "TV Zoom",
+   "url": "https://cdn.live.br1.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/chunklist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Aberta"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tv-zoom"
+  },
+  {
+   "name": "TVC Bauru",
+   "url": "https://video09.logicahost.com.br/tvbauru/tvbauru/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tvc-bauru"
+  },
+  {
+   "name": "TVC Panorama",
+   "url": "https://tv02.zas.media:1936/panorama/panorama/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "cultura"
+   ],
+   "raw_categories": [
+    "Cultura"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tvc-panorama"
+  },
+  {
+   "name": "TVE",
+   "url": "https://streaming.procergs.com.br:8443/tve/smil:tve-s.smil/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "cultura"
+   ],
+   "raw_categories": [
+    "Educação"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tve"
+  },
+  {
+   "name": "TVGeral",
+   "url": "https://video05.logicahost.com.br/tvgeral/tvgeral/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tvgeral"
+  },
+  {
+   "name": "TVídeoNews",
+   "url": "https://video01.logicahost.com.br/tvideonews/tvideonews/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "documentarios"
+   ],
+   "raw_categories": [
+    "Documentários"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tvideonews"
+  },
+  {
+   "name": "TVitapê",
+   "url": "https://stream01.msolutionbrasil.com.br/hls/tvitape/live.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tvitape"
+  },
+  {
+   "name": "TVL News",
+   "url": "https://cdn-luzilandi-10589.ciclano.io:1443/luzilandi-10589/luzilandi-10589/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "noticias"
+   ],
+   "raw_categories": [
+    "Notícias"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tvl-news"
+  },
+  {
+   "name": "TVR Sul",
+   "url": "https://5a57bda70564a.streamlock.net/tvrsul/tvrsul.sdp/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/tvr-sul"
+  },
+  {
+   "name": "UMA TV",
+   "url": "https://umatv.nuvemplay.live/hls/stream.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/uma-tv"
+  },
+  {
+   "name": "Unique Sports",
+   "url": "https://pop.uniquetv.com.br/uniquesports1/video.m3u8",
+   "kind": "tv",
+   "categories": [
+    "esportes"
+   ],
+   "raw_categories": [
+    "Esportes"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/unique-sports"
+  },
+  {
+   "name": "Unique TV",
+   "url": "https://pop.uniquetv.com.br/uniquetv/index.fmp4.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/unique-tv"
+  },
+  {
+   "name": "UniTV",
+   "url": "https://sitetv.brasilstream.com.br/hls/sitetv/index.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Local"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/unitv"
+  },
+  {
+   "name": "Universo Loading",
+   "url": "https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/universo-loading"
+  },
+  {
+   "name": "upTV",
+   "url": "https://stmv3.voxtvhd.com.br/tvuptv/tvuptv/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/uptv"
+  },
+  {
+   "name": "Via Morena",
+   "url": "https://5ad482a77183d.streamlock.net/cleuzaviamorena.com/cleuzaviamorena.com/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/via-morena"
+  },
+  {
+   "name": "Vivax TV",
+   "url": "https://stmv2.samcast.com.br/marcus8647/marcus8647/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/vivax-tv"
+  },
+  {
+   "name": "Vox TV",
+   "url": "https://stmv1.samcast.com.br/voxtv/voxtv/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Local"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/vox-tv"
+  },
+  {
+   "name": "VV8 TV",
+   "url": "https://video01.kshost.com.br:4443/seap8272/seap8272/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Local"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/vv8-tv"
+  },
+  {
+   "name": "WebTV Campeão de Tudo",
+   "url": "https://stmv1.paineldevideo.com.br/claudiorlp/claudiorlp/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/webtv-campeao-de-tudo"
+  },
+  {
+   "name": "WebTV CR",
+   "url": "https://stmv1.paineldevideo.com.br/teste/teste/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/webtv-cr"
+  },
+  {
+   "name": "WebTV Evangelizar",
+   "url": "https://stmv1.paineldevideo.com.br/claudiorlp4/claudiorlp4/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "religiao"
+   ],
+   "raw_categories": [
+    "Religiosos"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/webtv-evangelizar"
+  },
+  {
+   "name": "WebTV Triângulo",
+   "url": "https://tv02.zas.media:1936/triangulo/triangulo/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Local"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/webtv-triangulo"
+  },
+  {
+   "name": "WebTV Vintage",
+   "url": "https://video01.kshost.com.br/rogerio7271/rogerio7271/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "series"
+   ],
+   "raw_categories": [
+    "Séries"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/webtv-vintage"
+  },
+  {
+   "name": "Wording",
+   "url": "https://tv02.zas.media:1936/wordingtv/wordingtv/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/wording"
+  },
+  {
+   "name": "WTV Brasil",
+   "url": "https://stmv7.samcast.com.br/wtvbrasil/wtvbrasil/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/wtv-brasil"
+  },
+  {
+   "name": "Xtreme TV",
+   "url": "https://stmv.webtvninjas.com.br/xtremetv54/xtremetv54/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/xtreme-tv"
+  },
+  {
+   "name": "Ypê TV",
+   "url": "https://video01.logicahost.com.br/ypetv/ypetv/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://wowtv.com.br/canais/ype-tv"
+  }
+ ]
+}

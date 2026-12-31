@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="radio-cultura-brasil" tvg-name="Rádio Cultura Brasil" group-title="Música" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cultura" portal="TV Cultura" grupo-original="Música, Cultura" tipo="radio",Rádio Cultura Brasil
+https://player-culturaam.stream.uol.com.br/live/culturaam.m3u8
+#EXTINF:-1 tvg-id="radio-cultura-fm" tvg-name="Rádio Cultura FM" group-title="Música" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cultura" portal="TV Cultura" grupo-original="Música, Cultura" tipo="radio",Rádio Cultura FM
+https://player-culturafm.stream.uol.com.br/live/culturafm.m3u8

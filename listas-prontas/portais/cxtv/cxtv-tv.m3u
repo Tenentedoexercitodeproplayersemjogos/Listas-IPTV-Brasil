@@ -1,0 +1,151 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="anime-channel" tvg-name="Anime Channel" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/82f20da9a5abfbf7420a5058a7852cab.webp" group-title="Infantil, desenhos e animação" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Desenhos" tipo="tv",Anime Channel
+https://stmv2.painelvideocast.com.br/animetv/animetv/playlist.m3u8
+#EXTINF:-1 tvg-id="canal-2-tv-nova-juarez" tvg-name="Canal 2 - Tv Nova Juarez" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/6040bb525a1603dc1ff55b66f733864e.webp" group-title="Filmes" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Filmes, Desenhos, Seriados" tipo="tv",Canal 2 - Tv Nova Juarez
+https://stmv2.webtvninjas.com.br/tvnovajuarez/tvnovajuarez/playlist.m3u8
+#EXTINF:-1 tvg-id="canal-goat" tvg-name="Canal GOAT" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/efbce3d839ed87682745ad0899bc2066.webp" group-title="Esportes e futebol" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Esportes, Futebol" tipo="tv",Canal GOAT
+https://cng-cngt.otteravision.com/cng/cngt/cngt_720.m3u8
+#EXTINF:-1 tvg-id="caravana-play" tvg-name="Caravana Play" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/14bb184c151e53c2210b218fff80f69e.webp" group-title="Variedades e entretenimento" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Variedades, Seriados" tipo="tv",Caravana Play
+https://stmv2.voxtvhd.com.br/keynni6990/keynni6990/playlist.m3u8
+#EXTINF:-1 tvg-id="channel-1" tvg-name="CHANNEL 1" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/ac834a189809106bcd9593bfa5269e47.webp" group-title="Filmes" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Filmes" tipo="tv",CHANNEL 1
+https://stmv2.painelvideocast.com.br/movies1/movies1/playlist.m3u8
+#EXTINF:-1 tvg-id="cinepix-tv" tvg-name="CinePIX TV" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/840254a95bac6a1f369b4d9641ef4dfa.webp" group-title="Filmes" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Filmes" tipo="tv",CinePIX TV
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=6178
+#EXTINF:-1 tvg-id="classique-tv" tvg-name="Classique TV" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/f032a160e2b4cbb9de8f0080b845c9ca.webp" group-title="Filmes" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Filmes" tipo="tv",Classique TV
+https://stmv1.srvif.com/classique/classique/playlist.m3u8
+#EXTINF:-1 tvg-id="desenhos-classicos-tv" tvg-name="Desenhos Clássicos TV" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/b2343886b3d164425e642250d02dd8cd.webp" group-title="Infantil, desenhos e animação" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Desenhos" tipo="tv",Desenhos Clássicos TV
+https://stmv1.video.brstream.com.br/retrotv/retrotv/playlist.m3u8
+#EXTINF:-1 tvg-id="filmrise-series-gratuitas" tvg-name="FilmRise Séries Gratuitas" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/d14f93731e74194bccfccf86df7e019f.webp" group-title="Séries" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Seriados" tipo="tv",FilmRise Séries Gratuitas
+https://d3rciv7av2te5a.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-plex/master.m3u8?ads.xumo_channelId=88889320
+#EXTINF:-1 tvg-id="gln-tv" tvg-name="GLN TV" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/44db0c12711ce2d991d60021cda8a8d2.webp" group-title="Filmes" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Filmes, Variedades" tipo="tv",GLN TV
+https://stmv2.srvsh.com.br/gerson8874/gerson8874/playlist.m3u8
+#EXTINF:-1 tvg-id="gospel-cartoon" tvg-name="Gospel Cartoon" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/f0a3c3c7b9a651e847d86dd71bbb5551.webp" group-title="Infantil, desenhos e animação" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Desenhos, Evangélica" tipo="tv",Gospel Cartoon
+https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8
+#EXTINF:-1 tvg-id="gospel-movie-tv" tvg-name="Gospel Movie TV" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/9ec2c361a5ce07ba0f7987bcd36dbb1d.webp" group-title="Filmes" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Filmes, Evangélica" tipo="tv",Gospel Movie TV
+https://stmv1.srvif.com/gospelf/gospelf/playlist.m3u8
+#EXTINF:-1 tvg-id="grjngo" tvg-name="Grjngo" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/51c413ead0e8c87add0d495e338d83e2.webp" group-title="Filmes" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Filmes" tipo="tv",Grjngo
+https://amogonetworx-grjngo-1-eu.plex.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="istv" tvg-name="ISTV" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/956249947191e0e94a5a4768b952d303.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Filmes, Variedades" tipo="tv",ISTV
+https://video10.logicahost.com.br/redeistv/redeistv/playlist.m3u8
+#EXTINF:-1 tvg-id="lucas-tv" tvg-name="Lucas Tv" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/30b5156f5206356ea7e928eedcbc7667.webp" group-title="Filmes" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Filmes, Desenhos, Seriados" tipo="tv",Lucas Tv
+https://stmv1.srvif.com/lucastv/lucastv/playlist.m3u8
+#EXTINF:-1 tvg-id="mega-tv" tvg-name="Mega TV" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/9bd1d2e18c2e6c9ca027b4dc639b3b02.webp" group-title="Religiosos" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Evangélica" tipo="tv",Mega TV
+https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="moviesphere-brazil" tvg-name="Moviesphere Brazil" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/2112f7942be7a7bf3f4b41e082cee2b8.webp" group-title="Filmes" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Filmes" tipo="tv",Moviesphere Brazil
+https://amg00353-amg00353c29-plex-us-3205.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg00353-lionsgatetvfast-moviespherebrazil-plexus/playlist.m3u8
+#EXTINF:-1 tvg-id="nature-time-brasil" tvg-name="Nature Time Brasil" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/36b9a94ddc438e8487acba9bc7871adb.webp" group-title="Documentários, ciência e natureza" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Documentários" tipo="tv",Nature Time Brasil
+https://amg01576-amg01576c12-plex-us-11251.playouts.now.amagi.tv/1080p-cc-por/index.m3u8
+#EXTINF:-1 tvg-id="ortv-filmes-e-variedades" tvg-name="ORTV Filmes e Variedades" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/45c64f0fcb64c6441c9d9ddff2671b23.webp" group-title="Filmes" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Filmes, Cultura, Variedades" tipo="tv",ORTV Filmes e Variedades
+https://stmv5.voxtvhd.com.br/orlando8704/orlando8704/playlist.m3u8
+#EXTINF:-1 tvg-id="otaku-sign-tv" tvg-name="Otaku Sign Tv" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/442d0e9d16595bd786733d685f375b56.webp" group-title="Infantil, desenhos e animação" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Desenhos, Seriados" tipo="tv",Otaku Sign Tv
+https://stmv1.srvif.com/anime/anime/playlist.m3u8
+#EXTINF:-1 tvg-id="play-tv" tvg-name="Play TV" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/168f0c2d7fb92988c1cb0f156fe390eb.webp" group-title="Infantil, desenhos e animação" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Desenhos, Música, Variedades" tipo="tv",Play TV
+https://isaocorp.cloudecast.com/playtv/index.fmp4.m3u8
+#EXTINF:-1 tvg-id="premier-tv" tvg-name="Premier TV" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/1e720820b4e27c1f4899eef3a0bcd446.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="tv",Premier TV
+https://www.cxtv.com.br/proxy.php?url=http://177.74.174.57:8080/hls/primertv.m3u8
+#EXTINF:-1 tvg-id="rbatv-band-pa" tvg-name="RBATV (Band PA)" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/df0c35517ab2f2e9e6e63c1808730694.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="tv",RBATV (Band PA)
+https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8
+#EXTINF:-1 tvg-id="rede-mais-familia" tvg-name="Rede Mais Família" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/7bb03f2570993c82583a8ce9f2e1a4c4.webp" group-title="Religiosos" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Evangélica" tipo="tv",Rede Mais Família
+https://video09.logicahost.com.br/redefamilia/redefamilia/playlist.m3u8
+#EXTINF:-1 tvg-id="rede-manchete" tvg-name="Rede Manchete" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/1042cb4422483a9a56a30524c47d3688.webp" group-title="Infantil, desenhos e animação" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Desenhos, Seriados, Alta Definição" tipo="tv",Rede Manchete
+https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
+#EXTINF:-1 tvg-id="rede-minas" tvg-name="Rede Minas" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/96ed4934fbcf5351314bfabfd78a976c.webp" group-title="TV aberta, local e WebTV" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Publicos, Cultura, Variedades, Alta Definição" tipo="tv",Rede Minas
+https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
+#EXTINF:-1 tvg-id="rede-ngt" tvg-name="Rede NGT" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/6044f74f88a8d13430fb41e4caeca5f0.webp" group-title="Variedades e entretenimento" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Variedades" tipo="tv",Rede NGT
+https://isaocorp.cloudecast.com/ngt/index.m3u8
+#EXTINF:-1 tvg-id="rede-super" tvg-name="Rede Super" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/a7bcc803390b08473d347197729c75b1.webp" group-title="Religiosos" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Evangélica" tipo="tv",Rede Super
+https://tv01.zas.media:1936/redesuper/redesuper/playlist.m3u8
+#EXTINF:-1 tvg-id="rede-vida" tvg-name="Rede Vida" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/85e5f6b6aa459a384730e3b520e1e728.webp" group-title="Variedades e entretenimento" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Variedades, Católica" tipo="tv",Rede Vida
+https://d12e4o88jd8gex.cloudfront.net/out/v1/cea3de0b76ac4e82ab8ee0fd3f17ce12/index.m3u8
+#EXTINF:-1 tvg-id="redetv-mais" tvg-name="Redetv Mais" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/c4d86e44f7e8a8d736dd477176a05faf.webp" group-title="Esportes e futebol" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Esportes, Notícias, Variedades" tipo="tv",Redetv Mais
+https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8
+#EXTINF:-1 tvg-id="redetv-parana" tvg-name="RedeTV Paraná" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/e77ec3ec8016c9fd59aead82a6eca6db.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="tv",RedeTV Paraná
+https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8
+#EXTINF:-1 tvg-id="reviva-tv" tvg-name="Reviva Tv" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/1da08d69331552d9dbcab51e2228c53d.webp" group-title="Séries" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Seriados" tipo="tv",Reviva Tv
+https://stmv.webtvninjas.com.br/webtvni1/webtvni1/playlist.m3u8
+#EXTINF:-1 tvg-id="rit-tv" tvg-name="RIT TV" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/c44a8bd6e3634b22e307678c4f21d127.webp" group-title="Religiosos" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Evangélica" tipo="tv",RIT TV
+https://stream.ecast.com.br/rit-tv/index.m3u8
+#EXTINF:-1 tvg-id="rs-news-sports-4" tvg-name="RS News Sports 4" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/7d9c740c6bc88f2f8159247311b72a9b.webp" group-title="Esportes e futebol" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Esportes, Futebol" tipo="tv",RS News Sports 4
+https://video03.logicahost.com.br/rssports4/rssports4/playlist.m3u8
+#EXTINF:-1 tvg-id="rs-news-sports-5" tvg-name="RS News Sports 5" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/702517cc49df69d1f090c7d5227c53ba.webp" group-title="Esportes e futebol" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Esportes, Futebol" tipo="tv",RS News Sports 5
+https://video03.logicahost.com.br/rssports5/rssports5/playlist.m3u8
+#EXTINF:-1 tvg-id="rs-play-tv" tvg-name="RS Play TV" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/263d4b567e7cffc11f7f5cdfc2be374c.webp" group-title="Esportes e futebol" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Esportes, Variedades" tipo="tv",RS Play TV
+https://tv03.zas.media:1936/rsplay/rsplay/playlist.m3u8
+#EXTINF:-1 tvg-id="runtime" tvg-name="Runtime" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/cd6b5dd8f0aa8191dc9869fb54dc5886.webp" group-title="Filmes" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Filmes, Seriados" tipo="tv",Runtime
+https://run-rt-br.otteravision.com/run/rt_br/rt_br_720p_high.m3u8
+#EXTINF:-1 tvg-id="sbt-brasilia" tvg-name="SBT Brasília" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/fd15c014fe05063f466190fe351d91c5.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades, Futebol, Alta Definição" tipo="tv",SBT Brasília
+https://sbt.cdnsimba.com.br/bpk-tv/SBTrj/default/index.m3u8
+#EXTINF:-1 tvg-id="sbt-news" tvg-name="SBT News" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/cc174cca08ed6deddcd11082f0834a5a.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias" tipo="tv",SBT News
+https://sbtnews.maissbt.com/3.m3u8
+#EXTINF:-1 tvg-id="sft-combat" tvg-name="SFT Combat" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/e52e4eb2683190b28d72dd3f8aeb35d1.webp" group-title="Esportes e futebol" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Esportes" tipo="tv",SFT Combat
+https://hrm-sftc.otteravision.com/hrm/sftc/sftc_720p_high.m3u8
+#EXTINF:-1 tvg-id="tcm-tv-cabo-mossoro" tvg-name="TCM- TV Cabo Mossoró" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/af00a626f71e3a3dfadb5a5c8ffa086c.webp" group-title="Cultura e educação" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Cultura, Educativos" tipo="tv",TCM- TV Cabo Mossoró
+https://live.tcm10.com.br/tcm10hd/stream.m3u8
+#EXTINF:-1 tvg-id="tela-brasil-tv" tvg-name="Tela Brasil Tv" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/5c2cd9d569c63b9c04151160b32aaf1a.webp" group-title="Variedades e entretenimento" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Variedades" tipo="tv",Tela Brasil Tv
+https://stmv.webtvninjas.com.br/mailson6054/mailson6054/playlist.m3u8
+#EXTINF:-1 tvg-id="top-tv" tvg-name="Top Tv" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/ad098033466e6a8f12678abed2172f66.webp" group-title="Música" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Música" tipo="tv",Top Tv
+https://isaocorp.cloudecast.com/toptv/index.m3u8
+#EXTINF:-1 tvg-id="tv-a-critica" tvg-name="TV A Crítica" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/069153afeabc056a84104f0902ae19e1.webp" group-title="Variedades e entretenimento" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Variedades" tipo="tv",TV A Crítica
+https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/chunklist.m3u8
+#EXTINF:-1 tvg-id="tv-amplitude-juina-record-mt" tvg-name="TV Amplitude Juína (Record MT)" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/f50fbc433dd7abb5be15b099ac762bb0.webp" group-title="Esportes e futebol" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Esportes, Notícias, Variedades" tipo="tv",TV Amplitude Juína (Record MT)
+https://cdn.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-aparecida" tvg-name="TV Aparecida" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/59185e7c084459e7a3d5d726f86aa2c7.webp" group-title="Religiosos" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Católica" tipo="tv",TV Aparecida
+https://cdn.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-aratu" tvg-name="TV Aratu" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/58ef6f711bd4731bc5f0095f223b0fe0.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="tv",TV Aratu
+https://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-brusque" tvg-name="TV Brusque" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/2af74260c1c0377e7626a196192a5236.webp" group-title="Variedades e entretenimento" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Variedades" tipo="tv",TV Brusque
+https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/rodrigotvbrusque.com.br/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-carioca-internacional" tvg-name="Tv Carioca Internacional" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/ae3270712e80a6ee4cd2dd542fcc48c6.webp" group-title="Filmes" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Filmes, Música, Seriados, Alta Definição" tipo="tv",Tv Carioca Internacional
+https://video03.logicahost.com.br/cariocainternacional1/cariocainternacional1/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-catve-cultura-pr" tvg-name="TV CATVE (Cultura PR)" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/05a04d20468f33dcece26a290b7468d6.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Educativos, Variedades, Alta Definição" tipo="tv",TV CATVE (Cultura PR)
+https://5b33b873179a2.streamlock.net:1443/live/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-channel-network" tvg-name="Tv Channel Network" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/3e1cf45d955a59f31b70a2a4223e6556.webp" group-title="Música" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Música, Seriados" tipo="tv",Tv Channel Network
+https://tvchannel.tvr.ovh/video28392/video28392/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-cidade-brasil" tvg-name="Tv Cidade Brasil" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/cbcbbc692ed0a16a020df7e0fd6816fa.webp" group-title="Filmes" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Filmes, Música, Variedades" tipo="tv",Tv Cidade Brasil
+https://stmv2.samcast.com.br/tvcidadebrasil/tvcidadebrasil/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-cidade-verde-sbt-pi" tvg-name="TV Cidade Verde (SBT PI)" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/bdb778b9b02a61d5c5ac3e5218957da8.webp" group-title="Variedades e entretenimento" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Variedades" tipo="tv",TV Cidade Verde (SBT PI)
+https://6836041ea1117.streamlock.net/cverde/cverde/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-conquista-rede-record" tvg-name="TV Conquista (Rede Record)" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/f2afc3b483887faa74817c62ee6b8d67.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="tv",TV Conquista (Rede Record)
+https://tvconquistalrv.duckdns.org:3334/hls/tvconquistalrv.m3u8
+#EXTINF:-1 tvg-id="tv-evangelizar" tvg-name="TV Evangelizar" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/3492d6822618e371b1a2587c584cd988.webp" group-title="Religiosos" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Católica" tipo="tv",TV Evangelizar
+https://df1.cdnsimba.com.br/bpk-tv/Df1_TVEVCTB2_HLS/hls/master.m3u8
+#EXTINF:-1 tvg-id="tv-futuro-cultura-rn" tvg-name="Tv Futuro (Cultura RN)" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/ca08395b7d600c7f467224100d43beda.webp" group-title="Infantil, desenhos e animação" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Desenhos, Cultura, Documentários" tipo="tv",Tv Futuro (Cultura RN)
+https://tv02.zas.media:1936/tvfuturo/tvfuturo/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-igreja-mundial-do-poder-de-deus-impd-tv" tvg-name="TV Igreja Mundial do Poder de Deus - IMPD TV" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/dca3e8515eaaa4f897e40ec0ee001cb7.webp" group-title="Religiosos" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Evangélica" tipo="tv",TV Igreja Mundial do Poder de Deus - IMPD TV
+https://igrejamundial.nuvemplay.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="tv-latinasat" tvg-name="TV Latinasat" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/6d003b57380dc2a03fe8e21d3658848e.webp" group-title="Filmes" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Filmes, Variedades, Seriados" tipo="tv",TV Latinasat
+https://www.latinasat.com.br/hls/live/stream/index.m3u8
+#EXTINF:-1 tvg-id="tv-loading" tvg-name="Tv Loading" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/1d08352f33c92124373d9f3b0fcf2ef8.webp" group-title="Filmes" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Filmes, Desenhos, Seriados" tipo="tv",Tv Loading
+https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-luzilandia" tvg-name="Tv Luzilândia" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/e1b07d5e7f7527ec213b97d55987a14a.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Futebol" tipo="tv",Tv Luzilândia
+https://cdn-luzilandi-10589.ciclano.io:1443/luzilandi-10589/luzilandi-10589/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-metropole" tvg-name="TV Metropole" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/cb11c7b420ed0d82de6c3403ee72f3d9.webp" group-title="Variedades e entretenimento" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Variedades" tipo="tv",TV Metropole
+https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-nbt" tvg-name="TV NBT" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/dee1243c933082ee25e309ab91b54f4d.webp" group-title="Filmes" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Filmes, Variedades" tipo="tv",TV NBT
+https://stmv2.srvif.com/nortebrtv/nortebrtv/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-one" tvg-name="TV ONE" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/e6d3c0b09c4da55520dde4ad36c1c3b5.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="tv",TV ONE
+https://video02.logicahost.com.br/tvone/tvone/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-osorio-news" tvg-name="Tv Osório News" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/775a242222180d70569e85de9f007687.webp" group-title="Filmes" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Filmes, Cultura, Seriados" tipo="tv",Tv Osório News
+https://stmv2.srvsh.com.br/0003/0003/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-padre-cicero" tvg-name="Tv Padre Cicero" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/5f76c31bdfdfc45a625eabc1f6dd9249.webp" group-title="Variedades e entretenimento" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Variedades" tipo="tv",Tv Padre Cicero
+https://video01.logicahost.com.br/tvpadrecicero/tvpadrecicero/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-pampa-rede-tv-rs" tvg-name="TV Pampa (Rede TV RS)" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/65d9059a562708573579342225f53e0b.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="tv",TV Pampa (Rede TV RS)
+https://video04.logicahost.com.br/tvpampa/tvpampa/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-parana-turismo-cultura-pr" tvg-name="TV Paraná Turismo (Cultura PR)" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/6788ade239f63ac5f8262c188729285c.webp" group-title="Cultura e educação" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Cultura, Educativos" tipo="tv",TV Paraná Turismo (Cultura PR)
+https://aovivo.paranaeducativa.pr.gov.br/hls/tve.m3u8
+#EXTINF:-1 tvg-id="tv-rede-gospel" tvg-name="TV Rede Gospel" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/bf64a6c1f59709514cf0d763b6c0faa6.webp" group-title="Religiosos" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Evangélica" tipo="tv",TV Rede Gospel
+https://redegospel-aovivo.nuvemplay.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="tv-sonata" tvg-name="TV Sonata" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/d4c57d1d109372f3fac1e91b0a0f7086.webp" group-title="Variedades e entretenimento" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Variedades" tipo="tv",TV Sonata
+https://play.tvsonata.com.br/LiveApp/streams/tvsonata.m3u8
+#EXTINF:-1 tvg-id="tv-vila-real-record-mt" tvg-name="TV Vila Real (Record MT)" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/bbcbd9c502664757184f48a121393d12.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="tv",TV Vila Real (Record MT)
+https://cdn.live.br1.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/playlist.m3u8
+#EXTINF:-1 tvg-id="tvci" tvg-name="TVCI" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/b68ceee26212c27dca7a885602969d9c.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="tv",TVCI
+https://cpbr.appflux.com.br:2000/hls/tvcilive/tvcilive.m3u8
+#EXTINF:-1 tvg-id="tvm-para" tvg-name="TVM Pará" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/dbea108b094c01069ede2790a93b13dd.webp" group-title="Variedades e entretenimento" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Variedades" tipo="tv",TVM Pará
+https://video09.logicahost.com.br/tvmpara/tvmpara/playlist.m3u8
+#EXTINF:-1 tvg-id="unique-sports-1" tvg-name="Unique Sports 1" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/47c3f8ec470d526c80efe89c8c095f8a.webp" group-title="Esportes e futebol" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Esportes, Futebol" tipo="tv",Unique Sports 1
+https://pop2.uniquetv.com.br/hls/uniquesports1.m3u8
+#EXTINF:-1 tvg-id="vintage-tv" tvg-name="Vintage Tv" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/1e7e289ab5c66e67ad623c5a1bec9f75.webp" group-title="Variedades e entretenimento" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Variedades, Seriados" tipo="tv",Vintage Tv
+https://video01.brascast.com/rogerio7271/rogerio7271/playlist.m3u8
+#EXTINF:-1 tvg-id="wording-tv" tvg-name="Wording Tv" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/26abdb540125e646038f21b36e12639f.webp" group-title="Música" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Música, Seriados, Alta Definição" tipo="tv",Wording Tv
+https://tv02.zas.media:1936/wordingtv/wordingtv/playlist.m3u8

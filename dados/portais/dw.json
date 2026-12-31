@@ -1,0 +1,23 @@
+{
+ "id": "dw",
+ "coletado_em": "2026-12-31",
+ "entradas": [
+  {
+   "name": "DW English",
+   "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8",
+   "kind": "tv",
+   "categories": [
+    "noticias",
+    "documentarios"
+   ],
+   "raw_categories": [
+    "Notícias",
+    "Documentários"
+   ],
+   "language": "en",
+   "country": "DE",
+   "site": "https://www.dw.com/pt-br/live-tv/channel-english",
+   "description": "Deutsche Welle em inglês (canal oficial ao vivo)."
+  }
+ ]
+}

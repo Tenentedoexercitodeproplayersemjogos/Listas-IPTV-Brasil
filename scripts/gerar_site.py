@@ -197,8 +197,61 @@ def info_internacional() -> dict:
     }
 
 
+def info_portais() -> dict:
+    """Lê o índice gerado por atualizar_portais.py e adiciona as URLs públicas."""
+    vazio = {
+        "gerado_em": None, "total_portais": 0, "total_entradas": 0, "total_tv": 0,
+        "total_radios": 0, "total_links": 0, "total_unicos": 0, "portais": [], "categorias": [],
+    }
+    caminho = ROOT / "dados" / "portais.json"
+    if not caminho.is_file():
+        return vazio
+    try:
+        dados = json.loads(caminho.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return vazio
+    portais = []
+    for portal in dados.get("portais", []):
+        item = dict(portal)
+        rel = item.get("caminho", "")
+        if rel:
+            item["url_completa_raw"] = RAW_BASE + quote(rel)
+            item["url_completa_pagina"] = PAGES_URL + quote(rel)
+        variantes = []
+        for chave, rotulo in (("tv", "TV"), ("radios", "Rádios"), ("links", "Links")):
+            rel_var = (item.get("arquivos") or {}).get(chave, "")
+            if rel_var:
+                variantes.append({
+                    "chave": chave, "rotulo": rotulo,
+                    "arquivo": Path(rel_var).name,
+                    "canais": item.get(chave, 0),
+                    "url_raw": RAW_BASE + quote(rel_var),
+                    "url_pagina": PAGES_URL + quote(rel_var),
+                })
+        item["variantes"] = variantes
+        portais.append(item)
+    categorias = []
+    for cat in dados.get("categorias", []):
+        item = dict(cat)
+        rel = item.get("caminho", "")
+        item["url_raw"] = RAW_BASE + quote(rel)
+        item["url_pagina"] = PAGES_URL + quote(rel)
+        categorias.append(item)
+    rel_todos = dados.get("caminho_todos", "listas-prontas/portais/todos-os-portais.m3u")
+    rel_zip = dados.get("caminho_zip", "downloads/portais-completo.zip")
+    return {
+        **dados,
+        "portais": portais,
+        "categorias": categorias,
+        "url_todos_raw": RAW_BASE + quote(rel_todos),
+        "url_todos_pagina": PAGES_URL + quote(rel_todos),
+        "url_zip_raw": RAW_BASE + quote(rel_zip),
+        "url_zip_pagina": PAGES_URL + quote(rel_zip),
+    }
+
+
 def gerar_json(principais: list[dict], categorias: list[dict], epg: dict,
-               internacional: dict | None = None) -> None:
+               internacional: dict | None = None, portais: dict | None = None) -> None:
     dados = {
         "repositorio": f"https://github.com/{OWNER}/{REPO}",
         "pagina": PAGES_URL,
@@ -213,6 +266,11 @@ def gerar_json(principais: list[dict], categorias: list[dict], epg: dict,
         dados["listas_internacionais"] = {
             "observacao": "Área separada das listas Brasil: organizada por idioma -> país/região e classificada por tipo de fonte (publico = Público/Oficial; comunitario = Comunitário filtrado). Sem EPG embutido.",
             **internacional,
+        }
+    if portais and portais.get("portais"):
+        dados["listas_portais"] = {
+            "observacao": "Portais e diretórios (TV, rádios e links) coletados de fontes públicas/legais, com filtros de conteúdo adulto, credenciais, hosts bloqueados e marcas pagas em agregadores. Listas sem EPG embutido; o EPG do projeto é apenas do Brasil.",
+            **portais,
         }
     (ROOT / "listas.json").write_text(
         json.dumps(dados, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
@@ -344,8 +402,91 @@ def internacional_html(internacional: dict | None) -> str:
     )
 
 
+def portais_html(portais: dict | None) -> str:
+    """Seção separada dos 22 portais/diretórios (TV, rádios e links)."""
+    if not portais or not portais.get("portais"):
+        return ""
+    e = html.escape
+    n_cats = len(portais.get("categorias") or [])
+    zip_tam = portais.get("tamanho_zip_bytes")
+    zip_meta = f" · {kb(zip_tam)}" if zip_tam else ""
+
+    cards_cat = []
+    for cat in portais.get("categorias", []):
+        caixa = _urlbox(e, "", cat["url_raw"], primary=True)
+        cards_cat.append(
+            '      <article class="card">\n'
+            '        <div class="card-top">\n'
+            f'          <h3>{e(cat["nome"])}</h3>\n'
+            f'          <span class="badge">{cat["canais"]} entradas</span>\n'
+            '        </div>\n'
+            f'        <p class="file">{e(cat["arquivo"])}</p>\n'
+            f'{caixa}\n'
+            '      </article>'
+        )
+
+    blocos = []
+    for p in portais.get("portais", []):
+        meta = f'{p.get("tv", 0)} TV · {p.get("radios", 0)} rádios · {p.get("links", 0)} links'
+        desc = p.get("descricao", "")
+        site = p.get("site", "")
+        linha_site = f'<p class="file">Fonte: <a href="{e(site)}" target="_blank" rel="noopener">{e(site)}</a></p>' if site else ""
+        caixas = []
+        if p.get("url_completa_raw"):
+            caixas.append(_urlbox(e, f'Lista completa ({p.get("canais", 0)} entradas)', p["url_completa_raw"], primary=True))
+        for v in p.get("variantes", []):
+            caixas.append(_urlbox(e, f'{v["rotulo"]} ({v["canais"]})', v["url_raw"]))
+        bloco = (
+            '  <details class="lang">\n'
+            f'    <summary><span>🧩 {e(p["nome"])}</span>'
+            f'<span class="langmeta">{e(meta)} · {p.get("canais", 0)} entradas</span></summary>\n'
+            '    <div class="langfull">\n'
+            f'      <p class="file" style="margin-top:10px">{e(desc)}</p>\n'
+            f'{linha_site}\n'
+            + "\n".join(caixas)
+            + '\n    </div>\n  </details>'
+        )
+        blocos.append(bloco)
+
+    caixa_todos = _urlbox(
+        e,
+        f'M3U único com todos os portais ({portais.get("total_unicos", portais.get("total_entradas", 0))} entradas únicas)',
+        portais["url_todos_raw"],
+        primary=False,
+    )
+    download_box = (
+        '  <div class="intl-download">\n'
+        '    <div class="intl-dlrow">\n'
+        f'      <a class="btn primary" href="{e(portais["url_zip_pagina"])}" download>⬇️ Baixar pacote de portais (.zip)</a>\n'
+        f'      <span class="dlmeta">Pacote com {portais["total_portais"]} portais + {n_cats} listas por categoria + M3U único + LEIA-ME{zip_meta}</span>\n'
+        '    </div>\n'
+        f'{caixa_todos}\n'
+        '    <div class="intl-dlrow" style="margin-top:8px">\n'
+        f'      <a class="btn" href="{e(portais["url_zip_raw"])}">Link direto do ZIP (raw)</a>\n'
+        f'      <a class="btn" href="{e(portais["url_todos_pagina"])}" download>⬇️ Baixar M3U único</a>\n'
+        '    </div>\n'
+        '  </div>\n'
+    )
+    return (
+        '\n  <h2 id="portais">🧩 Portais e diretórios</h2>\n'
+        f'  <p style="margin:-4px 0 12px;color:var(--muted);font-size:.9rem">'
+        f'Listas geradas a partir de <strong>{portais["total_portais"]} portais/diretórios</strong> '
+        f'({portais["total_entradas"]} entradas: {portais.get("total_tv", 0)} de TV, '
+        f'{portais.get("total_radios", 0)} rádios e {portais.get("total_links", 0)} links; '
+        f'{portais.get("total_unicos", 0)} únicas no M3U geral). '
+        'As entradas sem stream direto entram como <strong>link oficial</strong> (<code>tipo=portal</code>). '
+        'Listas com cabeçalho <code>#EXTM3U</code> puro (sem EPG embutido), filtradas contra conteúdo adulto, '
+        'credenciais, hosts bloqueados e marcas pagas em agregadores.</p>\n'
+        + download_box
+        + '\n  <h3 style="margin:18px 0 10px;font-size:1rem">Por categoria (' + str(n_cats) + ' listas)</h3>\n'
+        + '  <section class="grid">\n' + "\n".join(cards_cat) + '\n  </section>\n'
+        + '\n  <h3 style="margin:22px 0 10px;font-size:1rem">Por portal (' + str(portais["total_portais"]) + ' portais)</h3>\n'
+        + "\n".join(blocos)
+    )
+
+
 def gerar_html(principais: list[dict], categorias: list[dict], epg: dict,
-               internacional: dict | None = None) -> None:
+               internacional: dict | None = None, portais: dict | None = None) -> None:
     total_canais = sum(i["canais"] for i in principais)
     n_completa = next(
         (i["canais"] for i in principais if i["arquivo"] == "Brasil-PT-BR-Completa.m3u"),
@@ -355,6 +496,7 @@ def gerar_html(principais: list[dict], categorias: list[dict], epg: dict,
     cards_p = "\n".join(card_html(i) for i in principais)
     cards_c = "\n".join(card_html(i) for i in categorias)
     internacional_secao = internacional_html(internacional)
+    portais_secao = portais_html(portais)
     if epg.get("canais_com_epg"):
         fontes_txt = ", ".join(
             f"{nome} ({qtd})" for nome, qtd in (epg.get("fontes") or {}).items()
@@ -457,7 +599,7 @@ def gerar_html(principais: list[dict], categorias: list[dict], epg: dict,
   <header>
     <h1>📺 Listas IPTV Brasil <span aria-hidden="true">🇧🇷</span></h1>
     <p>Listas M3U prontas com canais e rádios em português do Brasil. Os links padrão vêm <strong>sem EPG no cabeçalho</strong> para você usar o guia que preferir; cada lista de TV também tem a opção <strong>Com EPG embutido</strong>. Use o botão <strong>Copiar</strong> (ou selecione o link na caixa) e cole no campo <strong>M3U URL / Playlist URL</strong> do seu app de IPTV.</p>
-    <p style="margin-top:6px;font-size:.88rem">O foco do projeto é o Brasil; também há uma <a href="#internacional">área separada com listas de outras línguas</a> classificadas por idioma e país.</p>
+    <p style="margin-top:6px;font-size:.88rem">O foco do projeto é o Brasil; também há uma <a href="#portais">seção de portais e diretórios</a> (TV, rádios e links) e uma <a href="#internacional">área separada com listas de outras línguas</a> classificadas por idioma e país.</p>
     <div class="pill">
       <span>📡 {n_completa} entradas na Lista Completa (TV + rádios)</span>
       <span>🗂️ {len(principais)} listas principais</span>
@@ -477,6 +619,7 @@ def gerar_html(principais: list[dict], categorias: list[dict], epg: dict,
 {cards_c}
   </section>
 {internacional_secao}
+{portais_secao}
   <h2>📺 EPG (guia de programação)</h2>
   <section class="como">
     {cobertura_html}
@@ -544,7 +687,7 @@ document.querySelectorAll('[data-copy]').forEach(btn => {{
 
 
 def gerar_readme(principais: list[dict], categorias: list[dict],
-                 internacional: dict | None = None) -> None:
+                 internacional: dict | None = None, portais: dict | None = None) -> None:
     readme = ROOT / "README.md"
     if not readme.exists():
         return
@@ -617,6 +760,38 @@ def gerar_readme(principais: list[dict], categorias: list[dict],
                 conteudo = conteudo.replace(marcador, "\n" + bloco_intl + marcador, 1)
             else:
                 conteudo = conteudo.rstrip() + "\n\n" + bloco_intl
+
+    if portais and portais.get("portais"):
+        lista_portais = ", ".join(
+            f'{p["nome"]} ({p["canais"]})' for p in portais["portais"]
+        )
+        bloco_portais = "\n".join([
+            "<!-- PORTAIS:INICIO -->",
+            "## 🧩 Portais e diretórios (TV, rádios e links)",
+            "",
+            "Seção separada com os canais e links coletados de **22 portais/diretórios** (TV ao vivo, rádios, filmes e séries, notícias, esportes, infantil, documentários, música, religião, cultura, variedades, TV aberta/local e links oficiais). As entradas sem stream direto entram como link oficial da página/player (`tipo=portal`).",
+            "",
+            f"- **{portais['total_portais']} portais**, {portais['total_entradas']} entradas ({portais.get('total_tv', 0)} TV, {portais.get('total_radios', 0)} rádios, {portais.get('total_links', 0)} links), {portais.get('total_unicos', 0)} únicas no M3U geral",
+            "- Estrutura por portal: `listas-prontas/portais/<portal>/<portal>-completa.m3u` (+ `-tv`, `-radios`, `-links` quando existem)",
+            "- Por categoria (13 listas): `listas-prontas/portais/por-categoria/portais-*.m3u`",
+            "- **Baixar tudo (.zip):** " + PAGES_URL + "downloads/portais-completo.zip (listas por portal + categorias + M3U único + LEIA-ME)",
+            "- **M3U único com todos os portais:** " + RAW_BASE + "listas-prontas/portais/todos-os-portais.m3u",
+            "- Classificação no M3U: `group-title` (categoria), `portal`, `fonte=portal-<id>`, `grupo-original`, `tipo` (`tv`, `radio` ou `portal`)",
+            "- Listas com `#EXTM3U` puro (sem EPG embutido); filtros de conteúdo adulto, credenciais, hosts bloqueados e marcas pagas em agregadores",
+            "- Portais: " + lista_portais,
+            "- Gerado por `scripts/atualizar_portais.py` a partir dos snapshots `dados/portais/*.json`; índice em `dados/portais.json` e em `listas.json` (campo `listas_portais`)",
+            f"- Todos os links: página na seção “Portais e diretórios” → {PAGES_URL}#portais",
+            "<!-- PORTAIS:FIM -->",
+        ]) + "\n"
+        padrao_portais = re.compile(r"<!-- PORTAIS:INICIO -->.*?<!-- PORTAIS:FIM -->\n?", re.S)
+        if padrao_portais.search(conteudo):
+            conteudo = padrao_portais.sub(bloco_portais, conteudo)
+        else:
+            marcador = "\n## Estrutura"
+            if marcador in conteudo:
+                conteudo = conteudo.replace(marcador, "\n" + bloco_portais + marcador, 1)
+            else:
+                conteudo = conteudo.rstrip() + "\n\n" + bloco_portais
     readme.write_text(conteudo, encoding="utf-8")
 
 
@@ -624,9 +799,10 @@ def main() -> None:
     principais, categorias = coletar()
     epg = info_epg()
     internacional = info_internacional()
-    gerar_json(principais, categorias, epg, internacional)
-    gerar_html(principais, categorias, epg, internacional)
-    gerar_readme(principais, categorias, internacional)
+    portais = info_portais()
+    gerar_json(principais, categorias, epg, internacional, portais)
+    gerar_html(principais, categorias, epg, internacional, portais)
+    gerar_readme(principais, categorias, internacional, portais)
     print(f"OK: {len(principais)} listas principais + {len(categorias)} categorias")
     print(f"Página: {PAGES_URL}")
     if epg.get("canais_com_epg"):

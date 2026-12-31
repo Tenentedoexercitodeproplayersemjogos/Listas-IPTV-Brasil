@@ -1,10 +1,11 @@
-# Listas IPTV - Brasil (foco PT-BR) + Outras línguas
+# Listas IPTV - Brasil (foco PT-BR) + Outras línguas + Portais
 
 **Última atualização:** 2026-12-31
 
 Coleção organizada de listas M3U com canais em **português do Brasil (PT-BR)**, 
 separadas por origem e com listas prontas para uso direto. O foco é o Brasil; 
-há também uma área separada com listas de **outras línguas**, organizadas por idioma e país.
+há também uma seção de **portais e diretórios** (TV, rádios e links) e uma área 
+separada com listas de **outras línguas**, organizadas por idioma e país.
 
 <!-- LISTAS:INICIO -->
 ## 🔗 Links prontos para copiar
@@ -63,6 +64,23 @@ https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas
 - Índice JSON: https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas.json (campo `listas_internacionais`)
 <!-- INTERNACIONAL:FIM -->
 
+<!-- PORTAIS:INICIO -->
+## 🧩 Portais e diretórios (TV, rádios e links)
+
+Seção separada com os canais e links coletados de **22 portais/diretórios** (TV ao vivo, rádios, filmes e séries, notícias, esportes, infantil, documentários, música, religião, cultura, variedades, TV aberta/local e links oficiais). As entradas sem stream direto entram como link oficial da página/player (`tipo=portal`).
+
+- **22 portais**, 4634 entradas (1718 TV, 2155 rádios, 761 links), 3274 únicas no M3U geral
+- Estrutura por portal: `listas-prontas/portais/<portal>/<portal>-completa.m3u` (+ `-tv`, `-radios`, `-links` quando existem)
+- Por categoria (13 listas): `listas-prontas/portais/por-categoria/portais-*.m3u`
+- **Baixar tudo (.zip):** https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/downloads/portais-completo.zip (listas por portal + categorias + M3U único + LEIA-ME)
+- **M3U único com todos os portais:** https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/portais/todos-os-portais.m3u
+- Classificação no M3U: `group-title` (categoria), `portal`, `fonte=portal-<id>`, `grupo-original`, `tipo` (`tv`, `radio` ou `portal`)
+- Listas com `#EXTM3U` puro (sem EPG embutido); filtros de conteúdo adulto, credenciais, hosts bloqueados e marcas pagas em agregadores
+- Portais: KETV (282), SoulTV (77), VidKS TV (35), Clube Canais (71), Olhos na TV (784), CXTv (708), Runtime (10), TV Cultura (4), TV Garden (906), SBT (1), Rede Central TV (80), MinasPlay (2), Rede Super (2), DW (1), France 24 (5), WowTV (264), myTuner Radio (865), Streema (531), LG Channels (1), A12 / TV Aparecida (2), Canção Nova (1), Rede Vida (2)
+- Gerado por `scripts/atualizar_portais.py` a partir dos snapshots `dados/portais/*.json`; índice em `dados/portais.json` e em `listas.json` (campo `listas_portais`)
+- Todos os links: página na seção “Portais e diretórios” → https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/#portais
+<!-- PORTAIS:FIM -->
+
 ## Estrutura
 
 ```
@@ -77,11 +95,12 @@ Listas-IPTV-Brasil/
 │   ├── Radios-PT-BR.m3u                        # Apenas rádios PT-BR (5 entradas)
 │   ├── por-categoria/                          # Lista Completa por gênero (Filmes, Esportes, Notícias, Rádios, etc.) — padrão sem EPG
 │   ├── com-epg/                                # Versões opcionais das listas de TV com o EPG do projeto embutido no cabeçalho
+│   ├── portais/                                # Seção de 22 portais/diretórios: <portal>/<portal>-completa.m3u, por-categoria/ e todos-os-portais.m3u (sem EPG)
 │   └── internacional/                          # Área separada de outras línguas: <idioma>/<idioma>-<pais>.m3u (sem EPG)
-├── scripts/              # Pipeline das listas (atualizar_listas_br.py, atualizar_internacional.py) e do EPG (gerar_epg_br.py)
+├── scripts/              # Pipeline das listas (atualizar_listas_br.py, atualizar_internacional.py, atualizar_portais.py) e do EPG (gerar_epg_br.py)
 ├── epg/                  # EPG gerado no deploy (não versionado): brasil.xml(.gz) e cobertura.json
 ├── ferramentas/          # Catálogo de ferramentas de gestão/validação (NÃO players)
-├── dados/                # Cache, manifestos, relatórios
+├── dados/                # Cache, manifestos, snapshots (dados/portais/*.json) e índices
 ├── README.md             # Este arquivo
 ├── CATALOGO.md           # Catálogo detalhado de fontes e canais
 ├── FONTES-NAO-INCLUIDAS.md  # Fontes avaliadas e excluídas com motivos
@@ -97,7 +116,9 @@ Listas-IPTV-Brasil/
 
 A **Lista Completa** reúne os canais de TV da Oficial, os comunitários/regionais filtrados e as rádios; as listas por categoria saem dela. Os **Portais Oficiais** ficam separados porque são páginas/YouTube, não streams diretos.
 
-> **EPG:** os links padrão vêm **sem EPG no cabeçalho** para você usar o guia que preferir (assim o player não fica preso ao guia do projeto). As versões com o EPG do projeto embutido ficam em `listas-prontas/com-epg/` e também aparecem como “Com EPG embutido” na página.
+A seção **Portais e diretórios** (`listas-prontas/portais/`) reúne os canais e links coletados de 22 portais/diretórios (KETV, SoulTV, VidKS TV, Clube Canais, Olhos na TV, CXTv, Runtime, TV Cultura, TV Garden, SBT, Rede Central TV, MinasPlay, Rede Super, DW, France 24, WowTV, myTuner Radio, Streema, LG Channels, A12/TV Aparecida, Canção Nova e Rede Vida), com listas por portal, 13 listas por categoria, M3U único (`todos-os-portais.m3u`) e ZIP próprio. As entradas sem stream direto entram como link oficial (`tipo=portal`).
+
+> **EPG:** os links padrão vêm **sem EPG no cabeçalho** para você usar o guia que preferir (assim o player não fica preso ao guia do projeto). As versões com o EPG do projeto embutido ficam em `listas-prontas/com-epg/` e também aparecem como “Com EPG embutido” na página. As listas de portais e as internacionais também usam `#EXTM3U` puro (sem EPG).
 
 ## 📺 EPG (Guia de Programação)
 
@@ -129,7 +150,7 @@ As versões em `listas-prontas/com-epg/` trazem `url-tvg` e `x-tvg-url` no cabe�
 
 ## ⏰ Atualização
 
-As listas e o EPG são atualizados automaticamente **todos os dias às 23:59 e às 06:00** (horário de Brasília).
+As listas e o EPG são atualizados automaticamente **todos os dias às 23:59 e às 06:00** (horário de Brasília). As listas de portais são regeneradas a cada execução por `scripts/atualizar_portais.py` a partir dos snapshots versionados em `dados/portais/*.json` (coleta de rede opcional e separada).
 
 ## Fontes Principais
 
@@ -148,6 +169,13 @@ As listas e o EPG são atualizados automaticamente **todos os dias às 23:59 e �
 - `joaoguidugli/FTA-IPTV-Brasil` (2021, arquivado) — 101 canais FTA.
 - `jrgmayo/m3u_Links/BRASIL_PLUTO.m3u` (2022) — 58 canais Pluto TV (URLs `stitcher-ipv4.pluto.tv` dão 403; `jmp2.uk` funciona).
 
+### Portais e diretórios (22 fontes)
+- **Agregadores/diretórios**: KETV, SoulTV, VidKS TV, Clube Canais, Olhos na TV, CXTv, TV Garden, Rede Central TV, WowTV, myTuner Radio e Streema.
+- **Oficiais/emissores**: Runtime, TV Cultura, SBT, MinasPlay, Rede Super, DW, France 24, LG Channels, A12/TV Aparecida, Canção Nova e Rede Vida.
+- **Saídas**: `listas-prontas/portais/<portal>/<portal>-completa.m3u` (+ `-tv`, `-radios`, `-links`), 13 listas em `listas-prontas/portais/por-categoria/portais-*.m3u`, `todos-os-portais.m3u` e `downloads/portais-completo.zip`.
+- **Filtros**: conteúdo adulto, credenciais, hosts bloqueados e marcas pagas em agregadores; parâmetros de IP removidos das URLs Runtime/AMAGI/OTTera.
+- **Limites conhecidos**: LG Channels entra só como link do portal (a lineup Brasil não expõe URL de stream); VidKS tem bloqueio Cloudflare (links do player); CXTv teve parte das páginas com 403 (links); Streema limitou a coleta às 600 primeiras estações e myTuner às 900 primeiras (topo do diretório).
+
 ## ⚠️ Avisos Importantes
 
 - **EPG padrão:** as listas padrão vêm sem EPG no cabeçalho para não prender o guia do player; para usar o EPG do projeto automaticamente, pegue a versão “Com EPG embutido” em `listas-prontas/com-epg/`; para o seu próprio guia, use a lista padrão e configure o XMLTV no app.
@@ -157,7 +185,8 @@ As listas e o EPG são atualizados automaticamente **todos os dias às 23:59 e �
 - **AgroBrasil TV exige Referer**: o stream oficial só responde com `Referer: https://live.agrobrasiltv.com.br/ao-vivo.html`; a lista traz `#EXTVLCOPT:http-referrer=...` antes da URL. Funciona em VLC, Kodi, OTT Navigator e players que respeitam `#EXTVLCOPT`; em apps que ignoram essa diretiva, use o link oficial `https://live.agrobrasiltv.com.br/ao-vivo.html` (ou o YouTube oficial).
 - **Listas mistas**: canais comunitários/regionais podem ser retransmissões não oficiais; curadoria remove marcas pagas/hosts conhecidos, mas **não garante autorização nem disponibilidade contínua**.
 - **Legalidade**: listas excluem canais de TV paga, VOD, adulto e credenciais conhecidos. Fontes mistas filtradas; fontes estritas declaradas como abertas/legais pelos autores; curadoria própria usa os streams oficiais divulgados pelas emissoras. Responsabilidade de uso é do usuário.
-- **Atributos M3U**: `tvg-id`, `tvg-name`, `tvg-logo`, `group-title` (PT-BR), `tvg-language`, `tvg-country`, `fonte`, `grupo-original`, `tipo` (`stream`, `portal` ou `radio`).
+- **Atributos M3U**: `tvg-id`, `tvg-name`, `tvg-logo`, `group-title` (PT-BR), `tvg-language`, `tvg-country`, `fonte`, `grupo-original`, `tipo` (`stream`, `portal` ou `radio`). Nas listas de portais: `portal`, `fonte=portal-<id>`, `grupo-original` e `tipo` (`tv`, `radio` ou `portal`).
+- **Portais e links**: entradas `tipo=portal` (e parte de VidKS/CXTv/LG/SBT/MinasPlay/A12/Canção Nova/Rede Vida) são páginas/players oficiais, não streams diretos; abrem no navegador. Streams de agregadores podem mudar ou sair do ar sem aviso.
 
 ## Ferramentas de Apoio
 

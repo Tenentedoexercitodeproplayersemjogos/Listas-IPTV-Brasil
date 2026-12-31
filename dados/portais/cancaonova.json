@@ -1,0 +1,23 @@
+{
+ "id": "cancaonova",
+ "coletado_em": "2026-12-31",
+ "entradas": [
+  {
+   "name": "Canção Nova (ao vivo)",
+   "url": "https://tv.cancaonova.com/",
+   "kind": "link",
+   "categories": [
+    "tv-aberta",
+    "religiao"
+   ],
+   "raw_categories": [
+    "TV Aberta",
+    "Religiosos"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://tv.cancaonova.com/",
+   "description": "TV Canção Nova ao vivo (player/YouTube oficial)."
+  }
+ ]
+}

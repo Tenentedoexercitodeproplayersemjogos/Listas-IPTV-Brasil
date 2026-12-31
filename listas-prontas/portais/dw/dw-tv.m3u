@@ -1,0 +1,3 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="dw-english" tvg-name="DW English" group-title="Notícias e jornalismo" tvg-language="English" tvg-country="DE" fonte="portal-dw" portal="DW" grupo-original="Notícias, Documentários" tipo="tv",DW English
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8

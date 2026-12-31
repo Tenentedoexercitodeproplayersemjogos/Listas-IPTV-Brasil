@@ -1,0 +1,49 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="assembleia-sc-ao-vivo" tvg-name="Assembleia SC: AO VIVO" group-title="TV aberta, local e WebTV" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Legislativo" tipo="portal",Assembleia SC: AO VIVO
+https://www.youtube-nocookie.com/embed/A-MJ8liNUNQ
+#EXTINF:-1 tvg-id="bluey-brasil" tvg-name="Bluey Brasil" group-title="Infantil, desenhos e animação" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Infantil" tipo="portal",Bluey Brasil
+https://www.youtube-nocookie.com/embed/OBe-ehVPKKk
+#EXTINF:-1 tvg-id="boa-vontade-tv" tvg-name="Boa Vontade TV" group-title="Variedades e entretenimento" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Variedades e entretenimento" tipo="portal",Boa Vontade TV
+https://www.youtube-nocookie.com/embed/6a1TtK9mG78
+#EXTINF:-1 tvg-id="diatv" tvg-name="DiaTV" group-title="Variedades e entretenimento" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Entretenimento, Gerais" tipo="portal",DiaTV
+https://www.youtube-nocookie.com/embed/Df3g76Y25gs
+#EXTINF:-1 tvg-id="diva-depressao" tvg-name="Diva Depressão" group-title="Variedades e entretenimento" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Entretenimento" tipo="portal",Diva Depressão
+https://www.youtube-nocookie.com/embed/OLi4qsraIRQ
+#EXTINF:-1 tvg-id="igreja-presbiteriana-de-pinheiros" tvg-name="Igreja Presbiteriana de Pinheiros" group-title="Religiosos" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Religiosos" tipo="portal",Igreja Presbiteriana de Pinheiros
+https://www.youtube-nocookie.com/embed/0lHP7-dsT58
+#EXTINF:-1 tvg-id="peppa-pig-brasil" tvg-name="Peppa Pig Brasil" group-title="Infantil, desenhos e animação" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Infantil" tipo="portal",Peppa Pig Brasil
+https://www.youtube-nocookie.com/embed/-5_D5wRIZiY
+#EXTINF:-1 tvg-id="pj-masks-brasil" tvg-name="PJ Masks Brasil" group-title="Infantil, desenhos e animação" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Animação" tipo="portal",PJ Masks Brasil
+https://www.youtube-nocookie.com/embed/PqhCW1O_GrM
+#EXTINF:-1 tvg-id="rede-novo-tempo-de-comunicacao" tvg-name="Rede Novo Tempo de Comunicação" group-title="Religiosos" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Religiosos" tipo="portal",Rede Novo Tempo de Comunicação
+https://www.youtube-nocookie.com/embed/l2_O7pDT0Fg
+#EXTINF:-1 tvg-id="rio-tv-camara" tvg-name="Rio TV Câmara" group-title="TV aberta, local e WebTV" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Legislativo" tipo="portal",Rio TV Câmara
+https://www.youtube-nocookie.com/embed/Uog8uqh95BM
+#EXTINF:-1 tvg-id="santuario-nacional-de-aparecida" tvg-name="Santuário Nacional de Aparecida" group-title="Religiosos" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Religiosos" tipo="portal",Santuário Nacional de Aparecida
+https://www.youtube-nocookie.com/embed/juUt-rN5CVo
+#EXTINF:-1 tvg-id="sbt-rio" tvg-name="SBT Rio" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias" tipo="portal",SBT Rio
+https://www.youtube-nocookie.com/embed/6Ocsf1goEDg
+#EXTINF:-1 tvg-id="sbt-rs" tvg-name="SBT RS" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias" tipo="portal",SBT RS
+https://www.youtube-nocookie.com/embed/t2u2X8oBqFI
+#EXTINF:-1 tvg-id="sbt-sp" tvg-name="SBT SP" group-title="Variedades e entretenimento" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Entretenimento, Gerais" tipo="portal",SBT SP
+https://www.youtube-nocookie.com/embed/ABVQXgr2LW4
+#EXTINF:-1 tvg-id="tres-espias-demais" tvg-name="Três Espiãs Demais" group-title="Infantil, desenhos e animação" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Animação" tipo="portal",Três Espiãs Demais
+https://www.youtube-nocookie.com/embed/-MW_gsWws3I
+#EXTINF:-1 tvg-id="tv-alerj" tvg-name="TV ALERJ" group-title="Variedades e entretenimento" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Entretenimento" tipo="portal",TV ALERJ
+https://www.youtube-nocookie.com/embed/bZfzA64DM_E
+#EXTINF:-1 tvg-id="tv-assembleia-minas-gerais" tvg-name="TV Assembleia Minas Gerais" group-title="TV aberta, local e WebTV" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Legislativo" tipo="portal",TV Assembleia Minas Gerais
+https://www.youtube-nocookie.com/embed/j1jKvwEzxUs
+#EXTINF:-1 tvg-id="tv-cancao-nova" tvg-name="TV Cancao Nova" group-title="Variedades e entretenimento" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Variedades e entretenimento" tipo="portal",TV Cancao Nova
+https://www.youtube-nocookie.com/embed/37tiRQro854
+#EXTINF:-1 tvg-id="tv-camara-porto-alegre" tvg-name="TV Câmara Porto Alegre" group-title="TV aberta, local e WebTV" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Legislativo" tipo="portal",TV Câmara Porto Alegre
+https://www.youtube-nocookie.com/embed/PMCpheK8kvE
+#EXTINF:-1 tvg-id="tv-justica" tvg-name="TV Justiça" group-title="TV aberta, local e WebTV" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Legislativo" tipo="portal",TV Justiça
+https://www.youtube-nocookie.com/embed/NMa5fwMcI9w
+#EXTINF:-1 tvg-id="tv-mundo-maior" tvg-name="TV Mundo Maior" group-title="Religiosos" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Religiosos" tipo="portal",TV Mundo Maior
+https://www.youtube-nocookie.com/embed/SOgXV8rwTuw
+#EXTINF:-1 tvg-id="tv-nordestina" tvg-name="TV Nordestina" group-title="TV aberta, local e WebTV" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Gerais" tipo="portal",TV Nordestina
+https://www.youtube-nocookie.com/embed/1LHTyNpf4tU
+#EXTINF:-1 tvg-id="tv-tambau" tvg-name="TV Tambaú" group-title="TV aberta, local e WebTV" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Gerais" tipo="portal",TV Tambaú
+https://www.youtube-nocookie.com/embed/LtUhBD6yG9w
+#EXTINF:-1 tvg-id="tv-thathi-sbt" tvg-name="TV Thathi SBT" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias" tipo="portal",TV Thathi SBT
+https://www.youtube-nocookie.com/embed/f-YmCV9XKBE

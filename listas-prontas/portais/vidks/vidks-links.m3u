@@ -1,0 +1,69 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="band" tvg-name="Band" tvg-logo="https://img.vidks.net/v3x/l/rede-bandeirantes.webp?q=70" group-title="TV aberta, local e WebTV" tvg-language="Portuguese" tvg-country="BR" fonte="portal-vidks" portal="VidKS TV" grupo-original="TV Aberta" tipo="portal",Band
+https://www.vidks.net/vid/rede-bandeirantes.ks
+#EXTINF:-1 tvg-id="bm-c-news" tvg-name="BM&C News" tvg-logo="https://img.vidks.net/v3x/l/bmc-news.webp?q=70" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-vidks" portal="VidKS TV" grupo-original="Notícias" tipo="portal",BM&C News
+https://www.vidks.net/vid/bmc-news.ks
+#EXTINF:-1 tvg-id="bs-tv-online" tvg-name="BS TV Online" tvg-logo="https://img.vidks.net/v3x/l/bs-tv-online.webp?q=70&v=8e29a6749c02aa7f" group-title="TV aberta, local e WebTV" tvg-language="Portuguese" tvg-country="BR" fonte="portal-vidks" portal="VidKS TV" grupo-original="WebTV" tipo="portal",BS TV Online
+https://www.vidks.net/vid/bs-tv-online.ks
+#EXTINF:-1 tvg-id="canal-plural" tvg-name="Canal Plural" tvg-logo="https://img.vidks.net/v3x/l/canal-plural.webp?q=70" group-title="TV aberta, local e WebTV" tvg-language="Portuguese" tvg-country="BR" fonte="portal-vidks" portal="VidKS TV" grupo-original="TV Local" tipo="portal",Canal Plural
+https://www.vidks.net/vid/canal-plural.ks
+#EXTINF:-1 tvg-id="caravana-play" tvg-name="Caravana Play" tvg-logo="https://img.vidks.net/v3x/l/caravana-play.webp?q=70" group-title="Variedades e entretenimento" tvg-language="Portuguese" tvg-country="BR" fonte="portal-vidks" portal="VidKS TV" grupo-original="Variedades" tipo="portal",Caravana Play
+https://www.vidks.net/vid/caravana-play.ks
+#EXTINF:-1 tvg-id="cazetv" tvg-name="CazéTV" tvg-logo="https://img.vidks.net/v3x/l/cazetv.webp?q=70" group-title="Esportes e futebol" tvg-language="Portuguese" tvg-country="BR" fonte="portal-vidks" portal="VidKS TV" grupo-original="Esportes" tipo="portal",CazéTV
+https://www.vidks.net/vid/cazetv.ks
+#EXTINF:-1 tvg-id="esportes-brasilia-tv" tvg-name="Esportes Brasília TV" tvg-logo="https://img.vidks.net/v3x/l/esportes-df.webp?q=70" group-title="Esportes e futebol" tvg-language="Portuguese" tvg-country="BR" fonte="portal-vidks" portal="VidKS TV" grupo-original="Esportes" tipo="portal",Esportes Brasília TV
+https://www.vidks.net/vid/esportes-df.ks
+#EXTINF:-1 tvg-id="ge-tv" tvg-name="GE TV" tvg-logo="https://img.vidks.net/v3x/l/ge-tv.webp?q=70" group-title="Esportes e futebol" tvg-language="Portuguese" tvg-country="BR" fonte="portal-vidks" portal="VidKS TV" grupo-original="Esportes" tipo="portal",GE TV
+https://www.vidks.net/vid/ge-tv.ks
+#EXTINF:-1 tvg-id="hittv-brasil" tvg-name="HitTV Brasil" tvg-logo="https://img.vidks.net/v3x/l/hittv-brasil.webp?q=70" group-title="Variedades e entretenimento" tvg-language="Portuguese" tvg-country="BR" fonte="portal-vidks" portal="VidKS TV" grupo-original="Variedades" tipo="portal",HitTV Brasil
+https://www.vidks.net/vid/hittv-brasil.ks
+#EXTINF:-1 tvg-id="istv" tvg-name="ISTV" tvg-logo="https://img.vidks.net/v3x/l/istv.webp?q=70" group-title="Variedades e entretenimento" tvg-language="Portuguese" tvg-country="BR" fonte="portal-vidks" portal="VidKS TV" grupo-original="Variedades" tipo="portal",ISTV
+https://www.vidks.net/vid/istv.ks
+#EXTINF:-1 tvg-id="lucas-tv" tvg-name="Lucas TV" tvg-logo="https://img.vidks.net/v3x/l/lucas-tv.webp?q=70" group-title="TV aberta, local e WebTV" tvg-language="Portuguese" tvg-country="BR" fonte="portal-vidks" portal="VidKS TV" grupo-original="WebTV" tipo="portal",Lucas TV
+https://www.vidks.net/vid/lucas-tv.ks
+#EXTINF:-1 tvg-id="mytime-movie-network" tvg-name="MyTime Movie Network" tvg-logo="https://img.vidks.net/v3x/l/mytime-movie-brazil.webp?q=70" group-title="Filmes" tvg-language="Portuguese" tvg-country="BR" fonte="portal-vidks" portal="VidKS TV" grupo-original="Filmes" tipo="portal",MyTime Movie Network
+https://www.vidks.net/vid/mytime-movie-brazil.ks
+#EXTINF:-1 tvg-id="racer-brasil" tvg-name="Racer Brasil" tvg-logo="https://img.vidks.net/v3x/l/racer-brasil.webp?q=70" group-title="Esportes e futebol" tvg-language="Portuguese" tvg-country="BR" fonte="portal-vidks" portal="VidKS TV" grupo-original="Esportes" tipo="portal",Racer Brasil
+https://www.vidks.net/vid/racer-brasil.ks
+#EXTINF:-1 tvg-id="record-tv" tvg-name="Record TV" tvg-logo="https://img.vidks.net/v3x/l/record-tv.webp?q=70" group-title="TV aberta, local e WebTV" tvg-language="Portuguese" tvg-country="BR" fonte="portal-vidks" portal="VidKS TV" grupo-original="TV Aberta" tipo="portal",Record TV
+https://www.vidks.net/vid/record-tv.ks
+#EXTINF:-1 tvg-id="record-tv-goias" tvg-name="Record TV Goiás" tvg-logo="https://img.vidks.net/v3x/l/record-tv-goias.webp?q=70" group-title="TV aberta, local e WebTV" tvg-language="Portuguese" tvg-country="BR" fonte="portal-vidks" portal="VidKS TV" grupo-original="TV Aberta" tipo="portal",Record TV Goiás
+https://www.vidks.net/vid/record-tv-goias.ks
+#EXTINF:-1 tvg-id="rede-brasil" tvg-name="Rede Brasil" tvg-logo="https://img.vidks.net/v3x/l/rbtv.webp?q=70" group-title="TV aberta, local e WebTV" tvg-language="Portuguese" tvg-country="BR" fonte="portal-vidks" portal="VidKS TV" grupo-original="TV Aberta" tipo="portal",Rede Brasil
+https://www.vidks.net/vid/rbtv.ks
+#EXTINF:-1 tvg-id="rs-news-sports" tvg-name="RS News Sports" tvg-logo="https://img.vidks.net/v3x/l/rafael-saraiva-sports.webp?q=70" group-title="Esportes e futebol" tvg-language="Portuguese" tvg-country="BR" fonte="portal-vidks" portal="VidKS TV" grupo-original="Esportes" tipo="portal",RS News Sports
+https://www.vidks.net/vid/rafael-saraiva-sports.ks
+#EXTINF:-1 tvg-id="rs-news-webtv" tvg-name="RS News WebTV" tvg-logo="https://img.vidks.net/v3x/l/rsnews-webtv.webp?q=70" group-title="Esportes e futebol" tvg-language="Portuguese" tvg-country="BR" fonte="portal-vidks" portal="VidKS TV" grupo-original="Esportes" tipo="portal",RS News WebTV
+https://www.vidks.net/vid/rsnews-webtv.ks
+#EXTINF:-1 tvg-id="sbt-interior" tvg-name="SBT Interior" tvg-logo="https://img.vidks.net/v3x/l/sbt-interior-sp.webp?q=70" group-title="TV aberta, local e WebTV" tvg-language="Portuguese" tvg-country="BR" fonte="portal-vidks" portal="VidKS TV" grupo-original="TV Aberta" tipo="portal",SBT Interior
+https://www.vidks.net/vid/sbt-interior-sp.ks
+#EXTINF:-1 tvg-id="sbt-sp" tvg-name="SBT SP" tvg-logo="https://img.vidks.net/v3x/l/sbt-sp.webp?q=70" group-title="TV aberta, local e WebTV" tvg-language="Portuguese" tvg-country="BR" fonte="portal-vidks" portal="VidKS TV" grupo-original="TV Aberta" tipo="portal",SBT SP
+https://www.vidks.net/vid/sbt-sp.ks
+#EXTINF:-1 tvg-id="sft-combat" tvg-name="SFT Combat" tvg-logo="https://img.vidks.net/v3x/l/sft-combat.webp?q=70" group-title="Esportes e futebol" tvg-language="Portuguese" tvg-country="BR" fonte="portal-vidks" portal="VidKS TV" grupo-original="Esportes" tipo="portal",SFT Combat
+https://www.vidks.net/vid/sft-combat.ks
+#EXTINF:-1 tvg-id="tv-aldeia" tvg-name="TV Aldeia" tvg-logo="https://img.vidks.net/v3x/l/tv-aldeia.webp?q=70" group-title="TV aberta, local e WebTV" tvg-language="Portuguese" tvg-country="BR" fonte="portal-vidks" portal="VidKS TV" grupo-original="TV Local" tipo="portal",TV Aldeia
+https://www.vidks.net/vid/tv-aldeia.ks
+#EXTINF:-1 tvg-id="tv-aracati" tvg-name="TV Aracati" tvg-logo="https://img.vidks.net/v3x/l/tv-aracati.webp?q=70" group-title="TV aberta, local e WebTV" tvg-language="Portuguese" tvg-country="BR" fonte="portal-vidks" portal="VidKS TV" grupo-original="WebTV" tipo="portal",TV Aracati
+https://www.vidks.net/vid/tv-aracati.ks
+#EXTINF:-1 tvg-id="tv-conquista" tvg-name="TV Conquista" tvg-logo="https://img.vidks.net/v3x/l/tv-conquista.webp?q=70" group-title="TV aberta, local e WebTV" tvg-language="Portuguese" tvg-country="BR" fonte="portal-vidks" portal="VidKS TV" grupo-original="TV Aberta" tipo="portal",TV Conquista
+https://www.vidks.net/vid/tv-conquista.ks
+#EXTINF:-1 tvg-id="tv-marcheti" tvg-name="TV Marcheti" tvg-logo="https://img.vidks.net/v3x/l/tv-marcheti.webp?q=70" group-title="Variedades e entretenimento" tvg-language="Portuguese" tvg-country="BR" fonte="portal-vidks" portal="VidKS TV" grupo-original="Variedades" tipo="portal",TV Marcheti
+https://www.vidks.net/vid/tv-marcheti.ks
+#EXTINF:-1 tvg-id="tv-novo-milenio" tvg-name="TV Novo Milênio" tvg-logo="https://img.vidks.net/v3x/l/tv-novo-milenio.webp?q=70" group-title="Religiosos" tvg-language="Portuguese" tvg-country="BR" fonte="portal-vidks" portal="VidKS TV" grupo-original="Religiosos" tipo="portal",TV Novo Milênio
+https://www.vidks.net/vid/tv-novo-milenio.ks
+#EXTINF:-1 tvg-id="tv-pantanal-ms" tvg-name="TV Pantanal MS" tvg-logo="https://img.vidks.net/v3x/l/tv-pantanal-ms.webp?q=70" group-title="TV aberta, local e WebTV" tvg-language="Portuguese" tvg-country="BR" fonte="portal-vidks" portal="VidKS TV" grupo-original="WebTV" tipo="portal",TV Pantanal MS
+https://www.vidks.net/vid/tv-pantanal-ms.ks
+#EXTINF:-1 tvg-id="tv-sonata" tvg-name="TV Sonata" tvg-logo="https://img.vidks.net/v3x/l/tv-sonata.webp?q=70" group-title="Variedades e entretenimento" tvg-language="Portuguese" tvg-country="BR" fonte="portal-vidks" portal="VidKS TV" grupo-original="Variedades" tipo="portal",TV Sonata
+https://www.vidks.net/vid/tv-sonata.ks
+#EXTINF:-1 tvg-id="tv-terceiro-anjo" tvg-name="TV Terceiro Anjo" tvg-logo="https://img.vidks.net/v3x/l/tv-terceiro-anjo.webp?q=70" group-title="Religiosos" tvg-language="Portuguese" tvg-country="BR" fonte="portal-vidks" portal="VidKS TV" grupo-original="Religiosos" tipo="portal",TV Terceiro Anjo
+https://www.vidks.net/vid/tv-terceiro-anjo.ks
+#EXTINF:-1 tvg-id="tv-wtj-minas" tvg-name="TV WTJ Minas" tvg-logo="https://img.vidks.net/v3x/l/tv-wtj-minas.webp?q=70" group-title="TV aberta, local e WebTV" tvg-language="Portuguese" tvg-country="BR" fonte="portal-vidks" portal="VidKS TV" grupo-original="WebTV" tipo="portal",TV WTJ Minas
+https://www.vidks.net/vid/tv-wtj-minas.ks
+#EXTINF:-1 tvg-id="tvgeral" tvg-name="TVGeral" tvg-logo="https://img.vidks.net/v3x/l/tvgeral.webp?q=70" group-title="TV aberta, local e WebTV" tvg-language="Portuguese" tvg-country="BR" fonte="portal-vidks" portal="VidKS TV" grupo-original="WebTV" tipo="portal",TVGeral
+https://www.vidks.net/vid/tvgeral.ks
+#EXTINF:-1 tvg-id="tvitape" tvg-name="TVitapê" tvg-logo="https://img.vidks.net/v3x/l/tvitape.webp?q=70" group-title="TV aberta, local e WebTV" tvg-language="Portuguese" tvg-country="BR" fonte="portal-vidks" portal="VidKS TV" grupo-original="WebTV" tipo="portal",TVitapê
+https://www.vidks.net/vid/tvitape.ks
+#EXTINF:-1 tvg-id="webtv-campeao-de-tudo" tvg-name="WebTV Campeão de Tudo" tvg-logo="https://img.vidks.net/v3x/l/webtv-campeao-de-tudo.webp?q=70" group-title="TV aberta, local e WebTV" tvg-language="Portuguese" tvg-country="BR" fonte="portal-vidks" portal="VidKS TV" grupo-original="WebTV" tipo="portal",WebTV Campeão de Tudo
+https://www.vidks.net/vid/webtv-campeao-de-tudo.ks
+#EXTINF:-1 tvg-id="xtreme-tv" tvg-name="Xtreme TV" tvg-logo="https://img.vidks.net/v3x/l/webtv-xtreme.webp?q=70" group-title="TV aberta, local e WebTV" tvg-language="Portuguese" tvg-country="BR" fonte="portal-vidks" portal="VidKS TV" grupo-original="WebTV" tipo="portal",Xtreme TV
+https://www.vidks.net/vid/webtv-xtreme.ks

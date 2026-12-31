@@ -1,0 +1,799 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="40-graus-tv-ao-vivo-turismo-cultura-e-destinos-brasileiros" tvg-name="40 Graus TV ao vivo — turismo, cultura e destinos brasileiros" tvg-logo="https://televisao.tv/images/40-graus-tv.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-ketv" portal="KETV" grupo-original="noticias" tipo="tv",40 Graus TV ao vivo — turismo, cultura e destinos brasileiros
+https://40gtv-aovivo.nuvemplay.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="bm-c-news" tvg-name="BM&C News" tvg-logo="https://televisao.tv/images/bmcnews.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-ketv" portal="KETV" grupo-original="noticias" tipo="tv",BM&C News
+https://rr2---sn-gxq4vmcg-bg0s.googlevideo.com/videoplayback?expire=1788734609&ei=MZidatOICaqwobIP16G38Qg&ip=200.53.206.32&id=o-AFEUaArgoU1DNXuKfz32JDzS-iGPl9XMsoXkHrT1tzCw&itag=137&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=360&met=1788713009%2C&mh=pD&mm=31%2C29&mn=sn-gxq4vmcg-bg0s%2Csn-pmcg-bg0e&ms=au%2Crdu&mv=m&mvi=2&pl=24&rms=au%2Cau&initcwndbps=2152750&bui=AR3QkAlfGYYCifhdRvx4UUnB99rOf-xAmQZMTtLXx8yCn-mNlvQaH-wUC07XpE2tlsL7eJXmWsJJUzv5&spc=I-rgISTzQxtJC3fS2_8MKUFuUz-PI5qnZC21eGHeHLZKrk4DoGD94FjjJQ&vprv=1&svpuc=1&mime=video%2Fmp4&rqh=1&gir=yes&clen=708264361&dur=3654.984&lmt=1788555329313793&mt=1788712612&fvip=11&keepalive=yes&fexp=51565115%2C52135441%2C52189887&c=VISIONOS&txp=5309224&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt&sig=AE0s2JYwRQIgHVbDACASn2pmfTxxs5V3dCOA81p-MsvsbGnNwgTnBFECIQDPQ0mANphg5HaDcvacL-xzOSfnWlpAIpdzEO1eAtwBow%3D%3D&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRAIgQx_lHMKdomHBvTM5aEZ-PQSPzE_aA0IEASvOny4_J0wCIDisAW2Xgmb9juVBGP7P3EuKGsqB3Q04UZXFkhW5vzHG
+#EXTINF:-1 tvg-id="brt-tv" tvg-name="BRT TV" tvg-logo="https://static.wixstatic.com/media/bc26fa_d40a10cbf7a9407cae4eb596cd9f3484~mv2.webp/v1/fill/w_168,h_165,al_c,lg_1,q_80,enc_avif,quality_auto/BR8%20TV.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-ketv" portal="KETV" grupo-original="noticias" tipo="tv",BRT TV
+https://cdn.live.br1.jmvstream.com/w/LVW-11668/ngrp:LVW11668_wiJpjbMrks_all/chunklist_b5251072.m3u8
+#EXTINF:-1 tvg-id="canal-gov" tvg-name="Canal Gov" tvg-logo="https://televisao.tv/images/canal-gov.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-ketv" portal="KETV" grupo-original="noticias" tipo="tv",Canal Gov
+https://canalgov-stream.ebc.com.br/GOV-avc1_1800000=10000.m3u8
+#EXTINF:-1 tvg-id="euronews-em-portugues" tvg-name="Euronews em Português" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/fee4bcbe6932805a9862a46b1773a0c1.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-ketv" portal="KETV" grupo-original="noticias" tipo="tv",Euronews em Português
+https://598c4b93.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/UGxleF9FdXJvbmV3c1BvcnR1Z3Vlc19ITFM/9fa58b85-bcd6-475b-b6d8-7af97c72cba6/5.m3u8
+#EXTINF:-1 tvg-id="news-rondonia-tv" tvg-name="News Rondônia TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLLsIa72NV8KNDMsKwQFt3eYnSivhFMghlRBPzg13drw&s=10" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-ketv" portal="KETV" grupo-original="noticias" tipo="tv",News Rondônia TV
+https://video01.logicahost.com.br/newsrondonia/newsrondonia/chunklist_w457531255.m3u8
+#EXTINF:-1 tvg-id="record-news" tvg-name="Record News" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/86600ed6f09e4bf48be4e55a0cd01536.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-ketv" portal="KETV" grupo-original="noticias" tipo="tv",Record News
+https://run-rnw-rn.otteravision.com/rnw/rn/rnw_rn_720p_high.m3u8
+#EXTINF:-1 tvg-id="ribeirao-web-news" tvg-name="Ribeirão Web News" tvg-logo="https://s3minio.webativa.com.br/redeitv/logos/qZOOT6J4-mW6k2bi_YQz0tBhn_kp60fO.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-ketv" portal="KETV" grupo-original="noticias" tipo="tv",Ribeirão Web News
+https://aovivo.ribeiraowebnews.com.br/hls/play.m3u8
+#EXTINF:-1 tvg-id="sbt-news" tvg-name="SBT News" tvg-logo="https://www.ketv.com.br/__l5e/assets-v1/c60518f4-9b18-419f-afb8-3269d1a8a693/sbt_news_150x150.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-ketv" portal="KETV" grupo-original="noticias" tipo="tv",SBT News
+https://sbtnews.maissbt.com/3.m3u8
+#EXTINF:-1 tvg-id="tv-cnb-news" tvg-name="TV CNB NEWS" tvg-logo="https://televisao.tv/images/tv-cnb.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-ketv" portal="KETV" grupo-original="noticias" tipo="tv",TV CNB NEWS
+https://5cf4a2c2512a2.streamlock.net/tvcnb/tvcnb/chunklist_w2052209439.m3u8
+#EXTINF:-1 tvg-id="tvl-news" tvg-name="TVL News" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRderVMYdrcppqKjBECEuVxtlH_opU0h4jqkGgNM8Y7w&s" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-ketv" portal="KETV" grupo-original="noticias" tipo="tv",TVL News
+https://cdn-luzilandi-10589.ciclano.io:1443/luzilandi-10589/luzilandi-10589/chunklist_w2027291951.m3u8
+#EXTINF:-1 tvg-id="veja-tv" tvg-name="Veja +TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwzZvdiRBjl1qgY8PEHWDFtefvX9KAJ32hssv8Htg-sg&s=10" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-ketv" portal="KETV" grupo-original="noticias" tipo="tv",Veja +TV
+https://gpa-vja-samsungtvplus-br.otteravision.com/gpa/vja/vja_1080.m3u8
+#EXTINF:-1 tvg-id="ag-tv" tvg-name="AG Tv" tvg-logo="https://www.soultv.com.br/api/tv/img?u=logo&v=3&p=%2Fmedia%2Fbrand%2FLOGO_YOUTUBE_100100px_N4005YK.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-soultv" portal="SoulTV" grupo-original="Jornalismo" tipo="tv",AG Tv
+https://cdn-tiva-video01-brascast-com.soultv.com.br/grezzana1839/grezzana1839/playlist.m3u8
+#EXTINF:-1 tvg-id="rit-tv" tvg-name="RIT TV" tvg-logo="https://www.soultv.com.br/api/tv/img?u=logo&v=3&p=%2Fmedia%2Fbrand%2F1399_-_logo_100x100_0PI4LZD.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-soultv" portal="SoulTV" grupo-original="Jornalismo" tipo="tv",RIT TV
+https://cdn-tiva-acesso-ecast-site.soultv.com.br/live/ritlive.m3u8
+#EXTINF:-1 tvg-id="tv-difusao" tvg-name="TV Difusão" tvg-logo="https://www.soultv.com.br/api/tv/img?u=logo&v=3&p=%2Fmedia%2Fbrand%2FLOGO_TV_DIFUS%25C3%2583O_100x100px_doiivZN.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-soultv" portal="SoulTV" grupo-original="Jornalismo" tipo="tv",TV Difusão
+https://cdn-tiva-tvdsoultv-acessaradios-com-br.soultv.com.br/tvdsoultv/tvdsoultv.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-mais-brasil" tvg-name="TV Mais Brasil" tvg-logo="https://www.soultv.com.br/api/tv/img?u=logo&v=3&p=%2Fmedia%2Fbrand%2FTV_MAIS_BRASIL_LOGO_100x100_V7kHDz6.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-soultv" portal="SoulTV" grupo-original="Jornalismo" tipo="tv",TV Mais Brasil
+https://cdn-tiva-stmv8-samcast-com-br.soultv.com.br/tvmaisbrasil/tvmaisbrasil/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-marcheti" tvg-name="TV Marcheti" tvg-logo="https://www.soultv.com.br/api/tv/img?u=logo&v=3&p=%2Fmedia%2Fbrand%2Flogo_tv.fw_-_100_x_100_GMLTeC9.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-soultv" portal="SoulTV" grupo-original="Jornalismo" tipo="tv",TV Marcheti
+https://cdn-tiva-stmv1-samcast-com-br.soultv.com.br/junior4319/junior4319/playlist.m3u8
+#EXTINF:-1 tvg-id="vrt-channel" tvg-name="VRT Channel" tvg-logo="https://www.soultv.com.br/api/tv/img?u=logo&v=3&p=%2Fmedia%2Fbrand%2FVRT_LOGO_PRETO-01_baixa.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-soultv" portal="SoulTV" grupo-original="Jornalismo" tipo="tv",VRT Channel
+https://cdn-tiva-sistemavrt2023-vrtchannel-tv-br.soultv.com.br/hybrid/play.m3u8
+#EXTINF:-1 tvg-id="wtv-brasil" tvg-name="WTV Brasil" tvg-logo="https://www.soultv.com.br/api/tv/img?u=logo&v=3&p=%2Fmedia%2Fbrand%2FLogo-100x100_kEXD9zv.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-soultv" portal="SoulTV" grupo-original="Jornalismo" tipo="tv",WTV Brasil
+https://cdn-tiva-stmv7-samcast-com-br.soultv.com.br/wtvbrasil/wtvbrasil/playlist.m3u8
+#EXTINF:-1 tvg-id="band-news" tvg-name="Band News" tvg-logo="https://img.vidks.net/v3x/l/band-news.webp?q=70" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-vidks" portal="VidKS TV" grupo-original="Notícias" tipo="tv",Band News
+https://amg29547-amg29547c2-amgplt0728.playout.now3.amagi.tv/bndnws-std-cc/1080p-cc/index.m3u8
+#EXTINF:-1 tvg-id="tv-noticias-agricolas" tvg-name="TV NOTÍCIAS AGRÍCOLAS" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_18_1767822620.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-clubecanais" portal="Clube Canais" grupo-original="NOTÍCIAS" tipo="tv",TV NOTÍCIAS AGRÍCOLAS
+https://video09.logicahost.com.br/tvnoticiasagricolas/tvnoticiasagricolas/playlist.m3u8
+#EXTINF:-1 tvg-id="abc-news" tvg-name="ABC NEWS" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEicYHjzeAuHJqFuB1EsP23PRXbhxgpov6V_OafAb_Y6fZdEOYDRJBaOQ9zFUFWXteEGqyo3FBBbCP_xeW6JzrOXcr-6iElHfFjGCaYNbR6A-f3e4m-Xc0Fk9mahC04Ty3d86q9ZTmAHmUs0Rsq4mz3CxX7rrtR5vRnuxGQPsX5OAhYj1ALVcJaor5rN2WA/s72-w200-h100-c/ABC%20NEWS.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-olhosnatv" portal="Olhos na TV" grupo-original="Notícias do Mundo" tipo="tv",ABC NEWS
+https://aegis-cloudfront-1.tubi.video/d6cbb0de-68e4-4f3b-82f9-bf5d526e0bde/playlist.m3u8
+#EXTINF:-1 tvg-id="al-jazeera" tvg-name="AL JAZEERA" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgoNgFligj7u4LXl5n0o7xtFlCb0C-YQ7D48oDFEJ0RHsYmYOTpOaW-AHdv7z_fvb6_K5_mHVggrTtPspaHNLoak6lAnzE72p1g9SZRqPMNBQEVtOV4vPUzJ_GJLRJ1j3lTJDq1XtKRJMuRE_AZCXYe-U4wlkTzUdOH36AU9GsL4pADHKhvZ4ssnr5h/s72-w200-h100-c/AL%20JAZEERA.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-olhosnatv" portal="Olhos na TV" grupo-original="Notícias do Mundo" tipo="tv",AL JAZEERA
+https://live-hls-web-aje-fa.getaj.net/AJE/01.m3u8
+#EXTINF:-1 tvg-id="bloomberg" tvg-name="BLOOMBERG" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh77VeIEKCqQ3xKkWOOZ20LhUDF_wWk8b1WkWsGtmOFIyjoLpMNwk6DskMUd3N9zpjQTQNxN_gHpR3zjepeEA-XgUW3sWptpmYW8sSxRrU1fwrhjtn8q67hhD_xHpfo_-LRDh39UW70TVLV9qXU5rVToLsB-jeCjs6z5IGc9HGOJO32I1TzBpQRB0EU/s72-w200-h100-c/BLOOMBERG.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-olhosnatv" portal="Olhos na TV" grupo-original="Notícias do Mundo" tipo="tv",BLOOMBERG
+https://cdn4.skygo.mn/live/disk1/Bloomberg/HLSv3-FTA/Bloomberg.m3u8
+#EXTINF:-1 tvg-id="dw-espanhol" tvg-name="DW (Espanhol)" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjmcHhWRiH_CeAbAj2QCK2-7Xa6YUuAeq2SSNFI2iQiI9ioKpO0CIGf1PdlYQHzoTMeqGa6NqblLMo0Kuz5vuHR5PlTV3YoWMi-e_oSn0M6j8yVjHA3YK9vYaQ-PIRSAtNoOCKL4tSMnbDCgKmcs6DOPMsii21C4waV109iSYMEGf22905TTmejpZmJ/s72-w200-h100-c/DW.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-olhosnatv" portal="Olhos na TV" grupo-original="Notícias do Mundo" tipo="tv",DW (Espanhol)
+https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/stream01/streamPlaylist.m3u8
+#EXTINF:-1 tvg-id="dw-ingles" tvg-name="DW (Inglês)" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjmcHhWRiH_CeAbAj2QCK2-7Xa6YUuAeq2SSNFI2iQiI9ioKpO0CIGf1PdlYQHzoTMeqGa6NqblLMo0Kuz5vuHR5PlTV3YoWMi-e_oSn0M6j8yVjHA3YK9vYaQ-PIRSAtNoOCKL4tSMnbDCgKmcs6DOPMsii21C4waV109iSYMEGf22905TTmejpZmJ/s72-w200-h100-c/DW.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-olhosnatv" portal="Olhos na TV" grupo-original="Notícias do Mundo" tipo="tv",DW (Inglês)
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream01/streamPlaylist.m3u8
+#EXTINF:-1 tvg-id="tv-cristal-record-news-to" tvg-name="TV CRISTAL (Record News TO)" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjniuAb6KWpY_wpOIq3MPmdbUboqUAegIeg0If-3qNEyZU299qxrNz6Osl_auzI-Q-xyk9amXuFsGYxOXPQzmF5sscfc1YbX8ujnPlG8ohyZupzZDiA76FBkJEcMybOdhczlxhZNCwxzjnDMXmpJcGTRFhKLVke4K6XFXJKzrXbsPrpX9c9pnJSYNEpa14/s72-w200-h100-c/TV%20CRISTAL.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-olhosnatv" portal="Olhos na TV" grupo-original="Notícias, TVs Abertas" tipo="tv",TV CRISTAL (Record News TO)
+https://tv03.zas.media:1936/tvcristalto/tvcristalto/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-guara-record-news-ma" tvg-name="TV GUARÁ (Record News MA)" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi-eSRJAaVzK61_pCYgoguTOmX0wgoLhPhjGWiwxT1megl_R1jk2SnMMTZo7NUJzn28jNLXEl06IQQCeBVvnUoyCJ3ssvtqqlgPSsRm8h2f5rZO6QRq94z6v48aswkwKOKkSQeK5lreAOmBII27X_rJcPpOGvmZRNklxfxLpq22z3ijHd_ifiN9xrB7izg/s72-w200-h100-c/TV%20GUAR%C3%81.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-olhosnatv" portal="Olhos na TV" grupo-original="Notícias, TVs Abertas" tipo="tv",TV GUARÁ (Record News MA)
+https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-sim-record-news-es" tvg-name="TV SIM (Record News ES)" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPA63NIj3PnfRR3IZO47SGGKnszgQC5EEA5SC4KzmuemiFMW4hyphenhyphenwaqVSfGxP5p3EVp-SLZW2HveCLTQrfjwqW53rU_uho9xwkSiWwJAAB68VUUb6rz2jBcrTpIk-IMZA2NorcUnaMV3EjtwcrWi-PUU2qyLwy524c8CWA9Wy6vooaF_-M_Oa_Vd4Vn5p0/s320/TV%20SIM.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-olhosnatv" portal="Olhos na TV" grupo-original="Notícias, TVs Abertas" tipo="tv",TV SIM (Record News ES)
+https://5cf4a2c2512a2.streamlock.net/8016/8016/playlist.m3u8
+#EXTINF:-1 tvg-id="istv" tvg-name="ISTV" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/956249947191e0e94a5a4768b952d303.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Filmes, Variedades" tipo="tv",ISTV
+https://video10.logicahost.com.br/redeistv/redeistv/playlist.m3u8
+#EXTINF:-1 tvg-id="premier-tv" tvg-name="Premier TV" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/1e720820b4e27c1f4899eef3a0bcd446.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="tv",Premier TV
+https://www.cxtv.com.br/proxy.php?url=http://177.74.174.57:8080/hls/primertv.m3u8
+#EXTINF:-1 tvg-id="rbatv-band-pa" tvg-name="RBATV (Band PA)" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/df0c35517ab2f2e9e6e63c1808730694.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="tv",RBATV (Band PA)
+https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8
+#EXTINF:-1 tvg-id="redetv-mais" tvg-name="Redetv Mais" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/c4d86e44f7e8a8d736dd477176a05faf.webp" group-title="Esportes e futebol" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Esportes, Notícias, Variedades" tipo="tv",Redetv Mais
+https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8
+#EXTINF:-1 tvg-id="redetv-parana" tvg-name="RedeTV Paraná" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/e77ec3ec8016c9fd59aead82a6eca6db.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="tv",RedeTV Paraná
+https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8
+#EXTINF:-1 tvg-id="sbt-brasilia" tvg-name="SBT Brasília" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/fd15c014fe05063f466190fe351d91c5.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades, Futebol, Alta Definição" tipo="tv",SBT Brasília
+https://sbt.cdnsimba.com.br/bpk-tv/SBTrj/default/index.m3u8
+#EXTINF:-1 tvg-id="tv-amplitude-juina-record-mt" tvg-name="TV Amplitude Juína (Record MT)" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/f50fbc433dd7abb5be15b099ac762bb0.webp" group-title="Esportes e futebol" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Esportes, Notícias, Variedades" tipo="tv",TV Amplitude Juína (Record MT)
+https://cdn.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-aratu" tvg-name="TV Aratu" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/58ef6f711bd4731bc5f0095f223b0fe0.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="tv",TV Aratu
+https://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-catve-cultura-pr" tvg-name="TV CATVE (Cultura PR)" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/05a04d20468f33dcece26a290b7468d6.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Educativos, Variedades, Alta Definição" tipo="tv",TV CATVE (Cultura PR)
+https://5b33b873179a2.streamlock.net:1443/live/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-conquista-rede-record" tvg-name="TV Conquista (Rede Record)" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/f2afc3b483887faa74817c62ee6b8d67.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="tv",TV Conquista (Rede Record)
+https://tvconquistalrv.duckdns.org:3334/hls/tvconquistalrv.m3u8
+#EXTINF:-1 tvg-id="tv-luzilandia" tvg-name="Tv Luzilândia" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/e1b07d5e7f7527ec213b97d55987a14a.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Futebol" tipo="tv",Tv Luzilândia
+https://cdn-luzilandi-10589.ciclano.io:1443/luzilandi-10589/luzilandi-10589/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-one" tvg-name="TV ONE" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/e6d3c0b09c4da55520dde4ad36c1c3b5.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="tv",TV ONE
+https://video02.logicahost.com.br/tvone/tvone/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-pampa-rede-tv-rs" tvg-name="TV Pampa (Rede TV RS)" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/65d9059a562708573579342225f53e0b.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="tv",TV Pampa (Rede TV RS)
+https://video04.logicahost.com.br/tvpampa/tvpampa/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-vila-real-record-mt" tvg-name="TV Vila Real (Record MT)" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/bbcbd9c502664757184f48a121393d12.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="tv",TV Vila Real (Record MT)
+https://cdn.live.br1.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/playlist.m3u8
+#EXTINF:-1 tvg-id="tvci" tvg-name="TVCI" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/b68ceee26212c27dca7a885602969d9c.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="tv",TVCI
+https://cpbr.appflux.com.br:2000/hls/tvcilive/tvcilive.m3u8
+#EXTINF:-1 tvg-id="012-rock-news" tvg-name="012 Rock News" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Rock" tipo="radio",012 Rock News
+https://9881.brasilstream.com.br/stream
+#EXTINF:-1 tvg-id="107-fm-tatui" tvg-name="107 FM Tatuí" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Pop, Rock" tipo="radio",107 FM Tatuí
+https://ice.fabricahost.com.br/107fm
+#EXTINF:-1 tvg-id="87-fm" tvg-name="87 FM" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias" tipo="radio",87 FM
+https://exodo.ddns.seg.br:20011/;
+#EXTINF:-1 tvg-id="95-fm-alagoinhas" tvg-name="95 FM Alagoinhas" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Pop, Talk show" tipo="radio",95 FM Alagoinhas
+https://stream.zenolive.com/t799cry0yv8uv
+#EXTINF:-1 tvg-id="bandnews-fm" tvg-name="BandNews FM" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias" tipo="radio",BandNews FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_SPAAC_SC
+#EXTINF:-1 tvg-id="bandnews-fm-belo-horizonte" tvg-name="BandNews FM Belo Horizonte" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",BandNews FM Belo Horizonte
+https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_BHAAC.aac
+#EXTINF:-1 tvg-id="bandnews-fm-sao-paulo" tvg-name="BandNews FM São Paulo" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",BandNews FM São Paulo
+https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_SPAAC.m3u8
+#EXTINF:-1 tvg-id="brado-radio" tvg-name="Brado Rádio" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Pop, Talk show" tipo="radio",Brado Rádio
+https://servidor17-5.brlogic.com:8300/live
+#EXTINF:-1 tvg-id="canal-38" tvg-name="Canal 38" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias" tipo="tv",Canal 38
+https://cdn.jmvstream.com/w/LVW-8503/LVW8503_d0V5oduFlK/playlist.m3u8
+#EXTINF:-1 tvg-id="canal-metropolitano-de-noticias" tvg-name="Canal Metropolitano de Noticias" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias" tipo="tv",Canal Metropolitano de Noticias
+https://stmv5.samcast.com.br/claudio8701/claudio8701/playlist.m3u8
+#EXTINF:-1 tvg-id="cbn-amazonia-102-3" tvg-name="CBN Amazônia 102.3" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",CBN Amazônia 102.3
+https://stream2.cbnamazonia.com.br/cbn-mao
+#EXTINF:-1 tvg-id="cbn-belo-horizonte" tvg-name="CBN Belo Horizonte" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias" tipo="radio",CBN Belo Horizonte
+https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_BHAAC.aac
+#EXTINF:-1 tvg-id="cbn-belo-horizonte-106-1" tvg-name="CBN Belo Horizonte 106.1" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",CBN Belo Horizonte 106.1
+https://27423.live.streamtheworld.com/CBN_SPAAC.aac
+#EXTINF:-1 tvg-id="cbn-caruaru-89-9" tvg-name="CBN Caruaru 89.9" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",CBN Caruaru 89.9
+https://video05.logicahost.com.br/cbnradio/cbnradio/playlist.m3u8
+#EXTINF:-1 tvg-id="cbn-recife" tvg-name="CBN Recife" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias" tipo="radio",CBN Recife
+https://video09.logicahost.com.br/cbnrecife/cbnrecife/playlist.m3u8
+#EXTINF:-1 tvg-id="cbn-rio-de-janeiro-92-5" tvg-name="CBN Rio de Janeiro 92.5" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",CBN Rio de Janeiro 92.5
+https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_RJAAC.aac
+#EXTINF:-1 tvg-id="cbn-rio-de-janeiro-92-5-fm" tvg-name="CBN Rio de Janeiro 92.5 FM" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",CBN Rio de Janeiro 92.5 FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_RJ_ADP.m3u8
+#EXTINF:-1 tvg-id="cbn-salvador" tvg-name="CBN Salvador" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",CBN Salvador
+https://sv1.audiostream.com.br/radio/8030/stream
+#EXTINF:-1 tvg-id="cbn-sao-paulo" tvg-name="CBN São Paulo" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias" tipo="radio",CBN São Paulo
+https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_SPAAC_SC
+#EXTINF:-1 tvg-id="cbn-vale-90-7" tvg-name="CBN Vale 90.7" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias" tipo="radio",CBN Vale 90.7
+https://8018.brasilstream.com.br/stream
+#EXTINF:-1 tvg-id="centro-america-fm-easy-101" tvg-name="Centro América FM Easy 101" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Easy listening, Notícias" tipo="radio",Centro América FM Easy 101
+https://centova.svdns.com.br:20111/stream
+#EXTINF:-1 tvg-id="clock-fm-94-1" tvg-name="Clock FM 94.1" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",Clock FM 94.1
+https://azura4.cmaudioevideo.com:8040/radio.aac
+#EXTINF:-1 tvg-id="conda-fm-98-9" tvg-name="Condá FM 98.9" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Esportes, Talk show" tipo="radio",Condá FM 98.9
+https://stm10.virtualcast.com.br:8292/conda
+#EXTINF:-1 tvg-id="cruzeiro-fm-92-3" tvg-name="Cruzeiro FM 92.3" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",Cruzeiro FM 92.3
+https://stm26.xcast.com.br:12050/stream
+#EXTINF:-1 tvg-id="difusora-960-am" tvg-name="Difusora 960 AM" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",Difusora 960 AM
+https://s23.maxcast.com.br:8130/live
+#EXTINF:-1 tvg-id="difusora-fm-91-1" tvg-name="Difusora FM 91.1" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Pop" tipo="radio",Difusora FM 91.1
+https://ssl.conectastreaming.com:7040/;
+#EXTINF:-1 tvg-id="educativa-fm-maceio" tvg-name="Educativa FM Maceió" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias" tipo="radio",Educativa FM Maceió
+https://radio.saopaulo01.com.br/9370/stream
+#EXTINF:-1 tvg-id="fm-unitau-107-7" tvg-name="FM Unitau 107.7" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",FM Unitau 107.7
+https://wz4.dnip.com.br/fmunitau/fmunitau.stream/chunklist_w798344957.m3u8
+#EXTINF:-1 tvg-id="imbe-fm-101-5" tvg-name="Imbé FM 101.5" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Pop, Talk show" tipo="radio",Imbé FM 101.5
+https://cast4.audiostream.com.br:2660/mp3
+#EXTINF:-1 tvg-id="imparsom-fm-100-1" tvg-name="Imparsom FM 100.1" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Pop, Talk show" tipo="radio",Imparsom FM 100.1
+https://wz3.dnip.com.br/imparsomhd/imparsomhd.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="itapema-fm-93-7" tvg-name="Itapema FM 93.7" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Pop, Talk show" tipo="radio",Itapema FM 93.7
+https://1192747t.ha.azioncdn.net/primary/ita_poa.sdp/chunklist_f67b569e-6c38-4dee-9982-46782ad96ca4.m3u8
+#EXTINF:-1 tvg-id="j3news-tv" tvg-name="J3NEWS TV" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias" tipo="tv",J3NEWS TV
+https://video01.brascast.com/d92ebb4f/d92ebb4f/playlist.m3u8
+#EXTINF:-1 tvg-id="joinville-cultural-fm-105-1" tvg-name="Joinville Cultural FM 105.1" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",Joinville Cultural FM 105.1
+https://cast.youngtech.radio.br/listen/fundacaoculturaljlle/radio
+#EXTINF:-1 tvg-id="jovem-fm-104-7" tvg-name="Jovem FM 104.7" group-title="Música" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Hits, Notícias, Pop, Rock" tipo="radio",Jovem FM 104.7
+https://wz3.dnip.com.br/aycomau1/aycomau1.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="jovem-pan-fm-100-9" tvg-name="Jovem Pan FM 100.9" group-title="Música" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Hits, Notícias, Pop, Talk show" tipo="radio",Jovem Pan FM 100.9
+https://stream.zeno.fm/c45wbq2us3buv
+#EXTINF:-1 tvg-id="jovem-pan-fm-91-1" tvg-name="Jovem Pan FM 91.1" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Pop, Rock" tipo="radio",Jovem Pan FM 91.1
+https://cast2.hoost.com.br:8039/stream
+#EXTINF:-1 tvg-id="jovem-pan-news" tvg-name="Jovem Pan News" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias" tipo="radio",Jovem Pan News
+https://stream.zeno.fm/vlcraijc6yiuv
+#EXTINF:-1 tvg-id="jovem-pan-news-100-3" tvg-name="Jovem Pan News 100.3" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",Jovem Pan News 100.3
+https://ssl.srvstm.com:6808/;
+#EXTINF:-1 tvg-id="nery-tv" tvg-name="NERY TV" group-title="TV aberta, local e WebTV" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Gerais, Notícias" tipo="tv",NERY TV
+https://stmv8.samcast.com.br/neryfm/neryfm/playlist.m3u8
+#EXTINF:-1 tvg-id="novabrasil-fm-94-3" tvg-name="Novabrasil FM 94.3" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Latina, Notícias, Pop" tipo="radio",Novabrasil FM 94.3
+https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_RECAAC_SC
+#EXTINF:-1 tvg-id="plena-tv" tvg-name="Plena TV" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias" tipo="tv",Plena TV
+https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8
+#EXTINF:-1 tvg-id="radio-facopp" tvg-name="Radio Facopp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",Radio Facopp
+https://radio.saopaulo01.com.br/8276/stream
+#EXTINF:-1 tvg-id="radio-paiquere-91-7-fm" tvg-name="Radio Paiquerê 91.7 FM" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Pop" tipo="radio",Radio Paiquerê 91.7 FM
+https://ice.fabricahost.com.br/paiquere917
+#EXTINF:-1 tvg-id="rede-spi" tvg-name="REDE SPi" group-title="Cultura e educação" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Cultura, Entretenimento, Notícias" tipo="tv",REDE SPi
+https://video11.logicahost.com.br/redespi/redespi/playlist.m3u8
+#EXTINF:-1 tvg-id="radio-abc-103-3-fm" tvg-name="Rádio ABC 103.3 FM" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Esportes" tipo="radio",Rádio ABC 103.3 FM
+https://streamabc.gruposinos.com.br:8443/radio
+#EXTINF:-1 tvg-id="radio-assuncao-cearense" tvg-name="Rádio Assunção Cearense" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",Rádio Assunção Cearense
+https://str.7br.com.br/radio/8170/stream
+#EXTINF:-1 tvg-id="radio-banda-b" tvg-name="Rádio Banda B" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Esportes, Talk show" tipo="radio",Rádio Banda B
+https://ice.fabricahost.com.br/bandabctb
+#EXTINF:-1 tvg-id="radio-bandeirantes" tvg-name="Rádio Bandeirantes" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Esportes, Talk show" tipo="radio",Rádio Bandeirantes
+https://playerservices.streamtheworld.com/api/livestream-redirect/RadioBandeirantesAAC.m3u8
+#EXTINF:-1 tvg-id="radio-bandeirantes-campinas" tvg-name="Rádio Bandeirantes Campinas" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Esportes, Talk show" tipo="radio",Rádio Bandeirantes Campinas
+https://stm23.xcast.com.br:11284/stream
+#EXTINF:-1 tvg-id="radio-bandeirantes-goiania" tvg-name="Rádio Bandeirantes Goiânia" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Esportes, Talk show" tipo="radio",Rádio Bandeirantes Goiânia
+https://casthttps.suaradionanet.net/13633/stream
+#EXTINF:-1 tvg-id="radio-brasil-de-fato" tvg-name="Rádio Brasil de Fato" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",Rádio Brasil de Fato
+https://s09.hstbr.net:8238/live
+#EXTINF:-1 tvg-id="radio-catarinense-fm" tvg-name="Rádio Catarinense FM" group-title="Música" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Hits, Notícias, Pop" tipo="radio",Rádio Catarinense FM
+https://catarinensefm.streams.com.br/stream
+#EXTINF:-1 tvg-id="radio-central-870-am" tvg-name="Rádio Central 870 AM" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",Rádio Central 870 AM
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOCENTRAL_AM_SC
+#EXTINF:-1 tvg-id="radio-cidade-670-am" tvg-name="Rádio Cidade 670 AM" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",Rádio Cidade 670 AM
+https://cast.youngtech.radio.br:8550/radio
+#EXTINF:-1 tvg-id="radio-clube-do-para" tvg-name="Rádio Clube do Pará" group-title="Música" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Hits, Notícias, Pop, Esportes" tipo="radio",Rádio Clube do Pará
+https://carajas2.jmvstream.com/live
+#EXTINF:-1 tvg-id="radio-coroados-1310-am" tvg-name="Rádio Coroados 1310 AM" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Pop" tipo="radio",Rádio Coroados 1310 AM
+https://s41.maxcast.com.br:8176/live
+#EXTINF:-1 tvg-id="radio-cultura-1260-am" tvg-name="Rádio Cultura 1260 AM" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",Rádio Cultura 1260 AM
+https://sonicpanel.oficialserver.com/9990/stream
+#EXTINF:-1 tvg-id="radio-cultura-brasil-77-9-fm" tvg-name="Rádio Cultura Brasil 77.9 FM" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias" tipo="radio",Rádio Cultura Brasil 77.9 FM
+https://player-culturaam.stream.uol.com.br/live/culturaam.m3u8
+#EXTINF:-1 tvg-id="radio-difusora-bage" tvg-name="Rádio Difusora Bagé" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",Rádio Difusora Bagé
+https://player.painelvox.com/player-ssl/8052/;/;
+#EXTINF:-1 tvg-id="radio-difusora-de-mossoro" tvg-name="Rádio Difusora de Mossoró" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",Rádio Difusora de Mossoró
+https://stm2.voxhd.com.br:8204/stream
+#EXTINF:-1 tvg-id="radio-educadora-fm" tvg-name="Rádio Educadora FM" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",Rádio Educadora FM
+https://5a57bda70564a.streamlock.net/educadoraonline/educadoraonline.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="radio-emboabas-fm-96-9" tvg-name="Rádio Emboabas FM 96.9" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",Rádio Emboabas FM 96.9
+https://paineldj6.com.br:20144/stream
+#EXTINF:-1 tvg-id="radio-federal-fm-107-9" tvg-name="Rádio Federal FM 107.9" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",Rádio Federal FM 107.9
+https://icecast2.ufpel.edu.br/live
+#EXTINF:-1 tvg-id="radio-fema-educativa" tvg-name="Rádio FEMA Educativa" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Pop" tipo="radio",Rádio FEMA Educativa
+https://servidor27-2.brlogic.com:8196/live
+#EXTINF:-1 tvg-id="radio-gaucha-93-7-fm" tvg-name="Rádio Gaúcha 93.7 FM" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Esportes, Talk show" tipo="radio",Rádio Gaúcha 93.7 FM
+https://1132747t.ha.azioncdn.net/primary/gaucha_rbs.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="radio-gaucha-serra" tvg-name="Rádio Gaúcha Serra" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Esportes, Talk show" tipo="radio",Rádio Gaúcha Serra
+https://liverdgauserra.rbsdirect.com.br/primary/gau_serra.sdp/chunklist_b32baa2b-bdde-45e8-bf11-b64cac697b0a.m3u8
+#EXTINF:-1 tvg-id="radio-grenal-95-9-fm" tvg-name="Rádio Grenal 95.9 FM" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Esportes, Talk show" tipo="radio",Rádio Grenal 95.9 FM
+https://grenal.audiostream.com.br:20000/mp3
+#EXTINF:-1 tvg-id="radio-itatiaia-fm-95-7" tvg-name="Rádio Itatiaia FM 95.7" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Esportes, Talk show" tipo="radio",Rádio Itatiaia FM 95.7
+https://8903.brasilstream.com.br/stream
+#EXTINF:-1 tvg-id="radio-jaragua-fm-101-3" tvg-name="Rádio Jaraguá FM 101.3" group-title="Música" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Hits, Notícias, Pop" tipo="radio",Rádio Jaraguá FM 101.3
+https://cast.hoost.com.br:9701/stream
+#EXTINF:-1 tvg-id="radio-jauense" tvg-name="Rádio Jauense" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",Rádio Jauense
+https://s38.maxcast.com.br:8091/live
+#EXTINF:-1 tvg-id="radio-jornal-fm-91-3" tvg-name="Rádio Jornal FM 91.3" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",Rádio Jornal FM 91.3
+https://str1.streamhostpg.com.br:8124/stream
+#EXTINF:-1 tvg-id="radio-metropole" tvg-name="Rádio Metrópole" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",Rádio Metrópole
+https://www.radioking.com/play/radio-metropole
+#EXTINF:-1 tvg-id="radio-metropole-101-3-fm" tvg-name="Rádio Metrópole 101.3 FM" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",Rádio Metrópole 101.3 FM
+https://listen.radioking.com/radio/268642/stream/313975
+#EXTINF:-1 tvg-id="radio-nacional-da-amazonia" tvg-name="Rádio Nacional da Amazônia" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",Rádio Nacional da Amazônia
+https://radionacionalamazonia-stream.ebc.com.br/ebc/radionacionalamazonia/playlist.m3u8
+#EXTINF:-1 tvg-id="radio-nacional-de-brasilia-980-am" tvg-name="Rádio Nacional de Brasília 980 AM" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",Rádio Nacional de Brasília 980 AM
+https://radionacionalbrasilia-stream.ebc.com.br/index.m3u8
+#EXTINF:-1 tvg-id="radio-nacional-do-alto-solimoes" tvg-name="Rádio Nacional do Alto Solimões" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",Rádio Nacional do Alto Solimões
+https://radionacionalaltosolimoes-stream.ebc.com.br/ebc/radionacionalaltosolimoes/playlist.m3u8
+#EXTINF:-1 tvg-id="radio-nacional-do-rio-de-janeiro" tvg-name="Rádio Nacional do Rio de Janeiro" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",Rádio Nacional do Rio de Janeiro
+https://radionacionalrio-stream.ebc.com.br/ebc/radionacionalriodejaneiro/playlist.m3u8
+#EXTINF:-1 tvg-id="radio-nacional-fm-sao-luis" tvg-name="Rádio Nacional FM São Luís" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",Rádio Nacional FM São Luís
+https://radionacionalfmsl-stream.ebc.com.br/index.m3u8
+#EXTINF:-1 tvg-id="radio-nacional-fm-sao-paulo" tvg-name="Rádio Nacional FM São Paulo" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",Rádio Nacional FM São Paulo
+https://radionacionalfmsp-stream.ebc.com.br/ebc/radionacionalfmsp/playlist.m3u8
+#EXTINF:-1 tvg-id="radio-osorio-fm-106-9" tvg-name="Rádio Osório FM 106.9" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Pop, Talk show" tipo="radio",Rádio Osório FM 106.9
+https://stm19.voxhd.com.br:9324/stream
+#EXTINF:-1 tvg-id="radio-prefacio" tvg-name="Rádio Prefácio" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",Rádio Prefácio
+https://s10.maxcast.com.br:8014/live
+#EXTINF:-1 tvg-id="radio-progresso-de-ijui" tvg-name="Rádio Progresso de Ijuí" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",Rádio Progresso de Ijuí
+https://9727.brasilstream.com.br/stream
+#EXTINF:-1 tvg-id="radio-pt" tvg-name="Rádio PT" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias" tipo="radio",Rádio PT
+https://s39.maxcast.com.br:8072/live
+#EXTINF:-1 tvg-id="radio-record-1000-am" tvg-name="Rádio Record 1000 AM" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias" tipo="radio",Rádio Record 1000 AM
+https://stm10.voxhd.com.br:9702/stream
+#EXTINF:-1 tvg-id="radio-reporter-93-9-fm" tvg-name="Rádio Repórter 93.9 FM" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",Rádio Repórter 93.9 FM
+https://centova4.transmissaodigital.com:20080/;
+#EXTINF:-1 tvg-id="radio-roquette-pinto-94-1-fm" tvg-name="Rádio Roquette-Pinto 94.1 FM" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",Rádio Roquette-Pinto 94.1 FM
+https://radio.saopaulo01.com.br/8300/stream
+#EXTINF:-1 tvg-id="radio-senado" tvg-name="Rádio Senado" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias" tipo="radio",Rádio Senado
+https://www12.senado.leg.br/radiosenado/fmaac/chunklist_w490874864.m3u8
+#EXTINF:-1 tvg-id="radio-sao-francisco-97-7-fm" tvg-name="Rádio São Francisco 97.7 FM" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",Rádio São Francisco 97.7 FM
+https://cast.hoost.com.br:20150/stream
+#EXTINF:-1 tvg-id="radio-tapejara-101-5-fm" tvg-name="Rádio Tapejara 101.5 FM" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",Rádio Tapejara 101.5 FM
+https://radio.saopaulo01.com.br/8026/stream
+#EXTINF:-1 tvg-id="radio-teresopolis-1510-am" tvg-name="Rádio Teresópolis 1510 AM" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",Rádio Teresópolis 1510 AM
+https://cast3.hoost.com.br:8096/stream
+#EXTINF:-1 tvg-id="radio-trianon-740-am" tvg-name="Rádio Trianon 740 AM" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",Rádio Trianon 740 AM
+https://shout25.crossradio.com.br:18014/stream
+#EXTINF:-1 tvg-id="radio-uenf-87-1-fm" tvg-name="Rádio UENF 87.1 FM" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",Rádio UENF 87.1 FM
+https://stream-172.zeno.fm/pfsm8zen0lguv
+#EXTINF:-1 tvg-id="radio-ufg-88-5-fm" tvg-name="Rádio UFG 88.5 FM" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",Rádio UFG 88.5 FM
+https://streaming.ufg.br:8443/radiouniversitaria
+#EXTINF:-1 tvg-id="radio-ufrj" tvg-name="Rádio UFRJ" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",Rádio UFRJ
+https://servidor21.brlogic.com:7712/live
+#EXTINF:-1 tvg-id="radio-uirapuru-102-5-fm" tvg-name="Rádio Uirapuru 102.5 FM" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",Rádio Uirapuru 102.5 FM
+https://radio.saopaulo01.com.br:7002/stream
+#EXTINF:-1 tvg-id="radio-usp-107-9-fm" tvg-name="Rádio USP 107.9 FM" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",Rádio USP 107.9 FM
+https://flow.emm.usp.br:8008/radiousp-rp-128.mp3
+#EXTINF:-1 tvg-id="radio-usp-93-7-fm" tvg-name="Rádio USP 93.7 FM" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",Rádio USP 93.7 FM
+https://flow.emm.usp.br:8008/radiousp-128.mp3
+#EXTINF:-1 tvg-id="radio-verdes-campos-sat" tvg-name="Rádio Verdes Campos Sat" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",Rádio Verdes Campos Sat
+https://player.rpmhost.com.br/proxy/8094
+#EXTINF:-1 tvg-id="radio-verdinha-92-5-fm" tvg-name="Rádio Verdinha 92.5 FM" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",Rádio Verdinha 92.5 FM
+https://5a1c76baf08c0.streamlock.net/z18-live/stream/chunklist_w1729115384.m3u8
+#EXTINF:-1 tvg-id="radio-web-coopnews" tvg-name="Rádio Web Coopnews" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",Rádio Web Coopnews
+https://painel.streamcasthost.com/listen/radio_web_coopnews/radio
+#EXTINF:-1 tvg-id="sete-colinas-fm" tvg-name="Sete Colinas FM" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",Sete Colinas FM
+https://streaming.livespanel.com:20107/setecolinas
+#EXTINF:-1 tvg-id="shockwave-radio" tvg-name="Shockwave Radio" group-title="Música" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Metal, Notícias" tipo="radio",Shockwave Radio
+https://servidor21.brlogic.com:7128/live
+#EXTINF:-1 tvg-id="sp-rio-mais" tvg-name="SP Rio Mais" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias" tipo="radio",SP Rio Mais
+https://s09.maxcast.com.br:8046/live
+#EXTINF:-1 tvg-id="stz-tv" tvg-name="STZ TV" group-title="Cultura e educação" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Cultura, Notícias" tipo="tv",STZ TV
+https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist.m3u8
+#EXTINF:-1 tvg-id="super-radio-tupi-96-5-fm" tvg-name="Super Rádio Tupi 96.5 FM" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",Super Rádio Tupi 96.5 FM
+https://8923.brasilstream.com.br/stream
+#EXTINF:-1 tvg-id="tcm-10-hd" tvg-name="TCM 10 HD" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias" tipo="tv",TCM 10 HD
+https://live.tcm10.com.br/tcm10hd/stream.m3u8
+#EXTINF:-1 tvg-id="ternura-fm-93-9" tvg-name="Ternura FM 93.9" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias" tipo="radio",Ternura FM 93.9
+https://ice.fabricahost.com.br/ternurafm
+#EXTINF:-1 tvg-id="tmc-100-1-fm" tvg-name="TMC 100.1 FM" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Esportes, Talk show" tipo="radio",TMC 100.1 FM
+https://24373.live.streamtheworld.com/RT_SP.mp3
+#EXTINF:-1 tvg-id="tmc-belo-horizonte" tvg-name="TMC Belo Horizonte" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias" tipo="radio",TMC Belo Horizonte
+https://playerservices.streamtheworld.com/api/livestream-redirect/RT_BH.mp3
+#EXTINF:-1 tvg-id="transamerica-fm-100-1" tvg-name="Transamérica FM 100.1" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Esportes, Talk show" tipo="radio",Transamérica FM 100.1
+https://playerservices.streamtheworld.com/api/livestream-redirect/RT_SPAAC.aac
+#EXTINF:-1 tvg-id="tri-fm-105-5" tvg-name="Tri FM 105.5" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Pop" tipo="radio",Tri FM 105.5
+https://radios.poolwebwork.com.br/8026/stream
+#EXTINF:-1 tvg-id="tv-brusque" tvg-name="TV Brusque" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias" tipo="tv",TV Brusque
+https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-zoom" tvg-name="TV Zoom" group-title="Variedades e entretenimento" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Entretenimento, Notícias" tipo="tv",TV Zoom
+https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8
+#EXTINF:-1 tvg-id="tvideonews" tvg-name="TVideoNews" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias" tipo="tv",TVideoNews
+https://video01.logicahost.com.br/tvideonews/tvideonews/playlist.m3u8
+#EXTINF:-1 tvg-id="udesc-fm-91-9" tvg-name="Udesc FM 91.9" group-title="Música" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Clássica, Jazz, Notícias, Talk show" tipo="radio",Udesc FM 91.9
+https://icecast.loopert.com/81
+#EXTINF:-1 tvg-id="vale-fm-95-1" tvg-name="Vale fm 95.1" group-title="Música" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Hits, Notícias, Talk show" tipo="radio",Vale fm 95.1
+https://s1.dvr.ovh:6686/stream
+#EXTINF:-1 tvg-id="verdinha-fm-92-5" tvg-name="Verdinha FM 92.5" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",Verdinha FM 92.5
+https://5a1c76baf08c0.streamlock.net/z18-live/stream/playlist.m3u8
+#EXTINF:-1 tvg-id="vibe-mundial-fm" tvg-name="Vibe Mundial FM" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Talk show" tipo="radio",Vibe Mundial FM
+https://servidor13.brlogic.com:7262/live
+#EXTINF:-1 tvg-id="vila-real-fm-98-3" tvg-name="Vila Real FM 98.3" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias, Pop" tipo="radio",Vila Real FM 98.3
+https://5a57bda70564a.streamlock.net/vilarealfmhd/vilarealfmhd.stream/chunklist_w979491068.m3u8
+#EXTINF:-1 tvg-id="tv-alba" tvg-name="TV ALBA" tvg-logo="https://redecentraltv.com.br/media/channel-logos/444-e5ce7a02bcc078c3.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-redecentral" portal="Rede Central TV" grupo-original="Notícias e Jornalismo, id, name, slug" tipo="tv",TV ALBA
+https://live.mediastreaming.com.br/alba/cdn.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-assembleia-legislativa-de-goias" tvg-name="TV Assembleia Legislativa de Goiás" tvg-logo="https://redecentraltv.com.br/media/channel-logos/450-ad233e5e7817b3f6.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-redecentral" portal="Rede Central TV" grupo-original="Notícias e Jornalismo, id, name, slug" tipo="tv",TV Assembleia Legislativa de Goiás
+https://f-cdn.zoeweb.tv/alegolive/ngrp:alegolive_all/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-assembleia-rn" tvg-name="TV Assembleia RN" tvg-logo="https://redecentraltv.com.br/media/channel-logos/460-705dc91b7acb9969.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-redecentral" portal="Rede Central TV" grupo-original="Notícias e Jornalismo, id, name, slug" tipo="tv",TV Assembleia RN
+https://video01.logicahost.com.br/assembleiarn/assembleiarn/playlist.m3u8
+#EXTINF:-1 tvg-id="veja" tvg-name="VEJA+" tvg-logo="https://redecentraltv.com.br/media/channel-logos/430-d5ce3d7c619648ff.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-redecentral" portal="Rede Central TV" grupo-original="Notícias e Jornalismo, id, name, slug" tipo="tv",VEJA+
+https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8
+#EXTINF:-1 tvg-id="dw-english" tvg-name="DW English" group-title="Notícias e jornalismo" tvg-language="English" tvg-country="DE" fonte="portal-dw" portal="DW" grupo-original="Notícias, Documentários" tipo="tv",DW English
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
+#EXTINF:-1 tvg-id="france-24-english-hd" tvg-name="France 24 (English HD)" group-title="Notícias e jornalismo" tvg-language="English" tvg-country="FR" fonte="portal-france24" portal="France 24" grupo-original="Notícias" tipo="tv",France 24 (English HD)
+https://static.france24.com/live/F24_EN_HI_HLS/live_web.m3u8
+#EXTINF:-1 tvg-id="france-24-english" tvg-name="France 24 (English)" group-title="Notícias e jornalismo" tvg-language="English" tvg-country="FR" fonte="portal-france24" portal="France 24" grupo-original="Notícias" tipo="tv",France 24 (English)
+https://static.france24.com/live/F24_EN_LO_HLS/live_web.m3u8
+#EXTINF:-1 tvg-id="france-24-espanol" tvg-name="France 24 (Español)" group-title="Notícias e jornalismo" tvg-language="Spanish" tvg-country="FR" fonte="portal-france24" portal="France 24" grupo-original="Notícias" tipo="tv",France 24 (Español)
+https://static.france24.com/live/F24_ES_LO_HLS/live_web.m3u8
+#EXTINF:-1 tvg-id="france-24-francais" tvg-name="France 24 (Français)" group-title="Notícias e jornalismo" tvg-language="French" tvg-country="FR" fonte="portal-france24" portal="France 24" grupo-original="Notícias" tipo="tv",France 24 (Français)
+https://static.france24.com/live/F24_FR_LO_HLS/live_web.m3u8
+#EXTINF:-1 tvg-id="france-24" tvg-name="France 24 (العربية)" group-title="Notícias e jornalismo" tvg-language="Arabic" tvg-country="FR" fonte="portal-france24" portal="France 24" grupo-original="Notícias" tipo="tv",France 24 (العربية)
+https://static.france24.com/live/F24_AR_LO_HLS/live_web.m3u8
+#EXTINF:-1 tvg-id="24h-news" tvg-name="24h News" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-wowtv" portal="WowTV" grupo-original="Notícias" tipo="tv",24h News
+https://origin-nxtv.b-cdn.net/24H_NEWS/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="giro-tv-news" tvg-name="Giro TV News" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-wowtv" portal="WowTV" grupo-original="Notícias" tipo="tv",Giro TV News
+https://video09.logicahost.com.br/giroserra/giroserra/playlist.m3u8
+#EXTINF:-1 tvg-id="band-news-fm-89-5-belo-horizonte" tvg-name="Band News FM - 89.5 Belo Horizonte" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/342/band-news-fm-895-belo-horizonte.8561d4d9.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-mytuner" portal="myTuner Radio" grupo-original="Rádio" tipo="radio",Band News FM - 89.5 Belo Horizonte
+https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_BHAAC.m3u8
+#EXTINF:-1 tvg-id="band-news-fm-90-3-rj" tvg-name="Band News FM - 90.3 RJ" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/246/band-news-fm-903-rj.95a3ffc1.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-mytuner" portal="myTuner Radio" grupo-original="Rádio" tipo="radio",Band News FM - 90.3 RJ
+https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_RJAAC.m3u8
+#EXTINF:-1 tvg-id="band-news-fm-90-5-brasilia" tvg-name="Band News FM - 90.5 Brasília" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/243/band-news-fm-905-brasilia.5a0ec65e.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-mytuner" portal="myTuner Radio" grupo-original="Rádio" tipo="radio",Band News FM - 90.5 Brasília
+https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_BSBAAC.m3u8?dist=bandsite
+#EXTINF:-1 tvg-id="band-news-fm-99-1-salvador" tvg-name="Band News FM - 99.1 Salvador" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/339/band-news-fm-991-salvador.75e74bab.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-mytuner" portal="myTuner Radio" grupo-original="Rádio" tipo="radio",Band News FM - 99.1 Salvador
+https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_SALAAC.m3u8
+#EXTINF:-1 tvg-id="band-news-fm-goiania" tvg-name="Band News FM - Goiânia" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/863/band-news-fm-goiania.5d279999.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-mytuner" portal="myTuner Radio" grupo-original="Rádio" tipo="radio",Band News FM - Goiânia
+https://5a57bda70564a.streamlock.net/bandnewsgo/bandnewsgo.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="band-news-fm-96-3-curitiba" tvg-name="Band News FM 96.3 Curitiba" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/244/band-news-fm-963-curitiba.75f46e91.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-mytuner" portal="myTuner Radio" grupo-original="Rádio" tipo="radio",Band News FM 96.3 Curitiba
+https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_CTBAAC.m3u8
+#EXTINF:-1 tvg-id="jovem-pan-news-ituiutaba" tvg-name="Jovem Pan News - Ituiutaba" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/750/jovem-pan-news-ituiutaba.1ad38cc9.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-mytuner" portal="myTuner Radio" grupo-original="Rádio" tipo="radio",Jovem Pan News - Ituiutaba
+https://stream03.dghost.com.br:8050/jovempanews_Ituiutaba
+#EXTINF:-1 tvg-id="jovem-pan-news-curitiba" tvg-name="Jovem Pan News Curitiba" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/033/jovem-pan-news-curitiba.c3f555a5.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-mytuner" portal="myTuner Radio" grupo-original="Rádio" tipo="radio",Jovem Pan News Curitiba
+https://play.wisestream.io/pannewscuritiba
+#EXTINF:-1 tvg-id="radio-noticia-fm-92-7" tvg-name="Rádio Notícia FM 92.7" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/705/band-fm-1039.86efe222.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-mytuner" portal="myTuner Radio" grupo-original="Rádio" tipo="radio",Rádio Notícia FM 92.7
+https://link.radio.br:19924/stream
+#EXTINF:-1 tvg-id="radio-voz-news" tvg-name="Rádio Voz News" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/071/radio-voz-news.6f32858a.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-mytuner" portal="myTuner Radio" grupo-original="Rádio" tipo="radio",Rádio Voz News
+https://player.transmissaodigital.com/proxy/7390/;
+#EXTINF:-1 tvg-id="98-fm-correio" tvg-name="98 FM Correio" tvg-logo="https://static-media.streema.com/media/cache/45/3c/453c493d54945e05fc2a54104b18d5d5.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="News, Sertanejo, Talk" tipo="radio",98 FM Correio
+https://play.wisestream.io/98correiofm
+#EXTINF:-1 tvg-id="98-fm-curitiba" tvg-name="98 FM Curitiba" tvg-logo="https://static-media.streema.com/media/cache/48/1c/481c3809182fefc185775714ece55d4b.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Entertainment, News, Sports, Variety" tipo="radio",98 FM Curitiba
+https://playerservices.streamtheworld.com/api/livestream-redirect/98FM_CWBAAC.aac
+#EXTINF:-1 tvg-id="alpha-fm" tvg-name="Alpha FM" tvg-logo="https://static-media.streema.com/media/cache/ad/f5/adf5410a144fd8efc3291723225059c9.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Adult Contemporary, News, Pop, Rock" tipo="radio",Alpha FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ALPHAFM.mp3
+#EXTINF:-1 tvg-id="alpha-mpb" tvg-name="Alpha MPB" tvg-logo="https://static-media.streema.com/media/cache/53/e9/53e9199808f8ded3c504b698f06ff995.png" group-title="Cultura e educação" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Culture, Entertainment, News" tipo="radio",Alpha MPB
+https://playerservices.streamtheworld.com/api/livestream-redirect/ALPHAMPBAAC.aac
+#EXTINF:-1 tvg-id="antena-1-curitiba" tvg-name="Antena 1 Curitiba" tvg-logo="https://static-media.streema.com/media/cache/a0/47/a0470be97578fd129eea56906b22ad64.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, News, Talk" tipo="radio",Antena 1 Curitiba
+http://srv93.brasilstream.com.br:8539/stream
+#EXTINF:-1 tvg-id="auriverde-brasil" tvg-name="AuriVerde Brasil" tvg-logo="https://static-media.streema.com/media/cache/58/c8/58c875c64ed1170799b7e5fdb21294f5.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, Information, News, Other" tipo="radio",AuriVerde Brasil
+http://sonic1.transmissaodigital.com:8024/stream/;
+#EXTINF:-1 tvg-id="band-vale-fm" tvg-name="Band Vale FM" tvg-logo="https://static-media.streema.com/media/cache/bb/bb/bbbb377c16a397650e1c4db8c85adb75.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, News, Pop, Talk" tipo="radio",Band Vale FM
+http://stm16.xcast.com.br:9690/;
+#EXTINF:-1 tvg-id="bandnews-fm-curitiba" tvg-name="BandNews FM Curitiba" tvg-logo="https://static-media.streema.com/media/cache/93/61/9361fbcde71d25ee235fe88da44357de.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, News" tipo="radio",BandNews FM Curitiba
+https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_CTBAAC.aac
+#EXTINF:-1 tvg-id="bandnews-fm-porto-alegre" tvg-name="BandNews FM Porto Alegre" tvg-logo="https://static-media.streema.com/media/cache/9e/60/9e607b0f54a0ff521f1e0a4c861f5236.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="News, Sports, Talk" tipo="radio",BandNews FM Porto Alegre
+https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_POAAAC.aac
+#EXTINF:-1 tvg-id="bandnews-fm-rio-de-janeiro" tvg-name="BandNews FM Rio de Janeiro" tvg-logo="https://static-media.streema.com/media/cache/c7/45/c745a23e4e4f1eca938daf6b6c10d53d.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="News, Sports, Talk" tipo="radio",BandNews FM Rio de Janeiro
+https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_RJ.mp3
+#EXTINF:-1 tvg-id="bandnews-fm-salvador" tvg-name="BandNews FM Salvador" tvg-logo="https://static-media.streema.com/media/cache/ed/5b/ed5bfc84a253a921105baa173e3410e8.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="News, Sports, Talk" tipo="radio",BandNews FM Salvador
+https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_SALAAC.aac
+#EXTINF:-1 tvg-id="bhfm" tvg-name="BHFM" tvg-logo="https://static-media.streema.com/media/cache/48/52/4852f577a5427b1a1c254507b8f2aa23.png" group-title="Música" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, Entertainment, Hits, Information" tipo="radio",BHFM
+https://playerservices.streamtheworld.com/api/livestream-redirect/BHFM.mp3
+#EXTINF:-1 tvg-id="caraibas-fm" tvg-name="Caraíbas FM" tvg-logo="https://static-media.streema.com/media/cache/22/67/226778f06c965a111a4ba688f8482163.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, News, Pop, Talk" tipo="radio",Caraíbas FM
+http://stm2.srvif.com:8494/;
+#EXTINF:-1 tvg-id="catedral-fm" tvg-name="Catedral FM" tvg-logo="https://static-media.streema.com/media/cache/2e/21/2e21856307ffdffd1915c58621b277eb.jpg" group-title="Religiosos" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Christian, News, Religious" tipo="radio",Catedral FM
+https://hts10.brascast.com:13728/stream
+#EXTINF:-1 tvg-id="cbn-campinas" tvg-name="CBN Campinas" tvg-logo="https://static-media.streema.com/media/cache/0a/de/0ade8adfc381d7111378801c79bc97f3.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, News, Sports, Talk" tipo="radio",CBN Campinas
+https://8214.brasilstream.com.br/stream
+#EXTINF:-1 tvg-id="cbn-floripa" tvg-name="CBN Floripa" tvg-logo="https://static-media.streema.com/media/cache/90/06/9006e2a5a119fff7c3d1d98b7ceebc76.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, News, Pop, Sertanejo" tipo="radio",CBN Floripa
+https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_FLOAAC.aac
+#EXTINF:-1 tvg-id="classic-pan" tvg-name="Classic Pan" tvg-logo="https://static-media.streema.com/media/cache/42/9c/429c37a24155179af7ca6459d0781869.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Adult Contemporary, Entertainment, News, Pop" tipo="radio",Classic Pan
+https://stream.zeno.fm/rtk4pzcome3vv
+#EXTINF:-1 tvg-id="clube-fm" tvg-name="Clube FM" tvg-logo="https://static-media.streema.com/media/cache/9b/64/9b648cba59ba42ea5175c906152a5e32.jpg" group-title="Música" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Entertainment, Hits, News, Pop" tipo="radio",Clube FM
+http://radio.saopaulo01.com.br:8016/stream/;
+#EXTINF:-1 tvg-id="clube-fm-brasilia" tvg-name="Clube FM Brasilia" tvg-logo="https://static-media.streema.com/media/cache/2b/a6/2ba693f23731c69a19dec5a40294add2.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, News, Pop, Sertanejo" tipo="radio",Clube FM Brasilia
+https://8157.brasilstream.com.br/stream?origem=simpleradio
+#EXTINF:-1 tvg-id="difusora-am-1030" tvg-name="Difusora AM 1030" tvg-logo="https://static-media.streema.com/media/cache/a6/0e/a60e2d74a8adc35f9b6a8aea9d09db9c.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Entertainment, Information, News, Talk" tipo="radio",Difusora AM 1030
+http://stm.audio.hdmidia.srv.br:7026/;
+#EXTINF:-1 tvg-id="difusora-fm-101-9" tvg-name="Difusora FM 101.9" tvg-logo="https://static-media.streema.com/media/cache/6a/a1/6aa124273cd7d72bb5cceb9413f82096.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Entertainment, Information, News, Sports" tipo="radio",Difusora FM 101.9
+https://8545.brasilstream.com.br/stream
+#EXTINF:-1 tvg-id="digital-fm" tvg-name="Digital FM" tvg-logo="https://static-media.streema.com/media/cache/af/51/af518f7ed90caa3855e03915a830820e.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, Information, News, Pop" tipo="radio",Digital FM
+https://8058.brasilstream.com.br/stream
+#EXTINF:-1 tvg-id="estacao-93-fm" tvg-name="Estação 93 FM" tvg-logo="https://static-media.streema.com/media/cache/c2/3e/c23e45a9e7a11d5cb8a82c376d293a4c.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Community, Entertainment, News, Talk" tipo="radio",Estação 93 FM
+http://s02.svrdedicado.org:7160/;
+#EXTINF:-1 tvg-id="fm-dom-bosco" tvg-name="FM Dom Bosco" tvg-logo="https://static-media.streema.com/media/cache/20/9f/209f7758942b9801c5683c7df8831908.jpg" group-title="Cultura e educação" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Culture, Education, Information, Religious" tipo="radio",FM Dom Bosco
+https://radio.saopaulo01.com.br:10858/stream
+#EXTINF:-1 tvg-id="fm-imperial" tvg-name="FM Imperial" tvg-logo="https://static-media.streema.com/media/cache/ba/2d/ba2dc9bc66ea89576bc78e3366517056.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, News, Pop, Sertanejo" tipo="radio",FM Imperial
+https://cast.radiograma.com.br:8005/fmimperial
+#EXTINF:-1 tvg-id="fm-liberdade" tvg-name="FM Liberdade" tvg-logo="https://static-media.streema.com/media/cache/c1/d7/c1d7c80906bd8c53de0e470d45766c50.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, Entertainment, News, Sertanejo" tipo="radio",FM Liberdade
+https://8148.brasilstream.com.br/stream
+#EXTINF:-1 tvg-id="grande-vale-fm" tvg-name="Grande Vale FM" tvg-logo="https://static-media.streema.com/media/cache/70/56/70563f794f0533972e5987627adf86ea.png" group-title="Música" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, Hits, Information, Variety" tipo="radio",Grande Vale FM
+http://sonicpanel.oficialserver.com:9938/stream/;
+#EXTINF:-1 tvg-id="hertz-fm-96-5" tvg-name="Hertz FM 96.5" tvg-logo="https://static-media.streema.com/media/cache/d5/5d/d55d79af249a95c27e8b694837d889ba.jpg" group-title="Música" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Folk, Information, News, Talk" tipo="radio",Hertz FM 96.5
+http://stm.audio.hdmidia.srv.br:7016/;
+#EXTINF:-1 tvg-id="imperial-fm-104-5" tvg-name="Imperial FM 104.5" tvg-logo="https://static-media.streema.com/media/cache/3e/c6/3ec67a3501d551ed32c7d92484dd74d3.png" group-title="Cultura e educação" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Culture, Entertainment, Information, Variety" tipo="radio",Imperial FM 104.5
+https://stream.imperial.fm.br/hls/imperial.m3u8
+#EXTINF:-1 tvg-id="interativa-fm" tvg-name="Interativa FM" tvg-logo="https://static-media.streema.com/media/cache/3c/df/3cdf0e65db13dae966e339b8641146f4.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, Entertainment, Information" tipo="radio",Interativa FM
+https://radio.saopaulo01.com.br:8346/stream
+#EXTINF:-1 tvg-id="itapema-fm" tvg-name="Itapema FM" tvg-logo="https://static-media.streema.com/media/cache/61/09/6109439dbc89915c7bc781cc892ca84c.png" group-title="Música" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, Hits, Information" tipo="radio",Itapema FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/ITA_FLOAAC.aac
+#EXTINF:-1 tvg-id="jangadeiro-fm" tvg-name="Jangadeiro FM" tvg-logo="https://static-media.streema.com/media/cache/d5/19/d5198f25d7a6bb8568678d5827205210.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Community, Entertainment, News, Talk" tipo="radio",Jangadeiro FM
+https://stream.zeno.fm/xuh02vfzurhvv
+#EXTINF:-1 tvg-id="jovem-pan-news-fortaleza" tvg-name="Jovem Pan News Fortaleza" tvg-logo="https://static-media.streema.com/media/cache/93/4c/934cf509dcacadf05f3385799c2e3e10.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Entertainment, Information, News, Portuguese" tipo="radio",Jovem Pan News Fortaleza
+https://streaming.livespanel.com:9290/stream
+#EXTINF:-1 tvg-id="mix-fm-porto-alegre" tvg-name="Mix FM Porto Alegre" tvg-logo="https://static-media.streema.com/media/cache/b2/a4/b2a4fd8cdb0d120ecaf0fd1826a56ec9.png" group-title="Música" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Dance, Hits, News, Variety" tipo="radio",Mix FM Porto Alegre
+https://playerservices.streamtheworld.com/api/livestream-redirect/MIXFM_POAAAC.aac
+#EXTINF:-1 tvg-id="music-fm" tvg-name="Music FM" tvg-logo="https://static-media.streema.com/media/cache/74/c2/74c2c2e64641a9c3afba2367ea244143.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, News, Sertanejo" tipo="radio",Music FM
+http://cast4.audiostream.com.br:8006/live
+#EXTINF:-1 tvg-id="planalto-fm" tvg-name="Planalto FM" tvg-logo="https://static-media.streema.com/media/cache/86/a3/86a3f977ef06be5bd3d248e46cabb850.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, News, Sports" tipo="radio",Planalto FM
+https://r18.ciclano.io/proxy/rdplanaltofm/stream/;
+#EXTINF:-1 tvg-id="polo-fm" tvg-name="Polo FM" tvg-logo="https://static-media.streema.com/media/cache/51/34/51343e5de5526cf5bfb9b2d435776f5d.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, Information, News, Pop" tipo="radio",Polo FM
+http://stm1.stmsrv.com:8322/;
+#EXTINF:-1 tvg-id="radio-bandeirantes-porto-alegre" tvg-name="Radio Bandeirantes Porto Alegre" tvg-logo="https://static-media.streema.com/media/cache/fd/5f/fd5f2343b27104f48a36d37d36f76ad7.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Information, News, Sports, Talk" tipo="radio",Radio Bandeirantes Porto Alegre
+https://playerservices.streamtheworld.com/api/livestream-redirect/RB_POAAAC.aac
+#EXTINF:-1 tvg-id="radio-cabo-branco-fm" tvg-name="Radio Cabo Branco FM" tvg-logo="https://static-media.streema.com/media/cache/23/f8/23f80b09cc9156e13369af310c7b1edb.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Adult Contemporary, Brazilian, News, Variety" tipo="radio",Radio Cabo Branco FM
+https://servidor20.brlogic.com:7086/live
+#EXTINF:-1 tvg-id="radio-caicara" tvg-name="Radio Caiçara" tvg-logo="https://static-media.streema.com/media/cache/43/16/4316a3058409aa909b0d944eaf1acd33.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, Entertainment, Information" tipo="radio",Radio Caiçara
+https://cast4.audiostream.com.br:2654/mp3
+#EXTINF:-1 tvg-id="radio-gazeta" tvg-name="Radio Gazeta" tvg-logo="https://static-media.streema.com/media/cache/c2/c7/c2c72a3c26cdaa97702a41cadbba855d.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, Information, News, Sports" tipo="radio",Radio Gazeta
+https://hts03.brascast.com:7106/live
+#EXTINF:-1 tvg-id="radio-grenal" tvg-name="Radio Grenal" tvg-logo="https://static-media.streema.com/media/cache/69/ae/69ae28db94a5f2ac4723848dfcf3a396.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, Information, News, Sports" tipo="radio",Radio Grenal
+https://grenal.audiostream.com.br:20000/aac
+#EXTINF:-1 tvg-id="radio-independente" tvg-name="Radio Independente" tvg-logo="https://static-media.streema.com/media/cache/67/9b/679bb9d219f8399916bd129b53910caa.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, Information, News, Talk" tipo="radio",Radio Independente
+https://8563.brasilstream.com.br/stream
+#EXTINF:-1 tvg-id="radio-juazeiro" tvg-name="Radio Juazeiro" tvg-logo="https://static-media.streema.com/media/cache/08/99/089912987b225823bc8246c54cee7dfd.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, News, Talk" tipo="radio",Radio Juazeiro
+http://sv13.hdradios.net:6870/;
+#EXTINF:-1 tvg-id="radio-nova-am" tvg-name="Radio Nova AM" tvg-logo="https://static-media.streema.com/media/cache/50/54/505400888f701261fb69119d1d3fd507.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Community, Entertainment, News, Talk" tipo="radio",Radio Nova AM
+https://stream.enetbras.com.br:7227/live/;
+#EXTINF:-1 tvg-id="recife-fm" tvg-name="Recife FM" tvg-logo="https://static-media.streema.com/media/cache/3c/84/3c840ba30cfcb15206f03d7bce47839e.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="News, Portuguese, Variety" tipo="radio",Recife FM
+http://zoeweb.net:8046/stream/;
+#EXTINF:-1 tvg-id="rede-liberal-fm" tvg-name="Rede Liberal FM" tvg-logo="https://static-media.streema.com/media/cache/26/60/2660393b098733bb8032a98bc2135814.png" group-title="Música" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Entertainment, Hits, Information" tipo="radio",Rede Liberal FM
+http://177.105.192.70:9750/liberalfm.mp3/;
+#EXTINF:-1 tvg-id="rede-somzoom-fortaleza" tvg-name="Rede Somzoom Fortaleza" tvg-logo="https://static-media.streema.com/media/cache/d8/95/d895d4cbed8ffdc47d99ae7d49592941.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, News, Sertanejo, Talk" tipo="radio",Rede Somzoom Fortaleza
+http://str.7br.com.br:8060/stream
+#EXTINF:-1 tvg-id="radio-so-mpb" tvg-name="Ràdio Só MPB" tvg-logo="https://static-media.streema.com/media/cache/55/ee/55eeb95f59de31605063a1c3e1c8a5a3.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Adult, Brazilian, Information, Latin" tipo="radio",Ràdio Só MPB
+https://stream.zeno.fm/usu7z599qs8uv
+#EXTINF:-1 tvg-id="radio-3-colinas-fm-95-7" tvg-name="Rádio 3 Colinas FM 95.7" tvg-logo="https://static-media.streema.com/media/cache/65/c6/65c65ed26e63b2c4cfca6c2ecfc057d1.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, Information, News, Talk" tipo="radio",Rádio 3 Colinas FM 95.7
+http://stm35.srvstm.com:6810/;
+#EXTINF:-1 tvg-id="radio-88-fm" tvg-name="Rádio 88 FM" tvg-logo="https://static-media.streema.com/media/cache/08/91/08919e02deef4522b2be56bd20f9f305.jpg" group-title="Religiosos" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Christian, Entertainment, Gospel, Information" tipo="radio",Rádio 88 FM
+http://stm39.srvstm.com:9776/;
+#EXTINF:-1 tvg-id="radio-antena-1-belo-horizonte" tvg-name="Rádio Antena 1 Belo Horizonte" tvg-logo="https://static-media.streema.com/media/cache/e5/7f/e57fc1cd5d2f4de1b71bd51c8a375124.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, Information, Pop, Top 40" tipo="radio",Rádio Antena 1 Belo Horizonte
+https://antenaone.crossradio.com.br/index.html/;
+#EXTINF:-1 tvg-id="radio-antena-1-porto-alegre" tvg-name="Rádio Antena 1 Porto Alegre" tvg-logo="https://static-media.streema.com/media/cache/d0/b5/d0b5e8ed18b03cfeeb255edbab7b95fb.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, Entertainment, News, Portuguese" tipo="radio",Rádio Antena 1 Porto Alegre
+https://antenaone.crossradio.com.br/stream/1/;
+#EXTINF:-1 tvg-id="radio-aranas-fm" tvg-name="Rádio Aranãs FM" tvg-logo="https://static-media.streema.com/media/cache/c4/77/c4773f68afc90dfd005c921e62d84a0e.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, News" tipo="radio",Rádio Aranãs FM
+https://virtues.live/stream/aranasfm
+#EXTINF:-1 tvg-id="radio-brasil-central-am" tvg-name="Rádio Brasil Central AM" tvg-logo="https://static-media.streema.com/media/cache/c8/c3/c8c31d01f72a44d7efcc4421a862a6bc.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="News, Religious, Sports" tipo="radio",Rádio Brasil Central AM
+https://radios.plus/rbc1
+#EXTINF:-1 tvg-id="radio-campeira-fm" tvg-name="Rádio Campeira FM" tvg-logo="https://static-media.streema.com/media/cache/f0/fc/f0fce5667f52cfc915f48942672905d2.jpg" group-title="Cultura e educação" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Community, Culture, Entertainment, News" tipo="radio",Rádio Campeira FM
+https://servidor34-3.brlogic.com:8164/live
+#EXTINF:-1 tvg-id="radio-capital" tvg-name="Rádio Capital" tvg-logo="https://static-media.streema.com/media/cache/ee/8c/ee8c0b8e8e0d49607272c4f2941a6f74.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, Information, News, Sports" tipo="radio",Rádio Capital
+https://streaming.inweb.com.br/capital
+#EXTINF:-1 tvg-id="radio-caxias" tvg-name="Rádio Caxias" tvg-logo="https://static-media.streema.com/media/cache/96/ce/96ce2c9d34767537d331925c57d0862a.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, News, Sports, Talk" tipo="radio",Rádio Caxias
+https://stream.radiocaxias.com.br/listen/radiocaxias/radio.aac
+#EXTINF:-1 tvg-id="radio-cidade-100-1" tvg-name="Rádio Cidade 100.1" tvg-logo="https://static-media.streema.com/media/cache/23/39/23396911ae7ed00d7b2598cf35913b8a.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="News, Pop, Top 40" tipo="radio",Rádio Cidade 100.1
+https://wz1.dnip.com.br/cidadefmjf/cidadefmjf.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="radio-cidade-860-am" tvg-name="Rádio Cidade 860 AM" tvg-logo="https://static-media.streema.com/media/cache/36/78/367828363a103f94b1aab075f2a445f4.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, Information, News, Pop" tipo="radio",Rádio Cidade 860 AM
+https://streaming.livespanel.com:8860/stream
+#EXTINF:-1 tvg-id="radio-cidade-sol" tvg-name="Rádio Cidade Sol" tvg-logo="https://static-media.streema.com/media/cache/e9/b0/e9b08c8de569e93d24c9b64d51e54b6f.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, Entertainment, News, Sports" tipo="radio",Rádio Cidade Sol
+https://9270.brasilstream.com.br/stream
+#EXTINF:-1 tvg-id="radio-clube" tvg-name="Rádio Clube" tvg-logo="https://static-media.streema.com/media/cache/57/21/57214734d923b79f422c729743e333e2.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, Information, News, Religious" tipo="radio",Rádio Clube
+http://stm1.voxplayer.com.br:7086/;
+#EXTINF:-1 tvg-id="radio-clube-98" tvg-name="Rádio Clube 98" tvg-logo="https://static-media.streema.com/media/cache/6e/f3/6ef39ae21b298e58f1128dd3a3172653.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="News, Sports, Talk" tipo="radio",Rádio Clube 98
+http://streaming.privatedns.com.br:8003/stream?type=.mp3
+#EXTINF:-1 tvg-id="radio-clube-98-3-fm" tvg-name="Rádio Clube 98.3 FM" tvg-logo="https://static-media.streema.com/media/cache/45/7a/457a8d493ddf097b9f180f55033895db.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, News, Talk" tipo="radio",Rádio Clube 98.3 FM
+https://stm01.virtualcast.com.br:8296/clubelages
+#EXTINF:-1 tvg-id="radio-clube-de-canoinhas" tvg-name="Rádio Clube de Canoinhas" tvg-logo="https://static-media.streema.com/media/cache/eb/09/eb09fcb98bb1d6ac58a096268c3be657.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, Information, News, Portuguese" tipo="radio",Rádio Clube de Canoinhas
+https://cast.youngtech.radio.br:8370/radio
+#EXTINF:-1 tvg-id="radio-clube-recife" tvg-name="Rádio Clube Recife" tvg-logo="https://static-media.streema.com/media/cache/54/8f/548f83ce9cda023ff4ec20da178331d7.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Entertainment, News, Sports, Talk" tipo="radio",Rádio Clube Recife
+http://radio.saopaulo01.com.br:8018/stream/;
+#EXTINF:-1 tvg-id="radio-continental-fm" tvg-name="Rádio Continental FM" tvg-logo="https://static-media.streema.com/media/cache/d8/c1/d8c155d8e9bb0155d9d27ca3ebf84a05.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, News, Pop, Talk" tipo="radio",Rádio Continental FM
+https://cast3.my-control-panel.com/proxy/rede/mp3
+#EXTINF:-1 tvg-id="radio-cultura-de-castelo" tvg-name="Rádio Cultura de Castelo" tvg-logo="https://static-media.streema.com/media/cache/04/e8/04e84dbb30c46cd319af2ca8c1ac6c8c.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Community, Entertainment, News, Talk" tipo="radio",Rádio Cultura de Castelo
+https://wz7.servidoresbrasil.com:8118/castelo32k
+#EXTINF:-1 tvg-id="radio-difusora-cajazeiras" tvg-name="Rádio Difusora Cajazeiras" tvg-logo="https://static-media.streema.com/media/cache/63/00/6300fbe7f5aeb4da304e61dbc7dcce55.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="News, Sertanejo, Talk" tipo="radio",Rádio Difusora Cajazeiras
+https://paineldj.com.br:20211/live
+#EXTINF:-1 tvg-id="radio-gazeta-94-1-fm" tvg-name="Rádio Gazeta 94.1 FM" tvg-logo="https://static-media.streema.com/media/cache/3a/33/3a33e19a38d4a286b6f0065c049af6c7.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, News, Pop, Talk" tipo="radio",Rádio Gazeta 94.1 FM
+https://a.cdni.live/gztfm941/gztfm941/playlist.m3u8
+#EXTINF:-1 tvg-id="radio-gaucha-zona-sul" tvg-name="Rádio Gaúcha Zona Sul" tvg-logo="https://static-media.streema.com/media/cache/0d/c4/0dc48cb67464b947659182e394f4b31c.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="News, Sports" tipo="radio",Rádio Gaúcha Zona Sul
+https://1152747t.ha.azioncdn.net/primary/gau_zs.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="radio-grande-rio-am" tvg-name="Rádio Grande Rio AM" tvg-logo="https://static-media.streema.com/media/cache/82/31/8231cb8878044b85e07ff8b695401d81.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Information, News, Sports, Talk" tipo="radio",Rádio Grande Rio AM
+https://streaming.livespanel.com:20860/granderioam
+#EXTINF:-1 tvg-id="radio-guaiba" tvg-name="Rádio Guaíba" tvg-logo="https://static-media.streema.com/media/cache/81/b0/81b07ebf49adc493666fd0b1b7fbca97.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Entertainment, Information, News, Talk" tipo="radio",Rádio Guaíba
+http://radio.saopaulo01.com.br:8870/stream
+#EXTINF:-1 tvg-id="radio-inconfidencia-am" tvg-name="Rádio Inconfidência AM" tvg-logo="https://static-media.streema.com/media/cache/fc/b7/fcb771be14336ce84a6f24ba7644859a.png" group-title="Música" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, Hits, News, Talk" tipo="radio",Rádio Inconfidência AM
+https://ssl.zoeweb.net/proxy/inconfidencia2?mp=/stream
+#EXTINF:-1 tvg-id="radio-inconfidencia-fm" tvg-name="Rádio Inconfidência FM" tvg-logo="https://static-media.streema.com/media/cache/74/da/74da806e1539ff358eb50e66bfd1a8fa.png" group-title="Cultura e educação" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Culture, Entertainment, News, Sports" tipo="radio",Rádio Inconfidência FM
+http://zoeweb.net:8101/stream
+#EXTINF:-1 tvg-id="radio-jangadeiro-bandnews" tvg-name="Rádio Jangadeiro BandNews" tvg-logo="https://static-media.streema.com/media/cache/36/66/3666dd7c1d5167a0091e4db1fe103ffa.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, News, Portuguese, Talk" tipo="radio",Rádio Jangadeiro BandNews
+https://stream.zeno.fm/3th08y1d0rhvv
+#EXTINF:-1 tvg-id="radio-jbfm" tvg-name="Rádio JBFM" tvg-logo="https://static-media.streema.com/media/cache/87/05/87055c8726ddd29218e7d012dd1e1fdd.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Adult Contemporary, News, Pop, Portuguese" tipo="radio",Rádio JBFM
+https://playerservices.streamtheworld.com/api/livestream-redirect/JBFM.mp3?dist=streema
+#EXTINF:-1 tvg-id="radio-lideranca" tvg-name="Rádio Liderança" tvg-logo="https://static-media.streema.com/media/cache/ef/a2/efa2bd09c733c30583c979e6c32e6a96.jpg" group-title="Música" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, Hits, News, Sertanejo" tipo="radio",Rádio Liderança
+https://webradio.amsolution.com.br/radio/8320/lideranca
+#EXTINF:-1 tvg-id="radio-manchete" tvg-name="Rádio Manchete" tvg-logo="https://static-media.streema.com/media/cache/0c/39/0c3994db5167ffdaf44fd69361df7bd8.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, News, Pop, Talk" tipo="radio",Rádio Manchete
+https://8410.brasilstream.com.br/stream
+#EXTINF:-1 tvg-id="radio-marano-fm" tvg-name="Rádio Marano FM" tvg-logo="https://static-media.streema.com/media/cache/0f/83/0f83470d6f3fba3174c61e0c7ce4a186.jpg" group-title="Música" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, Hits, News, Pop" tipo="radio",Rádio Marano FM
+https://streaming.livespanel.com:21023/maranofm
+#EXTINF:-1 tvg-id="radio-meio-norte-fm" tvg-name="Rádio Meio Norte FM" tvg-logo="https://static-media.streema.com/media/cache/c2/c4/c2c4f049c5b1e77b7802f2a2aee6a3b1.jpg" group-title="Música" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, Hits, News, Talk" tipo="radio",Rádio Meio Norte FM
+https://webradio.amsolution.com.br:8280/meionorte
+#EXTINF:-1 tvg-id="radio-menina-bc" tvg-name="Rádio Menina BC" tvg-logo="https://static-media.streema.com/media/cache/88/31/88313c0077934974a70bc20e5859f1ef.png" group-title="Música" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Latin, News, Pop" tipo="radio",Rádio Menina BC
+https://painel.sintonizar.tv.br/stream/meninacam
+#EXTINF:-1 tvg-id="radio-mirante-am" tvg-name="Rádio Mirante AM" tvg-logo="https://static-media.streema.com/media/cache/9b/b9/9bb939e1e0b11c76fe897cbae311bbf1.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="News, Variety" tipo="radio",Rádio Mirante AM
+https://cdn.live.br1.jmvstream.com/w/LVW-16705/LVW16705_KlTdtt3p0x/playlist.m3u8
+#EXTINF:-1 tvg-id="radio-montes-claros-98-9-fm" tvg-name="Rádio Montes Claros 98,9 FM" tvg-logo="https://static-media.streema.com/media/cache/7d/20/7d20626f1590dccff593bd1bdbc8eaa3.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="News, Portuguese, Talk, Weather" tipo="radio",Rádio Montes Claros 98,9 FM
+https://str1.streamhostpg.com.br:8046/stream
+#EXTINF:-1 tvg-id="radio-noroeste" tvg-name="Rádio Noroeste" tvg-logo="https://static-media.streema.com/media/cache/ae/bf/aebfdc746a8d0abaeb91e64ace1b369d.jpg" group-title="Cultura e educação" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Education, Information, Sports" tipo="radio",Rádio Noroeste
+http://paineldj5.com.br:12222/stream/;
+#EXTINF:-1 tvg-id="radio-oeste-capital" tvg-name="Rádio Oeste Capital" tvg-logo="https://static-media.streema.com/media/cache/58/23/58231e5575796c180393d17a837d6c50.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Community, Entertainment, News, Talk" tipo="radio",Rádio Oeste Capital
+https://icecast.loopert.com/184
+#EXTINF:-1 tvg-id="radio-pampa" tvg-name="Rádio Pampa" tvg-logo="https://static-media.streema.com/media/cache/0b/37/0b37959aa9a0c2d994a36a9b7a4ca388.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Entertainment, Information, News, Politics" tipo="radio",Rádio Pampa
+https://cast4.audiostream.com.br:2653/mp3
+#EXTINF:-1 tvg-id="radio-sociedade" tvg-name="Rádio Sociedade" tvg-logo="https://static-media.streema.com/media/cache/17/80/1780c06af0df890c6c4976734b7fd192.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, News, Sports, Talk" tipo="radio",Rádio Sociedade
+https://radio01.zas.media:8022/stream
+#EXTINF:-1 tvg-id="radio-sociedade-news" tvg-name="Rádio Sociedade News" tvg-logo="https://static-media.streema.com/media/cache/9f/9e/9f9e6f769b89d90ae0f43ddb8ee28c53.jpg" group-title="Música" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, Hits, Pop, Rock" tipo="radio",Rádio Sociedade News
+https://virtues.live:8288/stream
+#EXTINF:-1 tvg-id="radio-spaco-fm" tvg-name="Rádio Spaço FM" tvg-logo="https://static-media.streema.com/media/cache/1c/c1/1cc19ce0ae9fc2ae639d88c7b4d20ef6.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Community, Entertainment, News, Talk" tipo="radio",Rádio Spaço FM
+https://painel.sintonizar.tv.br/stream/spacoaudio
+#EXTINF:-1 tvg-id="radio-subae" tvg-name="Rádio Subaé" tvg-logo="https://static-media.streema.com/media/cache/9c/00/9c006c131bf9fdef2d4f0e627bd0e114.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="News, World" tipo="radio",Rádio Subaé
+http://cast.radiu.live:9992/;
+#EXTINF:-1 tvg-id="radio-sucesso" tvg-name="Rádio Sucesso" tvg-logo="https://static-media.streema.com/media/cache/8e/fd/8efd3eaeeeefb565e6dd0ee79edf4e32.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, Information, News, Talk" tipo="radio",Rádio Sucesso
+http://cast61.sitehosting.com.br:8446/live
+#EXTINF:-1 tvg-id="radio-tempo-fm" tvg-name="Rádio Tempo FM" tvg-logo="https://static-media.streema.com/media/cache/fe/15/fe1591c58f5b4f440f0e2651fd288c43.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Adult Contemporary, News, Pop" tipo="radio",Rádio Tempo FM
+https://radio.webfrequencia.com.br:8110/aac
+#EXTINF:-1 tvg-id="radio-tropical-103-7-fm" tvg-name="Rádio Tropical 103.7 FM" tvg-logo="https://static-media.streema.com/media/cache/34/29/34295dd5e07c165a63c1bbf3d3e8bada.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="College, Entertainment, Information, Portuguese" tipo="radio",Rádio Tropical 103.7 FM
+https://ice.fabricahost.com.br/radiotropicalvix
+#EXTINF:-1 tvg-id="radio-tupanci" tvg-name="Rádio Tupanci" tvg-logo="https://static-media.streema.com/media/cache/54/77/54777183b0bc947fa170c4e8a0710381.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Community, Entertainment, News, Talk" tipo="radio",Rádio Tupanci
+http://suaradio2.dyndns.ws:10024/stream
+#EXTINF:-1 tvg-id="radio-vale-99-9-fm" tvg-name="Rádio Vale 99.9 FM" tvg-logo="https://static-media.streema.com/media/cache/86/27/86276bd485599ab1a7a7c6e75acfd656.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="News, Talk" tipo="radio",Rádio Vale 99.9 FM
+https://webradio.amsolution.com.br/radio/8340/vale99
+#EXTINF:-1 tvg-id="radio-viola-caipira" tvg-name="Rádio Viola Caipira" tvg-logo="https://static-media.streema.com/media/cache/f9/c3/f9c34156c81a9d22b0ee3576f0e7152d.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, Information" tipo="radio",Rádio Viola Caipira
+https://hts03.brascast.com:8544/live
+#EXTINF:-1 tvg-id="radio-viva" tvg-name="Rádio Viva" tvg-logo="https://static-media.streema.com/media/cache/89/ab/89abcfb7e62523d7d0fad4d2e2ec29a5.png" group-title="Música" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, Hits, Information, Sertanejo" tipo="radio",Rádio Viva
+https://8547.brasilstream.com.br/stream
+#EXTINF:-1 tvg-id="radio-vicosa-95-fm" tvg-name="Rádio Viçosa 95 FM" tvg-logo="https://static-media.streema.com/media/cache/9c/99/9c99466c0f6cc894e7644d14105538a6.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, News, Pop, Talk" tipo="radio",Rádio Viçosa 95 FM
+http://stm1.streamproarte.com.br:7494/;
+#EXTINF:-1 tvg-id="saudade-fm" tvg-name="Saudade FM" tvg-logo="https://static-media.streema.com/media/cache/b1/ec/b1ec03530bb05efe5cde42155dbd75bb.png" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Adult, Adult Contemporary, Brazilian, Information" tipo="radio",Saudade FM
+https://stream.cadena.com.br/saudadefm-santossp?dist=streema
+#EXTINF:-1 tvg-id="tmc-parana" tvg-name="TMC Paraná" tvg-logo="https://static-media.streema.com/media/cache/f2/56/f2563b1c8f8d65482dc3335c9d9bc003.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, Information, News, Sports" tipo="radio",TMC Paraná
+https://playerservices.streamtheworld.com/api/livestream-redirect/RT_CWB.mp3
+#EXTINF:-1 tvg-id="tmc-rio-de-janeiro" tvg-name="TMC Rio de Janeiro" tvg-logo="https://static-media.streema.com/media/cache/a8/5b/a85bd5c8132964c07090d9c35480358e.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Adult Contemporary, News, Pop, Talk" tipo="radio",TMC Rio de Janeiro
+https://playerservices.streamtheworld.com/api/livestream-redirect/RT_RJ.mp3
+#EXTINF:-1 tvg-id="vila-real-fm" tvg-name="Vila Real FM" tvg-logo="https://static-media.streema.com/media/cache/0b/45/0b45380a6bde51141c64576f1c99fbc1.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-streema" portal="Streema" grupo-original="Brazilian, News, Pop, Sertanejo" tipo="radio",Vila Real FM
+https://wz5.dnip.com.br/vilarealfmhd/vilarealfmhd.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="africa-news" tvg-name="AFRICA NEWS" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1NsZC-Fea-2PhFRrugKlW3yYVhS7pDCdg0xjvbji6oMo_4f_0KhMQx44-f7R4VfJcQTtDJ_mheGfoTDIoJuKsKv0M95d9FLzhyNDeYlxvwm-dEFzAk_wUJZ3ojIiyyp05AXivPhEgYlTLGrlaxT2aNVPYA2fAjT6_JVZ9kjNqwqCEsOIpJ-nXpJ23xcI/s72-w200-h100-c/AFRICA%20NEWS.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-olhosnatv" portal="Olhos na TV" grupo-original="Notícias do Mundo" tipo="portal",AFRICA NEWS
+https://www.olhosnatv.com.br/2018/04/africa-news.html
+#EXTINF:-1 tvg-id="cbs-news" tvg-name="CBS NEWS" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgs7iBEjCKEm9xvKDdY7Ao6ZsHXBjj6kl1OsYjOUS2DR_bS9s5PcAlG_YKLE8YUmTvAbw_eNaoDPs29c0K5Ml_vMt1C2tAjJNN1O44dMti_WzPgGAol5lCrA_QqRCNhzEvA0Lzz952PS8JxXIW3ffbiB990zhpB3CHWEcADWi4NWsfKl7AeCTjDtQq0/s320/CBS%20NEWS.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-olhosnatv" portal="Olhos na TV" grupo-original="Notícias do Mundo" tipo="portal",CBS NEWS
+https://www.olhosnatv.com.br/2018/05/cbs-news.html
+#EXTINF:-1 tvg-id="euronews-espanhol" tvg-name="EURONEWS (Espanhol)" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiP7H8YnlUfFD7u0stKg3rEf4FsJ89TBhg0Od7-P60FQDbEJNv39yWlbMCi8h6M9j_pw5Q58OybEB9a3ue53iOAQG06FhR8QUmpy8fGFohzElZqvHdGA2ipp_Ay9ZqZc85LJtj1SVGfayHeVmVQ6I5HJLGX3fTyerRbGqTnz-HELEXG_63usbcwngX5ccY/s72-w200-h100-c/EURONEWS.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-olhosnatv" portal="Olhos na TV" grupo-original="Notícias do Mundo" tipo="portal",EURONEWS (Espanhol)
+https://www.olhosnatv.com.br/2018/05/euronews-espanhol.html
+#EXTINF:-1 tvg-id="euronews-ingles" tvg-name="EURONEWS (Inglês)" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiP7H8YnlUfFD7u0stKg3rEf4FsJ89TBhg0Od7-P60FQDbEJNv39yWlbMCi8h6M9j_pw5Q58OybEB9a3ue53iOAQG06FhR8QUmpy8fGFohzElZqvHdGA2ipp_Ay9ZqZc85LJtj1SVGfayHeVmVQ6I5HJLGX3fTyerRbGqTnz-HELEXG_63usbcwngX5ccY/s72-w200-h100-c/EURONEWS.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-olhosnatv" portal="Olhos na TV" grupo-original="Notícias do Mundo" tipo="portal",EURONEWS (Inglês)
+https://www.olhosnatv.com.br/2018/05/euronews-ingles.html
+#EXTINF:-1 tvg-id="france-24-espanhol" tvg-name="FRANCE 24 (Espanhol)" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhNczqavlll8kKPxa6xHdxnMmPBOv5ZGt7sIpkrrpfaltKXn9eb12i1imGOhO-WXrqlrkMq1bGXdM6yq8Rd8WDgg3-mGlpMq7pMZubGe4gWy1zFdKb_ZlKph904cL2SBW5ZnhffIFLLJ9_a5pTdiYDArdLe7f46NCj1oxP8RyTxiPn8Ex3fPFXU0rE5/s72-w200-h100-c/FRANCE%2024.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-olhosnatv" portal="Olhos na TV" grupo-original="Notícias do Mundo" tipo="portal",FRANCE 24 (Espanhol)
+https://www.olhosnatv.com.br/2018/04/france-24-espanhol.html
+#EXTINF:-1 tvg-id="france-24-ingles" tvg-name="FRANCE 24 (Inglês)" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhNczqavlll8kKPxa6xHdxnMmPBOv5ZGt7sIpkrrpfaltKXn9eb12i1imGOhO-WXrqlrkMq1bGXdM6yq8Rd8WDgg3-mGlpMq7pMZubGe4gWy1zFdKb_ZlKph904cL2SBW5ZnhffIFLLJ9_a5pTdiYDArdLe7f46NCj1oxP8RyTxiPn8Ex3fPFXU0rE5/s72-w200-h100-c/FRANCE%2024.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-olhosnatv" portal="Olhos na TV" grupo-original="Notícias do Mundo" tipo="portal",FRANCE 24 (Inglês)
+https://www.olhosnatv.com.br/2018/05/france-24-ingles.html
+#EXTINF:-1 tvg-id="nbc-news" tvg-name="NBC NEWS" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg6iWFw2Y63H4gr5eXy4LaCntPD5_eTK7h49ARvibVbwNEvuYvtQclUxcJKICZKryOacmNGYpfs8BcPWDw6PWWW5sAU8tp9GB6-d9y79QZK6nGmYjzhN2GW6WaOhH_VycxymJDoQMIbt9LxSohmm_kJcyu6ZQpU4K01goICuyl4IAfPRTZ1gDXz2zMYagw/s72-w200-h100-c/NBC%20NEWS.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-olhosnatv" portal="Olhos na TV" grupo-original="Notícias do Mundo" tipo="portal",NBC NEWS
+https://www.olhosnatv.com.br/2018/05/nbc-news.html
+#EXTINF:-1 tvg-id="sky-news" tvg-name="SKY NEWS" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4lcKtwWbA2pqz0Rv6JToz2LI1HmFeb956yUxjoEf8gA9bXc9Wle_zmKsRyLYkhmnwgcr6xnuwb4XZiltxz6Zu7DPVGHNxeazz3B1qBY-3RbtkoP19vCxES9vYDXFaq8y21U8MadKoFMNZ82heud_Cj2FcqtMSIJ2AfDdcsgk_a1yLitHKXro0zUFj/s72-w200-h100-c/SKY%20NEWS.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-olhosnatv" portal="Olhos na TV" grupo-original="Notícias do Mundo" tipo="portal",SKY NEWS
+https://www.olhosnatv.com.br/2018/05/sky-news.html
+#EXTINF:-1 tvg-id="tn-todo-noticias" tvg-name="TN - TODO NOTICIAS" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfsnebaENCJu75ah9Gv4ZS3epONkXizll1nz4m2L299GMpc09w9qw6k9nm368lpPu0YMHpMrF4TNiw14hB5-Y_ex8o3gAH4Zq54PGu_vRUrXTD2hSHaqd3PfOARqABx8XjvOq3nZtcpDcbiurvt3Vh_FdwrSHVqCwOizAFr0l95rv8Wf3Tc_FeYKH8/s72-w200-h100-c/TODO%20NOTICIAS.jpg" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-olhosnatv" portal="Olhos na TV" grupo-original="Notícias do Mundo" tipo="portal",TN - TODO NOTICIAS
+https://www.olhosnatv.com.br/2018/04/tn-todo-noticias.html
+#EXTINF:-1 tvg-id="adesso-tv" tvg-name="Adesso Tv" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/59113e5d8158d08327897fe8cd93394b.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",Adesso Tv
+https://www.cxtv.com.br/tv-ao-vivo/adesso-tv
+#EXTINF:-1 tvg-id="agro-mais" tvg-name="Agro Mais" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/1334cc9d017c352142a824679947cb40.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Agronegócio" tipo="portal",Agro Mais
+https://www.cxtv.com.br/tv-ao-vivo/agro-mais
+#EXTINF:-1 tvg-id="alpha-channel-tv" tvg-name="Alpha Channel TV" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/aa2ca6283eaf1e60a7b55f962120b934.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",Alpha Channel TV
+https://www.cxtv.com.br/tv-ao-vivo/alpha-channel-tv-alphaville
+#EXTINF:-1 tvg-id="araruna-tv" tvg-name="Araruna TV" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/4d13eceb47629ad52c5517a5cbd9c57c.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",Araruna TV
+https://www.cxtv.com.br/tv-ao-vivo/araruna-tv
+#EXTINF:-1 tvg-id="baiana-tv" tvg-name="Baiana TV" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/dd705388a49771ffb3b374c1f2e95274.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Música" tipo="portal",Baiana TV
+https://www.cxtv.com.br/tv-ao-vivo/baiana-tv
+#EXTINF:-1 tvg-id="band-bahia" tvg-name="Band Bahia" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/a12447e64632818868afe517cb8f8199.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",Band Bahia
+https://www.cxtv.com.br/tv-ao-vivo/band-bahia
+#EXTINF:-1 tvg-id="band-ceara" tvg-name="Band Ceará" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/4990ecc3ee62d0cbacb65ee14074dba4.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",Band Ceará
+https://www.cxtv.com.br/tv-ao-vivo/nordestv-band-ce
+#EXTINF:-1 tvg-id="band-parana" tvg-name="Band Paraná" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/bd3e10d58d175cf3a165bd39d72ec612.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",Band Paraná
+https://www.cxtv.com.br/tv-ao-vivo/band-parana
+#EXTINF:-1 tvg-id="band-rio" tvg-name="Band Rio" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/36fb069342a7a15bb624c91234a8ac40.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",Band Rio
+https://www.cxtv.com.br/tv-ao-vivo/band-rio
+#EXTINF:-1 tvg-id="band-vale" tvg-name="Band Vale" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/6921822435f5b7f853110e8b5179a3e8.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",Band Vale
+https://www.cxtv.com.br/tv-ao-vivo/band-vale
+#EXTINF:-1 tvg-id="bdc-tv-tv-a-critica" tvg-name="BDC TV (TV Á Crítica)" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/686af5ac940d65d1047605c09e3d48c2.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",BDC TV (TV Á Crítica)
+https://www.cxtv.com.br/tv-ao-vivo/bdc-tv-tv-a-critica
+#EXTINF:-1 tvg-id="blink-102-fm" tvg-name="Blink 102 FM" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/704fb67933b948110831556fde0ad9f8.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Música" tipo="portal",Blink 102 FM
+https://www.cxtv.com.br/tv-ao-vivo/blink-102-fm
+#EXTINF:-1 tvg-id="bs-tv" tvg-name="BS TV" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/82af6d676cbbc2cd8abafdb8348d8da3.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",BS TV
+https://www.cxtv.com.br/tv-ao-vivo/bs-tv
+#EXTINF:-1 tvg-id="caragua-tv" tvg-name="Caraguá TV" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/a866d989c5bdf80ebf3d8cc759d8e13b.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Música" tipo="portal",Caraguá TV
+https://www.cxtv.com.br/tv-ao-vivo/caragua-tv
+#EXTINF:-1 tvg-id="cariri-tv" tvg-name="Cariri TV" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/e0e9f3651863af9eb56c9555a3b757f1.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",Cariri TV
+https://www.cxtv.com.br/tv-ao-vivo/cariri-tv
+#EXTINF:-1 tvg-id="cbtv" tvg-name="CBTV" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/47ec12d09f350909715c17ac45ba6139.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",CBTV
+https://www.cxtv.com.br/tv-ao-vivo/cbtv-ceara
+#EXTINF:-1 tvg-id="cnbc-times-brasil" tvg-name="CNBC - Times Brasil" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/05c8858c9994a6682c0b93c179b80b6a.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias" tipo="portal",CNBC - Times Brasil
+https://www.cxtv.com.br/tv-ao-vivo/cnbc-times-brasil
+#EXTINF:-1 tvg-id="cnt-multi" tvg-name="CNT Multi" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/c852a8944a7c0adabc35da130cdd70c5.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias" tipo="portal",CNT Multi
+https://www.cxtv.com.br/tv-ao-vivo/cnt-multi
+#EXTINF:-1 tvg-id="conectv" tvg-name="Conectv" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/2680bba47d330becfa671ec27bada627.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",Conectv
+https://www.cxtv.com.br/tv-ao-vivo/conectv
+#EXTINF:-1 tvg-id="creative-tv-brasil" tvg-name="Creative TV Brasil" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/8674f46e91ae306b34b9e5861d4d7a89.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",Creative TV Brasil
+https://www.cxtv.com.br/tv-ao-vivo/creative-tv-brasil
+#EXTINF:-1 tvg-id="d-tv-demais-tv" tvg-name="D + TV (Demais TV)" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/5a0ca2ab1c68adcde7bf577af87071b8.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Cultura" tipo="portal",D + TV (Demais TV)
+https://www.cxtv.com.br/tv-ao-vivo/demais-tv
+#EXTINF:-1 tvg-id="diario-tv" tvg-name="Diário TV" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/a562be4cb4a7cd4c7cac16bc02ef336a.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",Diário TV
+https://www.cxtv.com.br/tv-ao-vivo/diario-tv
+#EXTINF:-1 tvg-id="eco-tv" tvg-name="Eco TV" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/ac3d67f34a8b258c1f53c88042a9feda.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",Eco TV
+https://www.cxtv.com.br/tv-ao-vivo/eco-tv
+#EXTINF:-1 tvg-id="educativa-ms" tvg-name="Educativa MS" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/34255e4a9cedfa6409ec5d3b4fb0d376.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Publicos" tipo="portal",Educativa MS
+https://www.cxtv.com.br/tv-ao-vivo/tve-ms
+#EXTINF:-1 tvg-id="entorno-sul-web-tv" tvg-name="Entorno Sul Web Tv" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/c21bc161b43179b03161627cb0f530d6.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias" tipo="portal",Entorno Sul Web Tv
+https://www.cxtv.com.br/tv-ao-vivo/entorno-sul-web-tv
+#EXTINF:-1 tvg-id="fala-litoral-web-tv" tvg-name="Fala Litoral WEB TV" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/2f482da2bd0fadbff4843b5734ca1c9a.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",Fala Litoral WEB TV
+https://www.cxtv.com.br/tv-ao-vivo/fala-litoral-web-tv
+#EXTINF:-1 tvg-id="gen-tv" tvg-name="Gen Tv" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/a6120ba569efe5fe7118f81566b35d4f.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",Gen Tv
+https://www.cxtv.com.br/tv-ao-vivo/gen-tv
+#EXTINF:-1 tvg-id="guia-tv" tvg-name="Guia Tv" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/9c27e8db20ac1f7fa79f7956491a1287.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Educativos" tipo="portal",Guia Tv
+https://www.cxtv.com.br/tv-ao-vivo/guia-tv
+#EXTINF:-1 tvg-id="lagoa-tv" tvg-name="Lagoa TV" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/4626f7352019945c9e4bc2285aee490f.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",Lagoa TV
+https://www.cxtv.com.br/tv-ao-vivo/lagoa-tv
+#EXTINF:-1 tvg-id="lamore-rock-show-webtv" tvg-name="Lamore Rock Show WebTV" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/21bae9dbda5e553dc0f618bd5bf36b3c.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Cultura" tipo="portal",Lamore Rock Show WebTV
+https://www.cxtv.com.br/tv-ao-vivo/lamore-rock-show-webtv
+#EXTINF:-1 tvg-id="lavras-ce-tv-web" tvg-name="Lavras Ce Tv Web" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/3b654f477e158d0e85cd9962b638ed9b.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Música" tipo="portal",Lavras Ce Tv Web
+https://www.cxtv.com.br/tv-ao-vivo/lavras-ce-tv-web
+#EXTINF:-1 tvg-id="leouve-tv" tvg-name="Leouve Tv" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/259c5010a5dc2fd062b5bbf8324ce110.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",Leouve Tv
+https://www.cxtv.com.br/tv-ao-vivo/leouve-tv
+#EXTINF:-1 tvg-id="litoral-tv" tvg-name="Litoral Tv" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/9e714ee815444ec0dd20591a9acea727.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",Litoral Tv
+https://www.cxtv.com.br/tv-ao-vivo/litoral-tv
+#EXTINF:-1 tvg-id="livre-tv" tvg-name="Livre TV" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/a80e62c4aee6444ca7551dc6ebc79ad2.webp" group-title="Esportes e futebol" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Esportes, Notícias" tipo="portal",Livre TV
+https://www.cxtv.com.br/tv-ao-vivo/livre-tv
+#EXTINF:-1 tvg-id="masper-tv" tvg-name="Masper TV" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/e7b59f96b727d43a604c251ee93df7d6.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",Masper TV
+https://www.cxtv.com.br/tv-ao-vivo/masper-tv
+#EXTINF:-1 tvg-id="mjr-tv" tvg-name="MJR TV" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/539a50bf16a5e19dc492427033484915.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",MJR TV
+https://www.cxtv.com.br/tv-ao-vivo/mjr-tv
+#EXTINF:-1 tvg-id="nativa-tv" tvg-name="Nativa Tv" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/211f66493a6118f1cec7557bd6f75ff3.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Cultura" tipo="portal",Nativa Tv
+https://www.cxtv.com.br/tv-ao-vivo/nativa-tv-br
+#EXTINF:-1 tvg-id="noticias-agricolas" tvg-name="Notícias Agrícolas" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/fc4bafac99f0014bd628f85263f5d1a0.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias" tipo="portal",Notícias Agrícolas
+https://www.cxtv.com.br/tv-ao-vivo/noticias-agricolas
+#EXTINF:-1 tvg-id="porto-alegre-24-horas-tv-pop-tv" tvg-name="Porto Alegre 24 Horas TV (Pop Tv)" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/305ed7feedcd4c922980a679bffacba5.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",Porto Alegre 24 Horas TV (Pop Tv)
+https://www.cxtv.com.br/tv-ao-vivo/pop-tv-porto-alegre-24-horas-tv
+#EXTINF:-1 tvg-id="puc-tv" tvg-name="PUC TV" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/2e458318cc2e59266b35a20a154990f0.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",PUC TV
+https://www.cxtv.com.br/tv-ao-vivo/puc-tv-goias
+#EXTINF:-1 tvg-id="rbi-tv" tvg-name="RBI TV" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/436aee19fbd372235b2bfa131457f32c.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",RBI TV
+https://www.cxtv.com.br/tv-ao-vivo/rbi-tv
+#EXTINF:-1 tvg-id="record-news-es" tvg-name="Record News ES" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/147ff2219e6df6d1db28d26830d1de5e.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias" tipo="portal",Record News ES
+https://www.cxtv.com.br/tv-ao-vivo/sim-tv-record-news-es
+#EXTINF:-1 tvg-id="rede-cnt" tvg-name="Rede CNT" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/b1121864a0ef786aa912933fa709b6ab.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",Rede CNT
+https://www.cxtv.com.br/tv-ao-vivo/rede-cnt
+#EXTINF:-1 tvg-id="rede-cnt-belo-horizonte" tvg-name="Rede CNT Belo Horizonte" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/e4cb42af7c47367c3027b7b21368567f.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",Rede CNT Belo Horizonte
+https://www.cxtv.com.br/tv-ao-vivo/rede-cnt-belo-horizonte
+#EXTINF:-1 tvg-id="rede-cnt-belem" tvg-name="Rede CNT Belém" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/9d438280735616a834e89d8f4f99f58b.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",Rede CNT Belém
+https://www.cxtv.com.br/tv-ao-vivo/rede-cnt-belem
+#EXTINF:-1 tvg-id="rede-cnt-cuiaba" tvg-name="Rede CNT Cuiabá" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/be02de936205ce4d00681b55ab6b1398.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",Rede CNT Cuiabá
+https://www.cxtv.com.br/tv-ao-vivo/rede-cnt-cuiaba
+#EXTINF:-1 tvg-id="rede-cnt-manaus" tvg-name="Rede CNT Manaus" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/dc76efd2e0e61e543ca2008581112676.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",Rede CNT Manaus
+https://www.cxtv.com.br/tv-ao-vivo/rede-cnt-manaus
+#EXTINF:-1 tvg-id="rede-cnt-rio" tvg-name="Rede CNT Rio" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/c17fcaaab64ccefaad6cf29ba6c0bee2.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",Rede CNT Rio
+https://www.cxtv.com.br/tv-ao-vivo/rede-cnt-rio
+#EXTINF:-1 tvg-id="rede-cnt-rs" tvg-name="Rede CNT RS" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/b34d66b29fd99776c403ea9496368c7f.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",Rede CNT RS
+https://www.cxtv.com.br/tv-ao-vivo/rede-cnt-rs
+#EXTINF:-1 tvg-id="rede-cnt-salvador" tvg-name="Rede CNT Salvador" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/f825bdfd9f62710ae2b5879a0f58abf5.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",Rede CNT Salvador
+https://www.cxtv.com.br/tv-ao-vivo/rede-cnt-salvador
+#EXTINF:-1 tvg-id="rede-familia" tvg-name="Rede Família" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/9ede7e5de6ca676517ca7197759c16e7.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",Rede Família
+https://www.cxtv.com.br/tv-ao-vivo/rede-familia
+#EXTINF:-1 tvg-id="rede-meio-norte" tvg-name="Rede Meio Norte" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/b43005b199dfba9f79b51ce4398230df.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",Rede Meio Norte
+https://www.cxtv.com.br/tv-ao-vivo/rede-meio-norte
+#EXTINF:-1 tvg-id="rede-record-tv-atalaia" tvg-name="Rede Record - TV Atalaia" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/b49c7d3cee758ba0c255c6fcacf2a58f.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",Rede Record - TV Atalaia
+https://www.cxtv.com.br/tv-ao-vivo/tv-atalaia-record-se
+#EXTINF:-1 tvg-id="rede-tv-es" tvg-name="REDE TV ES" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/5673cee68ac13e9823b9cb2759fa510f.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",REDE TV ES
+https://www.cxtv.com.br/tv-ao-vivo/rede-tv-es
+#EXTINF:-1 tvg-id="rede-tvt" tvg-name="Rede TVT" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/91e856f85587caffe371c1980d863c58.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Cultura" tipo="portal",Rede TVT
+https://www.cxtv.com.br/tv-ao-vivo/rede-tvt
+#EXTINF:-1 tvg-id="rede-utv-brasil" tvg-name="Rede UTV Brasil" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/74a615920288577b11ec8ae78badf28b.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",Rede UTV Brasil
+https://www.cxtv.com.br/tv-ao-vivo/rede-utv
+#EXTINF:-1 tvg-id="rede-web-tv-rwtv" tvg-name="Rede Web TV - RWTV" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/c119d364762097294c3c58a30e1abb6b.webp" group-title="Esportes e futebol" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Esportes, Notícias" tipo="portal",Rede Web TV - RWTV
+https://www.cxtv.com.br/tv-ao-vivo/rede-web-tv-rwtv
+#EXTINF:-1 tvg-id="redetv-tocantins" tvg-name="RedeTv Tocantins" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/2c79fc304ff76d49891b2c7eff0099f1.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",RedeTv Tocantins
+https://www.cxtv.com.br/tv-ao-vivo/redetv-tocantins
+#EXTINF:-1 tvg-id="rtv-canal-38" tvg-name="RTV Canal 38" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/7fac3844403ac236f8d09e0f3097cb79.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",RTV Canal 38
+https://www.cxtv.com.br/tv-ao-vivo/rtv-canal-38
+#EXTINF:-1 tvg-id="sbt-interior" tvg-name="SBT Interior" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/5d386500ebc7f1be9d49188de6f44fa5.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",SBT Interior
+https://www.cxtv.com.br/tv-ao-vivo/sbt-interior-sp
+#EXTINF:-1 tvg-id="sbt-ms" tvg-name="SBT MS" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/d7b5f2fb51960731b4a54a8aab600348.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",SBT MS
+https://www.cxtv.com.br/tv-ao-vivo/sbt-ms
+#EXTINF:-1 tvg-id="sbt-nova-mutum" tvg-name="SBT Nova Mutum" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/1a06ddfc4b39957179dcc39467f59983.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",SBT Nova Mutum
+https://www.cxtv.com.br/tv-ao-vivo/sbt-nova-mutum
+#EXTINF:-1 tvg-id="sbt-rs" tvg-name="SBT RS" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/3c97376c5011223b08762664c3c865bb.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",SBT RS
+https://www.cxtv.com.br/tv-ao-vivo/sbt-rs
+#EXTINF:-1 tvg-id="sbt-tailandia-tv-guaraja" tvg-name="Sbt Tailândia (Tv Guarajá)" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/4b273833114be40759348182b92d5195.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",Sbt Tailândia (Tv Guarajá)
+https://www.cxtv.com.br/tv-ao-vivo/tv-guaraja-sbt
+#EXTINF:-1 tvg-id="scc-sbt" tvg-name="SCC SBT" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/5cd3a0a6904164709638eb691b7376ab.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",SCC SBT
+https://www.cxtv.com.br/tv-ao-vivo/scc-sbt
+#EXTINF:-1 tvg-id="sictv-rede-record-ro" tvg-name="SICtv (Rede Record RO)" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/a70f301cf22c4c8ce874d3ebb383fc93.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",SICtv (Rede Record RO)
+https://www.cxtv.com.br/tv-ao-vivo/sictv-rede-record
+#EXTINF:-1 tvg-id="super-marajoara-89-9-fm" tvg-name="Super Marajoara 89,9 FM" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/5b23f0b7a7eef132668cb315e1dd2ac0.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias" tipo="portal",Super Marajoara 89,9 FM
+https://www.cxtv.com.br/tv-ao-vivo/super-marajoara
+#EXTINF:-1 tvg-id="tv-a-folha-tva" tvg-name="TV A Folha (TVA)" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/b3ab9881916a5409bbb42b796c5666d4.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Cultura" tipo="portal",TV A Folha (TVA)
+https://www.cxtv.com.br/tv-ao-vivo/tv-a-folha-tva
+#EXTINF:-1 tvg-id="tv-balneario-camboriu" tvg-name="Tv Balneário Camboriú" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/e82a5959990934b415cc6e156dcdca50.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",Tv Balneário Camboriú
+https://www.cxtv.com.br/tv-ao-vivo/tv-balneario-camboriu
+#EXTINF:-1 tvg-id="tv-beltrao" tvg-name="Tv Beltrão" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/242ff3bef11d573de2ebdc46ac7c0ddf.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Cultura" tipo="portal",Tv Beltrão
+https://www.cxtv.com.br/tv-ao-vivo/tv-beltrao
+#EXTINF:-1 tvg-id="tv-brasil-2" tvg-name="TV Brasil 2" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/31032afb0ddcda240d10e0de80793302.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Publicos" tipo="portal",TV Brasil 2
+https://www.cxtv.com.br/tv-ao-vivo/tv-nbr
+#EXTINF:-1 tvg-id="tv-capital" tvg-name="TV Capital" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/71b0f9abc764972773cad092b8610c03.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Evangélica" tipo="portal",TV Capital
+https://www.cxtv.com.br/tv-ao-vivo/tv-capital
+#EXTINF:-1 tvg-id="tv-caruaru" tvg-name="TV Caruaru" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/000bc231c9fa000f01b251d77030e7a1.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",TV Caruaru
+https://www.cxtv.com.br/tv-ao-vivo/tv-caruaru
+#EXTINF:-1 tvg-id="tv-cidade-10" tvg-name="TV Cidade 10" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/fa6e2cbbbdf0ce18e985a14919dce4c7.webp" group-title="Esportes e futebol" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Esportes, Notícias" tipo="portal",TV Cidade 10
+https://www.cxtv.com.br/tv-ao-vivo/tv-cidade-10
+#EXTINF:-1 tvg-id="tv-diario-de-santa-maria" tvg-name="TV Diário de Santa Maria" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/857bb91af6dbe74ca894f0a5b910864b.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias" tipo="portal",TV Diário de Santa Maria
+https://www.cxtv.com.br/tv-ao-vivo/tv-diario-de-santa-maria
+#EXTINF:-1 tvg-id="tv-diario-do-sertao" tvg-name="TV Diário Do Sertão" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/060dffc84216523aea0a7f765ec52285.webp" group-title="Esportes e futebol" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Esportes, Notícias" tipo="portal",TV Diário Do Sertão
+https://www.cxtv.com.br/tv-ao-vivo/tv-diario-do-sertao
+#EXTINF:-1 tvg-id="tv-ecovale" tvg-name="TV Ecovale" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/e70c975e99231b8099ca4746ee95def4.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",TV Ecovale
+https://www.cxtv.com.br/tv-ao-vivo/tv-ecovale
+#EXTINF:-1 tvg-id="tv-educadora-batatais" tvg-name="Tv Educadora Batatais" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/169f1167544b925fd0adc8562f7afd54.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Educativos" tipo="portal",Tv Educadora Batatais
+https://www.cxtv.com.br/tv-ao-vivo/tv-educadora-batatais
+#EXTINF:-1 tvg-id="tv-foz-colatina" tvg-name="Tv Foz - Colatina" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/ebfb16cd0f18343dbf4badce1dfe88d7.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Educativos" tipo="portal",Tv Foz - Colatina
+https://www.cxtv.com.br/tv-ao-vivo/tv-foz-colatina
+#EXTINF:-1 tvg-id="tv-foz-linhares" tvg-name="TV Foz - Linhares" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/7d92224eb03fa9475273f8de1c3bd9d3.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",TV Foz - Linhares
+https://www.cxtv.com.br/tv-ao-vivo/tv-foz-linhares
+#EXTINF:-1 tvg-id="tv-foz-cachoeiro" tvg-name="Tv Foz – Cachoeiro" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/9722f717373e0e1dd6219ef961e342b8.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",Tv Foz – Cachoeiro
+https://www.cxtv.com.br/tv-ao-vivo/tv-foz-cachoeiro
+#EXTINF:-1 tvg-id="tv-foz-sao-mateus" tvg-name="Tv Foz – São Mateus" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/5d03ee32e58f49ea86105f75bf6d6bc1.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",Tv Foz – São Mateus
+https://www.cxtv.com.br/tv-ao-vivo/tv-foz-sao-mateus
+#EXTINF:-1 tvg-id="tv-foz-vitoria" tvg-name="Tv Foz – Vitória" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/283e182314bda37ed4f245b408baf129.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",Tv Foz – Vitória
+https://www.cxtv.com.br/tv-ao-vivo/tv-foz-vitoria
+#EXTINF:-1 tvg-id="tv-galega" tvg-name="TV Galega" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/f646a47b2fdb3e3bbc441492cde15544.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias" tipo="portal",TV Galega
+https://www.cxtv.com.br/tv-ao-vivo/tv-galega
+#EXTINF:-1 tvg-id="tv-gazeta-rede-gazeta" tvg-name="TV Gazeta (Rede Gazeta)" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/e203baa61a997851f879286d0e262b59.webp" group-title="Esportes e futebol" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Esportes, Notícias, Variedades, Alta Definição" tipo="portal",TV Gazeta (Rede Gazeta)
+https://www.cxtv.com.br/tv-ao-vivo/tv-gazeta
+#EXTINF:-1 tvg-id="tv-guarapari" tvg-name="TV Guarapari" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/dcdfe6096700dc4d75fe7dfc88239863.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias" tipo="portal",TV Guarapari
+https://www.cxtv.com.br/tv-ao-vivo/tv-guarapari
+#EXTINF:-1 tvg-id="tv-guara-record-news-maranhao" tvg-name="TV Guará (Record News Maranhão)" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/bc0dd9fa73b84728af28a25a7e8f60e2.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Alta Definição" tipo="portal",TV Guará (Record News Maranhão)
+https://www.cxtv.com.br/tv-ao-vivo/tv-guara-record-news
+#EXTINF:-1 tvg-id="tv-inforbahia" tvg-name="Tv InforBahia" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/d7d41953dd878461cb61f2ca52abc759.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Música" tipo="portal",Tv InforBahia
+https://www.cxtv.com.br/tv-ao-vivo/tv-inforbahia
+#EXTINF:-1 tvg-id="tv-master" tvg-name="TV Master" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/fdd0948bea9bc81f816826f72c6617b3.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",TV Master
+https://www.cxtv.com.br/tv-ao-vivo/tv-master
+#EXTINF:-1 tvg-id="tv-mega-brasil" tvg-name="Tv Mega Brasil" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/9377ffea26ec8397e8502cf6569ec24e.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Cultura" tipo="portal",Tv Mega Brasil
+https://www.cxtv.com.br/tv-ao-vivo/tv-mega-brasil
+#EXTINF:-1 tvg-id="tv-metro-rede-metropolitana" tvg-name="Tv Metro (Rede Metropolitana)" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/49655e7e2ed98c26adc7833b62d16ffb.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Filmes" tipo="portal",Tv Metro (Rede Metropolitana)
+https://www.cxtv.com.br/tv-ao-vivo/tv-metro-rede-metropolitana
+#EXTINF:-1 tvg-id="tv-otimista" tvg-name="Tv Otimista" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/4e0a4eca82d32a2d828245fa0b881df6.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",Tv Otimista
+https://www.cxtv.com.br/tv-ao-vivo/tv-otimista
+#EXTINF:-1 tvg-id="tv-paranaiba-record-mg" tvg-name="Tv Paranaiba (Record MG)" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/3bcf915549834c0b697709877701dfda.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",Tv Paranaiba (Record MG)
+https://www.cxtv.com.br/tv-ao-vivo/tv-paranaiba-record-mg
+#EXTINF:-1 tvg-id="tv-produto" tvg-name="TV Produto" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/4b07c40a574892ebb034ca299a677051.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",TV Produto
+https://www.cxtv.com.br/tv-ao-vivo/tv-produto
+#EXTINF:-1 tvg-id="tvc-brasil-de-noticias" tvg-name="TVC Brasil de Notícias" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/6c0a5f035492c7d59612baa0c2c509c3.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",TVC Brasil de Notícias
+https://www.cxtv.com.br/tv-ao-vivo/tvc-brasil-de-noticias
+#EXTINF:-1 tvg-id="tvc-panorama-cultura-sc" tvg-name="TVC Panorama (Cultura SC)" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/2fdef159ca515cdbb49a11c84b94ebcf.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Cultura" tipo="portal",TVC Panorama (Cultura SC)
+https://www.cxtv.com.br/tv-ao-vivo/tv-litoral-panorama
+#EXTINF:-1 tvg-id="tvc-para" tvg-name="TVC Pará" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/9ab44544bd6523b400763ff37f0b3caf.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",TVC Pará
+https://www.cxtv.com.br/tv-ao-vivo/tvc-para
+#EXTINF:-1 tvg-id="tvv-tv-votorantim" tvg-name="TVV - TV Votorantim" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/bb19ebdc1f27f11728c1d8b14c6cf6c7.webp" group-title="Esportes e futebol" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Esportes, Notícias" tipo="portal",TVV - TV Votorantim
+https://www.cxtv.com.br/tv-ao-vivo/tvv-tv-votorantim
+#EXTINF:-1 tvg-id="web-tv-paracatu" tvg-name="Web Tv Paracatu" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/ef49e79209a973af1bd1715fdfc3bf3b.webp" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-cxtv" portal="CXTv" grupo-original="Notícias, Variedades" tipo="portal",Web Tv Paracatu
+https://www.cxtv.com.br/tv-ao-vivo/web-tv-paracatu
+#EXTINF:-1 tvg-id="sbt-rio" tvg-name="SBT Rio" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias" tipo="portal",SBT Rio
+https://www.youtube-nocookie.com/embed/6Ocsf1goEDg
+#EXTINF:-1 tvg-id="tv-thathi-sbt" tvg-name="TV Thathi SBT" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-tvgarden" portal="TV Garden" grupo-original="Notícias" tipo="portal",TV Thathi SBT
+https://www.youtube-nocookie.com/embed/f-YmCV9XKBE
+#EXTINF:-1 tvg-id="radio-inconfidencia-minasplay" tvg-name="Rádio Inconfidência (MinasPlay)" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-minasplay" portal="MinasPlay" grupo-original="Notícias, Variedades" tipo="portal",Rádio Inconfidência (MinasPlay)
+https://minasplay.com/aovivo

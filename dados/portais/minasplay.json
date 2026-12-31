@@ -1,0 +1,40 @@
+{
+ "id": "minasplay",
+ "coletado_em": "2026-12-31",
+ "entradas": [
+  {
+   "name": "Rede Minas (MinasPlay)",
+   "url": "https://player.zoeplay.com.br/fullscreen/sala-1000599-8969ea929110d6adc03f174abfb32f2e/",
+   "kind": "link",
+   "categories": [
+    "tv-aberta",
+    "cultura"
+   ],
+   "raw_categories": [
+    "TV Aberta",
+    "Cultura"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://minasplay.com/aovivo",
+   "description": "Rede Minas ao vivo via player ZoePlay no MinasPlay."
+  },
+  {
+   "name": "Rádio Inconfidência (MinasPlay)",
+   "url": "https://minasplay.com/aovivo",
+   "kind": "link",
+   "categories": [
+    "noticias",
+    "variedades"
+   ],
+   "raw_categories": [
+    "Notícias",
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://minasplay.com/aovivo",
+   "description": "Rádio Inconfidência pelo portal MinasPlay."
+  }
+ ]
+}

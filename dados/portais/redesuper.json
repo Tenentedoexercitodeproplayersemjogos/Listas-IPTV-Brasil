@@ -1,0 +1,58 @@
+{
+ "id": "redesuper",
+ "coletado_em": "2026-12-31",
+ "entradas": [
+  {
+   "name": "Rede Super",
+   "url": "https://tv01.zas.media:1936/redesuper/redesuper/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta",
+    "religiao"
+   ],
+   "raw_categories": [
+    "TV Aberta",
+    "Religiosos"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://www.redesuper.com.br/",
+   "description": "TV Rede Super (stream principal)."
+  },
+  {
+   "name": "Rede Super",
+   "url": "https://tv02.zas.media:1936/redesuper/redesuper/playlist.m3u8",
+   "kind": "tv",
+   "categories": [
+    "tv-aberta",
+    "religiao"
+   ],
+   "raw_categories": [
+    "TV Aberta",
+    "Religiosos"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "site": "https://www.redesuper.com.br/",
+   "description": "TV Rede Super (stream alternativo)."
+  },
+  {
+   "name": "Rádio Super 100.5 FM",
+   "url": "https://servidor32.brlogic.com:8200/live",
+   "kind": "radio",
+   "categories": [
+    "variedades",
+    "musica"
+   ],
+   "raw_categories": [
+    "Rádio",
+    "Música"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "logo": "https://www.redesuper.com.br/wp-content/uploads/sites/29/2026/10/radio.jpg",
+   "site": "https://www.redesuper.com.br/",
+   "description": "Rádio Super 100.5 FM."
+  }
+ ]
+}

@@ -68,3 +68,46 @@ Ver `FONTES-NAO-INCLUIDAS.md` para lista completa com motivos.
 ## Ferramentas de Apoio
 
 Ver `ferramentas/CATALOGO-FERRAMENTAS.md` e `ferramentas/catalogo-ferramentas.json`.
+
+<!-- PORTAIS:INICIO -->
+## Portais e Diretórios (22 fontes)
+
+- **Portais processados**: 22 (snapshots em `dados/portais/*.json`, coleta de 2026-12-31)
+- **Entradas brutas nos snapshots**: 4759
+- **Entradas após filtros**: 4634 (1718 TV, 2155 rádios, 761 links)
+- **Entradas únicas no M3U geral**: 3274
+
+| Portal | Tipo | Entradas | TV | Rádios | Links | Filtrados |
+|--------|------|----------|----|--------|-------|-----------|
+| KETV | agregador | 282 | 282 | 0 | 0 | pago: 28 |
+| SoulTV | agregador | 77 | 77 | 0 | 0 | — |
+| VidKS TV | agregador | 35 | 1 | 0 | 34 | — |
+| Clube Canais | agregador | 71 | 71 | 0 | 0 | — |
+| Olhos na TV | agregador | 784 | 722 | 0 | 62 | pago: 6 |
+| CXTv | agregador | 708 | 75 | 0 | 633 | pago: 10 |
+| Runtime | oficial | 10 | 10 | 0 | 0 | — |
+| TV Cultura | oficial | 4 | 2 | 2 | 0 | — |
+| TV Garden | agregador | 906 | 127 | 755 | 24 | adulto: 1, pago: 7 |
+| SBT | oficial | 1 | 0 | 0 | 1 | — |
+| Rede Central TV | agregador | 80 | 80 | 0 | 0 | — |
+| MinasPlay | oficial | 2 | 0 | 0 | 2 | — |
+| Rede Super | oficial | 2 | 1 | 1 | 0 | — |
+| DW | oficial | 1 | 1 | 0 | 0 | — |
+| France 24 | oficial | 5 | 5 | 0 | 0 | — |
+| WowTV | agregador | 264 | 264 | 0 | 0 | pago: 7 |
+| myTuner Radio | agregador | 865 | 0 | 865 | 0 | — |
+| Streema | agregador | 531 | 0 | 531 | 0 | — |
+| LG Channels | oficial | 1 | 0 | 0 | 1 | — |
+| A12 / TV Aparecida | oficial | 2 | 0 | 0 | 2 | — |
+| Canção Nova | oficial | 1 | 0 | 0 | 1 | — |
+| Rede Vida | oficial | 2 | 0 | 1 | 1 | — |
+
+### Critérios e deduplicação
+
+- **Fontes públicas/legais**: portais e diretórios com streams/players públicos; entradas sem stream direto entram como link oficial (`tipo=portal`).
+- **Filtros**: conteúdo adulto (`ADULT_RE`, ignorando formatos musicais como Adult Contemporary), credenciais (`CRED_RE`), hosts bloqueados (`BLOCKED_HOSTS`, inclusive `nxplay.com.br`) e marcas pagas (`paid_hit`) aplicadas a TV/links dos portais do tipo `agregador` (rádios ficam fora do filtro de TV paga; canais locais gratuitos homônimos têm exceção explícita).
+- **Runtime**: removidos parâmetros de IP (`ip=`) e metadados de dispositivo/região das URLs AMAGI/OTTera.
+- **Deduplicação por portal**: URL normalizada + identidade (`channel_identity`), preferindo streams a links do mesmo canal.
+- **Deduplicação combinada**: URL normalizada + identidade, com streams antes de links; o M3U único tem 3274 entradas únicas.
+- **Sem EPG embutido**: todas as listas de portais usam `#EXTM3U` puro.
+<!-- PORTAIS:FIM -->

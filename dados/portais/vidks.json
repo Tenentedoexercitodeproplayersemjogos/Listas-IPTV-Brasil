@@ -1,0 +1,566 @@
+{
+ "id": "vidks",
+ "coletado_em": "2026-12-31",
+ "entradas": [
+  {
+   "name": "MyTime Movie Network",
+   "url": "https://www.vidks.net/vid/mytime-movie-brazil.ks",
+   "kind": "link",
+   "categories": [
+    "filmes"
+   ],
+   "raw_categories": [
+    "Filmes"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "logo": "https://img.vidks.net/v3x/l/mytime-movie-brazil.webp?q=70",
+   "site": "https://www.vidks.net/vid/mytime-movie-brazil.ks",
+   "description": "Canal do portal VidKS TV."
+  },
+  {
+   "name": "Caravana Play",
+   "url": "https://www.vidks.net/vid/caravana-play.ks",
+   "kind": "link",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "logo": "https://img.vidks.net/v3x/l/caravana-play.webp?q=70",
+   "site": "https://www.vidks.net/vid/caravana-play.ks",
+   "description": "Canal do portal VidKS TV."
+  },
+  {
+   "name": "TV Aracati",
+   "url": "https://www.vidks.net/vid/tv-aracati.ks",
+   "kind": "link",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "logo": "https://img.vidks.net/v3x/l/tv-aracati.webp?q=70",
+   "site": "https://www.vidks.net/vid/tv-aracati.ks",
+   "description": "Canal do portal VidKS TV."
+  },
+  {
+   "name": "BS TV Online",
+   "url": "https://www.vidks.net/vid/bs-tv-online.ks",
+   "kind": "link",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "logo": "https://img.vidks.net/v3x/l/bs-tv-online.webp?q=70&v=8e29a6749c02aa7f",
+   "site": "https://www.vidks.net/vid/bs-tv-online.ks",
+   "description": "Canal do portal VidKS TV."
+  },
+  {
+   "name": "TV Sonata",
+   "url": "https://www.vidks.net/vid/tv-sonata.ks",
+   "kind": "link",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "logo": "https://img.vidks.net/v3x/l/tv-sonata.webp?q=70",
+   "site": "https://www.vidks.net/vid/tv-sonata.ks",
+   "description": "Canal do portal VidKS TV."
+  },
+  {
+   "name": "ISTV",
+   "url": "https://www.vidks.net/vid/istv.ks",
+   "kind": "link",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "logo": "https://img.vidks.net/v3x/l/istv.webp?q=70",
+   "site": "https://www.vidks.net/vid/istv.ks",
+   "description": "Canal do portal VidKS TV."
+  },
+  {
+   "name": "TV WTJ Minas",
+   "url": "https://www.vidks.net/vid/tv-wtj-minas.ks",
+   "kind": "link",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "logo": "https://img.vidks.net/v3x/l/tv-wtj-minas.webp?q=70",
+   "site": "https://www.vidks.net/vid/tv-wtj-minas.ks",
+   "description": "Canal do portal VidKS TV."
+  },
+  {
+   "name": "Record TV Goiás",
+   "url": "https://www.vidks.net/vid/record-tv-goias.ks",
+   "kind": "link",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Aberta"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "logo": "https://img.vidks.net/v3x/l/record-tv-goias.webp?q=70",
+   "site": "https://www.vidks.net/vid/record-tv-goias.ks",
+   "description": "Canal do portal VidKS TV."
+  },
+  {
+   "name": "Rede Brasil",
+   "url": "https://www.vidks.net/vid/rbtv.ks",
+   "kind": "link",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Aberta"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "logo": "https://img.vidks.net/v3x/l/rbtv.webp?q=70",
+   "site": "https://www.vidks.net/vid/rbtv.ks",
+   "description": "Canal do portal VidKS TV."
+  },
+  {
+   "name": "SBT Interior",
+   "url": "https://www.vidks.net/vid/sbt-interior-sp.ks",
+   "kind": "link",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Aberta"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "logo": "https://img.vidks.net/v3x/l/sbt-interior-sp.webp?q=70",
+   "site": "https://www.vidks.net/vid/sbt-interior-sp.ks",
+   "description": "Canal do portal VidKS TV."
+  },
+  {
+   "name": "Band",
+   "url": "https://www.vidks.net/vid/rede-bandeirantes.ks",
+   "kind": "link",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Aberta"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "logo": "https://img.vidks.net/v3x/l/rede-bandeirantes.webp?q=70",
+   "site": "https://www.vidks.net/vid/rede-bandeirantes.ks",
+   "description": "Canal do portal VidKS TV."
+  },
+  {
+   "name": "Record TV",
+   "url": "https://www.vidks.net/vid/record-tv.ks",
+   "kind": "link",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Aberta"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "logo": "https://img.vidks.net/v3x/l/record-tv.webp?q=70",
+   "site": "https://www.vidks.net/vid/record-tv.ks",
+   "description": "Canal do portal VidKS TV."
+  },
+  {
+   "name": "TV Conquista",
+   "url": "https://www.vidks.net/vid/tv-conquista.ks",
+   "kind": "link",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Aberta"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "logo": "https://img.vidks.net/v3x/l/tv-conquista.webp?q=70",
+   "site": "https://www.vidks.net/vid/tv-conquista.ks",
+   "description": "Canal do portal VidKS TV."
+  },
+  {
+   "name": "SBT SP",
+   "url": "https://www.vidks.net/vid/sbt-sp.ks",
+   "kind": "link",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Aberta"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "logo": "https://img.vidks.net/v3x/l/sbt-sp.webp?q=70",
+   "site": "https://www.vidks.net/vid/sbt-sp.ks",
+   "description": "Canal do portal VidKS TV."
+  },
+  {
+   "name": "TV Terceiro Anjo",
+   "url": "https://www.vidks.net/vid/tv-terceiro-anjo.ks",
+   "kind": "link",
+   "categories": [
+    "religiao"
+   ],
+   "raw_categories": [
+    "Religiosos"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "logo": "https://img.vidks.net/v3x/l/tv-terceiro-anjo.webp?q=70",
+   "site": "https://www.vidks.net/vid/tv-terceiro-anjo.ks",
+   "description": "Canal do portal VidKS TV."
+  },
+  {
+   "name": "BM&C News",
+   "url": "https://www.vidks.net/vid/bmc-news.ks",
+   "kind": "link",
+   "categories": [
+    "noticias"
+   ],
+   "raw_categories": [
+    "Notícias"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "logo": "https://img.vidks.net/v3x/l/bmc-news.webp?q=70",
+   "site": "https://www.vidks.net/vid/bmc-news.ks",
+   "description": "Canal do portal VidKS TV."
+  },
+  {
+   "name": "Canal Plural",
+   "url": "https://www.vidks.net/vid/canal-plural.ks",
+   "kind": "link",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Local"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "logo": "https://img.vidks.net/v3x/l/canal-plural.webp?q=70",
+   "site": "https://www.vidks.net/vid/canal-plural.ks",
+   "description": "Canal do portal VidKS TV."
+  },
+  {
+   "name": "TV Aldeia",
+   "url": "https://www.vidks.net/vid/tv-aldeia.ks",
+   "kind": "link",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "TV Local"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "logo": "https://img.vidks.net/v3x/l/tv-aldeia.webp?q=70",
+   "site": "https://www.vidks.net/vid/tv-aldeia.ks",
+   "description": "Canal do portal VidKS TV."
+  },
+  {
+   "name": "TV Marcheti",
+   "url": "https://www.vidks.net/vid/tv-marcheti.ks",
+   "kind": "link",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "logo": "https://img.vidks.net/v3x/l/tv-marcheti.webp?q=70",
+   "site": "https://www.vidks.net/vid/tv-marcheti.ks",
+   "description": "Canal do portal VidKS TV."
+  },
+  {
+   "name": "TV Novo Milênio",
+   "url": "https://www.vidks.net/vid/tv-novo-milenio.ks",
+   "kind": "link",
+   "categories": [
+    "religiao"
+   ],
+   "raw_categories": [
+    "Religiosos"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "logo": "https://img.vidks.net/v3x/l/tv-novo-milenio.webp?q=70",
+   "site": "https://www.vidks.net/vid/tv-novo-milenio.ks",
+   "description": "Canal do portal VidKS TV."
+  },
+  {
+   "name": "HitTV Brasil",
+   "url": "https://www.vidks.net/vid/hittv-brasil.ks",
+   "kind": "link",
+   "categories": [
+    "variedades"
+   ],
+   "raw_categories": [
+    "Variedades"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "logo": "https://img.vidks.net/v3x/l/hittv-brasil.webp?q=70",
+   "site": "https://www.vidks.net/vid/hittv-brasil.ks",
+   "description": "Canal do portal VidKS TV."
+  },
+  {
+   "name": "CazéTV",
+   "url": "https://www.vidks.net/vid/cazetv.ks",
+   "kind": "link",
+   "categories": [
+    "esportes"
+   ],
+   "raw_categories": [
+    "Esportes"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "logo": "https://img.vidks.net/v3x/l/cazetv.webp?q=70",
+   "site": "https://www.vidks.net/vid/cazetv.ks",
+   "description": "Canal do portal VidKS TV."
+  },
+  {
+   "name": "GE TV",
+   "url": "https://www.vidks.net/vid/ge-tv.ks",
+   "kind": "link",
+   "categories": [
+    "esportes"
+   ],
+   "raw_categories": [
+    "Esportes"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "logo": "https://img.vidks.net/v3x/l/ge-tv.webp?q=70",
+   "site": "https://www.vidks.net/vid/ge-tv.ks",
+   "description": "Canal do portal VidKS TV."
+  },
+  {
+   "name": "RS News Sports",
+   "url": "https://www.vidks.net/vid/rafael-saraiva-sports.ks",
+   "kind": "link",
+   "categories": [
+    "esportes"
+   ],
+   "raw_categories": [
+    "Esportes"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "logo": "https://img.vidks.net/v3x/l/rafael-saraiva-sports.webp?q=70",
+   "site": "https://www.vidks.net/vid/rafael-saraiva-sports.ks",
+   "description": "Canal do portal VidKS TV."
+  },
+  {
+   "name": "Esportes Brasília TV",
+   "url": "https://www.vidks.net/vid/esportes-df.ks",
+   "kind": "link",
+   "categories": [
+    "esportes"
+   ],
+   "raw_categories": [
+    "Esportes"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "logo": "https://img.vidks.net/v3x/l/esportes-df.webp?q=70",
+   "site": "https://www.vidks.net/vid/esportes-df.ks",
+   "description": "Canal do portal VidKS TV."
+  },
+  {
+   "name": "SFT Combat",
+   "url": "https://www.vidks.net/vid/sft-combat.ks",
+   "kind": "link",
+   "categories": [
+    "esportes"
+   ],
+   "raw_categories": [
+    "Esportes"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "logo": "https://img.vidks.net/v3x/l/sft-combat.webp?q=70",
+   "site": "https://www.vidks.net/vid/sft-combat.ks",
+   "description": "Canal do portal VidKS TV."
+  },
+  {
+   "name": "Racer Brasil",
+   "url": "https://www.vidks.net/vid/racer-brasil.ks",
+   "kind": "link",
+   "categories": [
+    "esportes"
+   ],
+   "raw_categories": [
+    "Esportes"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "logo": "https://img.vidks.net/v3x/l/racer-brasil.webp?q=70",
+   "site": "https://www.vidks.net/vid/racer-brasil.ks",
+   "description": "Canal do portal VidKS TV."
+  },
+  {
+   "name": "RS News WebTV",
+   "url": "https://www.vidks.net/vid/rsnews-webtv.ks",
+   "kind": "link",
+   "categories": [
+    "esportes"
+   ],
+   "raw_categories": [
+    "Esportes"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "logo": "https://img.vidks.net/v3x/l/rsnews-webtv.webp?q=70",
+   "site": "https://www.vidks.net/vid/rsnews-webtv.ks",
+   "description": "Canal do portal VidKS TV."
+  },
+  {
+   "name": "Lucas TV",
+   "url": "https://www.vidks.net/vid/lucas-tv.ks",
+   "kind": "link",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "logo": "https://img.vidks.net/v3x/l/lucas-tv.webp?q=70",
+   "site": "https://www.vidks.net/vid/lucas-tv.ks",
+   "description": "Canal do portal VidKS TV."
+  },
+  {
+   "name": "Xtreme TV",
+   "url": "https://www.vidks.net/vid/webtv-xtreme.ks",
+   "kind": "link",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "logo": "https://img.vidks.net/v3x/l/webtv-xtreme.webp?q=70",
+   "site": "https://www.vidks.net/vid/webtv-xtreme.ks",
+   "description": "Canal do portal VidKS TV."
+  },
+  {
+   "name": "TV Pantanal MS",
+   "url": "https://www.vidks.net/vid/tv-pantanal-ms.ks",
+   "kind": "link",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "logo": "https://img.vidks.net/v3x/l/tv-pantanal-ms.webp?q=70",
+   "site": "https://www.vidks.net/vid/tv-pantanal-ms.ks",
+   "description": "Canal do portal VidKS TV."
+  },
+  {
+   "name": "TVitapê",
+   "url": "https://www.vidks.net/vid/tvitape.ks",
+   "kind": "link",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "logo": "https://img.vidks.net/v3x/l/tvitape.webp?q=70",
+   "site": "https://www.vidks.net/vid/tvitape.ks",
+   "description": "Canal do portal VidKS TV."
+  },
+  {
+   "name": "TVGeral",
+   "url": "https://www.vidks.net/vid/tvgeral.ks",
+   "kind": "link",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "logo": "https://img.vidks.net/v3x/l/tvgeral.webp?q=70",
+   "site": "https://www.vidks.net/vid/tvgeral.ks",
+   "description": "Canal do portal VidKS TV."
+  },
+  {
+   "name": "WebTV Campeão de Tudo",
+   "url": "https://www.vidks.net/vid/webtv-campeao-de-tudo.ks",
+   "kind": "link",
+   "categories": [
+    "tv-aberta"
+   ],
+   "raw_categories": [
+    "WebTV"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "logo": "https://img.vidks.net/v3x/l/webtv-campeao-de-tudo.webp?q=70",
+   "site": "https://www.vidks.net/vid/webtv-campeao-de-tudo.ks",
+   "description": "Canal do portal VidKS TV."
+  },
+  {
+   "name": "Band News",
+   "url": "https://amg29547-amg29547c2-amgplt0728.playout.now3.amagi.tv/bndnws-std-cc/1080p-cc/index.m3u8",
+   "kind": "tv",
+   "categories": [
+    "noticias"
+   ],
+   "raw_categories": [
+    "Notícias"
+   ],
+   "language": "pt",
+   "country": "BR",
+   "logo": "https://img.vidks.net/v3x/l/band-news.webp?q=70",
+   "site": "https://www.vidks.net/vid/band-news.ks",
+   "description": "Stream oficial Band News (AMAGI) exibido no player do VidKS TV."
+  }
+ ]
+}

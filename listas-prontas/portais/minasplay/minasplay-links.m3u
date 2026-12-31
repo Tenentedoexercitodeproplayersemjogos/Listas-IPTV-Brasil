@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="rede-minas-minasplay" tvg-name="Rede Minas (MinasPlay)" group-title="TV aberta, local e WebTV" tvg-language="Portuguese" tvg-country="BR" fonte="portal-minasplay" portal="MinasPlay" grupo-original="TV Aberta, Cultura" tipo="portal",Rede Minas (MinasPlay)
+https://player.zoeplay.com.br/fullscreen/sala-1000599-8969ea929110d6adc03f174abfb32f2e/
+#EXTINF:-1 tvg-id="radio-inconfidencia-minasplay" tvg-name="Rádio Inconfidência (MinasPlay)" group-title="Notícias e jornalismo" tvg-language="Portuguese" tvg-country="BR" fonte="portal-minasplay" portal="MinasPlay" grupo-original="Notícias, Variedades" tipo="portal",Rádio Inconfidência (MinasPlay)
+https://minasplay.com/aovivo
