@@ -88,10 +88,12 @@ https://cdn.jmvstream.com/w/LVW-8155/ngrp:LVW8155_41E1ciuCvO_all/playlist.m3u8
 #EXTINF:-1 tvg-id="1001Noites.br@SD" tvg-name="1001 Noites" tvg-logo="https://i.imgur.com/dWA9y2J.png" group-title="🇧🇷 Brasil | Compras" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="🇧🇷 Brasil | Compras" tipo="stream",1001 Noites
 https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8
 #EXTINF:-1 tvg-id="ForaTedioTV.br@SD" tvg-name="Fora Tedio TV" tvg-logo="https://i.imgur.com/R9ul4T1.png" group-title="🇧🇷 Brasil | Comédia" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="🇧🇷 Brasil | Comédia" tipo="stream",Fora Tedio TV
+#EXTVLCOPT:http-referrer=https://www.foratedio.com
 https://stmv2.srvif.com/foratedio/foratedio/playlist.m3u8
 #EXTINF:-1 tvg-id="TVMaticComedy.br@SD" tvg-name="TVMatic Comedy" tvg-logo="https://i.imgur.com/l5PBcKN.png" group-title="🇧🇷 Brasil | Comédia" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="🇧🇷 Brasil | Comédia" tipo="stream",TVMatic Comedy
 http://cdn.tvmatic.net/comedy.m3u8
 #EXTINF:-1 tvg-id="BemMaisTV.br@HD" tvg-name="Bem Mais TV" tvg-logo="https://bemmaistv.com.br/wp-content/uploads/2025/08/0LASAmOtt4-150x150.jpg" group-title="🇧🇷 Brasil | Cultura" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="🇧🇷 Brasil | Cultura" tipo="stream",Bem Mais TV
+#EXTVLCOPT:http-referrer=https://bemmaistv.com.br/
 https://video09.logicahost.com.br/bemmaistv01/bemmaistv01/playlist.m3u8
 #EXTINF:-1 tvg-id="TVdasArtes.br@SD" tvg-name="TV das Artes" tvg-logo="https://i.imgur.com/fSWaiKt.png" group-title="🇧🇷 Brasil | Cultura" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="🇧🇷 Brasil | Cultura" tipo="stream",TV das Artes
 http://tv02.logicahost.com.br:1935/tvdasartes/tvdasartes/playlist.m3u8
@@ -422,6 +424,7 @@ https://stmv2.srvif.com/tvcajui/tvcajui/playlist.m3u8
 #EXTINF:-1 tvg-id="TVCaravelas.br@SD" tvg-name="TV Caravelas" tvg-logo="https://i.imgur.com/naVyW1Z.png" group-title="🇧🇷 Brasil | Geral" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="🇧🇷 Brasil | Geral" tipo="stream",TV Caravelas
 https://video09.logicahost.com.br/tvcaravelas/tvcaravelas/playlist.m3u8
 #EXTINF:-1 tvg-id="TVCidadeVerdeCuiaba.br@SD" tvg-name="TV Cidade Verde Cuiaba" tvg-logo="https://i.imgur.com/e67h04h.png" group-title="🇧🇷 Brasil | Geral" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="🇧🇷 Brasil | Geral" tipo="stream",TV Cidade Verde Cuiaba
+#EXTVLCOPT:http-referrer=https://www.tvcidadeverde.com.br
 https://televisaocidadeverde.brasilstream.com.br/hls/televisaocidadeverde/index.m3u8
 #EXTINF:-1 tvg-id="TVClube.br@SD" tvg-name="TV Clube" tvg-logo="https://i.imgur.com/CpXjcyE.png" group-title="🇧🇷 Brasil | Geral" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="🇧🇷 Brasil | Geral" tipo="stream",TV Clube
 https://5c483b9d1019c.streamlock.net/8186/8186/playlist.m3u8
@@ -444,6 +447,8 @@ https://stmv7.samcast.com.br/sistemaencontrodasaguas/sistemaencontrodasaguas/pla
 #EXTINF:-1 tvg-id="TVGazeta.br@SD" tvg-name="TV Gazeta" tvg-logo="https://i.imgur.com/0sksWse.png" group-title="🇧🇷 Brasil | Geral" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="🇧🇷 Brasil | Geral" tipo="stream",TV Gazeta
 https://tv.nuvemplay.live/hls/40gtv/stream.m3u8
 #EXTINF:-1 tvg-id="TVGuarapari.br@SD" tvg-name="TV Guarapari" tvg-logo="https://i.imgur.com/eDNzwK0.png" group-title="🇧🇷 Brasil | Geral" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="🇧🇷 Brasil | Geral" tipo="stream",TV Guarapari
+#EXTVLCOPT:http-referrer=https://tvguarapari.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 https://video.welltecnologia.com.br/tvguarapari/tvguarapari/playlist.m3u8
 #EXTINF:-1 tvg-id="TVGuara.br@SD" tvg-name="TV Guará" tvg-logo="https://i.imgur.com/8PErNBT.png" group-title="🇧🇷 Brasil | Geral" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="🇧🇷 Brasil | Geral" tipo="stream",TV Guará
 https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8

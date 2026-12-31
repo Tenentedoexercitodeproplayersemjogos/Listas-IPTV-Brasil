@@ -9,3 +9,6 @@ https://isaocorp.cloudecast.com/canalrural/index.m3u8
 https://aovivo3.equipea.com.br:5443/aovivort/streams/FGPjVZA1EidEnBCn5502382962900440.m3u8
 #EXTINF:-1 tvg-id="AgroCanal.br" tvg-name="AgroCanal" tvg-logo="https://i.imgur.com/5XyopHf.png" group-title="Agronegócio" tvg-language="Portuguese" tvg-country="BR" fonte="curadoria-regionais-br" grupo-original="Agronegócio" tipo="stream",AgroCanal
 https://aovivo.equipea.com.br:5443/aovivort/streams/XT6hlO589zFW5BUy24694603645904969.m3u8
+#EXTINF:-1 tvg-id="AgroBrasilTV.br" tvg-name="AgroBrasil TV" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/6/60/Logo_AgroBrasilTV.jpg" group-title="Agronegócio" tvg-language="Portuguese" tvg-country="BR" fonte="curadoria-regionais-br" grupo-original="Agronegócio" tipo="stream",AgroBrasil TV
+#EXTVLCOPT:http-referrer=https://live.agrobrasiltv.com.br/ao-vivo.html
+https://live.agrobrasiltv.com.br/memfs/0f1f8f3d-96cb-4792-babe-c2169f30a577.m3u8

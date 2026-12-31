@@ -399,6 +399,8 @@ def write_m3u(path: str | Path, rows, header: str = "#EXTM3U") -> int:
         url = row["url"]
         attrs = row.get("attrs", {})
         out.append(format_extinf(attrs, name))
+        for directive in row.get("directives", []) or []:
+            out.append(directive)
         out.append(url.strip())
         count += 1
     p.write_text("\n".join(out) + "\n", encoding="utf-8")

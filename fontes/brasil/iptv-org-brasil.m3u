@@ -20,8 +20,10 @@ https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8
 #EXTINF:-1 tvg-id="AratuOn.br@SD" tvg-name="Aratu On" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Aratu On
 https://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/playlist.m3u8
 #EXTINF:-1 tvg-id="AWTV.br@HD" tvg-name="AWTV" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",AWTV
+#EXTVLCOPT:http-referrer=https://awtv.com.br
 https://awtv.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="BemMaisTV.br@HD" tvg-name="Bem Mais TV" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Bem Mais TV
+#EXTVLCOPT:http-referrer=https://bemmaistv.com.br/
 https://video09.logicahost.com.br/bemmaistv01/bemmaistv01/playlist.m3u8
 #EXTINF:-1 tvg-id="Blitstv.br@SD" tvg-name="Blitstv" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Blitstv
 https://stmv1.transmissaodigital.com/blitstv/blitstv/playlist.m3u8
@@ -110,6 +112,7 @@ https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/chunklist_w12245116
 #EXTINF:-1 tvg-id="FonteTV.br@SD" tvg-name="Fonte TV" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Fonte TV
 http://flash.softhost.com.br:1935/fonte/fontetv/live.m3u8
 #EXTINF:-1 tvg-id="ForaTedioTV.br@SD" tvg-name="Fora Tedio TV" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Fora Tedio TV
+#EXTVLCOPT:http-referrer=https://www.foratedio.com
 https://stmv2.srvif.com/foratedio/foratedio/playlist.m3u8
 #EXTINF:-1 tvg-id="Geekdot.br@SD" tvg-name="Geekdot" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Geekdot
 https://stream.ichibantv.com:3764/hybrid/play.m3u8
@@ -120,6 +123,7 @@ https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8
 #EXTINF:-1 tvg-id="GospelMovieTV.br@SD" tvg-name="Gospel Movie TV" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Gospel Movie TV
 https://stmv1.srvif.com/gospelf/gospelf/playlist.m3u8
 #EXTINF:-1 tvg-id="IMPDTVWorldwide.br@SD" tvg-name="IMPD TV Worldwide" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",IMPD TV Worldwide
+#EXTVLCOPT:http-referrer=https://igrejamundial.nuvemplay.live
 https://igrejamundial.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="ISTV.br@SD" tvg-name="ISTV" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",ISTV
 https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8
@@ -272,6 +276,7 @@ https://596639ebdd89b.streamlock.net/8114/8114/playlist.m3u8
 #EXTINF:-1 tvg-id="TVCaravelas.br@SD" tvg-name="TV Caravelas" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV Caravelas
 https://video09.logicahost.com.br/tvcaravelas/tvcaravelas/playlist.m3u8
 #EXTINF:-1 tvg-id="TVCidadeVerdeCuiaba.br@SD" tvg-name="TV Cidade Verde Cuiaba" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV Cidade Verde Cuiaba
+#EXTVLCOPT:http-referrer=https://www.tvcidadeverde.com.br
 https://televisaocidadeverde.brasilstream.com.br/hls/televisaocidadeverde/index.m3u8
 #EXTINF:-1 tvg-id="TVClube.br@SD" tvg-name="TV Clube" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV Clube
 https://5c483b9d1019c.streamlock.net/8186/8186/playlist.m3u8
@@ -308,6 +313,8 @@ http://tvgrandenatalhd.duckdns.org:8080/hls/live.m3u8
 #EXTINF:-1 tvg-id="TVGuara.br@SD" tvg-name="TV Guará" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV Guará
 https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8
 #EXTINF:-1 tvg-id="TVGuarapari.br@SD" tvg-name="TV Guarapari" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV Guarapari
+#EXTVLCOPT:http-referrer=https://tvguarapari.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 https://video.welltecnologia.com.br/tvguarapari/tvguarapari/playlist.m3u8
 #EXTINF:-1 tvg-id="TVInterlagos.br@SD" tvg-name="TV Interlagos" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV Interlagos
 https://v8.ciclano.io:1443/tvinterlagos/_definst_/tvinterlagos/playlist.m3u8

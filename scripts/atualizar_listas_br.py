@@ -69,16 +69,18 @@ def load_source(chave: str, arquivo: dict) -> ProcessedSource:
     return ps
 
 
-def deduplicate(entries: list[Entry], source_priority: dict[str, int]) -> list[Entry]:
-    seen_url = {}
-    seen_id = {}
-    result = []
-    for e in entries:
+def deduplicate(pool: list[tuple[Entry, str]], source_priority: dict[str, int]) -> list[Entry]:
+    """Deduplica por URL e por identidade de canal, mantendo a fonte prioritária."""
+    seen_url: dict[str, tuple[Entry, str]] = {}
+    seen_id: dict[str, tuple[Entry, str]] = {}
+    result: list[Entry] = []
+    for e, fonte in pool:
         ukey = url_dedup_key(e.url)
         if ukey in seen_url:
-            existing = seen_url[ukey]
-            if source_priority.get(e.attrs.get('fonte', ''), 99) < source_priority.get(existing.attrs.get('fonte', ''), 99):
-                seen_url[ukey] = e
+            existing, existing_fonte = seen_url[ukey]
+            if source_priority.get(fonte, 99) < source_priority.get(existing_fonte, 99):
+                seen_url[ukey] = (e, fonte)
+                seen_id[channel_identity(e.name)] = (e, fonte)
                 for i, r in enumerate(result):
                     if url_dedup_key(r.url) == ukey:
                         result[i] = e
@@ -86,16 +88,17 @@ def deduplicate(entries: list[Entry], source_priority: dict[str, int]) -> list[E
             continue
         ident = channel_identity(e.name)
         if ident in seen_id:
-            existing = seen_id[ident]
-            if source_priority.get(e.attrs.get('fonte', ''), 99) < source_priority.get(existing.attrs.get('fonte', ''), 99):
-                seen_id[ident] = e
+            existing, existing_fonte = seen_id[ident]
+            if source_priority.get(fonte, 99) < source_priority.get(existing_fonte, 99):
+                seen_id[ident] = (e, fonte)
+                seen_url[ukey] = (e, fonte)
                 for i, r in enumerate(result):
                     if channel_identity(r.name) == ident:
                         result[i] = e
                         break
             continue
-        seen_url[ukey] = e
-        seen_id[ident] = e
+        seen_url[ukey] = (e, fonte)
+        seen_id[ident] = (e, fonte)
         result.append(e)
     return result
 
@@ -131,7 +134,8 @@ def enrich_entry(e: Entry, fonte: str, grupo_original: str, tipo: str = "stream"
         "tipo": tipo,
     }
     attrs = {k: v for k, v in attrs.items() if v}
-    return {"name": name, "url": e.url, "attrs": attrs}
+    return {"name": name, "url": e.url, "attrs": attrs,
+            "directives": list(e.directives or [])}
 
 
 def slugify(s: str) -> str:
@@ -230,9 +234,20 @@ def build_lista_oficial_br(sources: dict) -> list[dict]:
             pool.append((e, k))
             src_map[url_dedup_key(e.url)] = k
             src_obj[id(e)] = k
-    
-    priority = {"curadoria-publicos-br": 1, "bitinfinitus-br": 2, "iptv-com-brasil": 3, "free-tv-brasil": 4}
-    dedup = deduplicate([e for e, _ in pool], priority)
+
+    # A curadoria regional só entra na Oficial como override de URL para canais
+    # que já fazem parte dela (ex.: AgroBrasil TV); não adiciona novos canais.
+    ids_oficial = {channel_identity(e.name) for e, _ in pool}
+    for e in sources["curadoria-regionais-br"].kept:
+        if is_youtube(e.url) or channel_identity(e.name) not in ids_oficial:
+            continue
+        pool.append((e, "curadoria-regionais-br"))
+        src_map[url_dedup_key(e.url)] = "curadoria-regionais-br"
+        src_obj[id(e)] = "curadoria-regionais-br"
+
+    priority = {"curadoria-publicos-br": 1, "curadoria-regionais-br": 2,
+                "bitinfinitus-br": 3, "iptv-com-brasil": 4, "free-tv-brasil": 5}
+    dedup = deduplicate(pool, priority)
     
     rows = []
     for e in dedup:
@@ -279,7 +294,7 @@ def build_lista_ampliada_br(sources: dict) -> list[dict]:
         "helenfernanda-brasil": 5, "samuelsantos-brasil": 6, "barretospti-brasil": 7,
         "0uand-brasil": 8, "nexonic-brasil": 9, "iptv-org-brasil": 10
     }
-    dedup = deduplicate([e for e, _ in pool], priority)
+    dedup = deduplicate(pool, priority)
     
     rows = []
     for e in dedup:
@@ -311,7 +326,7 @@ def build_lista_radios_br(sources: dict) -> list[dict]:
     
     priority = {"helenfernanda-radios": 1, "samuelsantos-brasil": 2, "0uand-brasil": 3,
                 "barretospti-brasil": 4, "nexonic-brasil": 5, "iptv-org-brasil": 6}
-    dedup = deduplicate([e for e, _ in pool], priority)
+    dedup = deduplicate(pool, priority)
     
     rows = []
     for e in dedup:
@@ -487,7 +502,7 @@ def generate_relatorio_br(sources: dict, listas: dict):
         "- **Credenciais**: detecta URLs com `username=.../password=...` ou paths Xtream.",
         "- **Conteúdo adulto**: detecta por palavras-chave no nome/grupo.",
         "- **Fontes estritas preservadas**: bitinfinitus, iptv-com, Free-TV, EzeBRdev — mantêm suas entradas originais. A curadoria própria também é tratada como estrita, mas passa por uma checagem de sanidade com os filtros de fontes mistas.",
-        "- **Curadoria própria (streams oficiais verificados)**: TVE Bahia (IRDEB), TVE RS (Procergs), TCM 10 HD (Mossoró/RN), SIC TV (Rondônia), Canal Rural, Canal do Boi e AgroCanal (SBA/Equipea). URLs conferidas em 31/12/2026; canais regionais/agro entram apenas na Ampliada.",
+        "- **Curadoria própria (streams oficiais verificados)**: TVE Bahia (IRDEB), TVE RS (Procergs), TCM 10 HD (Mossoró/RN), SIC TV (Rondônia), Canal Rural, Canal do Boi e AgroCanal (SBA/Equipea), além do stream oficial da AgroBrasil TV (com `#EXTVLCOPT:http-referrer`). URLs conferidas em 31/12/2026. Na Oficial, a AgroBrasil TV (já listada via Free-TV) tem a URL fora do ar substituída por esse stream oficial; os demais canais regionais/agro entram apenas na Ampliada.",
         "- **Exceções de filtro**: `TCM 10 HD` não é o canal pago TCM/Turner; `SIC TV` é a emissora de Rondônia, não a SIC de Portugal.",
         "",
         "## Deduplicação",
@@ -496,6 +511,7 @@ def generate_relatorio_br(sources: dict, listas: dict):
         "- Chave primária: URL normalizada (ignora http/https, www., barra final).",
         "- Chave secundária: identidade de nome limpo (aliases para TV Brasil/TVE RS/Canal Gov/Futura/TV Cultura/Euronews/ARTV/etc.).",
         "- **Override TVE RS**: URL `streaming.procergs.com.br:1935/tve/stve/playlist.m3u8` rotulada como 'TVE Bahia' no bitinfinitus prevalece como 'TVE RS' (Free-TV). A curadoria própria usa a URL oficial HTTPS de TVE RS e o stream oficial distinto de TVE Bahia (IRDEB).",
+        "- **Override AgroBrasil TV**: o antigo IP `45.162.230.234:1935` (fora do ar) é substituído pelo stream oficial `live.agrobrasiltv.com.br/memfs/...m3u8`, que exige `Referer` do site; a diretiva `#EXTVLCOPT:http-referrer=https://live.agrobrasiltv.com.br/ao-vivo.html` vai antes da URL (compatível com VLC, Kodi, OTT Navigator e players que leem `#EXTVLCOPT`).",
         "",
         "## Categorias PT-BR",
         "",
@@ -572,10 +588,10 @@ def generate_readme_br(listas: dict):
         "## Fontes Principais",
         "",
         "### Estritas / Curadas",
-        "- **Curadoria própria (streams oficiais verificados)**: TVE Bahia (IRDEB), TVE RS (Procergs), TCM 10 HD (Mossoró/RN), SIC TV (Rondônia), Canal Rural, Canal do Boi e AgroCanal (SBA/Equipea). TVE Bahia e TVE RS entram na Oficial e na Ampliada; os canais regionais/agro entram apenas na Ampliada.",
+        "- **Curadoria própria (streams oficiais verificados)**: TVE Bahia (IRDEB), TVE RS (Procergs), TCM 10 HD (Mossoró/RN), SIC TV (Rondônia), Canal Rural, Canal do Boi e AgroCanal (SBA/Equipea), além do stream oficial da AgroBrasil TV. TVE Bahia e TVE RS entram na Oficial e na Ampliada; a AgroBrasil TV também aparece na Oficial (substituindo a URL fora do ar vinda da Free-TV), e os demais canais regionais/agro entram apenas na Ampliada.",
         "- **bitinfinitus/public-domain-catalog**: 10 canais públicos (TV Brasil, Canal Gov, TV Cultura, TV Senado, TV Câmara, TV Justiça, Canal Educação, Futura, TVE RS — original rotulado como TVE Bahia/IRDEB — e TV Cultura Pará).",
         "- **iptv-com/iptv**: 16 canais comunitários/regionais (Canal Sete, Canal UOL, Chroma TV, Cinturão Verde, Conexão TV, Fala Litoral, Fonte TV, MBC Brasil TV, Nova Era TV, TV Clube, TV Comunitária, TV Mais Maricá, TV Passo Fundo, TV Terceiro Anjo, TV Viçosa, Unisul TV).",
-        "- **Free-TV/IPTV**: 9 streams diretos BR (COM Brasil, AgroBrasil TV, Futura, Record News, ISTV, Rede Brasil, TV Câmara, TVE RS, TV Cultura) + 2 YouTube (SBT, RBC).",
+        "- **Free-TV/IPTV**: 8 streams diretos BR usados (COM Brasil, Futura, Record News, ISTV, Rede Brasil, TV Câmara, TVE RS, TV Cultura; a AgroBrasil TV da fonte é substituída pelo stream oficial da curadoria) + 2 YouTube (SBT, RBC).",
         "- **EzeBRdev/tv-aberta-legal**: 82 portais oficiais (páginas WebTV/YouTube) — **não são streams diretos**.",
         "",
         "### Comunitárias / Mistas (filtradas)",
@@ -590,7 +606,8 @@ def generate_readme_br(listas: dict):
         "",
         "- **EzeBRdev = Portais/YouTube**: não são streams M3U diretos; abrem no navegador/app YouTube.",
         "- **Free-TV YouTube**: SBT e RBC existem apenas como links YouTube.",
-        "- **Curadoria própria**: os canais TVE Bahia, TVE RS, TCM 10 HD, SIC TV, Canal Rural, Canal do Boi e AgroCanal usam URLs oficiais das emissoras/plataformas (IRDEB, Procergs, TCM, Parecis/Stream, Cloudecast/Canal Rural, Equipea/SBA), conferidas em 31/12/2026. Disponibilidade pode mudar sem aviso.",
+        "- **Curadoria própria**: os canais TVE Bahia, TVE RS, TCM 10 HD, SIC TV, Canal Rural, Canal do Boi, AgroCanal e AgroBrasil TV usam URLs oficiais das emissoras/plataformas (IRDEB, Procergs, TCM, Parecis/Stream, Cloudecast/Canal Rural, Equipea/SBA, live.agrobrasiltv.com.br), conferidas em 31/12/2026. Disponibilidade pode mudar sem aviso.",
+        "- **AgroBrasil TV exige Referer**: o stream oficial só responde com `Referer: https://live.agrobrasiltv.com.br/ao-vivo.html`; a lista traz `#EXTVLCOPT:http-referrer=...` antes da URL. Funciona em VLC, Kodi, OTT Navigator e players que respeitam `#EXTVLCOPT`; em apps que ignoram essa diretiva, use o link oficial `https://live.agrobrasiltv.com.br/ao-vivo.html` (ou o YouTube oficial).",
         "- **Listas mistas**: canais comunitários/regionais podem ser retransmissões não oficiais; curadoria remove marcas pagas/hosts conhecidos, mas **não garante autorização nem disponibilidade contínua**.",
         "- **Legalidade**: listas excluem canais de TV paga, VOD, adulto e credenciais conhecidos. Fontes mistas filtradas; fontes estritas declaradas como abertas/legais pelos autores; curadoria própria usa os streams oficiais divulgados pelas emissoras. Responsabilidade de uso é do usuário.",
         "- **Atributos M3U**: `tvg-id`, `tvg-name`, `tvg-logo`, `group-title` (PT-BR), `tvg-language`, `tvg-country`, `fonte`, `grupo-original`, `tipo` (`stream` ou `portal`).",

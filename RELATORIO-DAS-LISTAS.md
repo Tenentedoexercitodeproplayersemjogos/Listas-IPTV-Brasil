@@ -17,7 +17,7 @@
 | barretospti-brasil | mista | 208 | 166 | 42 |
 | bitinfinitus-br | estrita | 10 | 10 | 0 |
 | curadoria-publicos-br | estrita | 2 | 2 | 0 |
-| curadoria-regionais-br | estrita | 5 | 5 | 0 |
+| curadoria-regionais-br | estrita | 6 | 6 | 0 |
 | ezebrdev-portais | portais | 82 | 82 | 0 |
 | free-tv-brasil | estrita | 11 | 11 | 0 |
 | helenfernanda-brasil | mista | 114 | 100 | 14 |
@@ -45,7 +45,7 @@
 - **Credenciais**: detecta URLs com `username=.../password=...` ou paths Xtream.
 - **Conteúdo adulto**: detecta por palavras-chave no nome/grupo.
 - **Fontes estritas preservadas**: bitinfinitus, iptv-com, Free-TV, EzeBRdev — mantêm suas entradas originais. A curadoria própria também é tratada como estrita, mas passa por uma checagem de sanidade com os filtros de fontes mistas.
-- **Curadoria própria (streams oficiais verificados)**: TVE Bahia (IRDEB), TVE RS (Procergs), TCM 10 HD (Mossoró/RN), SIC TV (Rondônia), Canal Rural, Canal do Boi e AgroCanal (SBA/Equipea). URLs conferidas em 31/12/2026; canais regionais/agro entram apenas na Ampliada.
+- **Curadoria própria (streams oficiais verificados)**: TVE Bahia (IRDEB), TVE RS (Procergs), TCM 10 HD (Mossoró/RN), SIC TV (Rondônia), Canal Rural, Canal do Boi e AgroCanal (SBA/Equipea), além do stream oficial da AgroBrasil TV (com `#EXTVLCOPT:http-referrer`). URLs conferidas em 31/12/2026. Na Oficial, a AgroBrasil TV (já listada via Free-TV) tem a URL fora do ar substituída por esse stream oficial; os demais canais regionais/agro entram apenas na Ampliada.
 - **Exceções de filtro**: `TCM 10 HD` não é o canal pago TCM/Turner; `SIC TV` é a emissora de Rondônia, não a SIC de Portugal.
 
 ## Deduplicação
@@ -54,6 +54,7 @@
 - Chave primária: URL normalizada (ignora http/https, www., barra final).
 - Chave secundária: identidade de nome limpo (aliases para TV Brasil/TVE RS/Canal Gov/Futura/TV Cultura/Euronews/ARTV/etc.).
 - **Override TVE RS**: URL `streaming.procergs.com.br:1935/tve/stve/playlist.m3u8` rotulada como 'TVE Bahia' no bitinfinitus prevalece como 'TVE RS' (Free-TV). A curadoria própria usa a URL oficial HTTPS de TVE RS e o stream oficial distinto de TVE Bahia (IRDEB).
+- **Override AgroBrasil TV**: o antigo IP `45.162.230.234:1935` (fora do ar) é substituído pelo stream oficial `live.agrobrasiltv.com.br/memfs/...m3u8`, que exige `Referer` do site; a diretiva `#EXTVLCOPT:http-referrer=https://live.agrobrasiltv.com.br/ao-vivo.html` vai antes da URL (compatível com VLC, Kodi, OTT Navigator e players que leem `#EXTVLCOPT`).
 
 ## Categorias PT-BR
 

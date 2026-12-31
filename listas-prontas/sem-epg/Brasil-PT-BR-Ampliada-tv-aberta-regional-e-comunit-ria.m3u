@@ -9,8 +9,9 @@ https://isaocorp.cloudecast.com/canalrural/index.m3u8
 https://aovivo3.equipea.com.br:5443/aovivort/streams/FGPjVZA1EidEnBCn5502382962900440.m3u8
 #EXTINF:-1 tvg-id="AgroCanal.br" tvg-name="AgroCanal" tvg-logo="https://i.imgur.com/5XyopHf.png" group-title="Agronegócio" tvg-language="Portuguese" tvg-country="BR" fonte="curadoria-regionais-br" grupo-original="Agronegócio" tipo="stream",AgroCanal
 https://aovivo.equipea.com.br:5443/aovivort/streams/XT6hlO589zFW5BUy24694603645904969.m3u8
-#EXTINF:-1 tvg-id="AgroBrasilTV.br" tvg-name="AgroBrasil TV" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/6/60/Logo_AgroBrasilTV.jpg" group-title="Brazil" tvg-language="Portuguese" tvg-country="BR" fonte="free-tv-brasil" grupo-original="Brazil" tipo="stream",AgroBrasil TV
-http://45.162.230.234:1935/agrobrasiltv/agrobrasiltv/playlist.m3u8
+#EXTINF:-1 tvg-id="AgroBrasilTV.br" tvg-name="AgroBrasil TV" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/6/60/Logo_AgroBrasilTV.jpg" group-title="Agronegócio" tvg-language="Portuguese" tvg-country="BR" fonte="curadoria-regionais-br" grupo-original="Agronegócio" tipo="stream",AgroBrasil TV
+#EXTVLCOPT:http-referrer=https://live.agrobrasiltv.com.br/ao-vivo.html
+https://live.agrobrasiltv.com.br/memfs/0f1f8f3d-96cb-4792-babe-c2169f30a577.m3u8
 #EXTINF:-1 tvg-id="TVR.br" tvg-name="TV R" tvg-logo="https://d14vd6r4ppsx57.cloudfront.net/media/brand/logo_CERTP_PNG__MOAFOfq.png" group-title="Brasil: infanto-juvenis" tvg-language="Portuguese" tvg-country="BR" fonte="helenfernanda-brasil" grupo-original="Brasil: infanto-juvenis" tipo="stream",TV R
 https://video01.soultv.com.br/tvr/tvr/playlist.m3u8
 #EXTINF:-1 tvg-id="TVLifeAmerica.br" tvg-name="TV Life America" tvg-logo="https://i.imgur.com/HZI0ilU.png" group-title="Cultura" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Cultura" tipo="stream",TV Life America

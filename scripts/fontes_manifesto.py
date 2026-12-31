@@ -104,7 +104,7 @@ REPOS = {
         "licenca": "Curadoria própria (repositório do projeto)",
         "commit": "local",
         "data_commit": "2026-12-31",
-        "descricao": "Curadoria própria de streams oficiais verificados manualmente: emissoras públicas/educativas (TVE Bahia/IRDEB, TVE RS) e canais regionais/agro (TCM 10, SIC TV, Canal Rural, Canal do Boi, AgroCanal).",
+        "descricao": "Curadoria própria de streams oficiais verificados manualmente: emissoras públicas/educativas (TVE Bahia/IRDEB, TVE RS) e canais regionais/agro (TCM 10, SIC TV, Canal Rural, Canal do Boi, AgroCanal e AgroBrasil TV, este com #EXTVLCOPT:http-referrer).",
         "tipo": "estrita",
     },
     "joaoguidugli/FTA-IPTV-Brasil": {
