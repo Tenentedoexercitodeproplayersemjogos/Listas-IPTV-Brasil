@@ -9,14 +9,14 @@
     "url_gzip": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/brasil.xml.gz",
     "url_cobertura": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/cobertura.json",
     "documentacao": "https://github.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/blob/main/ferramentas/EPG-E-RECURSOS.md",
-    "atualizado_em": "2027-01-01T10:44:37Z",
-    "canais_com_epg": 243,
-    "entradas_com_epg": 251,
-    "total_entradas_lista": 1169,
-    "total_canais_lista": 1159,
-    "total_programas": 14122,
+    "atualizado_em": "2027-01-01T05:22:17Z",
+    "canais_com_epg": 245,
+    "entradas_com_epg": 253,
+    "total_entradas_lista": 1171,
+    "total_canais_lista": 1161,
+    "total_programas": 14793,
     "fontes": {
-      "pluto": 101,
+      "pluto": 103,
       "mi.tv": 89,
       "samsung": 28,
       "plex": 14,
@@ -4942,5 +4942,107 @@
         "url_completo_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/bengali/bengali-todas.m3u"
       }
     ]
+  },
+  "vod": {
+    "observacao": "O VOD fica separado das listas de canais lineares. Alguns títulos usam streams restritos ao Brasil (videos.ebc.com.br/geo); os demais usam /play (internacional).",
+    "gerado_em": "2027-01-01",
+    "fonte": "TV Brasil Play (EBC)",
+    "fonte_url": "https://play.ebc.com.br/",
+    "descricao": "Listas VOD (sob demanda) com filmes, séries, documentários, infantis e novelas da TV Brasil Play (EBC), conteúdo público, gratuito e legal em PT-BR. Sem EPG. Entradas com tvg-type=\"movie\"/\"series\" e group-title reconhecidos por apps como o Saimo TV.",
+    "total_entradas": 1508,
+    "total_filmes": 161,
+    "total_episodios": 1347,
+    "total_conteudos": 264,
+    "completa": {
+      "arquivo": "TV-Brasil-Play-VOD.m3u",
+      "caminho": "listas-prontas/vod/TV-Brasil-Play-VOD.m3u",
+      "entradas": 1508,
+      "filmes": 161,
+      "episodios": 1347,
+      "conteudos": 264,
+      "bytes": 624788,
+      "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/TV-Brasil-Play-VOD.m3u",
+      "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/vod/TV-Brasil-Play-VOD.m3u"
+    },
+    "categorias": [
+      {
+        "slug": "filmes",
+        "nome": "Filmes",
+        "arquivo": "TV-Brasil-Play-Filmes.m3u",
+        "caminho": "listas-prontas/vod/por-categoria/TV-Brasil-Play-Filmes.m3u",
+        "entradas": 74,
+        "filmes": 74,
+        "episodios": 0,
+        "conteudos": 74,
+        "bytes": 26608,
+        "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/TV-Brasil-Play-Filmes.m3u",
+        "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/vod/por-categoria/TV-Brasil-Play-Filmes.m3u"
+      },
+      {
+        "slug": "series",
+        "nome": "Séries",
+        "arquivo": "TV-Brasil-Play-Series.m3u",
+        "caminho": "listas-prontas/vod/por-categoria/TV-Brasil-Play-Series.m3u",
+        "entradas": 198,
+        "filmes": 0,
+        "episodios": 198,
+        "conteudos": 14,
+        "bytes": 80183,
+        "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/TV-Brasil-Play-Series.m3u",
+        "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/vod/por-categoria/TV-Brasil-Play-Series.m3u"
+      },
+      {
+        "slug": "documentarios",
+        "nome": "Documentários",
+        "arquivo": "TV-Brasil-Play-Documentarios.m3u",
+        "caminho": "listas-prontas/vod/por-categoria/TV-Brasil-Play-Documentarios.m3u",
+        "entradas": 582,
+        "filmes": 82,
+        "episodios": 500,
+        "conteudos": 137,
+        "bytes": 249809,
+        "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/TV-Brasil-Play-Documentarios.m3u",
+        "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/vod/por-categoria/TV-Brasil-Play-Documentarios.m3u"
+      },
+      {
+        "slug": "infantil",
+        "nome": "Infantil",
+        "arquivo": "TV-Brasil-Play-Infantil.m3u",
+        "caminho": "listas-prontas/vod/por-categoria/TV-Brasil-Play-Infantil.m3u",
+        "entradas": 650,
+        "filmes": 5,
+        "episodios": 645,
+        "conteudos": 38,
+        "bytes": 266796,
+        "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/TV-Brasil-Play-Infantil.m3u",
+        "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/vod/por-categoria/TV-Brasil-Play-Infantil.m3u"
+      },
+      {
+        "slug": "novelas",
+        "nome": "Novelas",
+        "arquivo": "TV-Brasil-Play-Novelas.m3u",
+        "caminho": "listas-prontas/vod/por-categoria/TV-Brasil-Play-Novelas.m3u",
+        "entradas": 4,
+        "filmes": 0,
+        "episodios": 4,
+        "conteudos": 1,
+        "bytes": 1424,
+        "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/TV-Brasil-Play-Novelas.m3u",
+        "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/vod/por-categoria/TV-Brasil-Play-Novelas.m3u"
+      }
+    ],
+    "verificacao_streams": {
+      "verificacao_habilitada": true,
+      "urls_unicas": 1518,
+      "urls_testadas": 1518,
+      "urls_ok": 1508,
+      "urls_indisponiveis_404": 10,
+      "urls_sem_resposta_ou_geo": 0,
+      "pais_egresso": "BR",
+      "streams_geo_nao_testados": 0,
+      "entradas_removidas_indisponiveis": 10,
+      "entradas_removidas_stream_repetido": 6,
+      "entradas_removidas_duplicadas": 0
+    }
   }
 }

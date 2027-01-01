@@ -4,7 +4,8 @@
 
 Coleção organizada de listas M3U com canais em **português do Brasil (PT-BR)**, 
 separadas por origem e com listas prontas para uso direto. O foco é o Brasil; 
-há também uma área separada com listas de **outras línguas**, organizadas por idioma e país.
+há também listas **VOD (filmes e séries sob demanda)** da TV Brasil Play/EBC em
+seção separada e uma área com listas de **outras línguas**, organizadas por idioma e país.
 
 <!-- LISTAS:INICIO -->
 ## 🔗 Links prontos para copiar
@@ -47,6 +48,29 @@ https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas
 
 <!-- LISTAS:FIM -->
 
+<!-- VOD:INICIO -->
+## 🎬 Filmes e Séries sob demanda (VOD)
+
+Listas **VOD (sob demanda)** da **TV Brasil Play (EBC)** — conteúdo público, gratuito e legal em PT-BR — separadas das listas de canais lineares e **sem EPG**. Cada entrada traz `tvg-type="movie"`/`"series"` e `group-title` reconhecidos por apps compatíveis (como o Saimo TV) para preencher a seção **Filmes e Séries**.
+
+- **Lista completa:** 1508 entradas (161 filmes/especiais e 1347 episódios de séries, 264 títulos)
+
+```text
+https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/TV-Brasil-Play-VOD.m3u
+```
+
+- **Por categoria:**
+  - **Filmes** (74 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/TV-Brasil-Play-Filmes.m3u
+  - **Séries** (198 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/TV-Brasil-Play-Series.m3u
+  - **Documentários** (582 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/TV-Brasil-Play-Documentarios.m3u
+  - **Infantil** (650 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/TV-Brasil-Play-Infantil.m3u
+  - **Novelas** (4 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/TV-Brasil-Play-Novelas.m3u
+- Todos os links e botões de copiar: seção “Filmes e Séries sob demanda (VOD)” em https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/#vod
+- Índice JSON: https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas.json (campo `vod`)
+- Fonte: **TV Brasil Play (EBC)** — https://play.ebc.com.br/ · gerado por `scripts/atualizar_vod.py`
+- Observação: o VOD não tem EPG; alguns títulos usam streams restritos ao Brasil (`/geo`), os demais usam `/play`.
+<!-- VOD:FIM -->
+
 <!-- INTERNACIONAL:INICIO -->
 ## 🌎 Outras línguas e países
 
@@ -77,11 +101,12 @@ Listas-IPTV-Brasil/
 │   ├── Radios-PT-BR.m3u                        # Apenas rádios PT-BR (1778 entradas)
 │   ├── por-categoria/                          # Lista Completa por gênero (Filmes, Esportes, Notícias, Rádios, etc.) — padrão sem EPG
 │   ├── com-epg/                                # Versões com o EPG do projeto embutido no cabeçalho (Completa, Oficial, Portais e categorias)
+│   ├── vod/                                    # VOD (sob demanda) da TV Brasil Play/EBC: TV-Brasil-Play-VOD.m3u + por-categoria/ (sem EPG)
 │   └── internacional/                          # Área separada de outras línguas: <idioma>/<idioma>-<pais>.m3u (sem EPG)
-├── scripts/              # Pipeline das listas (atualizar_listas_br.py, atualizar_internacional.py) e do EPG (gerar_epg_br.py)
+├── scripts/              # Pipeline das listas (atualizar_listas_br.py, atualizar_internacional.py, atualizar_vod.py) e do EPG (gerar_epg_br.py)
 ├── epg/                  # EPG gerado no deploy (não versionado): brasil.xml(.gz) e cobertura.json
 ├── ferramentas/          # Catálogo de ferramentas de gestão/validação (NÃO players)
-├── dados/                # Cache, manifestos, relatórios
+├── dados/                # Cache, manifestos, relatórios (inclui vod.json e internacional.json)
 ├── README.md             # Este arquivo
 ├── CATALOGO.md           # Catálogo detalhado de fontes e canais
 ├── FONTES-NAO-INCLUIDAS.md  # Fontes avaliadas e excluídas com motivos
@@ -94,8 +119,9 @@ Listas-IPTV-Brasil/
 - **Brasil-PT-BR-Portais-Oficiais.m3u**: 84 entradas
 - **Brasil-PT-BR-Completa.m3u**: 2947 entradas
 - **Radios-PT-BR.m3u**: 1778 entradas
+- **VOD (TV Brasil Play/EBC)**: lista completa `listas-prontas/vod/TV-Brasil-Play-VOD.m3u` + 5 categorias em `listas-prontas/vod/por-categoria/` (Filmes, Séries, Documentários, Infantil e Novelas) — sob demanda, sem EPG
 
-A **Lista Completa** reúne os canais de TV da Oficial, os comunitários/regionais filtrados, os streams de TV extraídos dos portais e as rádios; as listas por categoria saem dela. Os **Portais Oficiais** ficam separados porque são páginas/YouTube, não streams diretos.
+A **Lista Completa** reúne os canais de TV da Oficial, os comunitários/regionais filtrados, os streams de TV extraídos dos portais e as rádios; as listas por categoria saem dela. Os **Portais Oficiais** ficam separados porque são páginas/YouTube, não streams diretos. O **VOD** fica em listas próprias, separado das listas lineares.
 
 > **EPG:** a **Lista Completa** já vem com o EPG do projeto embutido no cabeçalho (`url-tvg`/`x-tvg-url`), então o player carrega a grade automaticamente. As demais listas de TV têm versão padrão sem EPG e versão com EPG embutido em `listas-prontas/com-epg/`.
 
@@ -149,6 +175,9 @@ As listas e o EPG são atualizados automaticamente **todos os dias às 23:59 e �
 - `joaoguidugli/FTA-IPTV-Brasil` (2021, arquivado) — 101 canais FTA.
 - `jrgmayo/m3u_Links/BRASIL_PLUTO.m3u` (2022) — 58 canais Pluto TV (URLs `stitcher-ipv4.pluto.tv` dão 403; `jmp2.uk` funciona).
 
+### VOD (sob demanda)
+- **TV Brasil Play (EBC)** — https://play.ebc.com.br/ — catálogo público, gratuito e legal: filmes, séries, documentários, infantis e novelas em PT-BR, com streams HLS oficiais da EBC (`videos.ebc.com.br/play` ou `/geo`). Programas jornalísticos e de entretenimento para adultos ficam de fora. Gerado por `scripts/atualizar_vod.py`.
+
 ## ⚠️ Avisos Importantes
 
 - **EPG:** a **Lista Completa** já vem com o EPG do projeto embutido no cabeçalho (funciona direto em players que leem `url-tvg`/`x-tvg-url`). As demais listas padrão vêm sem EPG no cabeçalho; para usar o EPG do projeto automaticamente nelas, pegue a versão “Com EPG embutido” em `listas-prontas/com-epg/`; para o seu próprio guia, use a lista padrão e configure o XMLTV no app.
@@ -157,7 +186,8 @@ As listas e o EPG são atualizados automaticamente **todos os dias às 23:59 e �
 - **Curadoria própria**: os canais TVE Bahia, TVE RS, TCM 10 HD, SIC TV, Canal Rural, Canal do Boi, AgroCanal e AgroBrasil TV usam URLs oficiais das emissoras/plataformas (IRDEB, Procergs, TCM, Parecis/Stream, Cloudecast/Canal Rural, Equipea/SBA, live.agrobrasiltv.com.br), conferidas em 31/12/2026. Disponibilidade pode mudar sem aviso.
 - **AgroBrasil TV exige Referer**: o stream oficial só responde com `Referer: https://live.agrobrasiltv.com.br/ao-vivo.html`; a lista traz `#EXTVLCOPT:http-referrer=...` antes da URL. Funciona em VLC, Kodi, OTT Navigator e players que respeitam `#EXTVLCOPT`; em apps que ignoram essa diretiva, use o link oficial `https://live.agrobrasiltv.com.br/ao-vivo.html` (ou o YouTube oficial).
 - **Listas mistas**: canais comunitários/regionais podem ser retransmissões não oficiais; curadoria remove marcas pagas/hosts conhecidos, mas **não garante autorização nem disponibilidade contínua**.
-- **Legalidade**: listas excluem canais de TV paga, VOD, adulto e credenciais conhecidos. Fontes mistas filtradas; fontes estritas declaradas como abertas/legais pelos autores; curadoria própria usa os streams oficiais divulgados pelas emissoras. Responsabilidade de uso é do usuário.
+- **VOD (TV Brasil Play/EBC)**: as listas de filmes e séries sob demanda ficam em `listas-prontas/vod/`, separadas das listas lineares e **sem EPG**. Usam apenas o catálogo público e os streams HLS oficiais da EBC; cada entrada traz `tvg-type="movie"`/`"series"` e `group-title` reconhecidos por apps compatíveis (como o Saimo TV) para preencher a seção “Filmes e Séries”. Alguns títulos usam streams restritos ao Brasil (`/geo`); disponibilidade pode mudar sem aviso.
+- **Legalidade**: as listas lineares excluem canais de TV paga, VOD, adulto e credenciais conhecidos; o VOD do projeto é separado e usa apenas fontes públicas oficiais (TV Brasil Play/EBC). Fontes mistas filtradas; fontes estritas declaradas como abertas/legais pelos autores; curadoria própria usa os streams oficiais divulgados pelas emissoras. Responsabilidade de uso é do usuário.
 - **Atributos M3U**: `tvg-id`, `tvg-name`, `tvg-logo`, `group-title` (PT-BR), `tvg-language`, `tvg-country`, `fonte`, `grupo-original`, `tipo` (`stream`, `portal` ou `radio`).
 
 ## Ferramentas de Apoio
@@ -176,6 +206,7 @@ Ver `ferramentas/CATALOGO-FERRAMENTAS.md` para ferramentas de validação, ediç
 - iptv-org: Unlicense
 - bitinfinitus: sem licença
 - portais-web-br: streams públicos extraídos dos 22 portais (links de página descartados; filtragem de fonte mista)
+- TV Brasil Play (EBC): catálogo e streams HLS públicos/oficiais (VOD)
 - curadoria própria: dados do próprio projeto (Listas-IPTV-Brasil)
 
 ---

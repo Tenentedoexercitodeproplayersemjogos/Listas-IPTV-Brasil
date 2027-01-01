@@ -201,8 +201,37 @@ def info_internacional() -> dict:
     }
 
 
+def info_vod() -> dict:
+    """Lê o índice gerado por atualizar_vod.py e adiciona as URLs públicas."""
+    caminho = ROOT / "dados" / "vod.json"
+    if not caminho.is_file():
+        return {}
+    try:
+        dados = json.loads(caminho.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    completa = dict(dados.get("completa") or {})
+    if not completa.get("caminho"):
+        return {}
+    rel_completa = completa["caminho"]
+    completa["url_raw"] = RAW_BASE + quote(rel_completa)
+    completa["url_pagina"] = PAGES_URL + quote(rel_completa)
+    categorias = []
+    for cat in dados.get("categorias") or []:
+        item = dict(cat)
+        rel_cat = item.get("caminho", "")
+        if not rel_cat:
+            continue
+        item["url_raw"] = RAW_BASE + quote(rel_cat)
+        item["url_pagina"] = PAGES_URL + quote(rel_cat)
+        categorias.append(item)
+    if not categorias:
+        return {}
+    return {**dados, "completa": completa, "categorias": categorias}
+
+
 def gerar_json(principais: list[dict], categorias: list[dict], epg: dict,
-               internacional: dict | None = None) -> None:
+               internacional: dict | None = None, vod: dict | None = None) -> None:
     dados = {
         "repositorio": f"https://github.com/{OWNER}/{REPO}",
         "pagina": PAGES_URL,
@@ -217,6 +246,11 @@ def gerar_json(principais: list[dict], categorias: list[dict], epg: dict,
         dados["listas_internacionais"] = {
             "observacao": "Área separada das listas Brasil: organizada por idioma -> país/região e classificada por tipo de fonte (publico = Público/Oficial; comunitario = Comunitário filtrado). Sem EPG embutido.",
             **internacional,
+        }
+    if vod and vod.get("completa") and vod.get("categorias"):
+        dados["vod"] = {
+            "observacao": "VOD (sob demanda) da TV Brasil Play (EBC), separado das listas de canais lineares; sem EPG. Use a lista completa ou uma categoria em apps compatíveis (ex.: Saimo TV).",
+            **vod,
         }
     (ROOT / "listas.json").write_text(
         json.dumps(dados, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
@@ -350,8 +384,64 @@ def internacional_html(internacional: dict | None) -> str:
     )
 
 
+VOD_ICONES = {
+    "filmes": "🎞️",
+    "series": "📺",
+    "documentarios": "🎥",
+    "infantil": "🧸",
+    "novelas": "🌹",
+}
+
+
+def vod_html(vod: dict | None) -> str:
+    """Seção separada de VOD (filmes e séries sob demanda) da TV Brasil Play."""
+    if not vod or not vod.get("completa") or not vod.get("categorias"):
+        return ""
+    e = html.escape
+    comp = vod["completa"]
+    total = vod.get("total_entradas", comp.get("entradas", 0))
+    detalhe_comp = []
+    if comp.get("filmes"):
+        detalhe_comp.append(f"{comp['filmes']} filmes/especiais")
+    if comp.get("episodios"):
+        detalhe_comp.append(f"{comp['episodios']} episódios")
+    cards = [f"""      <article class="card">
+        <div class="card-top">
+          <h3>⭐ Filmes e Séries — Lista completa</h3>
+          <span class="badge">{comp.get("entradas", 0)} entradas</span>
+        </div>
+        <p class="file">{e(comp["arquivo"])} · {kb(comp.get("bytes", 0))}<br>{e(" · ".join(detalhe_comp))}</p>
+{_urlbox(e, "M3U VOD (lista completa)", comp["url_raw"], primary=True)}
+      </article>"""]
+    for cat in vod["categorias"]:
+        icone = VOD_ICONES.get(cat.get("slug", ""), "🎬")
+        detalhe = []
+        if cat.get("filmes"):
+            detalhe.append(f"{cat['filmes']} filmes")
+        if cat.get("episodios"):
+            detalhe.append(f"{cat['episodios']} episódios")
+        if cat.get("conteudos"):
+            detalhe.append(f"{cat['conteudos']} títulos")
+        cards.append(f"""      <article class="card">
+        <div class="card-top">
+          <h3>{icone} {e(cat["nome"])}</h3>
+          <span class="badge">{cat["entradas"]} entradas</span>
+        </div>
+        <p class="file">{e(cat["arquivo"])} · {kb(cat.get("bytes", 0))}<br>{e(" · ".join(detalhe))}</p>
+{_urlbox(e, f"M3U VOD — {cat['nome']}", cat["url_raw"], primary=True)}
+      </article>""")
+    cards_html = "\n".join(cards)
+    return f"""
+  <h2 id="vod">🎬 Filmes e Séries sob demanda (VOD)</h2>
+  <p style="margin:-4px 0 12px;color:var(--muted);font-size:.9rem">Listas <strong>VOD</strong> com <strong>{total} entradas</strong> ({vod.get("total_filmes", 0)} filmes e {vod.get("total_episodios", 0)} episódios de séries) da <strong>TV Brasil Play (EBC)</strong>: filmes, séries, documentários, infantis e novelas em PT-BR, conteúdo público, gratuito e legal. Use a <strong>lista completa</strong> ou escolha uma <strong>categoria</strong>. Cada entrada traz <code>tvg-type="movie"</code>/<code>"series"</code> e <code>group-title</code> reconhecidos por apps compatíveis (como o Saimo TV) para preencher a seção <strong>Filmes e Séries</strong>. O VOD não tem EPG; alguns títulos usam streams restritos ao Brasil.</p>
+  <section class="grid">
+{cards_html}
+  </section>
+"""
+
+
 def gerar_html(principais: list[dict], categorias: list[dict], epg: dict,
-               internacional: dict | None = None) -> None:
+               internacional: dict | None = None, vod: dict | None = None) -> None:
     total_canais = sum(i["canais"] for i in principais)
     n_completa = next(
         (i["canais"] for i in principais if i["arquivo"] == "Brasil-PT-BR-Completa.m3u"),
@@ -360,6 +450,18 @@ def gerar_html(principais: list[dict], categorias: list[dict], epg: dict,
     atualizado = datetime.now(timezone.utc).strftime("%d/%m/%Y")
     cards_p = "\n".join(card_html(i) for i in principais)
     cards_c = "\n".join(card_html(i) for i in categorias)
+    vod_secao = vod_html(vod)
+    vod_pill = (
+        f'\n      <span>🎬 {vod["total_entradas"]} entradas VOD (TV Brasil Play)</span>'
+        if vod_secao else ""
+    )
+    vod_passo = (
+        "\n      <li>Para <strong>filmes e séries sob demanda (VOD)</strong>, adicione a lista VOD completa "
+        "ou uma categoria na mesma opção <em>Adicionar playlist</em>. Apps compatíveis (como o Saimo TV) "
+        "reconhecem as entradas pelo <code>tvg-type</code> e pelo <code>group-title</code> e preenchem a "
+        "seção <strong>Filmes e Séries</strong>. O VOD não usa EPG.</li>"
+        if vod_secao else ""
+    )
     internacional_secao = internacional_html(internacional)
     if epg.get("canais_com_epg"):
         fontes_txt = ", ".join(
@@ -463,11 +565,11 @@ def gerar_html(principais: list[dict], categorias: list[dict], epg: dict,
   <header>
     <h1>📺 Listas IPTV Brasil <span aria-hidden="true">🇧🇷</span></h1>
     <p>Listas M3U prontas com canais e rádios em português do Brasil. A <strong>Lista Completa</strong> já vem com o <strong>EPG embutido no cabeçalho</strong>; as demais listas de TV têm a versão padrão sem EPG e a opção <strong>Com EPG embutido</strong>. Use o botão <strong>Copiar</strong> (ou selecione o link na caixa) e cole no campo <strong>M3U URL / Playlist URL</strong> do seu app de IPTV.</p>
-    <p style="margin-top:6px;font-size:.88rem">O foco do projeto é o Brasil; também há uma <a href="#internacional">área separada com listas de outras línguas</a> classificadas por idioma e país.</p>
+    <p style="margin-top:6px;font-size:.88rem">O foco do projeto é o Brasil; também há uma <a href="#vod">seção de filmes e séries sob demanda (VOD)</a> e uma <a href="#internacional">área separada com listas de outras línguas</a> classificadas por idioma e país.</p>
     <div class="pill">
       <span>📡 {n_completa} entradas na Lista Completa (TV + rádios)</span>
       <span>🗂️ {len(principais)} listas principais</span>
-      <span>🎭 {len(categorias)} categorias</span>
+      <span>🎭 {len(categorias)} categorias</span>{vod_pill}
       <span>🔄 Atualizado em {atualizado}</span>
     </div>
   </header>
@@ -482,7 +584,7 @@ def gerar_html(principais: list[dict], categorias: list[dict], epg: dict,
   <section class="grid">
 {cards_c}
   </section>
-{internacional_secao}
+{vod_secao}{internacional_secao}
   <h2>📺 EPG (guia de programação)</h2>
   <section class="como">
     {cobertura_html}
@@ -502,7 +604,7 @@ def gerar_html(principais: list[dict], categorias: list[dict], epg: dict,
     <ol>
       <li>A <strong>Lista Completa</strong> já vem com o EPG do projeto embutido no cabeçalho. Nas demais listas, o link padrão vem <em>sem EPG</em>; se quiser o EPG do projeto já embutido, use a opção <em>Com EPG embutido</em> no cartão da lista; se preferir o seu próprio guia, use o link padrão e informe a URL do XMLTV no app.</li>
       <li>No seu player (IPTV Smarters, TiviMate, xCloudTv, VLC etc.), escolha <em>Adicionar playlist</em> → <em>M3U URL / Link</em> e cole o link.</li>
-      <li>Aguarde carregar os canais. Se o app pedir a URL do EPG, use a URL do XMLTV mostrada na seção de EPG acima (ou a URL do seu guia).</li>
+      <li>Aguarde carregar os canais. Se o app pedir a URL do EPG, use a URL do XMLTV mostrada na seção de EPG acima (ou a URL do seu guia).</li>{vod_passo}
       <li>Para mais listas da comunidade, confira as <a href="#tb">fontes recomendadas</a> abaixo.</li>
     </ol>
   </section>
@@ -550,7 +652,7 @@ document.querySelectorAll('[data-copy]').forEach(btn => {{
 
 
 def gerar_readme(principais: list[dict], categorias: list[dict],
-                 internacional: dict | None = None) -> None:
+                 internacional: dict | None = None, vod: dict | None = None) -> None:
     readme = ROOT / "README.md"
     if not readme.exists():
         return
@@ -623,6 +725,46 @@ def gerar_readme(principais: list[dict], categorias: list[dict],
                 conteudo = conteudo.replace(marcador, "\n" + bloco_intl + marcador, 1)
             else:
                 conteudo = conteudo.rstrip() + "\n\n" + bloco_intl
+
+    if vod and vod.get("completa") and vod.get("categorias"):
+        comp = vod["completa"]
+        linhas_vod = [
+            "<!-- VOD:INICIO -->",
+            "## 🎬 Filmes e Séries sob demanda (VOD)",
+            "",
+            "Listas **VOD (sob demanda)** da **TV Brasil Play (EBC)** — conteúdo público, gratuito e legal em PT-BR — separadas das listas de canais lineares e **sem EPG**. Cada entrada traz `tvg-type=\"movie\"`/`\"series\"` e `group-title` reconhecidos por apps compatíveis (como o Saimo TV) para preencher a seção **Filmes e Séries**.",
+            "",
+            f"- **Lista completa:** {comp['entradas']} entradas ({vod.get('total_filmes', comp.get('filmes', 0))} filmes/especiais e {vod.get('total_episodios', comp.get('episodios', 0))} episódios de séries, {vod.get('total_conteudos', comp.get('conteudos', 0))} títulos)",
+            "",
+            "```text",
+            comp["url_raw"],
+            "```",
+            "",
+            "- **Por categoria:**",
+        ]
+        for cat in vod["categorias"]:
+            linhas_vod += [
+                f"  - **{cat['nome']}** ({cat['entradas']} entradas) — {cat['url_raw']}",
+            ]
+        linhas_vod += [
+            f"- Todos os links e botões de copiar: seção “Filmes e Séries sob demanda (VOD)” em {PAGES_URL}#vod",
+            f"- Índice JSON: {PAGES_URL}listas.json (campo `vod`)",
+            f"- Fonte: **TV Brasil Play (EBC)** — {vod.get('fonte_url', 'https://play.ebc.com.br/')} · gerado por `scripts/atualizar_vod.py`",
+            "- Observação: o VOD não tem EPG; alguns títulos usam streams restritos ao Brasil (`/geo`), os demais usam `/play`.",
+            "<!-- VOD:FIM -->",
+        ]
+        bloco_vod = "\n".join(linhas_vod) + "\n"
+        padrao_vod = re.compile(r"<!-- VOD:INICIO -->.*?<!-- VOD:FIM -->\n?", re.S)
+        if padrao_vod.search(conteudo):
+            conteudo = padrao_vod.sub(bloco_vod, conteudo)
+        else:
+            # Insere antes da área internacional (ou antes de "## Estrutura").
+            for marcador in ("<!-- INTERNACIONAL:INICIO -->", "\n## Estrutura"):
+                if marcador in conteudo:
+                    conteudo = conteudo.replace(marcador, bloco_vod + "\n" + marcador, 1)
+                    break
+            else:
+                conteudo = conteudo.rstrip() + "\n\n" + bloco_vod
     readme.write_text(conteudo, encoding="utf-8")
 
 
@@ -630,13 +772,16 @@ def main() -> None:
     principais, categorias = coletar()
     epg = info_epg()
     internacional = info_internacional()
-    gerar_json(principais, categorias, epg, internacional)
-    gerar_html(principais, categorias, epg, internacional)
-    gerar_readme(principais, categorias, internacional)
+    vod = info_vod()
+    gerar_json(principais, categorias, epg, internacional, vod)
+    gerar_html(principais, categorias, epg, internacional, vod)
+    gerar_readme(principais, categorias, internacional, vod)
     print(f"OK: {len(principais)} listas principais + {len(categorias)} categorias")
     print(f"Página: {PAGES_URL}")
     if epg.get("canais_com_epg"):
         print(f"EPG: {epg['entradas_com_epg']}/{epg['total_entradas_lista']} entradas de TV, {epg['total_programas']} programas")
+    if vod:
+        print(f"VOD: {vod.get('total_entradas', 0)} entradas em {len(vod.get('categorias') or [])} categorias")
 
 
 if __name__ == "__main__":
