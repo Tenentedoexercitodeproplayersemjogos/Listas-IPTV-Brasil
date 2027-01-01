@@ -19,7 +19,7 @@ from m3u_core import (
     normalize_url, url_dedup_key, is_direct_stream, is_youtube, sanitize_attr, url_host,
     EPG_HEADER, EPG_URL, EPG_GZ_URL, EPG_COBERTURA_URL, PAGES_URL
 )
-from filtros import br_mixed_reason
+from filtros import br_mixed_reason, RADIO_FM_RE
 from fontes_manifesto import ARQUIVOS, REPOS, FONTES_EXCLUIDAS, FERRAMENTAS, EPG_RECURSOS, EPG_ENDPOINTS, DATA_COLETA
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -189,6 +189,11 @@ def process_br_sources() -> dict[str, ProcessedSource]:
     ps = sources["portais-web-br"]
     ps.tipo = "mista"
     ps.entries = [e for e in ps.entries if (e.get("tipo") or "").lower() in ("tv", "radio")]
+    # Streams de rádio que o portal marcou como TV (nome com frequência FM, ex.: Rádio Olinda FM 105.3)
+    # são reclassificados para rádio antes dos filtros e da montagem das listas.
+    for e in ps.entries:
+        if (e.get("tipo") or "").lower() == "tv" and RADIO_FM_RE.search(e.name or ""):
+            e.attrs["tipo"] = "radio"
     ps.filter_br_mixed()
     
     # Fontes mistas BR
@@ -224,6 +229,8 @@ def write_fontes_br(sources: dict[str, ProcessedSource]):
             grp = e.get("group-title", "")
             if ps.tipo == "portais":
                 rows.append(enrich_entry(e, ps.chave, grp, tipo="portal"))
+            elif (e.get("tipo") or "").lower() == "radio":
+                rows.append(enrich_entry(e, ps.chave, grp, tipo="radio"))
             else:
                 rows.append(enrich_entry(e, ps.chave, grp, tipo="stream"))
         write_m3u(out, rows)
@@ -317,9 +324,20 @@ def build_lista_completa_br(sources: dict) -> list[dict]:
         if url_dedup_key(e.url) in radio_urls or channel_identity(e.name) in radio_ids:
             continue
         src = src_obj.get(id(e)) or src_map.get(url_dedup_key(e.url), "desconhecido")
-        rows.append(enrich_entry(e, src, e.get("group-title", "Geral"), tipo="stream"))
+        grupo_original = e.get("group-title", "Geral")
+        row = enrich_entry(e, src, grupo_original, tipo="stream")
+        # Categoria limpa dentro da própria Lista Completa (a mesma de por-categoria/).
+        row["attrs"]["group-title"] = categorize_br(
+            row["name"], grupo_original, row["url"], "stream"
+        )
+        rows.append(row)
     for r in radios:
-        rows.append({**r, "attrs": {**r["attrs"], "group-title": "Rádios"}})
+        rows.append({**r, "attrs": {
+            **r["attrs"],
+            "group-title": "Rádios",
+            "radio": "true",
+            "type": "radio",
+        }})
     return rows
 
 
@@ -357,7 +375,9 @@ def build_lista_radios_br(sources: dict) -> list[dict]:
     rows = []
     for e in dedup:
         src = src_obj.get(id(e)) or src_map.get(url_dedup_key(e.url), "desconhecido")
-        rows.append(enrich_entry(e, src, e.get("group-title", "Rádios"), tipo="radio"))
+        row = enrich_entry(e, src, e.get("group-title", "Rádios"), tipo="radio")
+        row["attrs"].update({"group-title": "Rádios", "radio": "true", "type": "radio"})
+        rows.append(row)
     return rows
 
 

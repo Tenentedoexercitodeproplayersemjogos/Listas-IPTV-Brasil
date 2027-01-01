@@ -277,8 +277,8 @@
 
 ### Brasil-PT-BR-Completa.m3u (2949 entradas)
 - **Por fonte**: {'curadoria-publicos-br': 2, 'curadoria-regionais-br': 6, 'bitinfinitus-br': 9, 'iptv-com-brasil': 16, 'free-tv-brasil': 4, 'helenfernanda-brasil': 84, 'samuelsantos-brasil': 86, 'barretospti-brasil': 41, '0uand-brasil': 110, 'nexonic-brasil': 1, 'iptv-org-brasil': 6, 'portais-web-br': 2581, 'helenfernanda-radios': 3}
-- **Por categoria**: {'TV Pública, Educativa e Cultura': 49, 'TV Aberta, Regional e Comunitária': 96, 'TV Legislativa e Justiça': 11, 'Entretenimento e Variedades': 434, 'Religioso': 104, 'Notícias': 34, 'Filmes e Séries': 184, 'Documentários e Natureza': 17, 'Esportes': 51, 'Infantil e Animação': 59, 'Música': 74, 'Outros': 59, 'Rádios': 1777}
+- **Por categoria**: {'TV Pública, Educativa e Cultura': 49, 'TV Aberta, Regional e Comunitária': 96, 'TV Legislativa e Justiça': 11, 'Entretenimento e Variedades': 434, 'Religioso': 104, 'Notícias': 34, 'Filmes e Séries': 184, 'Documentários e Natureza': 17, 'Esportes': 51, 'Infantil e Animação': 59, 'Música': 73, 'Outros': 59, 'Rádios': 1778}
 
-### Radios-PT-BR.m3u (1777 entradas)
-- **Por fonte**: {'helenfernanda-radios': 3, 'samuelsantos-brasil': 2, 'portais-web-br': 1772}
-- **Por categoria**: {'Rádios': 1777}
+### Radios-PT-BR.m3u (1778 entradas)
+- **Por fonte**: {'helenfernanda-radios': 3, 'samuelsantos-brasil': 2, 'portais-web-br': 1773}
+- **Por categoria**: {'Rádios': 1778}

@@ -132,6 +132,13 @@ CRED_RE = re.compile(
     re.I,
 )
 
+# Frequência FM no nome (mesmo critério do app Saimo TV para reconhecer rádio).
+RADIO_FM_RE = re.compile(
+    r"(?<![0-9a-z])[0-9]{2,3}[.,][0-9] ?(?:fm|mhz)(?![0-9a-z])|"
+    r"(?<![0-9a-z])fm ?[0-9]{2,3}[.,][0-9](?![0-9a-z])",
+    re.I,
+)
+
 
 def _clean(e: Entry) -> str:
     return strip_acc(clean_channel_name(e.name))

@@ -31,7 +31,7 @@ https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IP
 https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Brasil-PT-BR-Completa.m3u
 ```
 
-### Rádios PT-BR (1777 canais)
+### Rádios PT-BR (1778 canais)
 
 ```text
 https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Radios-PT-BR.m3u
@@ -74,7 +74,7 @@ Listas-IPTV-Brasil/
 │   ├── Brasil-PT-BR-Oficial-Publico.m3u        # 32 canais públicos/oficiais (streams diretos)
 │   ├── Brasil-PT-BR-Portais-Oficiais.m3u       # 84 portais/YouTube oficiais (EzeBRdev + Free-TV)
 │   ├── Brasil-PT-BR-Completa.m3u               # Lista completa: TV (Oficial + comunitárias/regionais/portais filtrados) + rádios, com EPG embutido (2949 entradas)
-│   ├── Radios-PT-BR.m3u                        # Apenas rádios PT-BR (1777 entradas)
+│   ├── Radios-PT-BR.m3u                        # Apenas rádios PT-BR (1778 entradas)
 │   ├── por-categoria/                          # Lista Completa por gênero (Filmes, Esportes, Notícias, Rádios, etc.) — padrão sem EPG
 │   ├── com-epg/                                # Versões com o EPG do projeto embutido no cabeçalho (Completa, Oficial, Portais e categorias)
 │   └── internacional/                          # Área separada de outras línguas: <idioma>/<idioma>-<pais>.m3u (sem EPG)
@@ -93,7 +93,7 @@ Listas-IPTV-Brasil/
 - **Brasil-PT-BR-Oficial-Publico.m3u**: 32 entradas
 - **Brasil-PT-BR-Portais-Oficiais.m3u**: 84 entradas
 - **Brasil-PT-BR-Completa.m3u**: 2949 entradas
-- **Radios-PT-BR.m3u**: 1777 entradas
+- **Radios-PT-BR.m3u**: 1778 entradas
 
 A **Lista Completa** reúne os canais de TV da Oficial, os comunitários/regionais filtrados, os streams de TV extraídos dos portais e as rádios; as listas por categoria saem dela. Os **Portais Oficiais** ficam separados porque são páginas/YouTube, não streams diretos.
 

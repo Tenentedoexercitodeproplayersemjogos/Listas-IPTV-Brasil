@@ -68,14 +68,51 @@ FONTES_XMLTV = [
 # Prioridade de escolha quando mais de uma fonte cobre o mesmo canal.
 PRIORIDADE_FONTES = ["ebc", "seculo21", "tvufop", "mi.tv", "pluto", "samsung", "plex"]
 
-# Aliases manuais para IDs de canal do mi.tv (o nome do canal lá é diferente).
+# Aliases manuais para IDs de canal do mi.tv (o nome/site_id lá é diferente).
 ALIASES_MI = {
     "CulturaFast.br": "br#cultura",          # TV Cultura (SP)
     "TVJustica.br": "br#tv-justica-1",       # TV Justiça (o outro id está sem grade)
     "tve-rs": "br#tve-1",                    # TVE RS
+    "tve-rs-tv-brasil-rs": "br#tve-1",       # TVE RS (entrada rotulada como TV Brasil RS)
     "CanalFutura.br": "br#futura",           # Canal Futura
     "NovoTempo.br": "br#tv-novo-tempo",      # TV Novo Tempo
     "RITTV.br": "br#rit",                    # RIT
+    # Redes principais / feeds nacionais
+    "band": "br#band",                       # Band (SP / rede)
+    "band-ao-vivo": "br#band",
+    "tv-guanandi-band-ms": "br#band",        # afiliada Band MS (grade nacional)
+    "TVCulturaNacional.br": "br#cultura",    # TV Cultura (rede nacional)
+    "sbt": "br#sbt",
+    "sbt-ao-vivo": "br#sbt",
+    "SBTInterior.br": "br#sbt-s-o-paulo",    # SBT Interior SP
+    "sbt-interior-sp": "br#sbt-s-o-paulo",
+    "sbt-sp": "br#sbt-s-o-paulo",
+    "sbt-tv-difusora-ma": "br#tv-difusora-s-o-luis",
+    "tv-guajara-sbt-pa": "br#sbt-para",
+    "tv-cidade-verde": "br#tv-cidade-verde-hd",
+    "tv-cidade-verde-sbt-pi": "br#tv-cidade-verde-hd",
+    "tv-meio-norte": "br#meio-norte",
+    "tv-brasil-ao-vivo": "br#tv-brasil",
+    # Afiliadas / regionais com grade pública no mi.tv
+    "record-mt": "br#record-cuiaba-hd",
+    "tv-amplitude-juara-record-mt": "br#record-cuiaba-hd",
+    "tv-amplitude-juina-record-mt": "br#record-cuiaba-hd",
+    "TVConquista.br": "br#record",           # TV Conquista (afiliada Record MT)
+    "tv-conquista-afiliada-rede-record": "br#record",
+    "tv-tropical-record-rn": "br#record",    # TV Tropical (Record RN) sem grade local
+    "tv-tropical-rede-record-rn": "br#record",
+    "RedeTVParana.br": "br#rede-tv",
+    "tv-pampa": "br#tv-pampa-hd",
+    "tv-pampa-rede-tv-rs": "br#tv-pampa-hd",
+    "tv-pantanal-ms": "br#tv-pantanal",
+    "tv-pantanal-redetv-mt": "br#tv-pantanal",
+    "rede-gospel-brasil": "br#rede-gospel",
+    "tv-rede-gospel-ao-vivo": "br#rede-gospel",
+    "tv-gazeta-ao-vivo": "br#rede-gazeta",   # TV Gazeta SP (site "Rede Gazeta" no mi.tv)
+    "tv-a-critica-ao-vivo": "br#tv-a-critica",
+    "rede-minas-ao-vivo": "br#rede-minas",
+    "TVALMG.br": "br#tv-assembleia-de-minas-gerais",
+    "tv-taroba-londrina": "br#tv-taroba-londrina-hd",
 }
 
 MI_CHANNELS_URL = (

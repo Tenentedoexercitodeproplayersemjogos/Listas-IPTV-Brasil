@@ -7,7 +7,7 @@
 - **Brasil-PT-BR-Oficial-Publico.m3u**: 32 entradas
 - **Brasil-PT-BR-Portais-Oficiais.m3u**: 84 entradas
 - **Brasil-PT-BR-Completa.m3u**: 2949 entradas
-- **Radios-PT-BR.m3u**: 1777 entradas
+- **Radios-PT-BR.m3u**: 1778 entradas
 
 ## Fontes Processadas (apenas Brasil)
 
