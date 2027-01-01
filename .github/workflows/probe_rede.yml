@@ -1,0 +1,70 @@
+name: Probe rede runner
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar requests
+        run: python3 -m pip install --quiet requests
+
+      - name: Testar amostras de URLs do monitor
+        env:
+          PYTHONUNBUFFERED: "1"
+        run: |
+          python3 - <<'PY'
+          import sys, time
+          from collections import Counter
+          from pathlib import Path
+          sys.path.insert(0, str(Path('scripts').resolve()))
+          import monitorar_listas as mon
+          import m3u_core as m
+
+          pais = mon.detectar_pais()
+          print('pais_egresso:', pais or 'desconhecido', flush=True)
+
+          def evenly(items, n):
+              if len(items) <= n:
+                  return list(items)
+              step = len(items) / n
+              return [items[int(i * step)] for i in range(n)]
+
+          def probe(label, itens, n):
+              sel = evenly(itens, n)
+              t0 = time.time()
+              res = mon.testar_lote(sel, 96, 6.0, pais, label)
+              dt = time.time() - t0
+              c = Counter(v[0] for v in res.values())
+              motivos = Counter(v[1] for v in res.values())
+              print(f'== {label}: {len(sel)} URLs em {dt:.1f}s ({len(sel)/max(dt,0.1):.1f}/s) {dict(c)}')
+              print('   motivos:', dict(motivos.most_common(8)), flush=True)
+
+          info_br = mon.coletar_ativas([(p, g) for p, g in mon.arquivos_ativos({'canais-brasil'}) if 'com-epg' not in str(p)])
+          probe('BR/radio', [(u, r['directives']) for u, r in info_br.items()], 600)
+
+          for nome, n in [
+              ('Pluto-TV-Brasil-VOD.m3u', 600),
+              ('TV-Brasil-Play-VOD.m3u', 300),
+              ('Retina-Latina-VOD.m3u', 100),
+              ('Internet-Archive-VOD.m3u', 14),
+          ]:
+              es = m.parse_m3u_file(Path('listas-prontas/vod') / nome)
+              probe(nome, [(e.url, e.directives) for e in es], n)
+
+          info_intl = mon.coletar_ativas([(p, g) for p, g in mon.arquivos_ativos({'internacional'}) if p.name != 'todas-as-linguas.m3u'])
+          probe('internacional', [(u, r['directives']) for u, r in info_intl.items()], 1200)
+          PY
