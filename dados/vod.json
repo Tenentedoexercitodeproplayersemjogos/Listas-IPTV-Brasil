@@ -77,12 +77,12 @@
   "verificacao_streams": {
     "verificacao_habilitada": true,
     "urls_unicas": 1518,
-    "urls_testadas": 1518,
-    "urls_ok": 1508,
+    "urls_testadas": 1372,
+    "urls_ok": 1362,
     "urls_indisponiveis_404": 10,
-    "urls_sem_resposta_ou_geo": 0,
-    "pais_egresso": "BR",
-    "streams_geo_nao_testados": 0,
+    "urls_sem_resposta_ou_geo": 146,
+    "pais_egresso": "US",
+    "streams_geo_nao_testados": 146,
     "entradas_removidas_indisponiveis": 10,
     "entradas_removidas_stream_repetido": 6,
     "entradas_removidas_duplicadas": 0

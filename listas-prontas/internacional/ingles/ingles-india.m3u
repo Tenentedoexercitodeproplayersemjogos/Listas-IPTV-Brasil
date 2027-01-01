@@ -91,7 +91,7 @@ https://playhls.media.nic.in/hls/live/vyas/vyas.m3u8
 https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
 #EXTINF:-1 tvg-id="CNNNews18.in@SD" tvg-name="CNN News 18" tvg-logo="https://dtil.tmsimg.com/assets/s142747_ld_h15_aa.png?lock=720x540" group-title="Inglês · Índia" tvg-language="English" tvg-country="IN" idioma="Inglês" pais="Índia" tipo="comunitario" fonte="iptv-org",CNN News 18
 https://n18syndication.akamaized.net/bpk-tv/CNN_News18_NW18_MOB/output01/master.m3u8
-#EXTINF:-1 tvg-id="DDSports.in@HD" tvg-name="DD Sports HD" tvg-logo="https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540" group-title="Inglês · Índia" tvg-language="English" tvg-country="IN" idioma="Inglês" pais="Índia" tipo="comunitario" fonte="iptv-org",DD Sports HD
+#EXTINF:-1 tvg-id="DDSports.in@HD" tvg-name="DD Sports HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_SPORTS_HD/images/LOGO_HD/LOGO_HD_image.png" group-title="Inglês · Índia" tvg-language="English" tvg-country="IN" idioma="Inglês" pais="Índia" tipo="comunitario" fonte="iptv-org",DD Sports HD
 https://cdn.pishow.tv/ott/live/1161/master.m3u8
 #EXTINF:-1 tvg-id="ETNow.in@SD" tvg-name="ET Now" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ET_NOW/images/LOGO_HD/image.png" group-title="Inglês · Índia" tvg-language="English" tvg-country="IN" idioma="Inglês" pais="Índia" tipo="comunitario" fonte="iptv-org",ET Now
 #EXTVLCOPT:http-referrer=https://www.timesnownews.com/
@@ -103,7 +103,7 @@ https://ktismaservers.in:3349/live/hosannatvlive.m3u8
 #EXTINF:-1 tvg-id="MirrorNow.in@SD" tvg-name="Mirror Now" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_MIRROR_NOW/images/LOGO_HD/image.png" group-title="Inglês · Índia" tvg-language="English" tvg-country="IN" idioma="Inglês" pais="Índia" tipo="comunitario" fonte="iptv-org",Mirror Now
 #EXTVLCOPT:http-referrer=https://www.timesnownews.com/
 https://dai.google.com/linear/hls/event/ClPOullTQky5vGPf7fMZ8g/master.m3u8
-#EXTINF:-1 tvg-id="MoviesNow.in@HD" tvg-name="Movies Now HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_MOVIES_NOW/images/LOGO_HD/image.png" group-title="Inglês · Índia" tvg-language="English" tvg-country="IN" idioma="Inglês" pais="Índia" tipo="comunitario" fonte="iptv-org",Movies Now HD
+#EXTINF:-1 tvg-id="MoviesNow.in@HD" tvg-name="Movies Now HD" tvg-logo="https://dtil.tmsimg.com/assets/s147571_ld_h15_aa.png?lock=720x540" group-title="Inglês · Índia" tvg-language="English" tvg-country="IN" idioma="Inglês" pais="Índia" tipo="comunitario" fonte="iptv-org",Movies Now HD
 http://27.124.71.27/Movies_Now/index.m3u8
 #EXTINF:-1 tvg-id="NewsX.in@SD" tvg-name="NewsX" tvg-logo="https://dtil.tmsimg.com/assets/s143624_ld_h15_aa.png?lock=720x540" group-title="Inglês · Índia" tvg-language="English" tvg-country="IN" idioma="Inglês" pais="Índia" tipo="comunitario" fonte="iptv-org",NewsX
 https://cdn.pishow.tv/ott/live/1765/master.m3u8
@@ -130,9 +130,9 @@ http://103.175.73.12:8080/live/151/151_0.m3u8
 #EXTINF:-1 tvg-id="TimesNow.in@SD" tvg-name="Times Now" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TIMES_NOW/images/LOGO_HD/image.png" group-title="Inglês · Índia" tvg-language="English" tvg-country="IN" idioma="Inglês" pais="Índia" tipo="comunitario" fonte="iptv-org",Times Now
 #EXTVLCOPT:http-referrer=https://www.timesnownews.com/
 https://dztlhgid9me95.cloudfront.net/live-tv/Vidgyor/timesnow/timesnow_master.m3u8
-#EXTINF:-1 tvg-id="Travelxp.in@4KHDR" tvg-name="Travelxp 4K HDR (2160p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TRAVELXP/images/LOGO_HD/image.png" group-title="Inglês · Índia" tvg-language="English" tvg-country="IN" idioma="Inglês" pais="Índia" tipo="comunitario" fonte="iptv-org",Travelxp 4K HDR (2160p)
+#EXTINF:-1 tvg-id="Travelxp.in@4KHDR" tvg-name="Travelxp 4K HDR (2160p)" tvg-logo="https://i.imgur.com/HUWEnc5.png" group-title="Inglês · Índia" tvg-language="English" tvg-country="IN" idioma="Inglês" pais="Índia" tipo="comunitario" fonte="iptv-org",Travelxp 4K HDR (2160p)
 https://deltatesttatasky.akamaized.net/out/i/968284.m3u8
-#EXTINF:-1 tvg-id="Travelxp.in@HD" tvg-name="Travelxp HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TRAVELXP/images/LOGO_HD/image.png" group-title="Inglês · Índia" tvg-language="English" tvg-country="IN" idioma="Inglês" pais="Índia" tipo="comunitario" fonte="iptv-org",Travelxp HD
+#EXTINF:-1 tvg-id="Travelxp.in@HD" tvg-name="Travelxp HD" tvg-logo="https://dtil.tmsimg.com/assets/s144015_ld_h15_aa.png?lock=720x540" group-title="Inglês · Índia" tvg-language="English" tvg-country="IN" idioma="Inglês" pais="Índia" tipo="comunitario" fonte="iptv-org",Travelxp HD
 https://amg00416-amg00416c9-samsung-in-4882.playouts.now.amagi.tv/playlist/amg00416-travelxp-travelxphd-samsungin/playlist.m3u8
 #EXTINF:-1 tvg-id="ZainabiaChannel.in@SD" tvg-name="Zainabia Channel" group-title="Inglês · Índia" tvg-language="English" tvg-country="IN" idioma="Inglês" pais="Índia" tipo="comunitario" fonte="iptv-org",Zainabia Channel
 https://zainabia.livebox.co.in/ZainabiaChannelhls/channel.m3u8

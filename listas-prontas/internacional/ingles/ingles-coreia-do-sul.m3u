@@ -11,7 +11,7 @@ https://amdlive-ch02-ctnd-com.akamaized.net/arirang_3ch/smil:arirang_3ch.smil/pl
 https://gstv-gsshop.gsshop.com/gsshop_hd/gsshop_hd.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="ArirangTV.kr@Korea" tvg-name="Arirang TV Korea" tvg-logo="https://i.imgur.com/Asu5pE9.png" group-title="Inglês · Coreia do Sul" tvg-language="English" tvg-country="KR" idioma="Inglês" pais="Coreia do Sul" tipo="comunitario" fonte="iptv-org",Arirang TV Korea
 https://amdlive-ch04-ctnd-com.akamaized.net/arirang_4ch/smil:arirang_4ch.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="ArirangTV.kr@UN" tvg-name="Arirang TV UN" tvg-logo="https://i.imgur.com/Asu5pE9.png" group-title="Inglês · Coreia do Sul" tvg-language="English" tvg-country="KR" idioma="Inglês" pais="Coreia do Sul" tipo="comunitario" fonte="iptv-org",Arirang TV UN
+#EXTINF:-1 tvg-id="ArirangTV.kr@UN" tvg-name="Arirang TV UN" tvg-logo="https://i.imgur.com/Jdy3WNm.png" group-title="Inglês · Coreia do Sul" tvg-language="English" tvg-country="KR" idioma="Inglês" pais="Coreia do Sul" tipo="comunitario" fonte="iptv-org",Arirang TV UN
 https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="KBSWorld.kr@SD" tvg-name="KBS World" tvg-logo="https://i.imgur.com/7DqgELX.png" group-title="Inglês · Coreia do Sul" tvg-language="English" tvg-country="KR" idioma="Inglês" pais="Coreia do Sul" tipo="comunitario" fonte="iptv-org",KBS World
 http://31.148.48.15/KBS_World/index.m3u8

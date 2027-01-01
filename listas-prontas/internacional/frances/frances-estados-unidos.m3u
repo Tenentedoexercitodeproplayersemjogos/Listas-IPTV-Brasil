@@ -15,8 +15,6 @@ https://video1.getstreamhosting.com:1936/8055/8055/playlist.m3u8
 https://59d39900ebfb8.streamlock.net/radiotelesentinel/radiotelesentinel/playlist.m3u8
 #EXTINF:-1 tvg-id="RTHTV2Gospel.us@SD" tvg-name="RTH-TV2 Gospel" tvg-logo="https://i.imgur.com/4z0FiEA.png" group-title="Francês · Estados Unidos" tvg-language="French" tvg-country="US" idioma="Francês" pais="Estados Unidos" tipo="comunitario" fonte="nexonic",RTH-TV2 Gospel
 https://2-fss-2.streamhoster.com/pl_120/amlst:206708-4202592/playlist.m3u8
-#EXTINF:-1 tvg-id="Yaquelaveritequicompte.us@France" tvg-name="Y'a que la verite qui compte" tvg-logo="https://i.imgur.com/MDHN2Vc.png" group-title="Francês · Estados Unidos" tvg-language="French" tvg-country="US" idioma="Francês" pais="Estados Unidos" tipo="comunitario" fonte="nexonic",Y'a que la verite qui compte
-https://jmp2.uk/plu-612e044c970e6f00083bcf3b.m3u8
 #EXTINF:-1 tvg-id="AlerteaMalibu.us@France" tvg-name="Alerte a Malibu" tvg-logo="https://i.imgur.com/hBiB6uk.png" group-title="Francês · Estados Unidos" tvg-language="French" tvg-country="US" idioma="Francês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Alerte a Malibu
 https://jmp2.uk/plu-60afaa535580be0007ac9ee4.m3u8
 #EXTINF:-1 tvg-id="Bobleponge.us@CA" tvg-name="Bob l'eponge" tvg-logo="https://images.pluto.tv/channels/66588931a3865300085ca800/colorLogoPNG.png" group-title="Francês · Estados Unidos" tvg-language="French" tvg-country="US" idioma="Francês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Bob l'eponge
@@ -63,3 +61,5 @@ https://watch.haitilive.net/app/2020/telepam/index.fmp4.m3u8
 https://haititivi.com/haiti/telemix1/index.m3u8
 #EXTINF:-1 tvg-id="WalkerTexasRanger.us@France" tvg-name="Walker Texas Ranger" tvg-logo="https://i.imgur.com/0N7EhuD.png" group-title="Francês · Estados Unidos" tvg-language="French" tvg-country="US" idioma="Francês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Walker Texas Ranger
 https://jmp2.uk/plu-635659445b4c4700076d2ad1.m3u8
+#EXTINF:-1 tvg-id="Yaquelaveritequicompte.us@France" tvg-name="Y'a que la verite qui compte" tvg-logo="https://i.imgur.com/MDHN2Vc.png" group-title="Francês · Estados Unidos" tvg-language="French" tvg-country="US" idioma="Francês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Y'a que la verite qui compte
+https://jmp2.uk/plu-612e044c970e6f00083bcf3b.m3u8

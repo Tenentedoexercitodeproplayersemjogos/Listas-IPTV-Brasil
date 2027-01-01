@@ -7,8 +7,6 @@ https://jmp2.uk/plu-64e7715c4c5ed800081230e4.m3u8
 https://jmp2.uk/plu-6728d30cdaad7f000881d979.m3u8
 #EXTINF:-1 tvg-id="PlutoTVTecknadeklassiker.se@SE" tvg-name="Pluto TV Tecknade klassiker" tvg-logo="https://images.pluto.tv/channels/67f5095a3481170e6843d95d/colorLogoPNG_1748955339418.png" group-title="Inglês · Suécia" tvg-language="English" tvg-country="SE" idioma="Inglês" pais="Suécia" tipo="comunitario" fonte="nexonic",Pluto TV Tecknade klassiker
 https://jmp2.uk/plu-67f5095a3481170e6843d95d.m3u8
-#EXTINF:-1 tvg-id="PlutoTVWildWest.se@NO" tvg-name="Pluto TV Wild West (NO)" tvg-logo="https://images.pluto.tv/channels/68c01732b3900870ec74766f/colorLogoPNG_1761917904777.png" group-title="Inglês · Suécia" tvg-language="English" tvg-country="SE" idioma="Inglês" pais="Suécia" tipo="comunitario" fonte="nexonic",Pluto TV Wild West (NO)
-https://jmp2.uk/plu-68c01785b3900870ec7480e4.m3u8
 #EXTINF:-1 tvg-id="SabrinatheTeenageWitch.se@DK" tvg-name="Sabrina the Teenage Witch (DK)" tvg-logo="https://images.pluto.tv/channels/6512ecf63a0d700008db506a/colorLogoPNG.png" group-title="Inglês · Suécia" tvg-language="English" tvg-country="SE" idioma="Inglês" pais="Suécia" tipo="comunitario" fonte="nexonic",Sabrina the Teenage Witch (DK)
 https://jmp2.uk/plu-6512ecf63a0d700008db506a.m3u8
 #EXTINF:-1 tvg-id="SvenskaTruckers.se@SE" tvg-name="Svenska Truckers" tvg-logo="https://images.pluto.tv/channels/61f128f68a1dfc00086470af/colorLogoPNG.png" group-title="Inglês · Suécia" tvg-language="English" tvg-country="SE" idioma="Inglês" pais="Suécia" tipo="comunitario" fonte="nexonic",Svenska Truckers
@@ -319,6 +317,8 @@ https://jmp2.uk/plu-677d3a424bd63600082f7baf.m3u8
 https://jmp2.uk/plu-68c017bf337652ee75db201f.m3u8
 #EXTINF:-1 tvg-id="PlutoTVWildWest.se@DK" tvg-name="Pluto TV Wild West DK" tvg-logo="https://images.pluto.tv/channels/68c01732b3900870ec74766f/colorLogoPNG_1761917904777.png" group-title="Inglês · Suécia" tvg-language="English" tvg-country="SE" idioma="Inglês" pais="Suécia" tipo="comunitario" fonte="iptv-org",Pluto TV Wild West DK
 https://jmp2.uk/plu-68c01732b3900870ec74766f.m3u8
+#EXTINF:-1 tvg-id="PlutoTVWildWest.se@NO" tvg-name="Pluto TV Wild West NO" tvg-logo="https://images.pluto.tv/channels/68c01732b3900870ec74766f/colorLogoPNG_1761917904777.png" group-title="Inglês · Suécia" tvg-language="English" tvg-country="SE" idioma="Inglês" pais="Suécia" tipo="comunitario" fonte="iptv-org",Pluto TV Wild West NO
+https://jmp2.uk/plu-68c01785b3900870ec7480e4.m3u8
 #EXTINF:-1 tvg-id="r8DioTV.se@DK" tvg-name="r8Dio TV" tvg-logo="https://images.pluto.tv/channels/698ddf5a8c21a5f2d64c14a8/colorLogoPNG_1774610552478.png" group-title="Inglês · Suécia" tvg-language="English" tvg-country="SE" idioma="Inglês" pais="Suécia" tipo="comunitario" fonte="iptv-org",r8Dio TV
 https://jmp2.uk/plu-698ddf5a8c21a5f2d64c14a8.m3u8
 #EXTINF:-1 tvg-id="Reno911.se@SE" tvg-name="Reno 911" tvg-logo="https://images.pluto.tv/channels/65e9766eec9fda0008cb418a/colorLogoPNG.png" group-title="Inglês · Suécia" tvg-language="English" tvg-country="SE" idioma="Inglês" pais="Suécia" tipo="comunitario" fonte="iptv-org",Reno 911

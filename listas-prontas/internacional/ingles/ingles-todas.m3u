@@ -1649,8 +1649,6 @@ https://jmp2.uk/plu-6452c814939a590008567a3b.m3u8
 https://jmp2.uk/plu-6452c77ed3fdde00080eb3a8.m3u8
 #EXTINF:-1 tvg-id="90sThrowback.us@SD" tvg-name="90s Throwback" tvg-logo="https://i.imgur.com/KoGko6M.png" group-title="Inglês · Estados Unidos" tvg-language="English" tvg-country="US" idioma="Inglês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",90s Throwback
 https://jmp2.uk/plu-5f4d86f519358a00072b978e.m3u8
-#EXTINF:-1 tvg-id="ABC.us@East" tvg-name="ABC" tvg-logo="https://i.imgur.com/pvXZ8DX.png" group-title="Inglês · Estados Unidos" tvg-language="English" tvg-country="US" idioma="Inglês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",ABC
-http://23.237.104.27:8080/USA_ABC/index.m3u8
 #EXTINF:-1 tvg-id="AcapulcoShore.us@US" tvg-name="Acapulco Shore US" tvg-logo="https://images.pluto.tv/channels/61a52615cbef2500072876e2/colorLogoPNG_1756972226445.png" group-title="Inglês · Estados Unidos" tvg-language="English" tvg-country="US" idioma="Inglês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Acapulco Shore US
 https://jmp2.uk/plu-64dab1f835425100080e1e7b.m3u8
 #EXTINF:-1 tvg-id="ACCNetwork.us@SD" tvg-name="ACC Network" tvg-logo="https://i.imgur.com/TpCkbkT.png" group-title="Inglês · Estados Unidos" tvg-language="English" tvg-country="US" idioma="Inglês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",ACC Network
@@ -1737,7 +1735,7 @@ https://jmp2.uk/plu-5e46fba0c43b0d00096e5ac1.m3u8
 https://86fdc85a.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfQmxvb21iZXJnT3JpZ2luYWxzX0hMUw/playlist.m3u8
 #EXTINF:-1 tvg-id="BloombergTV.us@US" tvg-name="Bloomberg TV" tvg-logo="https://i.imgur.com/OuogLHx.png" group-title="Inglês · Estados Unidos" tvg-language="English" tvg-country="US" idioma="Inglês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Bloomberg TV
 http://23.237.104.106:8080/USA_BLOOMBERG/index.m3u8
-#EXTINF:-1 tvg-id="BloombergTV.us@Plus" tvg-name="Bloomberg TV + (2160p)" tvg-logo="https://i.imgur.com/OuogLHx.png" group-title="Inglês · Estados Unidos" tvg-language="English" tvg-country="US" idioma="Inglês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Bloomberg TV + (2160p)
+#EXTINF:-1 tvg-id="BloombergTV.us@Plus" tvg-name="Bloomberg TV + (2160p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Bloomberg_TV.png" group-title="Inglês · Estados Unidos" tvg-language="English" tvg-country="US" idioma="Inglês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Bloomberg TV + (2160p)
 https://d8975dc3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9CbG9vbWJlcmdUVlBsdXNfSExT/playlist.m3u8
 #EXTINF:-1 tvg-id="BloombergTV.us@Asia" tvg-name="Bloomberg TV Asia" tvg-logo="https://i.imgur.com/OuogLHx.png" group-title="Inglês · Estados Unidos" tvg-language="English" tvg-country="US" idioma="Inglês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Bloomberg TV Asia
 https://bloomberg.com/media-manifest/streams/asia.m3u8
@@ -2220,13 +2218,13 @@ http://23.237.104.106:8080/USA_OWN/index.m3u8
 https://jmp2.uk/plu-60804d85858bd00007c5d591.m3u8
 #EXTINF:-1 tvg-id="PBCTVChannel20.us@SD" tvg-name="PBC TV Channel 20" tvg-logo="https://i.imgur.com/2bGBbOZ.png" group-title="Inglês · Estados Unidos" tvg-language="English" tvg-country="US" idioma="Inglês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",PBC TV Channel 20
 https://pbcvideostreams1.pbc.gov/memfs/1af49f9a-6b90-4ec2-a640-7f65ceebed4a.m3u8
-#EXTINF:-1 tvg-id="PBS.us@KCET" tvg-name="PBS KCET" tvg-logo="https://i.imgur.com/8c8isLj.png" group-title="Inglês · Estados Unidos" tvg-language="English" tvg-country="US" idioma="Inglês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",PBS KCET
+#EXTINF:-1 tvg-id="PBS.us@KCET" tvg-name="PBS KCET" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/KCET_2021_logo.svg/960px-KCET_2021_logo.svg.png" group-title="Inglês · Estados Unidos" tvg-language="English" tvg-country="US" idioma="Inglês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",PBS KCET
 https://kcetdt.lls.pbs.org/kcetdt-hls_720p.m3u8
-#EXTINF:-1 tvg-id="PBS.us@KETS" tvg-name="PBS KETS" tvg-logo="https://i.imgur.com/8c8isLj.png" group-title="Inglês · Estados Unidos" tvg-language="English" tvg-country="US" idioma="Inglês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",PBS KETS
+#EXTINF:-1 tvg-id="PBS.us@KETS" tvg-name="PBS KETS" tvg-logo="https://i.imgur.com/dNBZLtD.png" group-title="Inglês · Estados Unidos" tvg-language="English" tvg-country="US" idioma="Inglês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",PBS KETS
 https://ketsdt.lls.pbs.org/out/v1/03c094dbd7874a4a8c3fe9fb10081bdb/index.m3u8
-#EXTINF:-1 tvg-id="PBS.us@KHET" tvg-name="PBS KHET" tvg-logo="https://i.imgur.com/8c8isLj.png" group-title="Inglês · Estados Unidos" tvg-language="English" tvg-country="US" idioma="Inglês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",PBS KHET
+#EXTINF:-1 tvg-id="PBS.us@KHET" tvg-name="PBS KHET" tvg-logo="https://i.imgur.com/O5uOeQh.png" group-title="Inglês · Estados Unidos" tvg-language="English" tvg-country="US" idioma="Inglês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",PBS KHET
 https://khetdt.lls.pbs.org/out/v1/7ec7903413294b72bb64f83963d8ea9b/index.m3u8
-#EXTINF:-1 tvg-id="PBS.us@KMOSTV" tvg-name="PBS KMOS-TV" tvg-logo="https://i.imgur.com/8c8isLj.png" group-title="Inglês · Estados Unidos" tvg-language="English" tvg-country="US" idioma="Inglês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",PBS KMOS-TV
+#EXTINF:-1 tvg-id="PBS.us@KMOSTV" tvg-name="PBS KMOS-TV" tvg-logo="https://i.imgur.com/2W1XVCO.png" group-title="Inglês · Estados Unidos" tvg-language="English" tvg-country="US" idioma="Inglês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",PBS KMOS-TV
 https://hls-kmosdt.lls.cdn.pbs.org/hls/live/index.m3u8
 #EXTINF:-1 tvg-id="PBS.us@KQED" tvg-name="PBS KQED" tvg-logo="https://i.imgur.com/8c8isLj.png" group-title="Inglês · Estados Unidos" tvg-language="English" tvg-country="US" idioma="Inglês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",PBS KQED
 https://kqeddt2.lls.pbs.org/kqeddt2-hls.m3u8
@@ -2234,9 +2232,9 @@ https://kqeddt2.lls.pbs.org/kqeddt2-hls.m3u8
 https://kuondt.lls.pbs.org/out/v1/91d8b5ffc5c1453c8a621508a07749a6/index.m3u8
 #EXTINF:-1 tvg-id="PBS.us@KVIE" tvg-name="PBS KVIE" tvg-logo="https://i.imgur.com/8c8isLj.png" group-title="Inglês · Estados Unidos" tvg-language="English" tvg-country="US" idioma="Inglês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",PBS KVIE
 https://kviedt2.lls.pbs.org/kviedt2-hls.m3u8
-#EXTINF:-1 tvg-id="PBS.us@WEDQ" tvg-name="PBS WEDQ" tvg-logo="https://i.imgur.com/8c8isLj.png" group-title="Inglês · Estados Unidos" tvg-language="English" tvg-country="US" idioma="Inglês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",PBS WEDQ
+#EXTINF:-1 tvg-id="PBS.us@WEDQ" tvg-name="PBS WEDQ" tvg-logo="https://i.imgur.com/FfEebzW.png" group-title="Inglês · Estados Unidos" tvg-language="English" tvg-country="US" idioma="Inglês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",PBS WEDQ
 https://wedqdt4.lls.pbs.org/wedqdt4-hls.m3u8
-#EXTINF:-1 tvg-id="PBS.us@WJXT" tvg-name="PBS WJXT" tvg-logo="https://i.imgur.com/8c8isLj.png" group-title="Inglês · Estados Unidos" tvg-language="English" tvg-country="US" idioma="Inglês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",PBS WJXT
+#EXTINF:-1 tvg-id="PBS.us@WJXT" tvg-name="PBS WJXT" tvg-logo="https://i.imgur.com/mrWo0P1.png" group-title="Inglês · Estados Unidos" tvg-language="English" tvg-country="US" idioma="Inglês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",PBS WJXT
 https://dai.google.com/linear/hls/event/RDmbn03GRCOLNG1eetEKhg/master.m3u8
 #EXTINF:-1 tvg-id="PBS.us@WNJT" tvg-name="PBS WNJT" tvg-logo="https://i.imgur.com/8c8isLj.png" group-title="Inglês · Estados Unidos" tvg-language="English" tvg-country="US" idioma="Inglês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",PBS WNJT
 https://wnjtdt.lls.pbs.org/out/v1/e62efd8d4f92403996425fc389df0ffd/index.m3u8
@@ -2376,6 +2374,8 @@ https://storage.sardius.media/archives/-KyMV-J0vDqnClcSXs8p/events/site_1a4721d3
 https://jmp2.uk/plu-696e61287d2afdec4ff2cb75.m3u8
 #EXTINF:-1 tvg-id="RadioTelePuissance.us@SD" tvg-name="Radio Tele Puissance" tvg-logo="https://i.imgur.com/ZLPwJug.png" group-title="Inglês · Estados Unidos" tvg-language="English" tvg-country="US" idioma="Inglês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Radio Tele Puissance
 https://video1.getstreamhosting.com:1936/8560/8560/playlist.m3u8
+#EXTINF:-1 tvg-id="RAINPORT.us@HD" tvg-name="RAINPORT" tvg-logo="https://r7ai.xyz/rainport/tv/logo.png" group-title="Inglês · Estados Unidos" tvg-language="English" tvg-country="US" idioma="Inglês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",RAINPORT
+https://r7ai.xyz/rainport/live.m3u8
 #EXTINF:-1 tvg-id="Rawhide.us@SD" tvg-name="Rawhide" tvg-logo="https://images.pluto.tv/channels/65660223635c3c00086c2578/colorLogoPNG.png" group-title="Inglês · Estados Unidos" tvg-language="English" tvg-country="US" idioma="Inglês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Rawhide
 https://jmp2.uk/plu-634f307c7a068e00072c9982.m3u8
 #EXTINF:-1 tvg-id="Rawhide.us@CA" tvg-name="Rawhide CA" tvg-logo="https://images.pluto.tv/channels/65660223635c3c00086c2578/colorLogoPNG.png" group-title="Inglês · Estados Unidos" tvg-language="English" tvg-country="US" idioma="Inglês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Rawhide CA
@@ -2616,8 +2616,6 @@ https://jmp2.uk/plu-5d48678d34ceb37d3c458a55.m3u8
 https://jmp2.uk/plu-60817936fd2d70000763d2b2.m3u8
 #EXTINF:-1 tvg-id="WillametteFallsMediaCenter.us@SD" tvg-name="Willamette Falls Media Center" tvg-logo="https://i.imgur.com/KwlFyem.png" group-title="Inglês · Estados Unidos" tvg-language="English" tvg-country="US" idioma="Inglês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Willamette Falls Media Center
 https://reflect-greater-clackamas-county-tv.cablecast.tv/live-7/live/stream-4/live.m3u8
-#EXTINF:-1 tvg-id="Willow.us@SD" tvg-name="Willow" tvg-logo="https://cricket.willow.tv/_nuxt/img/willow_blue_logo.362ed8e.png" group-title="Inglês · Estados Unidos" tvg-language="English" tvg-country="US" idioma="Inglês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Willow
-https://tvsen5.aynaott.com/willowhd/index.m3u8
 #EXTINF:-1 tvg-id="WillowSports.us@SD" tvg-name="Willow Sports" tvg-logo="https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png" group-title="Inglês · Estados Unidos" tvg-language="English" tvg-country="US" idioma="Inglês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Willow Sports
 https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8
 #EXTINF:-1 tvg-id="WITN22.us@SD" tvg-name="WITN22" tvg-logo="https://i.imgur.com/Esu8PyB.png" group-title="Inglês · Estados Unidos" tvg-language="English" tvg-country="US" idioma="Inglês" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",WITN22
@@ -2650,8 +2648,6 @@ https://jmp2.uk/plu-64e7715c4c5ed800081230e4.m3u8
 https://jmp2.uk/plu-6728d30cdaad7f000881d979.m3u8
 #EXTINF:-1 tvg-id="PlutoTVTecknadeklassiker.se@SE" tvg-name="Pluto TV Tecknade klassiker" tvg-logo="https://images.pluto.tv/channels/67f5095a3481170e6843d95d/colorLogoPNG_1748955339418.png" group-title="Inglês · Suécia" tvg-language="English" tvg-country="SE" idioma="Inglês" pais="Suécia" tipo="comunitario" fonte="nexonic",Pluto TV Tecknade klassiker
 https://jmp2.uk/plu-67f5095a3481170e6843d95d.m3u8
-#EXTINF:-1 tvg-id="PlutoTVWildWest.se@NO" tvg-name="Pluto TV Wild West (NO)" tvg-logo="https://images.pluto.tv/channels/68c01732b3900870ec74766f/colorLogoPNG_1761917904777.png" group-title="Inglês · Suécia" tvg-language="English" tvg-country="SE" idioma="Inglês" pais="Suécia" tipo="comunitario" fonte="nexonic",Pluto TV Wild West (NO)
-https://jmp2.uk/plu-68c01785b3900870ec7480e4.m3u8
 #EXTINF:-1 tvg-id="SabrinatheTeenageWitch.se@DK" tvg-name="Sabrina the Teenage Witch (DK)" tvg-logo="https://images.pluto.tv/channels/6512ecf63a0d700008db506a/colorLogoPNG.png" group-title="Inglês · Suécia" tvg-language="English" tvg-country="SE" idioma="Inglês" pais="Suécia" tipo="comunitario" fonte="nexonic",Sabrina the Teenage Witch (DK)
 https://jmp2.uk/plu-6512ecf63a0d700008db506a.m3u8
 #EXTINF:-1 tvg-id="SvenskaTruckers.se@SE" tvg-name="Svenska Truckers" tvg-logo="https://images.pluto.tv/channels/61f128f68a1dfc00086470af/colorLogoPNG.png" group-title="Inglês · Suécia" tvg-language="English" tvg-country="SE" idioma="Inglês" pais="Suécia" tipo="comunitario" fonte="nexonic",Svenska Truckers
@@ -2962,6 +2958,8 @@ https://jmp2.uk/plu-677d3a424bd63600082f7baf.m3u8
 https://jmp2.uk/plu-68c017bf337652ee75db201f.m3u8
 #EXTINF:-1 tvg-id="PlutoTVWildWest.se@DK" tvg-name="Pluto TV Wild West DK" tvg-logo="https://images.pluto.tv/channels/68c01732b3900870ec74766f/colorLogoPNG_1761917904777.png" group-title="Inglês · Suécia" tvg-language="English" tvg-country="SE" idioma="Inglês" pais="Suécia" tipo="comunitario" fonte="iptv-org",Pluto TV Wild West DK
 https://jmp2.uk/plu-68c01732b3900870ec74766f.m3u8
+#EXTINF:-1 tvg-id="PlutoTVWildWest.se@NO" tvg-name="Pluto TV Wild West NO" tvg-logo="https://images.pluto.tv/channels/68c01732b3900870ec74766f/colorLogoPNG_1761917904777.png" group-title="Inglês · Suécia" tvg-language="English" tvg-country="SE" idioma="Inglês" pais="Suécia" tipo="comunitario" fonte="iptv-org",Pluto TV Wild West NO
+https://jmp2.uk/plu-68c01785b3900870ec7480e4.m3u8
 #EXTINF:-1 tvg-id="r8DioTV.se@DK" tvg-name="r8Dio TV" tvg-logo="https://images.pluto.tv/channels/698ddf5a8c21a5f2d64c14a8/colorLogoPNG_1774610552478.png" group-title="Inglês · Suécia" tvg-language="English" tvg-country="SE" idioma="Inglês" pais="Suécia" tipo="comunitario" fonte="iptv-org",r8Dio TV
 https://jmp2.uk/plu-698ddf5a8c21a5f2d64c14a8.m3u8
 #EXTINF:-1 tvg-id="Reno911.se@SE" tvg-name="Reno 911" tvg-logo="https://images.pluto.tv/channels/65e9766eec9fda0008cb418a/colorLogoPNG.png" group-title="Inglês · Suécia" tvg-language="English" tvg-country="SE" idioma="Inglês" pais="Suécia" tipo="comunitario" fonte="iptv-org",Reno 911
@@ -3677,7 +3675,7 @@ https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
 https://amg01576-blueskyeenterta-lovepetsemea-samsungse-ctamh.amagi.tv/playlist/amg01576-blueskyeenterta-lovepetsemea-samsungse/playlist.m3u8
 #EXTINF:-1 tvg-id="NACTV.ca@SD" tvg-name="NACTV" tvg-logo="https://i.imgur.com/FzM95rH.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="iptv-org",NACTV
 https://stream2.pivotalelements.com/memfs/2d2e1038-9eb2-44df-a9b9-109de5752f3b_output_0.m3u8
-#EXTINF:-1 tvg-id="NTV.ca@CJONDT" tvg-name="NTV (Canada)" tvg-logo="https://i.imgur.com/KQtQg5y.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="iptv-org",NTV (Canada)
+#EXTINF:-1 tvg-id="NTV.ca@CJONDT" tvg-name="NTV (Canada)" tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/bd/CJON-TV.PNG" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="iptv-org",NTV (Canada)
 https://2-fss-1.streamhoster.com/pl_122/201748-1431018-1/playlist.m3u8
 #EXTINF:-1 tvg-id="NTVPlus.ca@SD" tvg-name="NTV+" tvg-logo="https://i.imgur.com/YEUhPBv.png" group-title="Inglês · Canadá" tvg-language="English" tvg-country="CA" idioma="Inglês" pais="Canadá" tipo="comunitario" fonte="iptv-org",NTV+
 https://2-fss-1.streamhoster.com/pl_122/201748-1431018-1/chunklist.m3u8
@@ -3788,7 +3786,7 @@ https://playhls.media.nic.in/hls/live/vyas/vyas.m3u8
 https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
 #EXTINF:-1 tvg-id="CNNNews18.in@SD" tvg-name="CNN News 18" tvg-logo="https://dtil.tmsimg.com/assets/s142747_ld_h15_aa.png?lock=720x540" group-title="Inglês · Índia" tvg-language="English" tvg-country="IN" idioma="Inglês" pais="Índia" tipo="comunitario" fonte="iptv-org",CNN News 18
 https://n18syndication.akamaized.net/bpk-tv/CNN_News18_NW18_MOB/output01/master.m3u8
-#EXTINF:-1 tvg-id="DDSports.in@HD" tvg-name="DD Sports HD" tvg-logo="https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540" group-title="Inglês · Índia" tvg-language="English" tvg-country="IN" idioma="Inglês" pais="Índia" tipo="comunitario" fonte="iptv-org",DD Sports HD
+#EXTINF:-1 tvg-id="DDSports.in@HD" tvg-name="DD Sports HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_SPORTS_HD/images/LOGO_HD/LOGO_HD_image.png" group-title="Inglês · Índia" tvg-language="English" tvg-country="IN" idioma="Inglês" pais="Índia" tipo="comunitario" fonte="iptv-org",DD Sports HD
 https://cdn.pishow.tv/ott/live/1161/master.m3u8
 #EXTINF:-1 tvg-id="ETNow.in@SD" tvg-name="ET Now" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ET_NOW/images/LOGO_HD/image.png" group-title="Inglês · Índia" tvg-language="English" tvg-country="IN" idioma="Inglês" pais="Índia" tipo="comunitario" fonte="iptv-org",ET Now
 #EXTVLCOPT:http-referrer=https://www.timesnownews.com/
@@ -3800,7 +3798,7 @@ https://ktismaservers.in:3349/live/hosannatvlive.m3u8
 #EXTINF:-1 tvg-id="MirrorNow.in@SD" tvg-name="Mirror Now" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_MIRROR_NOW/images/LOGO_HD/image.png" group-title="Inglês · Índia" tvg-language="English" tvg-country="IN" idioma="Inglês" pais="Índia" tipo="comunitario" fonte="iptv-org",Mirror Now
 #EXTVLCOPT:http-referrer=https://www.timesnownews.com/
 https://dai.google.com/linear/hls/event/ClPOullTQky5vGPf7fMZ8g/master.m3u8
-#EXTINF:-1 tvg-id="MoviesNow.in@HD" tvg-name="Movies Now HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_MOVIES_NOW/images/LOGO_HD/image.png" group-title="Inglês · Índia" tvg-language="English" tvg-country="IN" idioma="Inglês" pais="Índia" tipo="comunitario" fonte="iptv-org",Movies Now HD
+#EXTINF:-1 tvg-id="MoviesNow.in@HD" tvg-name="Movies Now HD" tvg-logo="https://dtil.tmsimg.com/assets/s147571_ld_h15_aa.png?lock=720x540" group-title="Inglês · Índia" tvg-language="English" tvg-country="IN" idioma="Inglês" pais="Índia" tipo="comunitario" fonte="iptv-org",Movies Now HD
 http://27.124.71.27/Movies_Now/index.m3u8
 #EXTINF:-1 tvg-id="NewsX.in@SD" tvg-name="NewsX" tvg-logo="https://dtil.tmsimg.com/assets/s143624_ld_h15_aa.png?lock=720x540" group-title="Inglês · Índia" tvg-language="English" tvg-country="IN" idioma="Inglês" pais="Índia" tipo="comunitario" fonte="iptv-org",NewsX
 https://cdn.pishow.tv/ott/live/1765/master.m3u8
@@ -3827,9 +3825,9 @@ http://103.175.73.12:8080/live/151/151_0.m3u8
 #EXTINF:-1 tvg-id="TimesNow.in@SD" tvg-name="Times Now" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TIMES_NOW/images/LOGO_HD/image.png" group-title="Inglês · Índia" tvg-language="English" tvg-country="IN" idioma="Inglês" pais="Índia" tipo="comunitario" fonte="iptv-org",Times Now
 #EXTVLCOPT:http-referrer=https://www.timesnownews.com/
 https://dztlhgid9me95.cloudfront.net/live-tv/Vidgyor/timesnow/timesnow_master.m3u8
-#EXTINF:-1 tvg-id="Travelxp.in@4KHDR" tvg-name="Travelxp 4K HDR (2160p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TRAVELXP/images/LOGO_HD/image.png" group-title="Inglês · Índia" tvg-language="English" tvg-country="IN" idioma="Inglês" pais="Índia" tipo="comunitario" fonte="iptv-org",Travelxp 4K HDR (2160p)
+#EXTINF:-1 tvg-id="Travelxp.in@4KHDR" tvg-name="Travelxp 4K HDR (2160p)" tvg-logo="https://i.imgur.com/HUWEnc5.png" group-title="Inglês · Índia" tvg-language="English" tvg-country="IN" idioma="Inglês" pais="Índia" tipo="comunitario" fonte="iptv-org",Travelxp 4K HDR (2160p)
 https://deltatesttatasky.akamaized.net/out/i/968284.m3u8
-#EXTINF:-1 tvg-id="Travelxp.in@HD" tvg-name="Travelxp HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TRAVELXP/images/LOGO_HD/image.png" group-title="Inglês · Índia" tvg-language="English" tvg-country="IN" idioma="Inglês" pais="Índia" tipo="comunitario" fonte="iptv-org",Travelxp HD
+#EXTINF:-1 tvg-id="Travelxp.in@HD" tvg-name="Travelxp HD" tvg-logo="https://dtil.tmsimg.com/assets/s144015_ld_h15_aa.png?lock=720x540" group-title="Inglês · Índia" tvg-language="English" tvg-country="IN" idioma="Inglês" pais="Índia" tipo="comunitario" fonte="iptv-org",Travelxp HD
 https://amg00416-amg00416c9-samsung-in-4882.playouts.now.amagi.tv/playlist/amg00416-travelxp-travelxphd-samsungin/playlist.m3u8
 #EXTINF:-1 tvg-id="ZainabiaChannel.in@SD" tvg-name="Zainabia Channel" group-title="Inglês · Índia" tvg-language="English" tvg-country="IN" idioma="Inglês" pais="Índia" tipo="comunitario" fonte="iptv-org",Zainabia Channel
 https://zainabia.livebox.co.in/ZainabiaChannelhls/channel.m3u8
@@ -4278,6 +4276,8 @@ https://channels.trace.plus/Traceprod/URBAN_INTER_hd/index.m3u8
 http://103.190.232.129/stream/tvb/pacifique/master.m3u8?p=967e33767f592e1aaf3d4019f38f380bf784e113b193d89c412d047059d6300d&u=Oleg
 #EXTINF:-1 tvg-id="TZiK.fr@SD" tvg-name="TZiK" tvg-logo="https://i.imgur.com/TAagRkn.png" group-title="Inglês · França" tvg-language="English" tvg-country="FR" idioma="Inglês" pais="França" tipo="comunitario" fonte="iptv-org",TZiK
 https://54627d4fc5996.streamlock.net/tzik/tzik/chunklist.m3u8
+#EXTINF:-1 tvg-id="Zenith.fr@HD" tvg-name="Zenith" tvg-logo="https://znth.tv/images/logo.png" group-title="Inglês · França" tvg-language="English" tvg-country="FR" idioma="Inglês" pais="França" tipo="comunitario" fonte="iptv-org",Zenith
+https://live.azenagroup.com/zenith/index.ll.m3u8
 #EXTINF:-1 tvg-id="BOKTV.za@SD" tvg-name="BOKTV" group-title="Inglês · África do Sul" tvg-language="English" tvg-country="ZA" idioma="Inglês" pais="África do Sul" tipo="comunitario" fonte="nexonic",BOKTV
 https://livestream2.bokradio.co.za/hls/Bok5c.m3u8
 #EXTINF:-1 tvg-id="1KZNTV.za@SD" tvg-name="1KZN TV" tvg-logo="https://admango.cdn.mangomolo.com/analytics/uploads/188/6544bebaae.jpg" group-title="Inglês · África do Sul" tvg-language="English" tvg-country="ZA" idioma="Inglês" pais="África do Sul" tipo="comunitario" fonte="nexonic",1KZN TV
@@ -4887,7 +4887,7 @@ https://amdlive-ch02-ctnd-com.akamaized.net/arirang_3ch/smil:arirang_3ch.smil/pl
 https://gstv-gsshop.gsshop.com/gsshop_hd/gsshop_hd.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="ArirangTV.kr@Korea" tvg-name="Arirang TV Korea" tvg-logo="https://i.imgur.com/Asu5pE9.png" group-title="Inglês · Coreia do Sul" tvg-language="English" tvg-country="KR" idioma="Inglês" pais="Coreia do Sul" tipo="comunitario" fonte="iptv-org",Arirang TV Korea
 https://amdlive-ch04-ctnd-com.akamaized.net/arirang_4ch/smil:arirang_4ch.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="ArirangTV.kr@UN" tvg-name="Arirang TV UN" tvg-logo="https://i.imgur.com/Asu5pE9.png" group-title="Inglês · Coreia do Sul" tvg-language="English" tvg-country="KR" idioma="Inglês" pais="Coreia do Sul" tipo="comunitario" fonte="iptv-org",Arirang TV UN
+#EXTINF:-1 tvg-id="ArirangTV.kr@UN" tvg-name="Arirang TV UN" tvg-logo="https://i.imgur.com/Jdy3WNm.png" group-title="Inglês · Coreia do Sul" tvg-language="English" tvg-country="KR" idioma="Inglês" pais="Coreia do Sul" tipo="comunitario" fonte="iptv-org",Arirang TV UN
 https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="KBSWorld.kr@SD" tvg-name="KBS World" tvg-logo="https://i.imgur.com/7DqgELX.png" group-title="Inglês · Coreia do Sul" tvg-language="English" tvg-country="KR" idioma="Inglês" pais="Coreia do Sul" tipo="comunitario" fonte="iptv-org",KBS World
 http://31.148.48.15/KBS_World/index.m3u8

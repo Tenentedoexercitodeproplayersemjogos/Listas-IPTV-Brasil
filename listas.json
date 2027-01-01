@@ -9,14 +9,14 @@
     "url_gzip": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/brasil.xml.gz",
     "url_cobertura": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/cobertura.json",
     "documentacao": "https://github.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/blob/main/ferramentas/EPG-E-RECURSOS.md",
-    "atualizado_em": "2027-01-01T05:22:17Z",
-    "canais_com_epg": 245,
-    "entradas_com_epg": 253,
-    "total_entradas_lista": 1171,
-    "total_canais_lista": 1161,
-    "total_programas": 14793,
+    "atualizado_em": "2027-01-01T17:05:38Z",
+    "canais_com_epg": 243,
+    "entradas_com_epg": 251,
+    "total_entradas_lista": 1169,
+    "total_canais_lista": 1159,
+    "total_programas": 13405,
     "fontes": {
-      "pluto": 103,
+      "pluto": 101,
       "mi.tv": 89,
       "samsung": 28,
       "plex": 14,
@@ -291,15 +291,15 @@
     "gerado_em": "2027-01-01",
     "total_idiomas": 20,
     "total_listas": 256,
-    "total_canais": 8917,
-    "total_canais_todas": 8566,
+    "total_canais": 8924,
+    "total_canais_todas": 8571,
     "arquivo_todas": "todas-as-linguas.m3u",
     "url_todas_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/todas-as-linguas.m3u",
     "url_todas_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/todas-as-linguas.m3u",
     "arquivo_zip": "downloads/internacional-completo.zip",
     "url_zip_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/downloads/internacional-completo.zip",
     "url_zip_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/downloads/internacional-completo.zip",
-    "tamanho_zip_bytes": 1453025,
+    "tamanho_zip_bytes": 1454833,
     "fontes": {
       "Free-TV/IPTV": "público/oficial (playlists por país)",
       "M3UPT": "público/oficial (Portugal e países de língua portuguesa)",
@@ -415,8 +415,8 @@
         "nome": "Espanhol",
         "idioma_en": "Spanish",
         "total_listas": 29,
-        "total_canais": 2265,
-        "total_canais_completo": 2265,
+        "total_canais": 2270,
+        "total_canais_completo": 2270,
         "arquivo_completo": "espanhol-todas.m3u",
         "caminho_completo": "listas-prontas/internacional/espanhol/espanhol-todas.m3u",
         "paises": [
@@ -439,6 +439,24 @@
             "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/espanhol/espanhol-republica-dominicana.m3u"
           },
           {
+            "codigo": "ES",
+            "slug": "espanha",
+            "nome": "Espanha",
+            "bandeira": "🇪🇸",
+            "arquivo": "espanhol-espanha.m3u",
+            "caminho": "listas-prontas/internacional/espanhol/espanhol-espanha.m3u",
+            "canais": 235,
+            "publicos": 48,
+            "comunitarios": 187,
+            "fontes": {
+              "free-tv": 48,
+              "iptv-org": 79,
+              "nexonic": 108
+            },
+            "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-espanha.m3u",
+            "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/espanhol/espanhol-espanha.m3u"
+          },
+          {
             "codigo": "US",
             "slug": "estados-unidos",
             "nome": "Estados Unidos",
@@ -449,29 +467,11 @@
             "publicos": 0,
             "comunitarios": 235,
             "fontes": {
-              "iptv-org": 159,
-              "nexonic": 76
+              "iptv-org": 158,
+              "nexonic": 77
             },
             "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-estados-unidos.m3u",
             "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/espanhol/espanhol-estados-unidos.m3u"
-          },
-          {
-            "codigo": "ES",
-            "slug": "espanha",
-            "nome": "Espanha",
-            "bandeira": "🇪🇸",
-            "arquivo": "espanhol-espanha.m3u",
-            "caminho": "listas-prontas/internacional/espanhol/espanhol-espanha.m3u",
-            "canais": 230,
-            "publicos": 48,
-            "comunitarios": 182,
-            "fontes": {
-              "free-tv": 48,
-              "iptv-org": 74,
-              "nexonic": 108
-            },
-            "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/espanhol/espanhol-espanha.m3u",
-            "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/espanhol/espanhol-espanha.m3u"
           },
           {
             "codigo": "CL",
@@ -940,12 +940,12 @@
             "bandeira": "🇺🇸",
             "arquivo": "ingles-estados-unidos.m3u",
             "caminho": "listas-prontas/internacional/ingles/ingles-estados-unidos.m3u",
-            "canais": 1319,
+            "canais": 1318,
             "publicos": 28,
-            "comunitarios": 1291,
+            "comunitarios": 1290,
             "fontes": {
               "free-tv": 28,
-              "iptv-org": 506,
+              "iptv-org": 505,
               "nexonic": 785
             },
             "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-estados-unidos.m3u",
@@ -962,8 +962,8 @@
             "publicos": 0,
             "comunitarios": 222,
             "fontes": {
-              "iptv-org": 214,
-              "nexonic": 8
+              "iptv-org": 215,
+              "nexonic": 7
             },
             "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-suecia.m3u",
             "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/ingles/ingles-suecia.m3u"
@@ -1098,11 +1098,11 @@
             "bandeira": "🇫🇷",
             "arquivo": "ingles-franca.m3u",
             "caminho": "listas-prontas/internacional/ingles/ingles-franca.m3u",
-            "canais": 28,
+            "canais": 29,
             "publicos": 0,
-            "comunitarios": 28,
+            "comunitarios": 29,
             "fontes": {
-              "iptv-org": 18,
+              "iptv-org": 19,
               "nexonic": 10
             },
             "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/ingles/ingles-franca.m3u",
@@ -2407,12 +2407,12 @@
             "bandeira": "🇫🇷",
             "arquivo": "frances-franca.m3u",
             "caminho": "listas-prontas/internacional/frances/frances-franca.m3u",
-            "canais": 152,
+            "canais": 153,
             "publicos": 22,
-            "comunitarios": 130,
+            "comunitarios": 131,
             "fontes": {
               "free-tv": 22,
-              "iptv-org": 86,
+              "iptv-org": 87,
               "nexonic": 44
             },
             "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-franca.m3u",
@@ -2446,8 +2446,8 @@
             "publicos": 0,
             "comunitarios": 32,
             "fontes": {
-              "iptv-org": 23,
-              "nexonic": 9
+              "iptv-org": 24,
+              "nexonic": 8
             },
             "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-estados-unidos.m3u",
             "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/frances/frances-estados-unidos.m3u"
@@ -2487,23 +2487,6 @@
             "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/frances/frances-belgica.m3u"
           },
           {
-            "codigo": "CI",
-            "slug": "costa-do-marfim",
-            "nome": "Costa do Marfim",
-            "bandeira": "🇨🇮",
-            "arquivo": "frances-costa-do-marfim.m3u",
-            "caminho": "listas-prontas/internacional/frances/frances-costa-do-marfim.m3u",
-            "canais": 18,
-            "publicos": 0,
-            "comunitarios": 18,
-            "fontes": {
-              "iptv-org": 13,
-              "nexonic": 5
-            },
-            "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-costa-do-marfim.m3u",
-            "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/frances/frances-costa-do-marfim.m3u"
-          },
-          {
             "codigo": "CD",
             "slug": "republica-democratica-do-congo",
             "nome": "República Democrática do Congo",
@@ -2519,6 +2502,23 @@
             },
             "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-republica-democratica-do-congo.m3u",
             "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/frances/frances-republica-democratica-do-congo.m3u"
+          },
+          {
+            "codigo": "CI",
+            "slug": "costa-do-marfim",
+            "nome": "Costa do Marfim",
+            "bandeira": "🇨🇮",
+            "arquivo": "frances-costa-do-marfim.m3u",
+            "caminho": "listas-prontas/internacional/frances/frances-costa-do-marfim.m3u",
+            "canais": 17,
+            "publicos": 0,
+            "comunitarios": 17,
+            "fontes": {
+              "iptv-org": 12,
+              "nexonic": 5
+            },
+            "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/frances/frances-costa-do-marfim.m3u",
+            "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/frances/frances-costa-do-marfim.m3u"
           },
           {
             "codigo": "CM",
@@ -3497,8 +3497,8 @@
         "nome": "Árabe",
         "idioma_en": "Arabic",
         "total_listas": 27,
-        "total_canais": 389,
-        "total_canais_completo": 388,
+        "total_canais": 390,
+        "total_canais_completo": 389,
         "arquivo_completo": "arabe-todas.m3u",
         "caminho_completo": "listas-prontas/internacional/arabe/arabe-todas.m3u",
         "paises": [
@@ -3545,12 +3545,12 @@
             "bandeira": "🇮🇶",
             "arquivo": "arabe-iraque.m3u",
             "caminho": "listas-prontas/internacional/arabe/arabe-iraque.m3u",
-            "canais": 44,
+            "canais": 45,
             "publicos": 15,
-            "comunitarios": 29,
+            "comunitarios": 30,
             "fontes": {
               "free-tv": 15,
-              "iptv-org": 9,
+              "iptv-org": 10,
               "nexonic": 20
             },
             "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/arabe/arabe-iraque.m3u",
@@ -4503,8 +4503,8 @@
         "nome": "Turco",
         "idioma_en": "Turkish",
         "total_listas": 6,
-        "total_canais": 171,
-        "total_canais_completo": 170,
+        "total_canais": 172,
+        "total_canais_completo": 171,
         "arquivo_completo": "turco-todas.m3u",
         "caminho_completo": "listas-prontas/internacional/turco/turco-todas.m3u",
         "paises": [
@@ -4600,11 +4600,11 @@
             "bandeira": "🇮🇶",
             "arquivo": "turco-iraque.m3u",
             "caminho": "listas-prontas/internacional/turco/turco-iraque.m3u",
-            "canais": 2,
+            "canais": 3,
             "publicos": 0,
-            "comunitarios": 2,
+            "comunitarios": 3,
             "fontes": {
-              "iptv-org": 2
+              "iptv-org": 3
             },
             "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/turco/turco-iraque.m3u",
             "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/internacional/turco/turco-iraque.m3u"
@@ -5034,12 +5034,12 @@
     "verificacao_streams": {
       "verificacao_habilitada": true,
       "urls_unicas": 1518,
-      "urls_testadas": 1518,
-      "urls_ok": 1508,
+      "urls_testadas": 1372,
+      "urls_ok": 1362,
       "urls_indisponiveis_404": 10,
-      "urls_sem_resposta_ou_geo": 0,
-      "pais_egresso": "BR",
-      "streams_geo_nao_testados": 0,
+      "urls_sem_resposta_ou_geo": 146,
+      "pais_egresso": "US",
+      "streams_geo_nao_testados": 146,
       "entradas_removidas_indisponiveis": 10,
       "entradas_removidas_stream_repetido": 6,
       "entradas_removidas_duplicadas": 0

@@ -105,7 +105,7 @@ https://hls.midibus.kinxcdn.com/live/ch_19b36d47/19b81079d4dfc4f7/playlist.m3u8
 http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ArirangTV.kr@Korea" tvg-name="Arirang TV Korea" tvg-logo="https://i.imgur.com/Asu5pE9.png" group-title="Coreano · Coreia do Sul" tvg-language="Korean" tvg-country="KR" idioma="Coreano" pais="Coreia do Sul" tipo="comunitario" fonte="iptv-org",Arirang TV Korea
 https://amdlive-ch04-ctnd-com.akamaized.net/arirang_4ch/smil:arirang_4ch.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="ArirangTV.kr@UN" tvg-name="Arirang TV UN" tvg-logo="https://i.imgur.com/Asu5pE9.png" group-title="Coreano · Coreia do Sul" tvg-language="Korean" tvg-country="KR" idioma="Coreano" pais="Coreia do Sul" tipo="comunitario" fonte="iptv-org",Arirang TV UN
+#EXTINF:-1 tvg-id="ArirangTV.kr@UN" tvg-name="Arirang TV UN" tvg-logo="https://i.imgur.com/Jdy3WNm.png" group-title="Coreano · Coreia do Sul" tvg-language="Korean" tvg-country="KR" idioma="Coreano" pais="Coreia do Sul" tipo="comunitario" fonte="iptv-org",Arirang TV UN
 https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ChannelA.kr@SD" tvg-name="Channel A" tvg-logo="https://i.imgur.com/W9laHPD.png" group-title="Coreano · Coreia do Sul" tvg-language="Korean" tvg-country="KR" idioma="Coreano" pais="Coreia do Sul" tipo="comunitario" fonte="iptv-org",Channel A
 http://channelalive.ktcdn.co.kr/chalivepc/_definst_/atv2/playlist.m3u8

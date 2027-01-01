@@ -471,7 +471,7 @@ https://duw35ict5q7th.cloudfront.net/index_3.m3u8
 https://stream.ottlive.co.in/zingabad/index.m3u8
 #EXTINF:-1 tvg-id="Zoom.in@SD" tvg-name="Zoom" tvg-logo="https://dtil.tmsimg.com/assets/s157600_ld_h15_aa.png?lock=720x540" group-title="Hindi · Índia" tvg-language="Hindi" tvg-country="IN" idioma="Hindi" pais="Índia" tipo="comunitario" fonte="nexonic",Zoom
 https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
-#EXTINF:-1 tvg-id="AajTak.in@HD" tvg-name="Aaj Tak HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_AAJ_TAK/images/LOGO_HD/image.png" group-title="Hindi · Índia" tvg-language="Hindi" tvg-country="IN" idioma="Hindi" pais="Índia" tipo="comunitario" fonte="iptv-org",Aaj Tak HD
+#EXTINF:-1 tvg-id="AajTak.in@HD" tvg-name="Aaj Tak HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_AAJ_TAK_HD/images/LOGO_HD/image.png" group-title="Hindi · Índia" tvg-language="Hindi" tvg-country="IN" idioma="Hindi" pais="Índia" tipo="comunitario" fonte="iptv-org",Aaj Tak HD
 https://feeds.intoday.in/aajtak/api/aajtakhd/master.m3u8
 #EXTINF:-1 tvg-id="Aastha.in@HD" tvg-name="Aastha HD" tvg-logo="https://i.imgur.com/IqgrV92.png" group-title="Hindi · Índia" tvg-language="Hindi" tvg-country="IN" idioma="Hindi" pais="Índia" tipo="comunitario" fonte="iptv-org",Aastha HD
 https://aasthaott.akamaized.net/110923/smil:aasthatv.smil/index.m3u8
@@ -506,7 +506,7 @@ https://samitaorigin.tangotv.in/BSTV/SAMITAORIGIN/index.m3u8
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ColorsAPAC.m3u8
 #EXTINF:-1 tvg-id="ColorsCineplex.in@SD" tvg-name="Colors Cineplex" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_CINEPLEX/images/LOGO_HD/image.png" group-title="Hindi · Índia" tvg-language="Hindi" tvg-country="IN" idioma="Hindi" pais="Índia" tipo="comunitario" fonte="iptv-org",Colors Cineplex
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/ColorsCineplexUK.m3u8
-#EXTINF:-1 tvg-id="DDNational.in@HD" tvg-name="DD National HD" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/DD%20National.png" group-title="Hindi · Índia" tvg-language="Hindi" tvg-country="IN" idioma="Hindi" pais="Índia" tipo="comunitario" fonte="iptv-org",DD National HD
+#EXTINF:-1 tvg-id="DDNational.in@HD" tvg-name="DD National HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_NATIONAL_HD/images/LOGO_HD/LOGO_HD_image.png" group-title="Hindi · Índia" tvg-language="Hindi" tvg-country="IN" idioma="Hindi" pais="Índia" tipo="comunitario" fonte="iptv-org",DD National HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/15/master.m3u8
 #EXTINF:-1 tvg-id="DDNews.in@HD" tvg-name="DD News HD" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/DD%20News%20HD.png" group-title="Hindi · Índia" tvg-language="Hindi" tvg-country="IN" idioma="Hindi" pais="Índia" tipo="comunitario" fonte="iptv-org",DD News HD
@@ -514,7 +514,7 @@ https://fta.ektv.in/live/15/master.m3u8
 https://fta.ektv.in/live/117/117_0.m3u8
 #EXTINF:-1 tvg-id="DDSports.in@SD" tvg-name="DD Sports" tvg-logo="https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540" group-title="Hindi · Índia" tvg-language="Hindi" tvg-country="IN" idioma="Hindi" pais="Índia" tipo="comunitario" fonte="iptv-org",DD Sports
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
-#EXTINF:-1 tvg-id="DDSports.in@HD" tvg-name="DD Sports HD" tvg-logo="https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540" group-title="Hindi · Índia" tvg-language="Hindi" tvg-country="IN" idioma="Hindi" pais="Índia" tipo="comunitario" fonte="iptv-org",DD Sports HD
+#EXTINF:-1 tvg-id="DDSports.in@HD" tvg-name="DD Sports HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_SPORTS_HD/images/LOGO_HD/LOGO_HD_image.png" group-title="Hindi · Índia" tvg-language="Hindi" tvg-country="IN" idioma="Hindi" pais="Índia" tipo="comunitario" fonte="iptv-org",DD Sports HD
 https://cdn.pishow.tv/ott/live/1161/master.m3u8
 #EXTINF:-1 tvg-id="Gyandarshan.in@HD" tvg-name="Gyandarshan HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GYANDARSHAN/images/LOGO_HD/image.png" group-title="Hindi · Índia" tvg-language="Hindi" tvg-country="IN" idioma="Hindi" pais="Índia" tipo="comunitario" fonte="iptv-org",Gyandarshan HD
 https://mumt05.tangotv.in/87NeALx2GYANDARSHAN/index.m3u8
@@ -598,9 +598,9 @@ http://103.175.73.12:8080/live/607/607_0.m3u8
 #EXTINF:-1 tvg-id="TimesNow.in@SD" tvg-name="Times Now" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TIMES_NOW/images/LOGO_HD/image.png" group-title="Hindi · Índia" tvg-language="Hindi" tvg-country="IN" idioma="Hindi" pais="Índia" tipo="comunitario" fonte="iptv-org",Times Now
 #EXTVLCOPT:http-referrer=https://www.timesnownews.com/
 https://dztlhgid9me95.cloudfront.net/live-tv/Vidgyor/timesnow/timesnow_master.m3u8
-#EXTINF:-1 tvg-id="Travelxp.in@4KHDR" tvg-name="Travelxp 4K HDR (2160p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TRAVELXP/images/LOGO_HD/image.png" group-title="Hindi · Índia" tvg-language="Hindi" tvg-country="IN" idioma="Hindi" pais="Índia" tipo="comunitario" fonte="iptv-org",Travelxp 4K HDR (2160p)
+#EXTINF:-1 tvg-id="Travelxp.in@4KHDR" tvg-name="Travelxp 4K HDR (2160p)" tvg-logo="https://i.imgur.com/HUWEnc5.png" group-title="Hindi · Índia" tvg-language="Hindi" tvg-country="IN" idioma="Hindi" pais="Índia" tipo="comunitario" fonte="iptv-org",Travelxp 4K HDR (2160p)
 https://deltatesttatasky.akamaized.net/out/i/968284.m3u8
-#EXTINF:-1 tvg-id="Travelxp.in@HD" tvg-name="Travelxp HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TRAVELXP/images/LOGO_HD/image.png" group-title="Hindi · Índia" tvg-language="Hindi" tvg-country="IN" idioma="Hindi" pais="Índia" tipo="comunitario" fonte="iptv-org",Travelxp HD
+#EXTINF:-1 tvg-id="Travelxp.in@HD" tvg-name="Travelxp HD" tvg-logo="https://dtil.tmsimg.com/assets/s144015_ld_h15_aa.png?lock=720x540" group-title="Hindi · Índia" tvg-language="Hindi" tvg-country="IN" idioma="Hindi" pais="Índia" tipo="comunitario" fonte="iptv-org",Travelxp HD
 https://amg00416-amg00416c9-samsung-in-4882.playouts.now.amagi.tv/playlist/amg00416-travelxp-travelxphd-samsungin/playlist.m3u8
 #EXTINF:-1 tvg-id="TV100.in@SD" tvg-name="TV 100 (India)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TV_100.png" group-title="Hindi · Índia" tvg-language="Hindi" tvg-country="IN" idioma="Hindi" pais="Índia" tipo="comunitario" fonte="iptv-org",TV 100 (India)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36

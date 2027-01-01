@@ -81,7 +81,7 @@ https://server.zillarbarta.com/zbbhakti/index.m3u8
 https://d2dsoyvkr33m05.cloudfront.net/index_4.m3u8
 #EXTINF:-1 tvg-id="AKDCalcuttaNews.in@SD" tvg-name="AKD Calcutta News" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Calcutta%20News.png" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="iptv-org",AKD Calcutta News
 https://live.legitpro.co.in/cnnnews/index.m3u8
-#EXTINF:-1 tvg-id="DDSports.in@HD" tvg-name="DD Sports HD" tvg-logo="https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="iptv-org",DD Sports HD
+#EXTINF:-1 tvg-id="DDSports.in@HD" tvg-name="DD Sports HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_SPORTS_HD/images/LOGO_HD/LOGO_HD_image.png" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="iptv-org",DD Sports HD
 https://cdn.pishow.tv/ott/live/1161/master.m3u8
 #EXTINF:-1 tvg-id="GlobeTV.in@SD" tvg-name="Globe TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Globe_TV.png" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="iptv-org",Globe TV
 https://mumbai-edge.smartplaytv.in/GlobeTV/index.m3u8
@@ -89,9 +89,9 @@ https://mumbai-edge.smartplaytv.in/GlobeTV/index.m3u8
 https://stream.ottlive.co.in/ktvbangla/index.m3u8
 #EXTINF:-1 tvg-id="OrangeBanglaTV.in@SD" tvg-name="Orange Bangla TV" tvg-logo="https://i.imgur.com/wjSaHj5.png" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="iptv-org",Orange Bangla TV
 https://cdn.pishow.tv/ott/live/1499/master.m3u8
-#EXTINF:-1 tvg-id="Travelxp.in@4KHDR" tvg-name="Travelxp 4K HDR (2160p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TRAVELXP/images/LOGO_HD/image.png" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="iptv-org",Travelxp 4K HDR (2160p)
+#EXTINF:-1 tvg-id="Travelxp.in@4KHDR" tvg-name="Travelxp 4K HDR (2160p)" tvg-logo="https://i.imgur.com/HUWEnc5.png" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="iptv-org",Travelxp 4K HDR (2160p)
 https://deltatesttatasky.akamaized.net/out/i/968284.m3u8
-#EXTINF:-1 tvg-id="Travelxp.in@HD" tvg-name="Travelxp HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TRAVELXP/images/LOGO_HD/image.png" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="iptv-org",Travelxp HD
+#EXTINF:-1 tvg-id="Travelxp.in@HD" tvg-name="Travelxp HD" tvg-logo="https://dtil.tmsimg.com/assets/s144015_ld_h15_aa.png?lock=720x540" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="iptv-org",Travelxp HD
 https://amg00416-amg00416c9-samsung-in-4882.playouts.now.amagi.tv/playlist/amg00416-travelxp-travelxphd-samsungin/playlist.m3u8
 #EXTINF:-1 tvg-id="ZeeBangla.in@HD" tvg-name="Zee Bangla HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_BANGLA/images/LOGO_HD/LOGO_HD_image.png" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="iptv-org",Zee Bangla HD
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8

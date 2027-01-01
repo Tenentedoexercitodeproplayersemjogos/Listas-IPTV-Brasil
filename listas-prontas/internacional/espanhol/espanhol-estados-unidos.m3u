@@ -95,6 +95,8 @@ https://livestream.telvue.com/pacificaca2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/p
 https://livestream.telvue.com/pacificaca1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="PHXTV.us@SD" tvg-name="PHXTV" tvg-logo="https://i.imgur.com/RkTKR6x.png" group-title="Espanhol · Estados Unidos" tvg-language="Spanish" tvg-country="US" idioma="Espanhol" pais="Estados Unidos" tipo="comunitario" fonte="nexonic",PHXTV
 https://cdn3.wowza.com/5/bGZUOHp2TnhudnM2/phoenix/G1498_006/playlist.m3u8
+#EXTINF:-1 tvg-id="PlutoTVHumor.us@LatAm" tvg-name="Pluto TV Humor" tvg-logo="https://i.imgur.com/F7CWMB0.png" group-title="Espanhol · Estados Unidos" tvg-language="Spanish" tvg-country="US" idioma="Espanhol" pais="Estados Unidos" tipo="comunitario" fonte="nexonic",Pluto TV Humor
+https://jmp2.uk/plu-5e8397936791b30007ebb5a7.m3u8
 #EXTINF:-1 tvg-id="RadioyTelevisionMarti.us@SD" tvg-name="Radio y Television Marti" tvg-logo="https://i.imgur.com/J2ZMa4g.png" group-title="Espanhol · Estados Unidos" tvg-language="Spanish" tvg-country="US" idioma="Espanhol" pais="Estados Unidos" tipo="comunitario" fonte="nexonic",Radio y Television Marti
 https://ocb-ingest.akamaized.net/hls/live/2037032/tvmc01/playlist.m3u8
 #EXTINF:-1 tvg-id="RevryLatinX.us@SD" tvg-name="Revry LatinX" tvg-logo="https://admin.worldlivetv.stream/upload/files/thumbnail/vuth_1676133370_91639_20154.png" group-title="Espanhol · Estados Unidos" tvg-language="Spanish" tvg-country="US" idioma="Espanhol" pais="Estados Unidos" tipo="comunitario" fonte="nexonic",Revry LatinX
@@ -215,7 +217,7 @@ https://jmp2.uk/plu-5f1acd36779de70007a680d1.m3u8
 https://jmp2.uk/plu-62d0895ebe7a970008785244.m3u8
 #EXTINF:-1 tvg-id="DePeliculaUS.us@SD" tvg-name="De Pelicula US" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/DPel%C3%ADcula_2021.svg/960px-DPel%C3%ADcula_2021.svg.png" group-title="Espanhol · Estados Unidos" tvg-language="Spanish" tvg-country="US" idioma="Espanhol" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",De Pelicula US
 http://138.121.15.230:9002/DEPELICULA/index.m3u8
-#EXTINF:-1 tvg-id="DetectiveConan.us@Spain" tvg-name="Detective Conan" tvg-logo="https://images.pluto.tv/channels/629a066860ef810008267b70/solidLogoPNG.png?w=512" group-title="Espanhol · Estados Unidos" tvg-language="Spanish" tvg-country="US" idioma="Espanhol" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Detective Conan
+#EXTINF:-1 tvg-id="DetectiveConan.us@Spain" tvg-name="Detective Conan" tvg-logo="https://images.pluto.tv/channels/629a066860ef810008267b70/colorLogoPNG.png?w=512" group-title="Espanhol · Estados Unidos" tvg-language="Spanish" tvg-country="US" idioma="Espanhol" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Detective Conan
 https://jmp2.uk/plu-629a066860ef810008267b70.m3u8
 #EXTINF:-1 tvg-id="DSports.us@Panregional" tvg-name="DSports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="Espanhol · Estados Unidos" tvg-language="Spanish" tvg-country="US" idioma="Espanhol" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",DSports
 http://38.187.7.252:8000/play/a03d/index.m3u8
@@ -364,8 +366,6 @@ https://jmp2.uk/plu-5e972a21ad709d00074195ba.m3u8
 https://jmp2.uk/plu-5de5758e1a30dc00094fcd6c.m3u8
 #EXTINF:-1 tvg-id="PlutoTVHistoriasdeUltratumba.us@LatAm" tvg-name="Pluto TV Historias de Ultratumba" tvg-logo="https://images.pluto.tv/channels/5f4d3696d938c900072679fd/colorLogoPNG.png" group-title="Espanhol · Estados Unidos" tvg-language="Spanish" tvg-country="US" idioma="Espanhol" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Pluto TV Historias de Ultratumba
 https://jmp2.uk/plu-5f4d3696d938c900072679fd.m3u8
-#EXTINF:-1 tvg-id="PlutoTVHumor.us@LatAm" tvg-name="Pluto TV Humor" tvg-logo="https://images.pluto.tv/channels/5e8397936791b30007ebb5a7/colorLogoPNG.png" group-title="Espanhol · Estados Unidos" tvg-language="Spanish" tvg-country="US" idioma="Espanhol" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Pluto TV Humor
-https://jmp2.uk/plu-5e8397936791b30007ebb5a7.m3u8
 #EXTINF:-1 tvg-id="PlutoTVJunior.us@LatAm" tvg-name="Pluto TV Junior LatAm" tvg-logo="https://images.pluto.tv/channels/5f12141b146d760007934ea7/colorLogoPNG.png" group-title="Espanhol · Estados Unidos" tvg-language="Spanish" tvg-country="US" idioma="Espanhol" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Pluto TV Junior LatAm
 https://jmp2.uk/plu-5dcde2ac4bc6c500094ab45b.m3u8
 #EXTINF:-1 tvg-id="PlutoTVKids.us@LatAm" tvg-name="Pluto TV Kids LatAm" tvg-logo="https://images.pluto.tv/channels/5f1214a637c6fd00079c652f/colorLogoPNG.png" group-title="Espanhol · Estados Unidos" tvg-language="Spanish" tvg-country="US" idioma="Espanhol" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Pluto TV Kids LatAm

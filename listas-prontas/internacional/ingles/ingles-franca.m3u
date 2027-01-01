@@ -75,3 +75,5 @@ https://channels.trace.plus/Traceprod/URBAN_INTER_hd/index.m3u8
 http://103.190.232.129/stream/tvb/pacifique/master.m3u8?p=967e33767f592e1aaf3d4019f38f380bf784e113b193d89c412d047059d6300d&u=Oleg
 #EXTINF:-1 tvg-id="TZiK.fr@SD" tvg-name="TZiK" tvg-logo="https://i.imgur.com/TAagRkn.png" group-title="Inglês · França" tvg-language="English" tvg-country="FR" idioma="Inglês" pais="França" tipo="comunitario" fonte="iptv-org",TZiK
 https://54627d4fc5996.streamlock.net/tzik/tzik/chunklist.m3u8
+#EXTINF:-1 tvg-id="Zenith.fr@HD" tvg-name="Zenith" tvg-logo="https://znth.tv/images/logo.png" group-title="Inglês · França" tvg-language="English" tvg-country="FR" idioma="Inglês" pais="França" tipo="comunitario" fonte="iptv-org",Zenith
+https://live.azenagroup.com/zenith/index.ll.m3u8

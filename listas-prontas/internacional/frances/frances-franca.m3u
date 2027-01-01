@@ -345,3 +345,5 @@ https://5dd226f8f01e8.streamlock.net/via-matele-live/matelelive_1080/playlist.m3
 https://streamer01.myvideoplace.tv/streamer02/hls/MDS_VIA_PAD_301117.m3u8
 #EXTINF:-1 tvg-id="viaTelePaese.fr@SD" tvg-name="viaTelePaese" tvg-logo="https://i.imgur.com/TLZsAKK.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",viaTelePaese
 https://srv.webtvmanager.fr:3970/live/viatelepaeselive.m3u8
+#EXTINF:-1 tvg-id="Zenith.fr@HD" tvg-name="Zenith" tvg-logo="https://znth.tv/images/logo.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",Zenith
+https://live.azenagroup.com/zenith/index.ll.m3u8
