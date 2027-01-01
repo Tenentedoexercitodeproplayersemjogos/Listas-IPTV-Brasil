@@ -125,7 +125,7 @@ https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/co
 - **Lista Completa com EPG embutido:** `listas-prontas/Brasil-PT-BR-Completa.m3u` traz `url-tvg` e `x-tvg-url` no cabeçalho apontando para o XMLTV.
 - **Demais listas:** as versões padrão (Oficial, Portais, `por-categoria/` e rádios) vêm com `#EXTM3U` simples; as versões com o EPG do projeto embutido ficam em `listas-prontas/com-epg/` com `url-tvg` e `x-tvg-url` no cabeçalho.
 
-As versões em `listas-prontas/com-epg/` trazem `url-tvg` e `x-tvg-url` no cabeçalho `#EXTM3U` apontando para o XMLTV, e os `<channel id>` do EPG são exatamente os `tvg-id` das listas. Só são usadas fontes públicas, gratuitas e legais (EBC/TV Brasil, Rede Século 21, TV UFOP, mi.tv, Pluto TV BR, Samsung TV Plus BR e Plex), filtradas pelos canais já presentes nas listas. Canais sem grade pública ficam de fora e aparecem em `cobertura.json`; entradas com o mesmo `tvg-id` compartilham a mesma grade.
+As versões em `listas-prontas/com-epg/` trazem `url-tvg` e `x-tvg-url` no cabeçalho `#EXTM3U` apontando para o XMLTV, e os `<channel id>` do EPG são exatamente os `tvg-id` das listas. Só são usadas fontes públicas, gratuitas e legais (EBC/TV Brasil, Rede Século 21, TV UFOP, mi.tv, Vivo Play, Claro TV, Pluto TV BR, Samsung TV Plus BR e Plex), filtradas pelos canais já presentes nas listas. Canais sem grade pública ficam de fora e aparecem em `cobertura.json`; entradas com o mesmo `tvg-id` compartilham a mesma grade.
 
 ## ⏰ Atualização
 

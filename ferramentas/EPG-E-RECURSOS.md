@@ -8,7 +8,7 @@
 - **Cobertura e canais sem grade:** https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/cobertura.json
 - **Gerador:** `scripts/gerar_epg_br.py` (Python padrão, sem dependências externas), executado no workflow do GitHub Pages e regenerado a cada push e periodicamente.
 - **Uso nas listas:** a Lista Completa (`listas-prontas/Brasil-PT-BR-Completa.m3u`) já vem com `url-tvg` e `x-tvg-url` no cabeçalho apontando para o XMLTV; as demais listas padrão ficam sem EPG e as versões com EPG ficam em `listas-prontas/com-epg/`. Os `<channel id>` do XMLTV são exatamente os `tvg-id` das listas.
-- **Fontes combinadas (por prioridade):** EBC/TV Brasil (site oficial), Rede Século 21 (API oficial), TV UFOP (XMLTV oficial), mi.tv (guia público filtrado) e i.mjh.nz (Pluto TV BR, Samsung TV Plus BR e Plex, filtrados).
+- **Fontes combinadas (por prioridade):** EBC/TV Brasil (site oficial), Rede Século 21 (API oficial), TV UFOP (XMLTV oficial), mi.tv (guia público filtrado), Vivo Play (API pública de programação), Claro TV (guia oficial) e i.mjh.nz (Pluto TV BR, Samsung TV Plus BR e Plex, filtrados).
 - **Política:** somente canais presentes nas listas; sem TV paga, sem canais estrangeiros e sem fontes de procedência duvidosa. Canais sem grade pública ficam fora do XML e são listados em `cobertura.json`; nomes normalizados e aliases manuais remapeiam os IDs das fontes para os nossos `tvg-id`.
 
 ## Projetos de EPG (XMLTV)

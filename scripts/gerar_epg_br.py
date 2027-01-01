@@ -7,7 +7,9 @@ Fontes públicas usadas (com prioridade por canal):
   2. Rede Século 21 (API oficial)
   3. TV UFOP (XMLTV oficial)
   4. mi.tv (guia de programação, via endpoints públicos usados pelo iptv-org/epg)
-  5. i.mjh.nz: Pluto TV BR, Samsung TV Plus BR e Plex (XMLTV)
+  5. Vivo Play (API pública de programação da operadora)
+  6. Claro TV (programação do guia oficial)
+  7. i.mjh.nz: Pluto TV BR, Samsung TV Plus BR e Plex (XMLTV)
 
 O XMLTV final usa como <channel id="..."> exatamente o tvg-id das listas,
 para casar com o campo tvg-id do M3U. Canal sem grade pública fica de fora
@@ -66,7 +68,7 @@ FONTES_XMLTV = [
 ]
 
 # Prioridade de escolha quando mais de uma fonte cobre o mesmo canal.
-PRIORIDADE_FONTES = ["ebc", "seculo21", "tvufop", "mi.tv", "pluto", "samsung", "plex"]
+PRIORIDADE_FONTES = ["ebc", "seculo21", "tvufop", "mi.tv", "vivo", "claro", "pluto", "samsung", "plex"]
 
 # Aliases manuais para IDs de canal do mi.tv (o nome/site_id lá é diferente).
 ALIASES_MI = {
@@ -113,7 +115,75 @@ ALIASES_MI = {
     "rede-minas-ao-vivo": "br#rede-minas",
     "TVALMG.br": "br#tv-assembleia-de-minas-gerais",
     "tv-taroba-londrina": "br#tv-taroba-londrina-hd",
+    # Nomes diferentes no mi.tv (grade conferida no endpoint público)
+    "CanalFDR.br": "br#tv-o-povo-hd",        # Canal FDR (antiga TV O Povo)
+    "cine-brasil": "br#cinebrasil-tv",       # Cine Brasil TV
+    "cinebrasil-tv": "br#cinebrasil-tv",     # CineBrasil TV
+    "tv-feliz": "br#tv-feliz-hd",            # TV Feliz
+    "imperial-tv": "br#tv-imperial",         # TV Imperial (afiliada Record CE)
+    "rede-gazeta-brasil": "br#rede-gazeta",  # Rede Gazeta
 }
+
+# Canais sem grade no mi.tv cobertos por outras APIs públicas.
+VIVO_CANAIS = {
+    "TVEvangelizar.br": "LCH7185",           # TV Evangelizar
+    "TVEvangelizar.br@SD": "LCH7185",
+    "CanaldoCriador.br@SD": "LCH6285",       # Canal do Criador
+    "rbtv": "LCH7184",                       # RBTV
+    "6932decb96b4427d18426909": "LCH7223",   # Caras TV
+    "nsports-fast": "LCH6995",               # NSports
+}
+
+CLARO_CANAIS = {
+    "TVPaiEterno.br@SD": "1_2285",           # TV Pai Eterno
+    "tv-pai-eterno-go-brasil": "1_2285",
+}
+
+# Aliases manuais para canais das fontes XMLTV (pluto/samsung/plex), por id
+# do canal na fonte ou pelo nome de exibição quando não há ambiguidade.
+ALIASES_XMLTV_IDS = {
+    "pluto": {
+        "681ba2ad93d3d19bcab47433": ["NatureTime.ca@BR"],  # NatureTime (mesmo stream Pluto)
+    },
+    "samsung": {
+        "BR18000024H": ["VEJAPlusTV.br"],                # Veja+
+        "BR300018TC": ["desimpedidos-ao-vivo"],          # Desimpedidos
+        "BRBD11000026U": ["runtime-acao-ao-vivo"],       # Runtime Ação
+        "BRBD1700016P8": ["filmelier-tv-ao-vivo"],       # Filmelier TV
+        "BRBC2200001A2": ["masterchef-brazil"],          # MasterChef Brasil
+        "BRBC2200013NO": ["grjngo-faroeste-24-hs"],      # Grjngo - Filmes de Faroeste
+        "BRBA38001065E": ["ubisoft-tv"],                 # Ubisoft TV Brasil
+        "BR1500002LS": [                                 # Mr. Bean (live action)
+            "mr-bean-live-action-ao-vivo",
+            "mr-bean-ao-vivo",
+            "mr-bean-2",
+        ],
+        "BR3800001SY": ["nsports-fast"],                 # NSports
+    },
+}
+
+ALIASES_XMLTV_NOMES = {
+    "plex": {
+        "grjngo western movies": ["grjngo"],             # Grjngo (feed Plex EU)
+    },
+}
+
+VIVO_URL = (
+    "https://contentapi-br.cdn.telefonica.com/25/default/pt-BR/schedules"
+    "?ca_deviceTypes=null%7C401&ca_channelmaps=779%7Cnull"
+    "&fields=Pid,Title,Description,ChannelName,ChannelNumber,CallLetter,Start,End,"
+    "LiveChannelPid,LiveProgramPid,images.videoFrame,images.banner"
+    "&includeRelations=Genre&orderBy=START_TIME%3Aa&filteravailability=false"
+    "&starttime={inicio}&endtime={fim}&livechannelpids={pid}&offset=0&limit=1000"
+)
+
+CLARO_URL = (
+    "https://programacao.claro.com.br/gatekeeper/exibicao/select"
+    "?q=id_revel:({site_id})+AND+id_cidade:{cidade}&rows=100000&wt=json&start=0"
+    "&sort=id_cidade+asc,dh_inicio+asc"
+    "&fl=dh_fim+dh_inicio+st_titulo+titulo+genero+id_programa+id_canal+id_cidade"
+    "&fq=dh_fim:[{janela}]"
+)
 
 MI_CHANNELS_URL = (
     "https://raw.githubusercontent.com/iptv-org/epg/master/sites/mi.tv/mi.tv_br.channels.xml"
@@ -304,6 +374,7 @@ def processar_xmltv(
     fonte: str,
     dados: bytes,
     mapa_ids: dict[str, set[str]] | None = None,
+    aliases_nome: dict[str, set[str]] | None = None,
 ) -> dict:
     mapa: dict[str, set[str]] = defaultdict(set)
     for origem, destinos in (mapa_ids or {}).items():
@@ -321,6 +392,8 @@ def processar_xmltv(
                     for filho in elem:
                         if filho.tag.rsplit("}", 1)[-1] == "display-name" and filho.text:
                             destinos.update(ids_por_nome(ctx.por_nome, filho.text))
+                            if aliases_nome:
+                                destinos.update(aliases_nome.get(norm_text(filho.text), ()))
                     if destinos:
                         mapa[cid].update(destinos)
                         vistos.add(cid)
@@ -355,11 +428,17 @@ def processar_xmltv(
     return stats
 
 
-def fonte_xmltv_remota(ctx: Contexto, fonte: str, url: str) -> dict:
+def fonte_xmltv_remota(
+    ctx: Contexto,
+    fonte: str,
+    url: str,
+    mapa_ids: dict[str, set[str]] | None = None,
+    aliases_nome: dict[str, set[str]] | None = None,
+) -> dict:
     dados = baixar(url, timeout=90)
     if dados[:2] == b"\x1f\x8b":
         dados = gzip.decompress(dados)
-    return processar_xmltv(ctx, fonte, dados)
+    return processar_xmltv(ctx, fonte, dados, mapa_ids, aliases_nome)
 
 
 def fonte_tvufop(ctx: Contexto) -> dict:
@@ -668,6 +747,113 @@ def fonte_mi_tv(ctx: Contexto) -> dict:
 
 
 # ---------------------------------------------------------------------------
+# Fonte Vivo Play
+# ---------------------------------------------------------------------------
+
+def fonte_vivo(ctx: Contexto) -> dict:
+    """Usa a API pública de programação da Vivo Play para canais sem grade no mi.tv."""
+    stats = {"canais_fonte": 0, "canais_casados": 0, "programas": 0}
+    por_pid: dict[str, list[str]] = defaultdict(list)
+    for tvg_id, pid in VIVO_CANAIS.items():
+        if tvg_id in ctx.por_tvg:
+            por_pid[pid].append(tvg_id)
+    stats["canais_fonte"] = len(por_pid)
+    if not por_pid:
+        return stats
+
+    # A API limita a janela por requisição; usa blocos de 2 dias com sobreposição.
+    janelas: list[tuple[int, int]] = []
+    cursor = ctx.inicio
+    while cursor < ctx.fim:
+        limite = min(cursor + timedelta(days=2), ctx.fim)
+        janelas.append((int(cursor.timestamp()), int(limite.timestamp())))
+        cursor = limite
+
+    for pid, tvg_ids in por_pid.items():
+        adicionou_canal = False
+        for inicio_ts, fim_ts in janelas:
+            url = VIVO_URL.format(inicio=inicio_ts, fim=fim_ts, pid=pid)
+            try:
+                dados = json.loads(baixar(url, timeout=40).decode("utf-8", "replace"))
+            except Exception as exc:  # noqa: BLE001
+                print(f"  AVISO Vivo {pid}: {exc}", file=sys.stderr)
+                continue
+            for item in dados.get("Content") or []:
+                try:
+                    inicio = datetime.fromtimestamp(int(item.get("Start")), tz=TZ_UTC)
+                    fim = datetime.fromtimestamp(int(item.get("End")), tz=TZ_UTC)
+                except (TypeError, ValueError, OSError):
+                    continue
+                for tvg_id in tvg_ids:
+                    if adicionar_programa(
+                        ctx, "vivo", tvg_id, inicio, fim,
+                        item.get("Title", ""), item.get("Description", ""),
+                    ):
+                        stats["programas"] += 1
+                        adicionou_canal = True
+        if adicionou_canal:
+            stats["canais_casados"] += 1
+    return stats
+
+
+# ---------------------------------------------------------------------------
+# Fonte Claro TV
+# ---------------------------------------------------------------------------
+
+def _parse_claro_data(valor: str) -> datetime | None:
+    """O guia da Claro informa o horário local de Brasília com sufixo Z."""
+    texto = (valor or "").strip()
+    for formato in ("%Y-%m-%dT%H:%M:%SZ", "%Y-%m-%dT%H:%M:%S.%fZ", "%Y-%m-%dT%H:%MZ"):
+        try:
+            return datetime.strptime(texto, formato).replace(tzinfo=TZ_BR).astimezone(TZ_UTC)
+        except ValueError:
+            continue
+    return None
+
+
+def fonte_claro(ctx: Contexto) -> dict:
+    """Usa o guia público da Claro TV para canais sem grade nas demais fontes."""
+    stats = {"canais_fonte": 0, "canais_casados": 0, "programas": 0}
+    alvos: dict[str, list[str]] = defaultdict(list)
+    for tvg_id, site_id in CLARO_CANAIS.items():
+        if tvg_id in ctx.por_tvg:
+            alvos[site_id].append(tvg_id)
+    stats["canais_fonte"] = len(alvos)
+    if not alvos:
+        return stats
+
+    margem = timedelta(days=1)
+    janela_inicio = (ctx.inicio - margem).astimezone(TZ_BR).strftime("%Y-%m-%dT%H:%M:%SZ")
+    janela_fim = (ctx.fim + margem).astimezone(TZ_BR).strftime("%Y-%m-%dT%H:%M:%SZ")
+    janela = f"{janela_inicio}+TO+{janela_fim}"
+
+    for site_id, tvg_ids in alvos.items():
+        cidade = site_id.split("_", 1)[0]
+        url = CLARO_URL.format(site_id=site_id, cidade=cidade, janela=janela)
+        try:
+            dados = json.loads(baixar(url, timeout=40).decode("utf-8", "replace"))
+        except Exception as exc:  # noqa: BLE001
+            print(f"  AVISO Claro {site_id}: {exc}", file=sys.stderr)
+            continue
+        adicionou_canal = False
+        for item in (dados.get("response") or {}).get("docs") or []:
+            inicio = _parse_claro_data(item.get("dh_inicio", ""))
+            fim = _parse_claro_data(item.get("dh_fim", ""))
+            if not inicio or not fim:
+                continue
+            for tvg_id in tvg_ids:
+                if adicionar_programa(
+                    ctx, "claro", tvg_id, inicio, fim,
+                    item.get("titulo", ""), categoria=item.get("genero", ""),
+                ):
+                    stats["programas"] += 1
+                    adicionou_canal = True
+        if adicionou_canal:
+            stats["canais_casados"] += 1
+    return stats
+
+
+# ---------------------------------------------------------------------------
 # Escolha, deduplicação e saída
 # ---------------------------------------------------------------------------
 
@@ -675,11 +861,18 @@ def _fonte_utilizavel(fonte: str, canal: Canal, programas: list[Programa]) -> bo
     titulos = {norm_text(p["title"]) for p in programas if p.get("title")}
     if not titulos:
         return False
-    if len(titulos) == 1 and fonte in ("pluto", "samsung", "plex"):
-        unico = next(iter(titulos))
-        nomes_canal = {norm_text(n) for n in canal.nomes} | {norm_text(canal.tvg_id)}
-        if unico in nomes_canal or unico in {"pluto tv", "samsung tv plus"}:
+    if fonte in ("pluto", "samsung", "plex"):
+        inicios = {p["start"] for p in programas}
+        # Um único programa (ou dois horários) é grade de preenchimento.
+        if len(inicios) <= 1:
             return False
+        if len(titulos) == 1:
+            unico = next(iter(titulos))
+            nomes_canal = {norm_text(n) for n in canal.nomes} | {norm_text(canal.tvg_id)}
+            # Canal 24h de uma série só: o título igual ao canal é legítimo quando
+            # há vários episódios/horários diferentes na grade.
+            if len(inicios) <= 2 and (unico in nomes_canal or unico in {"pluto tv", "samsung tv plus"}):
+                return False
     return True
 
 
@@ -712,14 +905,15 @@ def escolher_programas(ctx: Contexto) -> tuple[dict[str, tuple[str, list[Program
             programas = ctx.stores.get(fonte, {}).get(canal.tvg_id, [])
             if not programas:
                 continue
-            if not _fonte_utilizavel(fonte, canal, programas):
+            limpos = _deduplicar(programas)
+            if not limpos:
+                continue
+            if not _fonte_utilizavel(fonte, canal, limpos):
                 ignorados.append(f"{canal.nome} [{fonte}]")
                 continue
-            limpos = _deduplicar(programas)
-            if limpos:
-                escolhidos[canal.tvg_id] = (fonte, limpos)
-                fontes_por_canal[fonte] = fontes_por_canal.get(fonte, 0) + 1
-                break
+            escolhidos[canal.tvg_id] = (fonte, limpos)
+            fontes_por_canal[fonte] = fontes_por_canal.get(fonte, 0) + 1
+            break
     return escolhidos, ignorados
 
 
@@ -829,6 +1023,8 @@ def main() -> int:
         ("seculo21", lambda: fonte_seculo21(ctx)),
         ("tvufop", lambda: fonte_tvufop(ctx)),
         ("mi.tv", lambda: fonte_mi_tv(ctx)),
+        ("vivo", lambda: fonte_vivo(ctx)),
+        ("claro", lambda: fonte_claro(ctx)),
     ]
     for nome, fn in fontes:
         try:
@@ -842,7 +1038,11 @@ def main() -> int:
 
     for fonte, url in FONTES_XMLTV:
         try:
-            st = fonte_xmltv_remota(ctx, fonte, url)
+            st = fonte_xmltv_remota(
+                ctx, fonte, url,
+                ALIASES_XMLTV_IDS.get(fonte),
+                ALIASES_XMLTV_NOMES.get(fonte),
+            )
             print(
                 f"  {fonte:8s}: fonte={st['canais_fonte']:4d} casados={st['canais_casados']:3d} "
                 f"programas={st['programas']:5d}"
