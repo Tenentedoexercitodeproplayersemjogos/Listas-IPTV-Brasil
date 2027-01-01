@@ -15,6 +15,10 @@ on:
         description: "Baixar fontes atualizadas e reconstruir as listas antes do EPG"
         type: boolean
         default: true
+      revisar_arquivadas:
+        description: "Forçar agora a revisão semanal das listas arquivadas"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -58,6 +62,22 @@ jobs:
       - name: Atualizar listas VOD (EBC, Pluto TV, Retina Latina e Internet Archive)
         if: (github.event_name == 'schedule') || (github.event_name == 'workflow_dispatch' && inputs.atualizar_fontes)
         run: python3 scripts/atualizar_vod.py
+
+      - name: Instalar requests para o monitor de saúde
+        if: (github.event_name == 'schedule') || (github.event_name == 'workflow_dispatch')
+        run: |
+          python3 -m pip install --quiet requests || echo "Aviso: requests indisponível; usando fallback urllib."
+
+      - name: Monitorar saúde das listas (arquivar falhas e revisar arquivadas)
+        if: (github.event_name == 'schedule') || (github.event_name == 'workflow_dispatch')
+        env:
+          PYTHONUNBUFFERED: "1"
+        run: |
+          args=()
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.revisar_arquivadas }}" = "true" ]; then
+            args+=(--retestar-arquivadas)
+          fi
+          python3 scripts/monitorar_listas.py "${args[@]}"
 
       - name: Gerar EPG XMLTV Brasil
         id: epg

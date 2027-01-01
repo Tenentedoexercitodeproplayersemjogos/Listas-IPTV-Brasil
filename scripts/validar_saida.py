@@ -207,7 +207,7 @@ def validar_internacional() -> tuple[list[str], int, int]:
                 erros.append(f"{rel}: fora da pasta do idioma {lang_slug}")
             if caminho.name != f"{lang_slug}-{pais.get('slug')}.m3u":
                 erros.append(f"{rel}: nome de arquivo fora do padrão")
-            erros += validar_lista(caminho, 1, proibir_epg=True)
+            erros += validar_lista(caminho, 0, proibir_epg=True)
             if not caminho.is_file():
                 continue
             entradas = m.parse_m3u_file(caminho)
@@ -248,7 +248,7 @@ def validar_internacional() -> tuple[list[str], int, int]:
             extras.add(caminho_completo)
             if caminho_completo.parent != INTERNACIONAL / lang_slug:
                 erros.append(f"{rel_completo}: fora da pasta do idioma {lang_slug}")
-            erros += validar_lista(caminho_completo, 1, proibir_epg=True)
+            erros += validar_lista(caminho_completo, 0, proibir_epg=True)
             if caminho_completo.is_file():
                 entradas_lang = m.parse_m3u_file(caminho_completo)
                 esperado_lang = lang.get("total_canais_completo", soma_lang)
@@ -271,7 +271,7 @@ def validar_internacional() -> tuple[list[str], int, int]:
         erros.append("dados/internacional.json: caminho_todas ausente")
     else:
         extras.add(todas)
-        erros += validar_lista(todas, 1, proibir_epg=True)
+        erros += validar_lista(todas, 0, proibir_epg=True)
         if todas.is_file():
             entradas_todas = m.parse_m3u_file(todas)
             if indice.get("total_canais_todas") != len(entradas_todas):
@@ -655,8 +655,8 @@ def validar_vod() -> tuple[list[str], dict]:
         soma_cat["filmes"] += filmes_cat
         soma_cat["episodios"] += episodios_cat
         soma_cat["conteudos"] += conteudos_cat
-        por_fonte = cat.get("por_fonte") or []
-        if not isinstance(por_fonte, list) or not por_fonte:
+        por_fonte = cat.get("por_fonte")
+        if not isinstance(por_fonte, list):
             erros.append(f"{arq}: categoria sem por_fonte")
         else:
             declarado: dict[str, int] = {}
