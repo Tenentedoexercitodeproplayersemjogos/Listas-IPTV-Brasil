@@ -210,24 +210,35 @@ def info_vod() -> dict:
         dados = json.loads(caminho.read_text(encoding="utf-8"))
     except (OSError, ValueError):
         return {}
+    def enriquecer(item: dict) -> dict:
+        novo = dict(item)
+        rel = novo.get("caminho") or ""
+        if rel:
+            novo["url_raw"] = RAW_BASE + quote(rel)
+            novo["url_pagina"] = PAGES_URL + quote(rel)
+        return novo
+
     completa = dict(dados.get("completa") or {})
     if not completa.get("caminho"):
         return {}
-    rel_completa = completa["caminho"]
-    completa["url_raw"] = RAW_BASE + quote(rel_completa)
-    completa["url_pagina"] = PAGES_URL + quote(rel_completa)
-    categorias = []
-    for cat in dados.get("categorias") or []:
-        item = dict(cat)
-        rel_cat = item.get("caminho", "")
-        if not rel_cat:
-            continue
-        item["url_raw"] = RAW_BASE + quote(rel_cat)
-        item["url_pagina"] = PAGES_URL + quote(rel_cat)
-        categorias.append(item)
+    completa = enriquecer(completa)
+    categorias = [
+        enriquecer(cat) for cat in dados.get("categorias") or []
+        if isinstance(cat, dict) and cat.get("caminho")
+    ]
     if not categorias:
         return {}
-    return {**dados, "completa": completa, "categorias": categorias}
+    fontes = []
+    for fonte in dados.get("fontes") or []:
+        if not isinstance(fonte, dict) or not fonte.get("caminho"):
+            continue
+        item = enriquecer(fonte)
+        item["categorias"] = [
+            enriquecer(cat) for cat in fonte.get("categorias") or []
+            if isinstance(cat, dict) and cat.get("caminho")
+        ]
+        fontes.append(item)
+    return {**dados, "completa": completa, "categorias": categorias, "fontes": fontes}
 
 
 def gerar_json(principais: list[dict], categorias: list[dict], epg: dict,
@@ -249,8 +260,8 @@ def gerar_json(principais: list[dict], categorias: list[dict], epg: dict,
         }
     if vod and vod.get("completa") and vod.get("categorias"):
         dados["vod"] = {
-            "observacao": "VOD (sob demanda) da TV Brasil Play (EBC), separado das listas de canais lineares; sem EPG. Use a lista completa ou uma categoria em apps compatíveis (ex.: Saimo TV).",
             **vod,
+            "observacao": "VOD (sob demanda) de fontes públicas, gratuitas e legais (TV Brasil Play/EBC, Pluto TV Brasil, Retina Latina e Internet Archive/Blender), separado das listas de canais lineares; sem EPG. Use a lista completa unificada, uma categoria ou a lista de uma fonte em apps compatíveis (ex.: Saimo TV).",
         }
     (ROOT / "listas.json").write_text(
         json.dumps(dados, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
@@ -393,13 +404,22 @@ VOD_ICONES = {
 }
 
 
+VOD_FONTE_NOMES = {
+    "ebc": "TV Brasil Play",
+    "pluto": "Pluto TV",
+    "retina": "Retina Latina",
+    "ia": "Internet Archive",
+}
+
+
 def vod_html(vod: dict | None) -> str:
-    """Seção separada de VOD (filmes e séries sob demanda) da TV Brasil Play."""
+    """Seção separada de VOD (filmes e séries sob demanda) de várias fontes públicas."""
     if not vod or not vod.get("completa") or not vod.get("categorias"):
         return ""
     e = html.escape
     comp = vod["completa"]
     total = vod.get("total_entradas", comp.get("entradas", 0))
+    fontes = vod.get("fontes") or []
     detalhe_comp = []
     if comp.get("filmes"):
         detalhe_comp.append(f"{comp['filmes']} filmes/especiais")
@@ -407,11 +427,11 @@ def vod_html(vod: dict | None) -> str:
         detalhe_comp.append(f"{comp['episodios']} episódios")
     cards = [f"""      <article class="card">
         <div class="card-top">
-          <h3>⭐ Filmes e Séries — Lista completa</h3>
+          <h3>⭐ Todas as fontes — Lista completa</h3>
           <span class="badge">{comp.get("entradas", 0)} entradas</span>
         </div>
         <p class="file">{e(comp["arquivo"])} · {kb(comp.get("bytes", 0))}<br>{e(" · ".join(detalhe_comp))}</p>
-{_urlbox(e, "M3U VOD (lista completa)", comp["url_raw"], primary=True)}
+{_urlbox(e, "M3U VOD (lista completa unificada)", comp["url_raw"], primary=True)}
       </article>"""]
     for cat in vod["categorias"]:
         icone = VOD_ICONES.get(cat.get("slug", ""), "🎬")
@@ -422,22 +442,69 @@ def vod_html(vod: dict | None) -> str:
             detalhe.append(f"{cat['episodios']} episódios")
         if cat.get("conteudos"):
             detalhe.append(f"{cat['conteudos']} títulos")
+        por_fonte = ", ".join(
+            f"{VOD_FONTE_NOMES.get(p.get('id'), p.get('id'))}: {p.get('entradas', 0)}"
+            for p in cat.get("por_fonte") or []
+        )
+        linha_fontes = (
+            f'<br><span style="font-size:.82rem">Fontes: {e(por_fonte)}</span>'
+            if por_fonte else ""
+        )
         cards.append(f"""      <article class="card">
         <div class="card-top">
           <h3>{icone} {e(cat["nome"])}</h3>
           <span class="badge">{cat["entradas"]} entradas</span>
         </div>
-        <p class="file">{e(cat["arquivo"])} · {kb(cat.get("bytes", 0))}<br>{e(" · ".join(detalhe))}</p>
+        <p class="file">{e(cat["arquivo"])} · {kb(cat.get("bytes", 0))}<br>{e(" · ".join(detalhe))}{linha_fontes}</p>
 {_urlbox(e, f"M3U VOD — {cat['nome']}", cat["url_raw"], primary=True)}
       </article>""")
     cards_html = "\n".join(cards)
+
+    fonte_cards = []
+    for fonte in fontes:
+        detalhe = [f"{fonte.get('entradas', 0)} entradas"]
+        if fonte.get("filmes"):
+            detalhe.append(f"{fonte['filmes']} filmes")
+        if fonte.get("episodios"):
+            detalhe.append(f"{fonte['episodios']} episódios")
+        if fonte.get("conteudos"):
+            detalhe.append(f"{fonte['conteudos']} títulos")
+        blocos = [
+            f'<p class="file">{e(fonte.get("arquivo") or "")} · {kb(fonte.get("bytes", 0))}<br>'
+            f'{e(" · ".join(detalhe))}<br>{e(fonte.get("idiomas") or "")} · {e(fonte.get("pais") or "")}</p>',
+            f'<p class="file" style="margin-top:-8px">{e(fonte.get("descricao") or "")}</p>',
+            f'<p class="file" style="margin-top:-8px"><strong>Licença/uso:</strong> {e(fonte.get("licenca") or "")} · '
+            f'<a href="{e(fonte.get("url") or "#")}" target="_blank" rel="noopener">site da fonte</a></p>',
+            _urlbox(e, f"M3U VOD — {fonte.get('nome')}", fonte["url_raw"], primary=True),
+        ]
+        cats_fonte = fonte.get("categorias") or []
+        if cats_fonte:
+            blocos.append(
+                '<p class="file" style="margin-bottom:4px">Categorias só da TV Brasil Play (compatibilidade):</p>'
+            )
+            for cat in cats_fonte:
+                blocos.append(_urlbox(e, f"{cat['nome']} ({cat['entradas']})", cat["url_raw"]))
+        fonte_cards.append(f"""      <article class="card">
+        <div class="card-top">
+          <h3>📡 {e(fonte.get("nome") or fonte.get("id") or "")}</h3>
+          <span class="badge">{fonte.get("entradas", 0)} entradas</span>
+        </div>
+{chr(10).join(blocos)}
+      </article>""")
+    fontes_html = ""
+    if fonte_cards:
+        fontes_html = (
+            '\n  <h3 style="margin:24px 0 10px;font-size:1.02rem">📡 Listas completas por fonte</h3>'
+            '\n  <section class="grid">\n'
+            + "\n".join(fonte_cards)
+            + "\n  </section>\n"
+        )
     return f"""
   <h2 id="vod">🎬 Filmes e Séries sob demanda (VOD)</h2>
-  <p style="margin:-4px 0 12px;color:var(--muted);font-size:.9rem">Listas <strong>VOD</strong> com <strong>{total} entradas</strong> ({vod.get("total_filmes", 0)} filmes e {vod.get("total_episodios", 0)} episódios de séries) da <strong>TV Brasil Play (EBC)</strong>: filmes, séries, documentários, infantis e novelas em PT-BR, conteúdo público, gratuito e legal. Use a <strong>lista completa</strong> ou escolha uma <strong>categoria</strong>. Cada entrada traz <code>tvg-type="movie"</code>/<code>"series"</code> e <code>group-title</code> reconhecidos por apps compatíveis (como o Saimo TV) para preencher a seção <strong>Filmes e Séries</strong>. O VOD não tem EPG; alguns títulos usam streams restritos ao Brasil.</p>
+  <p style="margin:-4px 0 12px;color:var(--muted);font-size:.9rem">Listas <strong>VOD</strong> com <strong>{total} entradas</strong> ({vod.get("total_filmes", 0)} filmes e {vod.get("total_episodios", 0)} episódios de séries) de <strong>fontes públicas, gratuitas e legais</strong>: <strong>TV Brasil Play (EBC)</strong>, <strong>Pluto TV Brasil</strong>, <strong>Retina Latina</strong> e <strong>Internet Archive</strong> (filmes abertos da Blender com licença Creative Commons explícita). Use a <strong>lista completa unificada</strong>, escolha uma <strong>categoria</strong> ou a lista de uma <strong>fonte</strong>. Cada entrada traz <code>tvg-type="movie"</code>/<code>"series"</code> e <code>group-title</code> reconhecidos por apps compatíveis (como o Saimo TV) para preencher a seção <strong>Filmes e Séries</strong>. O VOD não tem EPG; alguns títulos usam streams restritos ao Brasil e a Retina Latina usa MP4 direto com diretiva de User-Agent.</p>
   <section class="grid">
 {cards_html}
-  </section>
-"""
+  </section>{fontes_html}"""
 
 
 def gerar_html(principais: list[dict], categorias: list[dict], epg: dict,
@@ -452,7 +519,7 @@ def gerar_html(principais: list[dict], categorias: list[dict], epg: dict,
     cards_c = "\n".join(card_html(i) for i in categorias)
     vod_secao = vod_html(vod)
     vod_pill = (
-        f'\n      <span>🎬 {vod["total_entradas"]} entradas VOD (TV Brasil Play)</span>'
+        f'\n      <span>🎬 {vod["total_entradas"]} entradas VOD ({len(vod.get("fontes") or []) or 1} fontes)</span>'
         if vod_secao else ""
     )
     vod_passo = (
@@ -728,29 +795,53 @@ def gerar_readme(principais: list[dict], categorias: list[dict],
 
     if vod and vod.get("completa") and vod.get("categorias"):
         comp = vod["completa"]
+        fontes = vod.get("fontes") or []
         linhas_vod = [
             "<!-- VOD:INICIO -->",
             "## 🎬 Filmes e Séries sob demanda (VOD)",
             "",
-            "Listas **VOD (sob demanda)** da **TV Brasil Play (EBC)** — conteúdo público, gratuito e legal em PT-BR — separadas das listas de canais lineares e **sem EPG**. Cada entrada traz `tvg-type=\"movie\"`/`\"series\"` e `group-title` reconhecidos por apps compatíveis (como o Saimo TV) para preencher a seção **Filmes e Séries**.",
+            "Listas **VOD (sob demanda)** de **fontes públicas, gratuitas e legais** — **TV Brasil Play (EBC)**, **Pluto TV Brasil**, **Retina Latina** e **Internet Archive** (filmes abertos da Blender com licença Creative Commons explícita) — separadas das listas de canais lineares e **sem EPG**. Cada entrada traz `tvg-type=\"movie\"`/`\"series\"` e `group-title` reconhecidos por apps compatíveis (como o Saimo TV) para preencher a seção **Filmes e Séries**.",
             "",
-            f"- **Lista completa:** {comp['entradas']} entradas ({vod.get('total_filmes', comp.get('filmes', 0))} filmes/especiais e {vod.get('total_episodios', comp.get('episodios', 0))} episódios de séries, {vod.get('total_conteudos', comp.get('conteudos', 0))} títulos)",
+            f"- **Lista completa unificada:** {comp['entradas']} entradas ({vod.get('total_filmes', comp.get('filmes', 0))} filmes/especiais e {vod.get('total_episodios', comp.get('episodios', 0))} episódios de séries, {vod.get('total_conteudos', comp.get('conteudos', 0))} títulos)",
             "",
             "```text",
             comp["url_raw"],
             "```",
             "",
-            "- **Por categoria:**",
+            "- **Por categoria (listas unificadas, todas as fontes):**",
         ]
         for cat in vod["categorias"]:
-            linhas_vod += [
-                f"  - **{cat['nome']}** ({cat['entradas']} entradas) — {cat['url_raw']}",
-            ]
+            por_fonte = ", ".join(
+                f"{VOD_FONTE_NOMES.get(p.get('id'), p.get('id'))}: {p.get('entradas', 0)}"
+                for p in cat.get("por_fonte") or []
+            )
+            sufixo = f" [{por_fonte}]" if por_fonte else ""
+            linhas_vod.append(
+                f"  - **{cat['nome']}** ({cat['entradas']} entradas{sufixo}) — {cat['url_raw']}"
+            )
+        if fontes:
+            linhas_vod += ["", "- **Por fonte (lista completa de cada uma):**"]
+            for fonte in fontes:
+                linhas_vod.append(
+                    f"  - **{fonte.get('nome')}** — {fonte.get('entradas', 0)} entradas "
+                    f"({fonte.get('filmes', 0)} filmes + {fonte.get('episodios', 0)} episódios, "
+                    f"{fonte.get('conteudos', 0)} títulos; {fonte.get('idiomas', '')}; "
+                    f"{fonte.get('licenca', '')}) — {fonte.get('url_raw')} · site: {fonte.get('url', '')}"
+                )
+            ebc_cats = next(
+                (f.get("categorias") or [] for f in fontes if f.get("id") == "ebc"), []
+            )
+            if ebc_cats:
+                linhas_vod += ["", "- **TV Brasil Play (EBC) por categoria (compatibilidade):**"]
+                for cat in ebc_cats:
+                    linhas_vod.append(
+                        f"  - **{cat['nome']}** ({cat['entradas']} entradas) — {cat['url_raw']}"
+                    )
         linhas_vod += [
             f"- Todos os links e botões de copiar: seção “Filmes e Séries sob demanda (VOD)” em {PAGES_URL}#vod",
             f"- Índice JSON: {PAGES_URL}listas.json (campo `vod`)",
-            f"- Fonte: **TV Brasil Play (EBC)** — {vod.get('fonte_url', 'https://play.ebc.com.br/')} · gerado por `scripts/atualizar_vod.py`",
-            "- Observação: o VOD não tem EPG; alguns títulos usam streams restritos ao Brasil (`/geo`), os demais usam `/play`.",
+            "- Observações: EBC e Pluto TV usam streams HLS oficiais (alguns títulos da EBC são restritos ao Brasil, `/geo`); a Retina Latina usa MP4 direto do CDN com diretiva `EXTVLCOPT` de User-Agent; o Internet Archive traz a licença no atributo `licenca` (CC BY/CC BY-ND) e arquivos MP4 oficiais dos filmes abertos da Blender. O VOD não tem EPG.",
+            "- Gerado por `scripts/atualizar_vod.py`",
             "<!-- VOD:FIM -->",
         ]
         bloco_vod = "\n".join(linhas_vod) + "\n"

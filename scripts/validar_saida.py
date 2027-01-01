@@ -22,6 +22,7 @@ import sys
 import zipfile
 from collections import Counter
 from pathlib import Path
+from urllib.parse import parse_qsl, urlsplit
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import m3u_core as m  # noqa: E402
@@ -42,12 +43,65 @@ RE_VOD_GROUP_TOKEN = re.compile(
     r"(?<![a-z0-9])(filmes?|movies?|vod|series?|novelas?|animes?|doramas?|temporadas?)(?![a-z0-9])"
 )
 VOD_GROUP_PROIBIDOS = ("24h", "24 horas", "24/7", "ao vivo", "canal", "canais", "live")
-RE_VOD_URL = re.compile(
+GENERO_MIDIA = re.compile(r"^([a-z]+)-vod-")
+RE_VOD_SUFIXO = re.compile(r"-s(\d{2,3})e(\d{2,3})$")
+RE_VOD_NOME_EP = re.compile(r"(?<![0-9A-Za-z])S(\d{2,3})E(\d{1,3})(?![0-9A-Za-z])")
+RE_VOD_URL_EBC = re.compile(
     r"^https://videos\.ebc\.com\.br/(geo|play)/[A-Za-z0-9_-]+/hls/master\.m3u8$"
 )
-RE_VOD_ID_FILME = re.compile(r"^ebc-vod-\d+$")
-RE_VOD_ID_SERIE = re.compile(r"^ebc-vod-\d+-s\d{2,3}e\d{2,3}$")
-RE_VOD_EPISODIO = re.compile(r"S\d{2,3}E\d{1,3}")
+RE_VOD_URL_PLUTO = re.compile(
+    r"^https://service-stitcher-ipv4\.clusters\.pluto\.tv/stitch/hls/[a-z]+/[a-f0-9]{24}/master\.m3u8\?"
+)
+RE_VOD_URL_RETINA = re.compile(
+    r"^https://storage\.cdnmedia\.tv/video/retina/[^?#]+\.(mp4|m4v)$", re.I
+)
+RE_VOD_URL_IA = re.compile(r"^https://archive\.org/download/[^/]+/[^/]+$")
+RE_VOD_LICENCA_CC = re.compile(r"^CC BY(?:-ND|-SA)? \d\.\d(?: [A-Z]{2})?$")
+VOD_FONTES = {
+    "ebc": {"rotulo": "TV Brasil Play (EBC)", "arquivo": "TV-Brasil-Play-VOD.m3u"},
+    "pluto": {"rotulo": "Pluto TV Brasil", "arquivo": "Pluto-TV-Brasil-VOD.m3u"},
+    "retina": {"rotulo": "Retina Latina", "arquivo": "Retina-Latina-VOD.m3u"},
+    "ia": {"rotulo": "Internet Archive", "arquivo": "Internet-Archive-VOD.m3u"},
+}
+VOD_ARQ_COMPLETA = "VOD-Todas-Fontes.m3u"
+VOD_CATEGORIAS = {
+    "filmes": {"nome": "Filmes", "arquivo": "VOD-Filmes.m3u", "ebc": "TV-Brasil-Play-Filmes.m3u"},
+    "series": {"nome": "Séries", "arquivo": "VOD-Series.m3u", "ebc": "TV-Brasil-Play-Series.m3u"},
+    "documentarios": {"nome": "Documentários", "arquivo": "VOD-Documentarios.m3u", "ebc": "TV-Brasil-Play-Documentarios.m3u"},
+    "infantil": {"nome": "Infantil", "arquivo": "VOD-Infantil.m3u", "ebc": "TV-Brasil-Play-Infantil.m3u"},
+    "novelas": {"nome": "Novelas", "arquivo": "VOD-Novelas.m3u", "ebc": "TV-Brasil-Play-Novelas.m3u"},
+}
+VOD_GRUPOS_POR_SLUG = {
+    "filmes": {"Filmes e Especiais"},
+    "series": {"Séries"},
+    "documentarios": {"Filmes - Documentários", "Séries - Documentários"},
+    "infantil": {"Filmes Infantis", "Séries Infantis"},
+    "novelas": {"Novelas"},
+}
+VOD_GRUPOS_VALIDOS = set().union(*VOD_GRUPOS_POR_SLUG.values())
+VOD_PAISES_RETINA = {
+    "AR", "BO", "BR", "CL", "CO", "CR", "CU", "DO", "EC", "SV", "GT", "HN", "MX",
+    "NI", "PA", "PY", "PE", "PR", "ES", "UY", "VE",
+}
+VOD_LINGUAS_RETINA = {"Spanish", "Portuguese", "English"}
+VOD_ID_PADROES = {
+    "ebc": (
+        re.compile(r"^ebc-vod-\d+$"),
+        re.compile(r"^ebc-vod-\d+-s\d{2,3}e\d{2,3}$"),
+    ),
+    "pluto": (
+        re.compile(r"^pluto-vod-[a-f0-9]{24}$"),
+        re.compile(r"^pluto-vod-[a-f0-9]{24}-s\d{2,3}e\d{2,3}$"),
+    ),
+    "retina": (
+        re.compile(r"^retina-vod-[a-z0-9-]+$"),
+        re.compile(r"^retina-vod-serie-[a-z0-9-]+-s\d{2,3}e\d{2,3}$"),
+    ),
+    "ia": (
+        re.compile(r"^ia-vod-[A-Za-z0-9_.-]+$"),
+        None,
+    ),
+}
 
 MINIMOS = {
     "Brasil-PT-BR-Oficial-Publico.m3u": 20,
@@ -270,8 +324,31 @@ def validar_internacional() -> tuple[list[str], int, int]:
     return erros, total_listas, total_canais
 
 
-def _validar_vod_arquivo(caminho: Path, minimo: int = 0) -> tuple[list[str], list]:
-    """Valida uma lista VOD da TV Brasil Play (M3U puro, movie/series, group-title)."""
+def _chave_conteudo_vod(tvg_id: str) -> str:
+    return RE_VOD_SUFIXO.sub("", tvg_id or "")
+
+
+def _conferir_stats_vod(rotulo: str, info: dict, entradas: list, caminho: Path,
+                        erros: list[str]) -> tuple[int, int, int]:
+    filmes = sum(1 for e in entradas if e.get("tvg-type") == "movie")
+    episodios = sum(1 for e in entradas if e.get("tvg-type") == "series")
+    conteudos = len({_chave_conteudo_vod(e.get("tvg-id") or "") for e in entradas})
+    esperado = {
+        "entradas": len(entradas),
+        "filmes": filmes,
+        "episodios": episodios,
+        "conteudos": conteudos,
+        "bytes": caminho.stat().st_size if caminho.is_file() else -1,
+    }
+    for campo, valor in esperado.items():
+        if info.get(campo) != valor:
+            erros.append(f"{rotulo}: {campo}={info.get(campo)!r} difere do arquivo ({valor})")
+    return filmes, episodios, conteudos
+
+
+def _validar_vod_arquivo(caminho: Path, minimo: int = 0,
+                         fonte_esperada: str | None = None) -> tuple[list[str], list]:
+    """Valida uma lista VOD (M3U puro, movie/series, group-title e URL por fonte)."""
     erros = validar_lista(caminho, minimo, proibir_epg=True)
     if not caminho.is_file():
         return erros, []
@@ -279,35 +356,90 @@ def _validar_vod_arquivo(caminho: Path, minimo: int = 0) -> tuple[list[str], lis
     ids: Counter[str] = Counter()
     for e in entradas:
         nome = e.name.strip()
-        tvg_id = e.get("tvg-id")
+        tvg_id = (e.get("tvg-id") or "").strip()
         tvg_type = e.get("tvg-type")
         ids[tvg_id] += 1
+        mm = GENERO_MIDIA.match(tvg_id)
+        fonte = mm.group(1) if mm else ""
+        if fonte not in VOD_FONTES:
+            erros.append(f"{caminho.name}: tvg-id com prefixo de fonte desconhecido em {nome!r} ({tvg_id!r})")
+            continue
+        if fonte_esperada and fonte != fonte_esperada:
+            erros.append(f"{caminho.name}: entrada de outra fonte ({fonte}) em lista de {fonte_esperada}: {nome!r}")
+        if e.get("fonte") != VOD_FONTES[fonte]["rotulo"]:
+            erros.append(
+                f"{caminho.name}: atributo fonte={e.get('fonte')!r} deveria ser "
+                f"{VOD_FONTES[fonte]['rotulo']!r} em {nome!r}"
+            )
+        padrao_filme, padrao_serie = VOD_ID_PADROES[fonte]
         if tvg_type not in ("movie", "series"):
             erros.append(f"{caminho.name}: tvg-type inválido/ausente em {nome!r} ({tvg_type!r})")
         elif tvg_type == "movie":
-            if not RE_VOD_ID_FILME.match(tvg_id):
+            if not padrao_filme.match(tvg_id) or RE_VOD_SUFIXO.search(tvg_id):
                 erros.append(f"{caminho.name}: tvg-id de filme fora do padrão em {nome!r} ({tvg_id!r})")
         else:
-            if not RE_VOD_ID_SERIE.match(tvg_id):
+            if padrao_serie is None or not padrao_serie.match(tvg_id):
                 erros.append(f"{caminho.name}: tvg-id de série fora do padrão em {nome!r} ({tvg_id!r})")
-            if not RE_VOD_EPISODIO.search(nome):
-                erros.append(f"{caminho.name}: série sem padrão SxxEyy no nome: {nome!r}")
+            else:
+                suf = RE_VOD_SUFIXO.search(tvg_id)
+                m_nome = RE_VOD_NOME_EP.search(nome)
+                if not m_nome:
+                    erros.append(f"{caminho.name}: série sem padrão SxxEyy no nome: {nome!r}")
+                elif suf and (
+                    int(m_nome.group(1)) != int(suf.group(1))
+                    or int(m_nome.group(2)) != int(suf.group(2))
+                ):
+                    erros.append(f"{caminho.name}: SxxEyy do nome difere do tvg-id em {nome!r}")
         grupo = e.get("group-title") or ""
         grupo_norm = m.strip_accents(grupo).lower()
-        if not RE_VOD_GROUP_TOKEN.search(grupo_norm):
+        if grupo not in VOD_GRUPOS_VALIDOS:
+            erros.append(f"{caminho.name}: group-title inesperado ({grupo!r}) em {nome!r}")
+        elif not RE_VOD_GROUP_TOKEN.search(grupo_norm):
             erros.append(f"{caminho.name}: group-title sem token de VOD reconhecido ({grupo!r})")
         for proibido in VOD_GROUP_PROIBIDOS:
             if proibido in grupo_norm:
                 erros.append(f"{caminho.name}: group-title contém termo proibido {proibido!r} ({grupo!r})")
                 break
-        if not RE_VOD_URL.match(e.url.strip()):
-            erros.append(f"{caminho.name}: URL de stream fora do padrão EBC em {nome!r} ({e.url[:80]})")
-        for campo, esperado in (
-            ("tvg-language", "Portuguese"),
-            ("tvg-country", "BR"),
-        ):
-            if e.get(campo) != esperado:
-                erros.append(f"{caminho.name}: {campo} diferente de {esperado!r} em {nome!r}")
+        url = e.url.strip()
+        lingua = e.get("tvg-language") or ""
+        pais = e.get("tvg-country") or ""
+        if fonte == "ebc":
+            if not RE_VOD_URL_EBC.match(url):
+                erros.append(f"{caminho.name}: URL EBC fora do padrão em {nome!r} ({url[:80]})")
+            if lingua != "Portuguese" or pais != "BR":
+                erros.append(f"{caminho.name}: EBC deveria ter idioma Portuguese/país BR em {nome!r}")
+        elif fonte == "pluto":
+            if not RE_VOD_URL_PLUTO.match(url):
+                erros.append(f"{caminho.name}: URL Pluto TV fora do padrão em {nome!r} ({url[:80]})")
+            else:
+                qs = dict(parse_qsl(urlsplit(url).query, keep_blank_values=True))
+                if qs.get("marketingRegion") != "BR" or qs.get("deviceType") != "web":
+                    erros.append(f"{caminho.name}: URL Pluto TV sem parâmetros BR/web em {nome!r}")
+                if "clientTime" in qs:
+                    erros.append(f"{caminho.name}: URL Pluto TV ainda contém clientTime em {nome!r}")
+            if lingua != "Portuguese" or pais != "BR":
+                erros.append(f"{caminho.name}: Pluto TV deveria ter idioma Portuguese/país BR em {nome!r}")
+        elif fonte == "retina":
+            if not RE_VOD_URL_RETINA.match(url):
+                erros.append(f"{caminho.name}: URL Retina Latina fora do padrão MP4 em {nome!r} ({url[:80]})")
+            if lingua not in VOD_LINGUAS_RETINA:
+                erros.append(f"{caminho.name}: idioma inválido na Retina Latina em {nome!r} ({lingua!r})")
+            if pais not in VOD_PAISES_RETINA:
+                erros.append(f"{caminho.name}: país inválido na Retina Latina em {nome!r} ({pais!r})")
+            if not any(
+                d.startswith("#EXTVLCOPT:http-user-agent=") for d in (e.directives or [])
+            ):
+                erros.append(
+                    f"{caminho.name}: entrada Retina Latina sem diretiva EXTVLCOPT de User-Agent em {nome!r}"
+                )
+        elif fonte == "ia":
+            if not RE_VOD_URL_IA.match(url):
+                erros.append(f"{caminho.name}: URL Internet Archive fora do padrão em {nome!r} ({url[:80]})")
+            if lingua != "English" or pais != "NL":
+                erros.append(f"{caminho.name}: Internet Archive deveria ter idioma English/país NL em {nome!r}")
+            licenca = e.get("licenca") or ""
+            if not RE_VOD_LICENCA_CC.match(licenca):
+                erros.append(f"{caminho.name}: licença CC ausente/inválida em {nome!r} ({licenca!r})")
         if not e.get("fonte"):
             erros.append(f"{caminho.name}: entrada sem fonte em {nome!r}")
         logo = e.get("tvg-logo") or ""
@@ -320,9 +452,10 @@ def _validar_vod_arquivo(caminho: Path, minimo: int = 0) -> tuple[list[str], lis
 
 
 def validar_vod() -> tuple[list[str], dict]:
-    """Valida as listas VOD, o índice dados/vod.json, o site e o README."""
+    """Valida as listas VOD multi-fonte, o índice dados/vod.json, o site e o README."""
     erros: list[str] = []
-    resumo = {"entradas": 0, "filmes": 0, "episodios": 0, "categorias": 0, "conteudos": 0}
+    resumo = {"entradas": 0, "filmes": 0, "episodios": 0, "categorias": 0,
+              "conteudos": 0, "fontes": 0}
     if not INDICE_VOD.is_file():
         return ["dados/vod.json não existe"], resumo
     try:
@@ -332,68 +465,146 @@ def validar_vod() -> tuple[list[str], dict]:
     if not isinstance(indice, dict):
         return ["dados/vod.json: raiz deveria ser um objeto"], resumo
 
-    for campo in ("fonte", "fonte_url", "total_entradas", "total_filmes",
-                  "total_episodios", "total_conteudos", "completa", "categorias"):
+    for campo in ("fonte", "fontes", "total_entradas", "total_filmes", "total_episodios",
+                  "total_conteudos", "completa", "categorias", "verificacao_streams"):
         if campo not in indice:
             erros.append(f"dados/vod.json: campo {campo!r} ausente")
+
     completa = indice.get("completa") or {}
     categorias = indice.get("categorias") or []
+    fontes = indice.get("fontes") or []
     if not isinstance(completa, dict):
         erros.append("dados/vod.json: completa inválida")
         completa = {}
     if not isinstance(categorias, list) or not categorias:
         erros.append("dados/vod.json: nenhuma categoria")
         categorias = []
+    if not isinstance(fontes, list) or not fontes:
+        erros.append("dados/vod.json: nenhuma fonte")
+        fontes = []
 
+    arquivos_esperados: set[Path] = set()
+    urls_por_fonte: dict[str, set[str]] = {}
+    entradas_por_fonte: dict[str, list] = {}
+    conteudos_por_fonte: dict[str, int] = {}
+    soma_fontes = {"entradas": 0, "filmes": 0, "episodios": 0, "conteudos": 0}
+    ids_vistos: set[str] = set()
+
+    # 1) Listas completas por fonte.
+    for fonte in fontes:
+        if not isinstance(fonte, dict):
+            erros.append("dados/vod.json: fonte inválida")
+            continue
+        sid = str(fonte.get("id") or "")
+        if sid not in VOD_FONTES:
+            erros.append(f"dados/vod.json: fonte com id desconhecido ({sid!r})")
+            continue
+        if sid in ids_vistos:
+            erros.append(f"dados/vod.json: fonte repetida ({sid})")
+            continue
+        ids_vistos.add(sid)
+        for campo in ("nome", "fonte", "url", "idiomas", "pais", "licenca", "descricao",
+                      "arquivo", "caminho", "entradas", "filmes", "episodios", "conteudos",
+                      "bytes", "verificacao_streams"):
+            if campo not in fonte:
+                erros.append(f"dados/vod.json: fonte {sid} sem campo {campo!r}")
+        arq_f = str(fonte.get("arquivo") or "")
+        arq_esperado = VOD_FONTES[sid]["arquivo"]
+        if arq_f != arq_esperado:
+            erros.append(f"dados/vod.json: fonte {sid} arquivo={arq_f!r}, esperado {arq_esperado!r}")
+        if fonte.get("caminho") != f"listas-prontas/vod/{arq_f}":
+            erros.append(f"dados/vod.json: fonte {sid} com caminho fora do padrão")
+        if fonte.get("fonte") != VOD_FONTES[sid]["rotulo"]:
+            erros.append(
+                f"dados/vod.json: fonte {sid} com rótulo {fonte.get('fonte')!r} inesperado"
+            )
+        if not str(fonte.get("url") or "").startswith(("http://", "https://")):
+            erros.append(f"dados/vod.json: fonte {sid} sem URL oficial")
+        if not isinstance(fonte.get("verificacao_streams"), dict):
+            erros.append(f"dados/vod.json: fonte {sid} sem verificacao_streams")
+        caminho_f = VOD_DIR / arq_f
+        arquivos_esperados.add(caminho_f.resolve())
+        erros_f, entradas_f = _validar_vod_arquivo(caminho_f, 1, fonte_esperada=sid)
+        erros += erros_f
+        if caminho_f.is_file():
+            filmes_f, episodios_f, conteudos_f = _conferir_stats_vod(
+                f"dados/vod.json: fonte {sid}", fonte, entradas_f, caminho_f, erros
+            )
+            soma_fontes["entradas"] += len(entradas_f)
+            soma_fontes["filmes"] += filmes_f
+            soma_fontes["episodios"] += episodios_f
+            soma_fontes["conteudos"] += conteudos_f
+        urls_por_fonte[sid] = {e.url.strip() for e in entradas_f}
+        entradas_por_fonte[sid] = entradas_f
+        conteudos_por_fonte[sid] = len({
+            _chave_conteudo_vod(e.get("tvg-id") or "") for e in entradas_f
+        })
+
+    faltando_fontes = sorted(set(VOD_FONTES) - ids_vistos)
+    if faltando_fontes:
+        erros.append(f"dados/vod.json: fontes ausentes ({', '.join(faltando_fontes)})")
+
+    # 2) Lista completa unificada.
     arq_completa = str(completa.get("arquivo") or "")
     caminho_completa = VOD_DIR / arq_completa if arq_completa else VOD_DIR / "__ausente__.m3u"
-    if not arq_completa.endswith(".m3u") or Path(arq_completa).name != arq_completa:
-        erros.append(f"dados/vod.json: arquivo da lista completa inválido ({arq_completa!r})")
+    if arq_completa != VOD_ARQ_COMPLETA:
+        erros.append(
+            f"dados/vod.json: arquivo da lista completa deveria ser {VOD_ARQ_COMPLETA!r} "
+            f"({arq_completa!r})"
+        )
     if completa.get("caminho") != f"listas-prontas/vod/{arq_completa}":
         erros.append("dados/vod.json: caminho da lista completa fora do padrão")
+    arquivos_esperados.add(caminho_completa.resolve())
     erros_c, entradas_c = _validar_vod_arquivo(caminho_completa, 1)
     erros += erros_c
+    urls_completa: set[str] = set()
     if caminho_completa.is_file():
-        filmes_c = sum(1 for e in entradas_c if e.get("tvg-type") == "movie")
-        series_c = sum(1 for e in entradas_c if e.get("tvg-type") == "series")
-        ids_c = set()
-        for e in entradas_c:
-            mm = re.match(r"^ebc-vod-(\d+)", e.get("tvg-id"))
-            if mm:
-                ids_c.add(mm.group(1))
-        if completa.get("entradas") != len(entradas_c):
-            erros.append(f"dados/vod.json: completa.entradas={completa.get('entradas')} difere do arquivo ({len(entradas_c)})")
-        if completa.get("filmes") != filmes_c:
-            erros.append("dados/vod.json: completa.filmes difere do arquivo")
-        if completa.get("episodios") != series_c:
-            erros.append("dados/vod.json: completa.episodios difere do arquivo")
-        if completa.get("conteudos") != len(ids_c):
-            erros.append("dados/vod.json: completa.conteudos difere do arquivo")
-        if completa.get("bytes") != caminho_completa.stat().st_size:
-            erros.append("dados/vod.json: completa.bytes difere do arquivo")
+        filmes_c, episodios_c, conteudos_c = _conferir_stats_vod(
+            "dados/vod.json: completa", completa, entradas_c, caminho_completa, erros
+        )
         resumo.update({
             "entradas": len(entradas_c),
             "filmes": filmes_c,
-            "episodios": series_c,
-            "conteudos": len(ids_c),
+            "episodios": episodios_c,
+            "conteudos": conteudos_c,
+            "fontes": len(ids_vistos),
         })
-        if indice.get("total_entradas") != len(entradas_c):
-            erros.append("dados/vod.json: total_entradas difere da lista completa")
-        if indice.get("total_filmes") != filmes_c:
-            erros.append("dados/vod.json: total_filmes difere da lista completa")
-        if indice.get("total_episodios") != series_c:
-            erros.append("dados/vod.json: total_episodios difere da lista completa")
-        if indice.get("total_conteudos") != len(ids_c):
-            erros.append("dados/vod.json: total_conteudos difere da lista completa")
-    urls_completa = {e.url.strip() for e in entradas_c}
+        for chave, valor in (
+            ("total_entradas", len(entradas_c)),
+            ("total_filmes", filmes_c),
+            ("total_episodios", episodios_c),
+            ("total_conteudos", conteudos_c),
+        ):
+            if indice.get(chave) != valor:
+                erros.append(
+                    f"dados/vod.json: {chave} difere da lista completa "
+                    f"({indice.get(chave)!r} != {valor})"
+                )
+        urls_completa = {e.url.strip() for e in entradas_c}
+        if not faltando_fontes:
+            for campo in ("entradas", "filmes", "episodios", "conteudos"):
+                if soma_fontes[campo] != resumo[campo]:
+                    erros.append(
+                        f"listas VOD por fonte: soma de {campo} ({soma_fontes[campo]}) "
+                        f"difere da lista completa ({resumo[campo]})"
+                    )
+            uniao_urls: set[str] = set()
+            for u in urls_por_fonte.values():
+                uniao_urls |= u
+            if uniao_urls != urls_completa:
+                erros.append(
+                    f"lista VOD completa difere da união das fontes "
+                    f"({len(urls_completa)} vs {len(uniao_urls)} URLs)"
+                )
+            if sum(len(u) for u in urls_por_fonte.values()) != len(uniao_urls):
+                erros.append("listas VOD por fonte têm URL repetida entre fontes")
+            if sum(conteudos_por_fonte.values()) != conteudos_c:
+                erros.append("conteúdos das fontes não somam os conteúdos da lista completa")
 
+    # 3) Categorias unificadas (partição da lista completa).
     slugs: set[str] = set()
-    arquivos_cat: set[str] = set()
-    urls_cat: set[str] = set()
-    soma_entradas = soma_filmes = soma_episodios = soma_conteudos = 0
-    arquivos_esperados: set[Path] = set()
-    if arq_completa.endswith(".m3u"):
-        arquivos_esperados.add((VOD_DIR / arq_completa).resolve())
+    urls_cat_todas: set[str] = set()
+    soma_cat = {"entradas": 0, "filmes": 0, "episodios": 0, "conteudos": 0}
     for cat in categorias:
         if not isinstance(cat, dict):
             erros.append("dados/vod.json: categoria inválida")
@@ -401,15 +612,19 @@ def validar_vod() -> tuple[list[str], dict]:
         slug = str(cat.get("slug") or "")
         nome = str(cat.get("nome") or "")
         arq = str(cat.get("arquivo") or "")
-        if not slug or not nome or not arq.endswith(".m3u") or Path(arq).name != arq:
-            erros.append(f"dados/vod.json: categoria com slug/nome/arquivo inválido ({slug!r}, {nome!r}, {arq!r})")
+        if slug not in VOD_CATEGORIAS:
+            erros.append(f"dados/vod.json: categoria desconhecida ({slug!r})")
             continue
         if slug in slugs:
             erros.append(f"dados/vod.json: slug de categoria repetido ({slug})")
         slugs.add(slug)
-        if arq in arquivos_cat:
-            erros.append(f"dados/vod.json: arquivo de categoria repetido ({arq})")
-        arquivos_cat.add(arq)
+        cfg_cat = VOD_CATEGORIAS[slug]
+        if arq != cfg_cat["arquivo"]:
+            erros.append(
+                f"dados/vod.json: categoria {slug} arquivo={arq!r}, esperado {cfg_cat['arquivo']!r}"
+            )
+        if nome != cfg_cat["nome"]:
+            erros.append(f"dados/vod.json: categoria {slug} com nome inesperado ({nome!r})")
         caminho_cat = VOD_CATEGORIA / arq
         arquivos_esperados.add(caminho_cat.resolve())
         if cat.get("caminho") != f"listas-prontas/vod/por-categoria/{arq}":
@@ -418,52 +633,143 @@ def validar_vod() -> tuple[list[str], dict]:
         erros += erros_cat
         if not caminho_cat.is_file():
             continue
-        filmes_cat = sum(1 for e in entradas_cat if e.get("tvg-type") == "movie")
-        series_cat = sum(1 for e in entradas_cat if e.get("tvg-type") == "series")
-        ids_cat = set()
+        grupos_cat = VOD_GRUPOS_POR_SLUG[slug]
+        contagem: Counter[str] = Counter()
         for e in entradas_cat:
-            mm = re.match(r"^ebc-vod-(\d+)", e.get("tvg-id"))
-            if mm:
-                ids_cat.add(mm.group(1))
+            if (e.get("group-title") or "") not in grupos_cat:
+                erros.append(
+                    f"{arq}: group-title {e.get('group-title')!r} não pertence à categoria "
+                    f"{slug} em {e.name!r}"
+                )
             url = e.url.strip()
-            if url in urls_cat:
+            if url in urls_cat_todas:
                 erros.append(f"{arq}: URL repetida entre categorias ({url[:80]})")
-            urls_cat.add(url)
-            if urls_completa and url not in urls_completa:
-                erros.append(f"{arq}: entrada ausente na lista completa ({e.name!r})")
-        if cat.get("entradas") != len(entradas_cat):
-            erros.append(f"{arq}: índice diz {cat.get('entradas')} entradas, arquivo tem {len(entradas_cat)}")
-        if cat.get("filmes") != filmes_cat:
-            erros.append(f"{arq}: filmes divergem do índice")
-        if cat.get("episodios") != series_cat:
-            erros.append(f"{arq}: episódios divergem do índice")
-        if cat.get("conteudos") != len(ids_cat):
-            erros.append(f"{arq}: conteúdos divergem do índice")
-        if cat.get("bytes") != caminho_cat.stat().st_size:
-            erros.append(f"{arq}: bytes divergem do índice")
-        soma_entradas += len(entradas_cat)
-        soma_filmes += filmes_cat
-        soma_episodios += series_cat
-        soma_conteudos += len(ids_cat)
-
-    if categorias:
-        if indice.get("total_entradas") != soma_entradas:
-            erros.append("dados/vod.json: soma das categorias difere de total_entradas")
-        if indice.get("total_filmes") != soma_filmes:
-            erros.append("dados/vod.json: soma das categorias difere de total_filmes")
-        if indice.get("total_episodios") != soma_episodios:
-            erros.append("dados/vod.json: soma das categorias difere de total_episodios")
-        if indice.get("total_conteudos") != soma_conteudos:
-            erros.append("dados/vod.json: soma das categorias difere de total_conteudos")
+            urls_cat_todas.add(url)
+            mm = GENERO_MIDIA.match(e.get("tvg-id") or "")
+            if mm:
+                contagem[mm.group(1)] += 1
+        filmes_cat, episodios_cat, conteudos_cat = _conferir_stats_vod(
+            f"dados/vod.json: categoria {slug}", cat, entradas_cat, caminho_cat, erros
+        )
+        soma_cat["entradas"] += len(entradas_cat)
+        soma_cat["filmes"] += filmes_cat
+        soma_cat["episodios"] += episodios_cat
+        soma_cat["conteudos"] += conteudos_cat
+        por_fonte = cat.get("por_fonte") or []
+        if not isinstance(por_fonte, list) or not por_fonte:
+            erros.append(f"{arq}: categoria sem por_fonte")
+        else:
+            declarado: dict[str, int] = {}
+            for p in por_fonte:
+                if not isinstance(p, dict) or p.get("id") not in VOD_FONTES:
+                    erros.append(f"{arq}: por_fonte inválido")
+                    continue
+                pid = str(p["id"])
+                if pid in declarado:
+                    erros.append(f"{arq}: por_fonte repetido ({pid})")
+                declarado[pid] = p.get("entradas")
+            if declarado != dict(contagem):
+                erros.append(
+                    f"{arq}: por_fonte difere do arquivo "
+                    f"({declarado} != {dict(contagem)})"
+                )
+    if slugs != set(VOD_CATEGORIAS):
+        erros.append(
+            f"dados/vod.json: categorias VOD deveriam ser {sorted(VOD_CATEGORIAS)}; "
+            f"encontradas {sorted(slugs)}"
+        )
+    if categorias and caminho_completa.is_file():
+        for campo in ("entradas", "filmes", "episodios", "conteudos"):
+            if indice.get("total_" + campo) != soma_cat[campo]:
+                erros.append(
+                    f"dados/vod.json: soma das categorias difere de total_{campo} "
+                    f"({soma_cat[campo]} != {indice.get('total_' + campo)!r})"
+                )
+        if urls_cat_todas != urls_completa:
+            faltando = urls_completa - urls_cat_todas
+            sobrando = urls_cat_todas - urls_completa
+            if faltando:
+                erros.append(
+                    f"listas VOD por categoria: {len(faltando)} URL(s) da completa fora das categorias"
+                )
+            if sobrando:
+                erros.append(
+                    f"listas VOD por categoria: {len(sobrando)} URL(s) fora da completa"
+                )
         resumo["categorias"] = len(categorias)
-    if urls_completa and urls_cat != urls_completa:
-        faltando = sorted(urls_completa - urls_cat)
-        sobrando = sorted(urls_cat - urls_completa)
-        if faltando:
-            erros.append(f"listas VOD por categoria: {len(faltando)} URL(s) da completa fora das categorias")
-        if sobrando:
-            erros.append(f"listas VOD por categoria: {len(sobrando)} URL(s) fora da completa")
 
+    # 4) Categorias próprias da TV Brasil Play (compatibilidade).
+    ebc = next(
+        (f for f in fontes if isinstance(f, dict) and f.get("id") == "ebc"), None
+    )
+    if ebc is not None:
+        ebc_cats = ebc.get("categorias") or []
+        if not isinstance(ebc_cats, list):
+            erros.append("dados/vod.json: fontes.ebc.categorias inválida")
+            ebc_cats = []
+        ebc_slugs: set[str] = set()
+        ebc_urls_cat: set[str] = set()
+        soma_ebc = {"entradas": 0, "filmes": 0, "episodios": 0, "conteudos": 0}
+        for cat in ebc_cats:
+            if not isinstance(cat, dict):
+                erros.append("dados/vod.json: categoria EBC inválida")
+                continue
+            slug = str(cat.get("slug") or "")
+            arq = str(cat.get("arquivo") or "")
+            if slug not in VOD_CATEGORIAS:
+                erros.append(f"dados/vod.json: categoria EBC desconhecida ({slug!r})")
+                continue
+            if slug in ebc_slugs:
+                erros.append(f"dados/vod.json: categoria EBC repetida ({slug})")
+            ebc_slugs.add(slug)
+            cfg_cat = VOD_CATEGORIAS[slug]
+            if arq != cfg_cat["ebc"]:
+                erros.append(
+                    f"dados/vod.json: categoria EBC {slug} arquivo={arq!r}, "
+                    f"esperado {cfg_cat['ebc']!r}"
+                )
+            if cat.get("nome") != cfg_cat["nome"]:
+                erros.append(f"dados/vod.json: categoria EBC {slug} com nome inesperado")
+            caminho_cat = VOD_CATEGORIA / arq
+            arquivos_esperados.add(caminho_cat.resolve())
+            if cat.get("caminho") != f"listas-prontas/vod/por-categoria/{arq}":
+                erros.append(f"dados/vod.json: caminho da categoria EBC {slug} fora do padrão")
+            erros_cat, entradas_cat = _validar_vod_arquivo(caminho_cat, 0, fonte_esperada="ebc")
+            erros += erros_cat
+            if not caminho_cat.is_file():
+                continue
+            grupos_cat = VOD_GRUPOS_POR_SLUG[slug]
+            for e in entradas_cat:
+                if (e.get("group-title") or "") not in grupos_cat:
+                    erros.append(
+                        f"{arq}: group-title não pertence à categoria {slug} em {e.name!r}"
+                    )
+                url = e.url.strip()
+                if url in ebc_urls_cat:
+                    erros.append(f"{arq}: URL repetida entre categorias EBC ({url[:80]})")
+                ebc_urls_cat.add(url)
+            filmes_cat, episodios_cat, conteudos_cat = _conferir_stats_vod(
+                f"dados/vod.json: categoria EBC {slug}", cat, entradas_cat, caminho_cat, erros
+            )
+            soma_ebc["entradas"] += len(entradas_cat)
+            soma_ebc["filmes"] += filmes_cat
+            soma_ebc["episodios"] += episodios_cat
+            soma_ebc["conteudos"] += conteudos_cat
+        if ebc_slugs != set(VOD_CATEGORIAS):
+            erros.append(f"dados/vod.json: categorias EBC incompletas ({sorted(ebc_slugs)})")
+        if "ebc" in urls_por_fonte:
+            if ebc_urls_cat != urls_por_fonte["ebc"]:
+                erros.append(
+                    "listas VOD por categoria da EBC não cobrem exatamente a lista completa da EBC"
+                )
+            for campo in ("entradas", "filmes", "episodios", "conteudos"):
+                if soma_ebc[campo] != ebc.get(campo):
+                    erros.append(
+                        f"categorias EBC: soma de {campo} difere da fonte ebc "
+                        f"({soma_ebc[campo]} != {ebc.get(campo)!r})"
+                    )
+
+    # 5) Arquivos no disco sem registro no índice.
     if VOD_DIR.is_dir():
         no_disco = {p.resolve() for p in VOD_DIR.rglob("*.m3u")}
         for p in sorted(no_disco - arquivos_esperados):
@@ -473,7 +779,7 @@ def validar_vod() -> tuple[list[str], dict]:
     else:
         erros.append("listas-prontas/vod/ não existe")
 
-    # listas.json: campo vod com URLs raw/página
+    # 6) listas.json: campo vod com URLs raw/página e fontes.
     urls_site: list[str] = []
     try:
         dados_site = json.loads((ROOT / "listas.json").read_text(encoding="utf-8"))
@@ -502,16 +808,63 @@ def validar_vod() -> tuple[list[str], dict]:
                     erros.append(f"listas.json: URL raw ausente/fora do padrão em {cat_idx.get('slug')}")
                 else:
                     urls_site.append(url_cat)
+            fontes_site = vod_site.get("fontes") or []
+            ids_site = {
+                f.get("id") for f in fontes_site if isinstance(f, dict)
+            }
+            if ids_site != set(VOD_FONTES):
+                erros.append(
+                    f"listas.json: vod.fontes incompleto ({sorted(str(x) for x in ids_site)})"
+                )
+            for f_idx in fontes:
+                if not isinstance(f_idx, dict):
+                    continue
+                sid = f_idx.get("id")
+                f_site = next(
+                    (x for x in fontes_site if isinstance(x, dict) and x.get("id") == sid),
+                    None,
+                )
+                if not f_site:
+                    erros.append(f"listas.json: fonte VOD {sid} ausente em vod.fontes")
+                    continue
+                url_f = str(f_site.get("url_raw") or "")
+                if not url_f or not url_f.endswith("/" + str(f_idx.get("caminho") or "")):
+                    erros.append(f"listas.json: url_raw da fonte VOD {sid} ausente/fora do padrão")
+                else:
+                    urls_site.append(url_f)
+                for cat_idx in f_idx.get("categorias") or []:
+                    c_site = next(
+                        (
+                            x for x in (f_site.get("categorias") or [])
+                            if isinstance(x, dict) and x.get("slug") == cat_idx.get("slug")
+                        ),
+                        None,
+                    )
+                    if not c_site:
+                        erros.append(
+                            f"listas.json: categoria EBC {cat_idx.get('slug')} ausente na fonte ebc"
+                        )
+                        continue
+                    url_c = str(c_site.get("url_raw") or "")
+                    if not url_c or not url_c.endswith("/" + str(cat_idx.get("caminho") or "")):
+                        erros.append(
+                            f"listas.json: url_raw da categoria EBC {cat_idx.get('slug')} "
+                            "ausente/fora do padrão"
+                        )
+                    else:
+                        urls_site.append(url_c)
     except (OSError, ValueError) as exc:
         erros.append(f"listas.json inválido ao validar VOD: {exc}")
 
+    nomes_fontes = ("TV Brasil Play", "Pluto TV", "Retina Latina", "Internet Archive")
     index = ROOT / "index.html"
     if index.is_file():
         html = index.read_text(encoding="utf-8")
         if 'id="vod"' not in html:
             erros.append("index.html: seção VOD (id=\"vod\") ausente")
-        if "TV Brasil Play" not in html:
-            erros.append("index.html: sem menção à fonte TV Brasil Play")
+        for nome in nomes_fontes:
+            if nome not in html:
+                erros.append(f"index.html: sem menção à fonte VOD {nome}")
         for url in urls_site:
             if url not in html:
                 erros.append(f"index.html: link VOD ausente ({url.rsplit('/', 1)[-1]})")
@@ -520,7 +873,10 @@ def validar_vod() -> tuple[list[str], dict]:
     readme = ROOT / "README.md"
     if readme.is_file():
         texto = readme.read_text(encoding="utf-8")
-        for trecho in ("<!-- VOD:INICIO -->", "<!-- VOD:FIM -->", "TV Brasil Play", "atualizar_vod.py"):
+        for trecho in (
+            "<!-- VOD:INICIO -->", "<!-- VOD:FIM -->", "TV Brasil Play",
+            "atualizar_vod.py", *nomes_fontes[1:],
+        ):
             if trecho not in texto:
                 erros.append(f"README.md: bloco VOD sem {trecho!r}")
         for url in urls_site:
@@ -634,8 +990,9 @@ def main() -> int:
     print(f"OK: área internacional validada ({n_intl_listas} listas, {n_intl_canais} canais; sem EPG, classificadas por idioma/país/tipo)")
     print(
         f"OK: VOD validado ({resumo_vod['entradas']} entradas, {resumo_vod['filmes']} filmes + "
-        f"{resumo_vod['episodios']} episódios, {resumo_vod['categorias']} categorias, "
-        f"{resumo_vod['conteudos']} conteúdos; sem EPG e links no site/README/listas.json)"
+        f"{resumo_vod['episodios']} episódios, {resumo_vod['fontes']} fontes, "
+        f"{resumo_vod['categorias']} categorias, {resumo_vod['conteudos']} conteúdos; "
+        "sem EPG e links no site/README/listas.json)"
     )
     return 0
 
