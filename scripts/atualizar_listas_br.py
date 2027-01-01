@@ -20,7 +20,8 @@ from m3u_core import (
     EPG_HEADER, EPG_URL, EPG_GZ_URL, EPG_COBERTURA_URL, PAGES_URL
 )
 from filtros import br_mixed_reason, RADIO_FM_RE
-from fontes_manifesto import ARQUIVOS, REPOS, FONTES_EXCLUIDAS, FERRAMENTAS, EPG_RECURSOS, EPG_ENDPOINTS, DATA_COLETA
+from fontes_manifesto import ARQUIVOS, REPOS, FONTES_EXCLUIDAS, FONTES_VOD_EXCLUIDAS, FERRAMENTAS, EPG_RECURSOS, EPG_ENDPOINTS, DATA_COLETA
+import fontes_descobertas as fd
 
 ROOT = Path(__file__).resolve().parent.parent
 CACHE = ROOT / "dados" / "cache"
@@ -49,6 +50,7 @@ class ProcessedSource:
     kept: list[Entry] = field(default_factory=list)
     rejected: list[tuple[Entry, str]] = field(default_factory=list)
     tipo: str = "estrita"
+    meta: dict = field(default_factory=dict)
 
     def filter_br_mixed(self):
         self.kept = []
@@ -69,6 +71,63 @@ def load_source(chave: str, arquivo: dict) -> ProcessedSource:
     tipo = repo.get("tipo", "desconhecido")
     ps = ProcessedSource(chave=chave, nome=repo_key, entries=entries, tipo=tipo)
     return ps
+
+
+def load_discovered_sources(sources: dict) -> None:
+    """Carrega as fontes aprovadas pela descoberta automática como fontes mistas.
+
+    O manifesto `dados/fontes_descobertas.json` é gerado por
+    `scripts/descobrir_fontes.py`; cada fonte aceita tem um cache em
+    `dados/cache/` baixado por `scripts/coletar_fontes.py`. As entradas passam
+    pelo mesmo filtro estrito da descoberta (sem credenciais, adulto, hosts
+    bloqueados, marcas pagas, VOD ou conteúdo fora do idioma/país).
+    """
+    manifesto = fd.carregar_manifesto()
+    for fonte in manifesto.get("fontes") or []:
+        if not isinstance(fonte, dict):
+            continue
+        chave = str(fonte.get("chave") or "").strip()
+        cache = Path(str(fonte.get("cache") or "")).name
+        if not chave or not cache or chave in sources:
+            continue
+        caminho = CACHE / cache
+        if not caminho.is_file():
+            print(f"  [aviso] fonte descoberta {chave}: cache ausente ({cache}); ignorada")
+            continue
+        try:
+            entries = parse_m3u_file(caminho)
+        except Exception as exc:  # noqa: BLE001
+            print(f"  [aviso] fonte descoberta {chave}: M3U inválido ({exc}); ignorada")
+            continue
+        ps = ProcessedSource(
+            chave=chave,
+            nome=str(fonte.get("repo") or "descoberta"),
+            entries=entries,
+            tipo="mista",
+            meta={
+                "url": str(fonte.get("url_repo") or ""),
+                "estrelas": fonte.get("estrelas", "?"),
+                "licenca": fonte.get("licenca") or "?",
+                "commit": "automático",
+                "data_commit": fonte.get("data_commit") or "?",
+                "descricao": str(fonte.get("descricao") or ""),
+                "descoberta": True,
+            },
+        )
+        ps.kept = []
+        ps.rejected = []
+        for e in entries:
+            motivo = fd.motivo_rejeicao_descoberta(e)
+            if motivo:
+                ps.rejected.append((e, motivo))
+            else:
+                ps.kept.append(e)
+        sources[chave] = ps
+        print(f"Loaded {chave} (descoberta): {len(entries)} entries -> {len(ps.kept)} mantidas")
+
+
+def _chaves_descobertas(sources: dict) -> list[str]:
+    return sorted(k for k, v in sources.items() if isinstance(v.meta, dict) and v.meta.get("descoberta"))
 
 
 def deduplicate(pool: list[tuple[Entry, str]], source_priority: dict[str, int]) -> list[Entry]:
@@ -212,6 +271,9 @@ def process_br_sources() -> dict[str, ProcessedSource]:
         ps.kept = ps.entries[:]
         ps.rejected = []
     
+    # Fontes descobertas automaticamente (sempre tratadas como mistas)
+    load_discovered_sources(sources)
+    
     return sources
 
 
@@ -306,12 +368,23 @@ def build_lista_completa_br(sources: dict) -> list[dict]:
                 src_map[url_dedup_key(e.url)] = k
                 src_obj[id(e)] = k
     
+    descobertas = _chaves_descobertas(sources)
+    for k in descobertas:
+        ps = sources[k]
+        for e in ps.kept:
+            if is_direct_stream(e.url) and not is_youtube(e.url):
+                pool.append((e, k))
+                src_map[url_dedup_key(e.url)] = k
+                src_obj[id(e)] = k
+    
     priority = {
         "curadoria-publicos-br": 0, "curadoria-regionais-br": 1,
         "bitinfinitus-br": 2, "iptv-com-brasil": 3, "free-tv-brasil": 4,
         "helenfernanda-brasil": 5, "samuelsantos-brasil": 6, "barretospti-brasil": 7,
         "0uand-brasil": 8, "nexonic-brasil": 9, "iptv-org-brasil": 10, "portais-web-br": 11
     }
+    for i, k in enumerate(descobertas):
+        priority[k] = 12 + i
     dedup = deduplicate(pool, priority)
 
     # Rádios ficam no fim da lista, com tipo="radio" e grupo "Rádios".
@@ -367,9 +440,28 @@ def build_lista_radios_br(sources: dict) -> list[dict]:
             pool.append((e, "portais-web-br"))
             src_map[url_dedup_key(e.url)] = "portais-web-br"
             src_obj[id(e)] = "portais-web-br"
+    # Rádios de fontes descobertas automaticamente
+    descobertas = _chaves_descobertas(sources)
+    for i, k in enumerate(descobertas):
+        ps = sources[k]
+        for e in ps.kept:
+            grupo = (e.get("group-title") or "").lower()
+            nome = clean_channel_name(e.name).lower()
+            if not (
+                (e.get("tipo") or "").lower() == "radio"
+                or "radio" in grupo or "rádio" in grupo
+                or "radio" in nome or "rádio" in nome
+            ):
+                continue
+            if is_direct_stream(e.url):
+                pool.append((e, k))
+                src_map[url_dedup_key(e.url)] = k
+                src_obj[id(e)] = k
     
     priority = {"helenfernanda-radios": 1, "samuelsantos-brasil": 2, "0uand-brasil": 3,
                 "barretospti-brasil": 4, "nexonic-brasil": 5, "iptv-org-brasil": 6, "portais-web-br": 7}
+    for i, k in enumerate(descobertas):
+        priority[k] = 8 + i
     dedup = deduplicate(pool, priority)
     
     rows = []
@@ -590,12 +682,14 @@ def generate_relatorio_br(sources: dict, listas: dict):
         "- **Conteúdo adulto**: detecta por palavras-chave no nome/grupo.",
         "- **Fontes estritas preservadas**: bitinfinitus, iptv-com, Free-TV, EzeBRdev — mantêm suas entradas originais. A curadoria própria também é tratada como estrita, mas passa por uma checagem de sanidade com os filtros de fontes mistas.",
         "- **Portais extraídos (`portais-web-br`)**: streams de TV e rádios extraídos dos 22 portais entram como fonte mista normal (Lista Completa, categorias e rádios). Links de página (`tipo=portal`, 424 entradas) são descartados; adulto, credenciais, hosts bloqueados, marcas pagas e idioma estrangeiro são filtrados. Rádios são isentas do filtro de marcas pagas.",
+        "- **Fontes descobertas automaticamente**: repositórios com licença aberta explícita, não arquivados/fork e atualizados no último ano passam por filtro estrito (sem credenciais, adulto, hosts bloqueados, marcas pagas ou VOD; mínimo de canais e de links novos). As aprovadas entram como fontes mistas na Lista Completa/categorias/rádios; as rejeitadas ficam documentadas em `FONTES-NAO-INCLUIDAS.md`.",
+        "- **Recuperação automática de links**: quando uma URL falha de forma definitiva, o monitor procura nos caches de fontes legais um link alternativo do mesmo canal (mesma identidade de nome; país compatível no caso internacional), testa os candidatos e troca a URL nas listas ativas se algum responder OK, preservando `#EXTINF`/diretivas e registrando o histórico em `dados/saude_listas.json`.",
         "- **Curadoria própria (streams oficiais verificados)**: TVE Bahia (IRDEB), TVE RS (Procergs), TCM 10 HD (Mossoró/RN), SIC TV (Rondônia), Canal Rural, Canal do Boi e AgroCanal (SBA/Equipea), além do stream oficial da AgroBrasil TV (com `#EXTVLCOPT:http-referrer`). URLs conferidas em 31/12/2026. Na Oficial, a AgroBrasil TV (já listada via Free-TV) tem a URL fora do ar substituída por esse stream oficial; os demais canais regionais/agro entram apenas na Lista Completa.",
         "- **Exceções de filtro**: canais locais gratuitos com nomes parecidos com marcas pagas — TCM Canal 10 / TCM 10 HD (não é o TCM/Turner), PUC TV (Bahia/Goiás etc.), Viva Web TV, Viva e Eduque, TV Terra Viva, Classique TV Séries, TV Diário (Sertão, Macapá, Santa Maria, do Brasil) e TV Sudoeste (Rede TV PR); `SIC TV` é emissora de Rondônia, não a SIC de Portugal. Rádios não passam pelo filtro de marcas pagas.",
         "",
         "## Deduplicação",
         "",
-        "- Prioridade de fonte: curadoria pública > curadoria regional > bitinfinitus > iptv-com > Free-TV > fontes mistas (helen > samuel > barretos > 0uand > nexonic > iptv-org).",
+        "- Prioridade de fonte: curadoria pública > curadoria regional > bitinfinitus > iptv-com > Free-TV > fontes mistas (helen > samuel > barretos > 0uand > nexonic > iptv-org > portais > descobertas automaticamente).",
         "- Chave primária: URL normalizada (ignora http/https, www., barra final).",
         "- Chave secundária: identidade de nome limpo (aliases para TV Brasil/TVE RS/Canal Gov/Futura/TV Cultura/Euronews/ARTV/etc.).",
         "- **Override TVE RS**: URL `streaming.procergs.com.br:1935/tve/stve/playlist.m3u8` rotulada como 'TVE Bahia' no bitinfinitus prevalece como 'TVE RS' (Free-TV). A curadoria própria usa a URL oficial HTTPS de TVE RS e o stream oficial distinto de TVE Bahia (IRDEB).",
@@ -617,11 +711,28 @@ def generate_relatorio_br(sources: dict, listas: dict):
     print("  RELATORIO-DAS-LISTAS.md gerado")
 
 
-def generate_readme_br(listas: dict):
+def generate_readme_br(listas: dict, sources: dict | None = None):
     n_oficial = len(listas["Brasil-PT-BR-Oficial-Publico"])
     n_portais = len(listas["Brasil-PT-BR-Portais-Oficiais"])
     n_completa = len(listas["Brasil-PT-BR-Completa"])
     n_radios = len(listas["Radios-PT-BR"])
+    descobertas = _chaves_descobertas(sources or {})
+    linhas_descobertas: list[str] = []
+    if descobertas and sources:
+        linhas_descobertas.append(
+            f"- **Fontes descobertas automaticamente ({len(descobertas)})**: aprovadas com licença aberta explícita e filtragem estrita "
+            "(sem credenciais, adulto, hosts bloqueados, marcas pagas ou VOD); entram como fontes mistas na Lista Completa, categorias e rádios:"
+        )
+        for k in descobertas:
+            ps = sources[k]
+            meta = ps.meta or {}
+            linhas_descobertas.append(
+                f"  - `{k}` — {ps.nome} ({meta.get('licenca') or '?'}, {len(ps.kept)} canais mantidos)"
+            )
+    else:
+        linhas_descobertas.append(
+            "- **Fontes descobertas automaticamente**: nenhuma fonte nova aprovada até o momento; critérios e candidatos rejeitados em `FONTES-NAO-INCLUIDAS.md`."
+        )
     lines = [
         "# Listas IPTV - Brasil (foco PT-BR) + Outras línguas",
         "",
@@ -700,6 +811,8 @@ def generate_readme_br(listas: dict):
         "",
         "As listas e o EPG são atualizados automaticamente **todos os dias às 23:59 e às 06:00** (horário de Brasília).",
         "",
+        "O pipeline diário também procura **novas fontes públicas/legais** automaticamente (licença aberta explícita e filtros de legalidade) e executa o **monitor de saúde** das listas: quando um canal com falha definitiva precisa ser substituído, o monitor testa links alternativos do mesmo canal nos caches legais e troca a URL nas listas ativas se algum candidato responder OK, preservando nome, `tvg-id`, logo, grupo e EPG (histórico em `dados/saude_listas.json`). Sem alternativa viável, a entrada é arquivada após 3 dias de falha e reavaliada semanalmente.",
+        "",
         "## Fontes Principais",
         "",
         "### Estritas / Curadas",
@@ -713,6 +826,7 @@ def generate_readme_br(listas: dict):
         "- helenfernanda/gratis, SamuelSantos-R/cattv-playlist, barretospti/iptv-unified-br, 0uand/iptv-mundial, nexonic-technologies/nexonic-iptv, iptv-org/iptv.",
         "- **Portais extraídos (portais-web-br)**: streams de TV e rádios extraídos de 22 portais públicos (grupos de TV aberta/local/WebTV, categorias e rádios), com links de página descartados; entram na Lista Completa, nas categorias e nas rádios como qualquer fonte mista.",
         "- Filtros aplicados: blocklist TV paga (rádios isentas), hosts suspeitos, idioma estrangeiro, canais Portugal, credenciais, adulto, remoções manuais; exceções para canais locais gratuitos (TCM Canal 10, PUC TV, Viva Web TV, Viva e Eduque, TV Terra Viva, Classique TV Séries, TV Diário e TV Sudoeste/Rede TV PR).",
+        *linhas_descobertas,
         "",
         "### Legado",
         "- `joaoguidugli/FTA-IPTV-Brasil` (2021, arquivado) — 101 canais FTA.",
@@ -764,7 +878,7 @@ def generate_catalogo_br(sources: dict, listas: dict):
     ]
     for k, ps in sorted(sources.items()):
         if ps.kept:
-            repo = REPOS.get(ps.nome, {})
+            repo = ps.meta if ps.meta else REPOS.get(ps.nome, {})
             lines.append(f"### {k} ({ps.tipo})")
             lines.append(f"- **Repositório**: {ps.nome} ({repo.get('url','')})")
             lines.append(f"- **Estrelas**: {repo.get('estrelas','?')} | **Licença**: {repo.get('licenca','?')}")
@@ -797,18 +911,104 @@ def generate_catalogo_br(sources: dict, listas: dict):
 
 
 def generate_fontes_nao_incluidas():
+    def _esc(valor) -> str:
+        return str(valor if valor is not None else "").replace("|", "\\|").replace("\n", " ").strip()
+
     lines = [
         "# Fontes Avaliadas e Não Incluídas",
         f"**Data:** {DATA_COLETA}",
         "",
-        "Fontes (repositórios, listas e EPGs) avaliadas durante a coleta e **excluídas** das listas finais, com motivos.",
+        "Fontes (repositórios, listas, portais e EPGs) avaliadas durante a coleta e **excluídas** das listas finais, com motivos.",
+        "",
+        "## Repositórios e listas de canais lineares",
         "",
         "| Fonte | Estrelas | Motivo |",
         "|-------------|----------|--------|",
     ]
     for f in FONTES_EXCLUIDAS:
-        lines.append(f"| [{f['repo']}]({f['url']}) | {f.get('estrelas','?')} | {f['motivo']} |")
-    
+        lines.append(f"| [{f['repo']}]({f['url']}) | {f.get('estrelas','?')} | {_esc(f['motivo'])} |")
+
+    lines += [
+        "",
+        "## Fontes VOD avaliadas e não incluídas",
+        "",
+        "Plataformas, portais e acervos de filmes/séries avaliados para as listas VOD e descartados por DRM, geobloqueio, autenticação, termos de uso, links não estáveis ou licenciamento incerto:",
+        "",
+        "| Fonte | Motivo |",
+        "|-------|--------|",
+    ]
+    for f in FONTES_VOD_EXCLUIDAS:
+        nome = _esc(f.get("fonte"))
+        url = str(f.get("url") or "")
+        celula = f"[{nome}]({url})" if url else nome
+        lines.append(f"| {celula} | {_esc(f.get('motivo'))} |")
+
+    manifesto = fd.carregar_manifesto()
+    fontes_d = [f for f in manifesto.get("fontes") or [] if isinstance(f, dict)]
+    rejeitadas = [r for r in manifesto.get("rejeitadas") or [] if isinstance(r, dict)]
+    lines += [
+        "",
+        "## Descoberta automática de fontes",
+        "",
+        "O script `scripts/descobrir_fontes.py` consulta a API do GitHub por repositórios recentes com playlists M3U/M3U8 e só aprova fontes com:",
+        "",
+        "- licença aberta explícita no GitHub (MIT, Apache-2.0, BSD, GPL/LGPL/AGPL, MPL-2.0, Unlicense, CC0, CC BY/BY-SA, ISC ou Zlib);",
+        "- repositório não arquivado, não desativado, não fork, atualizado no último ano e de tamanho razoável;",
+        "- ausência de termos de conteúdo pago, Xtream/pirata ou VOD no nome/descrição/tópicos;",
+        "- playlist com pelo menos 8 canais legais/diretos após filtros (sem credenciais, adulto, hosts bloqueados, marcas pagas, VOD ou idioma/país fora do escopo), proporção mínima de 35% de entradas mantidas e pelo menos 3 URLs novas em relação ao projeto.",
+        "",
+    ]
+    if fontes_d:
+        lines += [
+            f"Fontes aprovadas até o momento ({len(fontes_d)}):",
+            "",
+            "| Fonte | Repositório | Licença | Playlist | Mantidas/novas | Data |",
+            "|-------|-------------|---------|----------|----------------|------|",
+        ]
+        for f in fontes_d:
+            repo = str(f.get("repo") or "?")
+            url_repo = str(f.get("url_repo") or "")
+            repo_cel = f"[{repo}]({url_repo})" if url_repo else repo
+            resumo = f.get("resumo") if isinstance(f.get("resumo"), dict) else {}
+            mant = f"{resumo.get('mantidas', '?')}/{resumo.get('entradas', '?')} mantidas, {resumo.get('urls_novas', '?')} novas"
+            lines.append(
+                f"| `{_esc(f.get('chave'))}` | {repo_cel} | {_esc(f.get('licenca') or '?')} | "
+                f"`{_esc(f.get('arquivo') or '?')}` | {mant} | {_esc(f.get('descoberto_em') or f.get('data_commit') or '?')} |"
+            )
+        lines.append("")
+    else:
+        lines += ["Nenhuma fonte nova aprovada pela descoberta automática até o momento.", ""]
+
+    if rejeitadas:
+        ordenadas = sorted(
+            rejeitadas,
+            key=lambda r: (str(r.get("data") or ""), str(r.get("repo") or "").lower()),
+            reverse=True,
+        )
+        mostrar = ordenadas[:200]
+        lines += [
+            f"Candidatos rejeitados pela descoberta automática ({len(ordenadas)} registrados):",
+            "",
+            "| Repositório | Estrelas | Licença | Motivo | Data |",
+            "|-------------|----------|---------|--------|------|",
+        ]
+        for r in mostrar:
+            repo = _esc(r.get("repo") or "?")
+            url_repo = str(r.get("url") or "")
+            repo_cel = f"[{repo}]({url_repo})" if url_repo else repo
+            estrelas = r.get("estrelas")
+            estrelas_txt = "?" if estrelas is None else str(estrelas)
+            lines.append(
+                f"| {repo_cel} | {estrelas_txt} | {_esc(r.get('licenca') or '?')} | "
+                f"{_esc(r.get('motivo') or '?')} | {_esc(r.get('data') or '?')} |"
+            )
+        if len(ordenadas) > len(mostrar):
+            lines += [
+                "",
+                f"_Mostrando os {len(mostrar)} candidatos rejeitados mais recentes de {len(ordenadas)}; lista completa em `dados/fontes_descobertas.json`._",
+            ]
+        lines.append("")
+
     lines += [
         "",
         "---",
@@ -818,10 +1018,11 @@ def generate_fontes_nao_incluidas():
         "- **Sem playlist M3U própria** (apenas README com links).",
         "- **Credenciais Xtream / M3U com login/senha** embutidos.",
         "- **Canais de TV paga / retransmissão não autorizada** (Globo, SporTV, Premiere, Telecine, HBO, Disney, etc.).",
-        "- **Conteúdo VOD / filmes / séries** sem licenciamento (fora do escopo de canais lineares).",
+        "- **Conteúdo VOD / filmes / séries** sem licenciamento (fora do escopo de canais lineares; VOD só entra com fontes públicas/diretas de acervos abertos como EBC, Pluto TV, Retina Latina, Internet Archive, Wikimedia Commons e NASA).",
         "- **Sem curadoria de origem / legalidade** (listas colaborativas sem verificação).",
         "- **Projetos abandonados/antigos** sem manutenção (exceto legado documentado).",
         "- **Foco em EPG apenas** (não é playlist).",
+        "- **Descoberta automática**: sem licença aberta explícita, fork/arquivado, desatualizado, com credenciais/adulto/marcas pagas/VOD/hosts bloqueados, poucos canais legais ou sem links novos.",
         "",
         "## Legado (mantido separadamente em `fontes/brasil/legado/`)",
         "",
@@ -830,7 +1031,6 @@ def generate_fontes_nao_incluidas():
     ]
     (ROOT / "FONTES-NAO-INCLUIDAS.md").write_text("\n".join(lines), encoding="utf-8")
     print("  FONTES-NAO-INCLUIDAS.md gerado")
-
 
 def generate_ferramentas():
     lines = [
@@ -1074,7 +1274,7 @@ def main():
     
     print("\n--- Gerando documentação ---")
     generate_relatorio_br(sources, listas)
-    generate_readme_br(listas)
+    generate_readme_br(listas, sources)
     generate_catalogo_br(sources, listas)
     generate_fontes_nao_incluidas()
     generate_ferramentas()

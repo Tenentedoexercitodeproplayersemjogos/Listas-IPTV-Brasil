@@ -25,6 +25,7 @@ from urllib.request import Request, urlopen
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import fontes_manifesto as fm  # noqa: E402
+import fontes_descobertas as fd  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 CACHE = ROOT / "dados" / "cache"
@@ -134,6 +135,86 @@ def main() -> int:
         else:
             alterados += 1
             print(f"  [atualizado] {chave}: {len(atual)} -> {len(data)} bytes")
+
+    # Fontes descobertas automaticamente (dados/fontes_descobertas.json).
+    # São baixadas para dados/cache/ como as demais; em caso de falha o cache
+    # anterior é mantido e o erro fica registrado no próprio manifesto.
+    manifesto_descobertas = fd.carregar_manifesto()
+    fontes_descobertas = manifesto_descobertas.get("fontes") or []
+    mudou_manifesto = False
+    hoje_iso = datetime.now(timezone(timedelta(hours=-3))).date().isoformat()
+    if fontes_descobertas:
+        print(f"\n--- Fontes descobertas automaticamente ({len(fontes_descobertas)}) ---")
+    for fonte in fontes_descobertas:
+        if not isinstance(fonte, dict):
+            continue
+        chave = str(fonte.get("chave") or "desconhecida")
+        cache_bruto = str(fonte.get("cache") or "")
+        cache = Path(cache_bruto).name
+        url = str(fonte.get("url_raw") or "")
+        if not cache or cache != cache_bruto or not url.startswith("https://raw.githubusercontent.com/"):
+            falhas += 1
+            msg = "metadados inválidos no manifesto (cache/url_raw)"
+            erros.append(f"{chave}: {msg}")
+            if fonte.get("ultimo_erro") != msg:
+                fonte["ultimo_erro"] = msg
+                mudou_manifesto = True
+            print(f"  [inválido] {chave}: {msg}")
+            continue
+        destino = CACHE / cache
+        try:
+            data = baixar(url)
+        except RuntimeError as exc:
+            falhas += 1
+            erros.append(f"{chave}: {exc}")
+            msg = str(exc)
+            if fonte.get("ultimo_erro") != msg:
+                fonte["ultimo_erro"] = msg
+                fonte["ultima_verificacao"] = hoje_iso
+                mudou_manifesto = True
+            print(f"  [falhou] {chave}: mantendo cache atual ({exc})")
+            continue
+        ok, motivo = conteudo_valido(cache, data)
+        if not ok:
+            falhas += 1
+            erros.append(f"{chave}: conteúdo inválido ({motivo})")
+            msg = f"conteúdo inválido ({motivo})"
+            if fonte.get("ultimo_erro") != msg:
+                fonte["ultimo_erro"] = msg
+                fonte["ultima_verificacao"] = hoje_iso
+                mudou_manifesto = True
+            print(f"  [inválido] {chave}: {motivo}; mantendo cache atual")
+            continue
+        atual = destino.read_bytes() if destino.is_file() else None
+        if atual == data:
+            iguais += 1
+            if fonte.get("ultimo_erro") or fonte.get("bytes") != len(data):
+                fonte.pop("ultimo_erro", None)
+                fonte["bytes"] = len(data)
+                fonte["ultima_verificacao"] = hoje_iso
+                mudou_manifesto = True
+            print(f"  [igual] {chave}: {len(data)} bytes")
+            continue
+        if args.dry_run:
+            alterados += 1
+            print(f"  [mudaria] {chave}: {len(data)} bytes (atual {len(atual) if atual else 0})")
+            continue
+        tmp = destino.with_suffix(destino.suffix + ".tmp")
+        tmp.write_bytes(data)
+        tmp.replace(destino)
+        if atual is None:
+            novos += 1
+            print(f"  [novo] {chave}: {len(data)} bytes")
+        else:
+            alterados += 1
+            print(f"  [atualizado] {chave}: {len(atual)} -> {len(data)} bytes")
+        fonte.pop("ultimo_erro", None)
+        fonte["bytes"] = len(data)
+        fonte["ultima_verificacao"] = hoje_iso
+        mudou_manifesto = True
+
+    if mudou_manifesto and not args.dry_run:
+        fd.salvar_manifesto(manifesto_descobertas)
 
     print(f"\nResumo: {novos} novo(s), {alterados} atualizado(s), {iguais} igual(is), {falhas} falha(s)")
     if erros:

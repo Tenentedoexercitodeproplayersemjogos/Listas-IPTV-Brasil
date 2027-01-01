@@ -1,7 +1,9 @@
 # Fontes Avaliadas e Não Incluídas
 **Data:** 2027-01-01
 
-Fontes (repositórios, listas e EPGs) avaliadas durante a coleta e **excluídas** das listas finais, com motivos.
+Fontes (repositórios, listas, portais e EPGs) avaliadas durante a coleta e **excluídas** das listas finais, com motivos.
+
+## Repositórios e listas de canais lineares
 
 | Fonte | Estrelas | Motivo |
 |-------------|----------|--------|
@@ -31,6 +33,46 @@ Fontes (repositórios, listas e EPGs) avaliadas durante a coleta e **excluídas*
 | [natan212 (repositório encontrado em buscas)](https://github.com/natan212) | None | Sem playlist pública verificável no momento da coleta; descartado. |
 | [ssgerson (repositório encontrado em buscas)](https://github.com/ssgerson) | None | Sem playlist pública verificável no momento da coleta; descartado. |
 
+## Fontes VOD avaliadas e não incluídas
+
+Plataformas, portais e acervos de filmes/séries avaliados para as listas VOD e descartados por DRM, geobloqueio, autenticação, termos de uso, links não estáveis ou licenciamento incerto:
+
+| Fonte | Motivo |
+|-------|--------|
+| [Library of Congress — National Screening Room](https://www.loc.gov/free-to-use/national-screening-room/) | Portal com restrições de download e retorno HTTP 403 nos testes de fluxo; não fornece URLs diretas estáveis com licença explícita para playlist. |
+| [Plex Free Movies & TV](https://watch.plex.tv/) | DRM/autenticação e termos de uso; requer cliente Plex, não expõe streams diretos públicos. |
+| [Samsung TV Plus](https://www.samsung.com/us/tvs/tv-plus/) | DRM/autenticação e endpoints não documentados; termos de uso não permitem uso como fonte direta. |
+| [Rakuten TV (FAST/VOD)](https://rakuten.tv/) | DRM, restrições geográficas e autenticação; termos de uso e catálogo proprietário sem links diretos. |
+| [Xumo Play](https://play.xumo.com/) | DRM, geobloqueio e autenticação; endpoints privados e sujeitos a termos de uso. |
+| [Sling Freestream](https://www.sling.com/freestream) | DRM, geobloqueio e necessidade de conta; catálogo proprietário sem URLs diretas estáveis. |
+| [DistroTV](https://distro.tv/) | DRM/geobloqueio e termos de uso; streams proprietários sem documentação pública para inclusão. |
+| [Stremium](https://stremium.com/) | Requer conta/unidade familiar e DRM; termos de uso impedem extração de links diretos. |
+| [VIX](https://www.vix.com/) | DRM, geobloqueio, autenticação e termos de uso; catálogo proprietário. |
+| [Runtime](https://runtime.tv/) | DRM/geobloqueio e licenciamento restrito; catálogo sem links diretos públicos verificáveis. |
+| [YouTube / Dailymotion via yt-dlp](https://github.com/yt-dlp/yt-dlp) | Links assinados expiram rápido, exigem extração por ferramenta de terceiros e esbarram em termos de uso; não são streams diretos estáveis para M3U. |
+| [NFB — National Film Board of Canada](https://www.nfb.ca/) | Portal com geobloqueio/DRM e termos de uso próprios; não oferece URLs diretas estáveis com licença explícita. |
+| [BFI Player Free](https://player.bfi.org.uk/free) | Portal com geobloqueio/DRM e termos de uso; catálogo disponível apenas no player. |
+| [European Film Gateway (EFG)](https://www.europeanfilmgateway.eu/) | Agregador/portal que aponta para acervos de terceiros com direitos variados; sem links diretos estáveis ou licença uniforme. |
+| [Open Culture](https://www.openculture.com/freemoviesonline) | Portal/agregador de links de terceiros com licenças variadas; não hospeda nem fornece URLs diretas com licença verificável. |
+| [UbuWeb](https://ubu.com/film/) | Proveniência e licenças variadas/incertas; muitos links são externos e não há licença aberta explícita uniforme. |
+| [Sesc Digital](https://sesc.digital/) | Portal com geobloqueio/DRM e catálogo licenciado de forma restrita; termos de uso impedem uso como fonte direta. |
+| [Itaú Cultural Play](https://www.itauculturalplay.com.br/) | Portal com geobloqueio/DRM e licenciamento incerto para redistribuição como playlist. |
+| [BCC — Banco de Conteúdos Culturais](https://bcc.org.br/) | Portal com acervo de direitos variados/incertos e restrições técnicas; sem licença aberta explícita para links diretos. |
+| [Internet Archive — opensource_movies (dublagens comunitárias em português)](https://archive.org/details/opensource_movies) | Itens marcados como domínio público de forma duvidosa (dublagens comunitárias sem comprovação de direitos); rejeitados pela lista estrita de licenças explícitas. |
+| [Arte.tv](https://www.arte.tv/) | Geobloqueio/DRM, termos de uso e direitos mistos; avaliação opcional não implementada por não atender aos critérios de links diretos estáveis. |
+
+## Descoberta automática de fontes
+
+O script `scripts/descobrir_fontes.py` consulta a API do GitHub por repositórios recentes com playlists M3U/M3U8 e só aprova fontes com:
+
+- licença aberta explícita no GitHub (MIT, Apache-2.0, BSD, GPL/LGPL/AGPL, MPL-2.0, Unlicense, CC0, CC BY/BY-SA, ISC ou Zlib);
+- repositório não arquivado, não desativado, não fork, atualizado no último ano e de tamanho razoável;
+- ausência de termos de conteúdo pago, Xtream/pirata ou VOD no nome/descrição/tópicos;
+- playlist com pelo menos 8 canais legais/diretos após filtros (sem credenciais, adulto, hosts bloqueados, marcas pagas, VOD ou idioma/país fora do escopo), proporção mínima de 35% de entradas mantidas e pelo menos 3 URLs novas em relação ao projeto.
+
+Nenhuma fonte nova aprovada pela descoberta automática até o momento.
+
+
 ---
 
 ## Critérios de Exclusão
@@ -38,10 +80,11 @@ Fontes (repositórios, listas e EPGs) avaliadas durante a coleta e **excluídas*
 - **Sem playlist M3U própria** (apenas README com links).
 - **Credenciais Xtream / M3U com login/senha** embutidos.
 - **Canais de TV paga / retransmissão não autorizada** (Globo, SporTV, Premiere, Telecine, HBO, Disney, etc.).
-- **Conteúdo VOD / filmes / séries** sem licenciamento (fora do escopo de canais lineares).
+- **Conteúdo VOD / filmes / séries** sem licenciamento (fora do escopo de canais lineares; VOD só entra com fontes públicas/diretas de acervos abertos como EBC, Pluto TV, Retina Latina, Internet Archive, Wikimedia Commons e NASA).
 - **Sem curadoria de origem / legalidade** (listas colaborativas sem verificação).
 - **Projetos abandonados/antigos** sem manutenção (exceto legado documentado).
 - **Foco em EPG apenas** (não é playlist).
+- **Descoberta automática**: sem licença aberta explícita, fork/arquivado, desatualizado, com credenciais/adulto/marcas pagas/VOD/hosts bloqueados, poucos canais legais ou sem links novos.
 
 ## Legado (mantido separadamente em `fontes/brasil/legado/`)
 

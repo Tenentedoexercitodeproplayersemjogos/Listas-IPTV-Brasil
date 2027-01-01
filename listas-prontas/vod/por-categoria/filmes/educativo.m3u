@@ -1,0 +1,12 @@
+#EXTM3U
+#EXTINF:644 tvg-id="wikimedia-vod-d19328d49d24" tvg-name="A Rag Doll Romance - William S. Campbell - 1922, Campbell Comedy Corporation - EYE FLM133787 - OB 687109" group-title="Filmes e Especiais" tvg-type="movie" tvg-language="English" tvg-country="US" tipo="vod" fonte="Wikimedia Commons" licenca="Domínio público" genero="Comédia, Romance, Educativo",A Rag Doll Romance - William S. Campbell - 1922, Campbell Comedy Corporation - EYE FLM133787 - OB 687109
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Mobile Safari/537.36
+https://upload.wikimedia.org/wikipedia/commons/2/21/A_Rag_Doll_Romance_-_William_S._Campbell_-_1922%2C_Campbell_Comedy_Corporation_-_EYE_FLM133787_-_OB_687109.ogv
+#EXTINF:1648 tvg-id="wikimedia-vod-c84346a9650c" tvg-name="Good Grooming (1977)" group-title="Filmes e Especiais" tvg-type="movie" tvg-language="English" tvg-country="US" tipo="vod" fonte="Wikimedia Commons" licenca="Domínio público" genero="Educativo",Good Grooming (1977)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Mobile Safari/537.36
+https://upload.wikimedia.org/wikipedia/commons/6/66/Good_Grooming_%281977%29.webm
+#EXTINF:664 tvg-id="wikimedia-vod-5b9ae9c4476a" tvg-name="Her Boyfriend (1924) - Larry Semon - 16mm - Silent - UHD" group-title="Filmes e Especiais" tvg-type="movie" tvg-language="English" tvg-country="US" tipo="vod" fonte="Wikimedia Commons" licenca="Domínio público" genero="Comédia, Educativo",Her Boyfriend (1924) - Larry Semon - 16mm - Silent - UHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Mobile Safari/537.36
+https://upload.wikimedia.org/wikipedia/commons/1/19/Her_Boyfriend_%281924%29_-_Larry_Semon_-_16mm_-_Silent_-_UHD.webm
+#EXTINF:900 tvg-id="ebc-vod-809" tvg-name="Os Olhos de Arthur" tvg-logo="https://play.ebc.com.br/imagens/ECH10821_1759173512330.png" group-title="Filmes e Especiais" tvg-type="movie" tvg-language="Portuguese" tvg-country="BR" tipo="vod" fonte="TV Brasil Play (EBC)" genero="Educativo",Os Olhos de Arthur
+https://videos.ebc.com.br/play/TVBR0999900112202530/hls/master.m3u8

@@ -47,6 +47,12 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Descobrir novas fontes públicas/legais
+        if: (github.event_name == 'schedule') || (github.event_name == 'workflow_dispatch' && inputs.atualizar_fontes)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/descobrir_fontes.py
+
       - name: Baixar fontes atualizadas
         if: (github.event_name == 'schedule') || (github.event_name == 'workflow_dispatch' && inputs.atualizar_fontes)
         run: python3 scripts/coletar_fontes.py
@@ -59,7 +65,7 @@ jobs:
         if: (github.event_name == 'schedule') || (github.event_name == 'workflow_dispatch' && inputs.atualizar_fontes)
         run: python3 scripts/atualizar_internacional.py
 
-      - name: Atualizar listas VOD (EBC, Pluto TV, Retina Latina e Internet Archive)
+      - name: Atualizar listas VOD (EBC, Pluto TV, Retina Latina, Internet Archive, Wikimedia Commons e NASA)
         if: (github.event_name == 'schedule') || (github.event_name == 'workflow_dispatch' && inputs.atualizar_fontes)
         run: python3 scripts/atualizar_vod.py
 

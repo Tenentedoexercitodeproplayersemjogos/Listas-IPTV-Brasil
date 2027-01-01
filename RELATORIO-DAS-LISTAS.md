@@ -1,6 +1,6 @@
 # Relatório das Listas IPTV - Brasil (PT-BR apenas)
 **Data de geração:** 2027-01-01
-**Diretório base:** `/home/runner/work/Listas-IPTV-Brasil/Listas-IPTV-Brasil`
+**Diretório base:** `/data/data/com.termux/files/home/Listas-IPTV-Brasil`
 
 ## Resumo das Listas Prontas
 
@@ -48,12 +48,14 @@
 - **Conteúdo adulto**: detecta por palavras-chave no nome/grupo.
 - **Fontes estritas preservadas**: bitinfinitus, iptv-com, Free-TV, EzeBRdev — mantêm suas entradas originais. A curadoria própria também é tratada como estrita, mas passa por uma checagem de sanidade com os filtros de fontes mistas.
 - **Portais extraídos (`portais-web-br`)**: streams de TV e rádios extraídos dos 22 portais entram como fonte mista normal (Lista Completa, categorias e rádios). Links de página (`tipo=portal`, 424 entradas) são descartados; adulto, credenciais, hosts bloqueados, marcas pagas e idioma estrangeiro são filtrados. Rádios são isentas do filtro de marcas pagas.
+- **Fontes descobertas automaticamente**: repositórios com licença aberta explícita, não arquivados/fork e atualizados no último ano passam por filtro estrito (sem credenciais, adulto, hosts bloqueados, marcas pagas ou VOD; mínimo de canais e de links novos). As aprovadas entram como fontes mistas na Lista Completa/categorias/rádios; as rejeitadas ficam documentadas em `FONTES-NAO-INCLUIDAS.md`.
+- **Recuperação automática de links**: quando uma URL falha de forma definitiva, o monitor procura nos caches de fontes legais um link alternativo do mesmo canal (mesma identidade de nome; país compatível no caso internacional), testa os candidatos e troca a URL nas listas ativas se algum responder OK, preservando `#EXTINF`/diretivas e registrando o histórico em `dados/saude_listas.json`.
 - **Curadoria própria (streams oficiais verificados)**: TVE Bahia (IRDEB), TVE RS (Procergs), TCM 10 HD (Mossoró/RN), SIC TV (Rondônia), Canal Rural, Canal do Boi e AgroCanal (SBA/Equipea), além do stream oficial da AgroBrasil TV (com `#EXTVLCOPT:http-referrer`). URLs conferidas em 31/12/2026. Na Oficial, a AgroBrasil TV (já listada via Free-TV) tem a URL fora do ar substituída por esse stream oficial; os demais canais regionais/agro entram apenas na Lista Completa.
 - **Exceções de filtro**: canais locais gratuitos com nomes parecidos com marcas pagas — TCM Canal 10 / TCM 10 HD (não é o TCM/Turner), PUC TV (Bahia/Goiás etc.), Viva Web TV, Viva e Eduque, TV Terra Viva, Classique TV Séries, TV Diário (Sertão, Macapá, Santa Maria, do Brasil) e TV Sudoeste (Rede TV PR); `SIC TV` é emissora de Rondônia, não a SIC de Portugal. Rádios não passam pelo filtro de marcas pagas.
 
 ## Deduplicação
 
-- Prioridade de fonte: curadoria pública > curadoria regional > bitinfinitus > iptv-com > Free-TV > fontes mistas (helen > samuel > barretos > 0uand > nexonic > iptv-org).
+- Prioridade de fonte: curadoria pública > curadoria regional > bitinfinitus > iptv-com > Free-TV > fontes mistas (helen > samuel > barretos > 0uand > nexonic > iptv-org > portais > descobertas automaticamente).
 - Chave primária: URL normalizada (ignora http/https, www., barra final).
 - Chave secundária: identidade de nome limpo (aliases para TV Brasil/TVE RS/Canal Gov/Futura/TV Cultura/Euronews/ARTV/etc.).
 - **Override TVE RS**: URL `streaming.procergs.com.br:1935/tve/stve/playlist.m3u8` rotulada como 'TVE Bahia' no bitinfinitus prevalece como 'TVE RS' (Free-TV). A curadoria própria usa a URL oficial HTTPS de TVE RS e o stream oficial distinto de TVE Bahia (IRDEB).

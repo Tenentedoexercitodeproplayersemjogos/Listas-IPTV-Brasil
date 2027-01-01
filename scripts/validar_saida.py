@@ -55,13 +55,29 @@ RE_VOD_URL_PLUTO = re.compile(
 RE_VOD_URL_RETINA = re.compile(
     r"^https://storage\.cdnmedia\.tv/video/retina/[^?#]+\.(mp4|m4v)$", re.I
 )
-RE_VOD_URL_IA = re.compile(r"^https://archive\.org/download/[^/]+/[^/]+$")
+RE_VOD_URL_IA = re.compile(r"^https://archive\.org/download/[^/]+/[^?#]+$")
+RE_VOD_URL_WIKIMEDIA = re.compile(
+    r"^https://upload\.wikimedia\.org/wikipedia/commons/[0-9a-f]/[0-9a-f]{2}/[^?#]+\.(?:webm|ogv|ogg|mp4)$",
+    re.I,
+)
+RE_VOD_URL_NASA = re.compile(
+    r"^https://images-assets\.nasa\.gov/video/[^?#]+\.mp4$", re.I
+)
 RE_VOD_LICENCA_CC = re.compile(r"^CC BY(?:-ND|-SA)? \d\.\d(?: [A-Z]{2})?$")
+RE_VOD_LICENCA_IA = re.compile(
+    r"^(?:Domínio público(?: \(EUA\))?|CC0 1\.0|CC BY(?:-ND|-SA)? \d\.\d(?: [A-Z]{2})?)$"
+)
+RE_VOD_LICENCA_WIKIMEDIA = re.compile(
+    r"^(?:Domínio público|CC0 1\.0|CC BY(?:-ND|-SA)? \d\.\d)$"
+)
+RE_VOD_LICENCA_NASA = re.compile(r"^Domínio público \(NASA\)$")
 VOD_FONTES = {
     "ebc": {"rotulo": "TV Brasil Play (EBC)", "arquivo": "TV-Brasil-Play-VOD.m3u"},
     "pluto": {"rotulo": "Pluto TV Brasil", "arquivo": "Pluto-TV-Brasil-VOD.m3u"},
     "retina": {"rotulo": "Retina Latina", "arquivo": "Retina-Latina-VOD.m3u"},
     "ia": {"rotulo": "Internet Archive", "arquivo": "Internet-Archive-VOD.m3u"},
+    "wikimedia": {"rotulo": "Wikimedia Commons", "arquivo": "Wikimedia-Commons-VOD.m3u"},
+    "nasa": {"rotulo": "NASA", "arquivo": "NASA-VOD.m3u"},
 }
 VOD_ARQ_COMPLETA = "VOD-Todas-Fontes.m3u"
 VOD_CATEGORIAS = {
@@ -71,6 +87,41 @@ VOD_CATEGORIAS = {
     "infantil": {"nome": "Infantil", "arquivo": "VOD-Infantil.m3u", "ebc": "TV-Brasil-Play-Infantil.m3u"},
     "novelas": {"nome": "Novelas", "arquivo": "VOD-Novelas.m3u", "ebc": "TV-Brasil-Play-Novelas.m3u"},
 }
+VOD_GENEROS = {
+    "acao": "Ação",
+    "aventura": "Aventura",
+    "comedia": "Comédia",
+    "drama": "Drama",
+    "romance": "Romance",
+    "suspense": "Suspense",
+    "terror": "Terror",
+    "ficcao-cientifica": "Ficção Científica",
+    "fantasia": "Fantasia",
+    "ficcao": "Ficção",
+    "animacao": "Animação",
+    "anime": "Anime",
+    "crime": "Crime",
+    "faroeste": "Faroeste",
+    "guerra": "Guerra",
+    "musical": "Musical",
+    "infantil": "Infantil",
+    "familia": "Família",
+    "religioso": "Religioso",
+    "esportes": "Esportes",
+    "noticias": "Notícias",
+    "jornalismo": "Jornalismo",
+    "reality": "Reality",
+    "variedades": "Variedades",
+    "entretenimento": "Entretenimento",
+    "talk-show": "Talk Show",
+    "game-show": "Game Show",
+    "culinaria": "Culinária",
+    "educativo": "Educativo",
+    "estilo-de-vida": "Estilo de Vida",
+    "jovem-adulto": "Jovem Adulto",
+    "experimental": "Experimental",
+}
+VOD_CATEGORIAS_COM_SUBCATEGORIAS = ("filmes", "series")
 VOD_GRUPOS_POR_SLUG = {
     "filmes": {"Filmes e Especiais"},
     "series": {"Séries"},
@@ -99,8 +150,25 @@ VOD_ID_PADROES = {
     ),
     "ia": (
         re.compile(r"^ia-vod-[A-Za-z0-9_.-]+$"),
+        re.compile(r"^ia-vod-serie-[a-f0-9]{10}-s\d{2,3}e\d{2,3}$"),
+    ),
+    "wikimedia": (
+        re.compile(r"^wikimedia-vod-[a-f0-9]{12}$"),
         None,
     ),
+    "nasa": (
+        re.compile(r"^nasa-vod-[a-f0-9]{12}$"),
+        None,
+    ),
+}
+VOD_PARES_IA = {
+    ("English", "NL"), ("English", "US"), ("Portuguese", "BR"), ("Spanish", "ES"),
+    ("French", "FR"), ("German", "DE"), ("Italian", "IT"), ("Russian", "RU"),
+    ("Japanese", "JP"),
+}
+VOD_PARES_WIKIMEDIA = {
+    ("Portuguese", "BR"), ("Spanish", "ES"), ("French", "FR"), ("German", "DE"),
+    ("Italian", "IT"), ("English", "US"),
 }
 
 MINIMOS = {
@@ -435,11 +503,52 @@ def _validar_vod_arquivo(caminho: Path, minimo: int = 0,
         elif fonte == "ia":
             if not RE_VOD_URL_IA.match(url):
                 erros.append(f"{caminho.name}: URL Internet Archive fora do padrão em {nome!r} ({url[:80]})")
-            if lingua != "English" or pais != "NL":
-                erros.append(f"{caminho.name}: Internet Archive deveria ter idioma English/país NL em {nome!r}")
+            if (lingua, pais) not in VOD_PARES_IA:
+                erros.append(
+                    f"{caminho.name}: idioma/país inesperado na Internet Archive em {nome!r} "
+                    f"({lingua!r}/{pais!r})"
+                )
             licenca = e.get("licenca") or ""
-            if not RE_VOD_LICENCA_CC.match(licenca):
-                erros.append(f"{caminho.name}: licença CC ausente/inválida em {nome!r} ({licenca!r})")
+            if not RE_VOD_LICENCA_IA.match(licenca):
+                erros.append(
+                    f"{caminho.name}: licença aberta ausente/inválida na Internet Archive "
+                    f"em {nome!r} ({licenca!r})"
+                )
+        elif fonte == "wikimedia":
+            if not RE_VOD_URL_WIKIMEDIA.match(url):
+                erros.append(
+                    f"{caminho.name}: URL Wikimedia Commons fora do padrão em {nome!r} ({url[:80]})"
+                )
+            if (lingua, pais) not in VOD_PARES_WIKIMEDIA:
+                erros.append(
+                    f"{caminho.name}: idioma/país inesperado no Wikimedia Commons em {nome!r} "
+                    f"({lingua!r}/{pais!r})"
+                )
+            licenca = e.get("licenca") or ""
+            if not RE_VOD_LICENCA_WIKIMEDIA.match(licenca):
+                erros.append(
+                    f"{caminho.name}: licença aberta ausente/inválida no Wikimedia Commons "
+                    f"em {nome!r} ({licenca!r})"
+                )
+            if not any(
+                d.startswith("#EXTVLCOPT:http-user-agent=") for d in (e.directives or [])
+            ):
+                erros.append(
+                    f"{caminho.name}: entrada Wikimedia Commons sem diretiva EXTVLCOPT de "
+                    f"User-Agent em {nome!r}"
+                )
+        elif fonte == "nasa":
+            if not RE_VOD_URL_NASA.match(url):
+                erros.append(f"{caminho.name}: URL NASA fora do padrão em {nome!r} ({url[:80]})")
+            if lingua != "English" or pais != "US":
+                erros.append(
+                    f"{caminho.name}: NASA deveria ter idioma English/país US em {nome!r}"
+                )
+            licenca = e.get("licenca") or ""
+            if not RE_VOD_LICENCA_NASA.match(licenca):
+                erros.append(
+                    f"{caminho.name}: licença da NASA ausente/inválida em {nome!r} ({licenca!r})"
+                )
         if not e.get("fonte"):
             erros.append(f"{caminho.name}: entrada sem fonte em {nome!r}")
         logo = e.get("tvg-logo") or ""
@@ -605,6 +714,8 @@ def validar_vod() -> tuple[list[str], dict]:
     slugs: set[str] = set()
     urls_cat_todas: set[str] = set()
     soma_cat = {"entradas": 0, "filmes": 0, "episodios": 0, "conteudos": 0}
+    total_subcategorias = 0
+    nome_para_slug_genero = {nome: gen for gen, nome in VOD_GENEROS.items()}
     for cat in categorias:
         if not isinstance(cat, dict):
             erros.append("dados/vod.json: categoria inválida")
@@ -673,6 +784,116 @@ def validar_vod() -> tuple[list[str], dict]:
                     f"{arq}: por_fonte difere do arquivo "
                     f"({declarado} != {dict(contagem)})"
                 )
+
+        # 3.1) Subcategorias por gênero (dentro de Filmes e Séries).
+        urls_esta_cat = {e.url.strip() for e in entradas_cat}
+        esperado_por_genero: dict[str, set[str]] = {}
+        for e in entradas_cat:
+            nomes_gen = [x.strip() for x in (e.get("genero") or "").split(",") if x.strip()]
+            for nome_gen in nomes_gen:
+                gen_slug = nome_para_slug_genero.get(nome_gen)
+                if gen_slug is None:
+                    erros.append(
+                        f"{arq}: atributo genero com valor desconhecido ({nome_gen!r}) em {e.name!r}"
+                    )
+                    continue
+                esperado_por_genero.setdefault(gen_slug, set()).add(e.url.strip())
+        subcats = cat.get("subcategorias")
+        if slug in VOD_CATEGORIAS_COM_SUBCATEGORIAS:
+            if not isinstance(subcats, list):
+                erros.append(f"dados/vod.json: categoria {slug} sem lista 'subcategorias'")
+                subcats = []
+            gens_vistos: set[str] = set()
+            for sub in subcats:
+                if not isinstance(sub, dict):
+                    erros.append(f"dados/vod.json: subcategoria inválida em {slug}")
+                    continue
+                gen_slug = str(sub.get("slug") or "")
+                gen_nome = str(sub.get("nome") or "")
+                gen_arq = str(sub.get("arquivo") or "")
+                if gen_slug not in VOD_GENEROS:
+                    erros.append(f"dados/vod.json: subcategoria desconhecida em {slug} ({gen_slug!r})")
+                    continue
+                if gen_slug in gens_vistos:
+                    erros.append(f"dados/vod.json: subcategoria repetida em {slug} ({gen_slug})")
+                gens_vistos.add(gen_slug)
+                if gen_nome != VOD_GENEROS[gen_slug]:
+                    erros.append(
+                        f"dados/vod.json: subcategoria {slug}/{gen_slug} com nome inesperado "
+                        f"({gen_nome!r})"
+                    )
+                if sub.get("categoria") != slug:
+                    erros.append(
+                        f"dados/vod.json: subcategoria {slug}/{gen_slug} com categoria "
+                        f"inesperada ({sub.get('categoria')!r})"
+                    )
+                arq_esperado_sub = f"{gen_slug}.m3u"
+                if gen_arq != arq_esperado_sub:
+                    erros.append(
+                        f"dados/vod.json: subcategoria {slug}/{gen_slug} arquivo={gen_arq!r}, "
+                        f"esperado {arq_esperado_sub!r}"
+                    )
+                caminho_sub = VOD_CATEGORIA / slug / gen_arq
+                arquivos_esperados.add(caminho_sub.resolve())
+                caminho_esperado_sub = f"listas-prontas/vod/por-categoria/{slug}/{gen_arq}"
+                if sub.get("caminho") != caminho_esperado_sub:
+                    erros.append(
+                        f"dados/vod.json: caminho da subcategoria {slug}/{gen_slug} fora do padrão"
+                    )
+                erros_sub, entradas_sub = _validar_vod_arquivo(caminho_sub, 0)
+                erros += erros_sub
+                if not caminho_sub.is_file():
+                    continue
+                contagem_sub: Counter[str] = Counter()
+                for e_sub in entradas_sub:
+                    if (e_sub.get("group-title") or "") not in grupos_cat:
+                        erros.append(
+                            f"{gen_arq}: group-title não pertence à categoria {slug} em {e_sub.name!r}"
+                        )
+                    if e_sub.url.strip() not in urls_esta_cat:
+                        erros.append(
+                            f"{gen_arq}: URL fora da categoria {slug} em {e_sub.name!r}"
+                        )
+                    mm_sub = GENERO_MIDIA.match(e_sub.get("tvg-id") or "")
+                    if mm_sub:
+                        contagem_sub[mm_sub.group(1)] += 1
+                _conferir_stats_vod(
+                    f"dados/vod.json: subcategoria {slug}/{gen_slug}",
+                    sub, entradas_sub, caminho_sub, erros,
+                )
+                urls_sub = {e_sub.url.strip() for e_sub in entradas_sub}
+                if urls_sub != esperado_por_genero.get(gen_slug, set()):
+                    erros.append(
+                        f"{gen_arq}: conteúdo não corresponde ao gênero {gen_nome!r} "
+                        f"({len(urls_sub)} vs {len(esperado_por_genero.get(gen_slug, set()))} URLs)"
+                    )
+                por_fonte_sub = sub.get("por_fonte")
+                if not isinstance(por_fonte_sub, list):
+                    erros.append(f"{gen_arq}: subcategoria sem por_fonte")
+                else:
+                    declarado_sub: dict[str, int] = {}
+                    for p in por_fonte_sub:
+                        if not isinstance(p, dict) or p.get("id") not in VOD_FONTES:
+                            erros.append(f"{gen_arq}: por_fonte inválido")
+                            continue
+                        pid = str(p["id"])
+                        if pid in declarado_sub:
+                            erros.append(f"{gen_arq}: por_fonte repetido ({pid})")
+                        declarado_sub[pid] = p.get("entradas")
+                    if declarado_sub != dict(contagem_sub):
+                        erros.append(
+                            f"{gen_arq}: por_fonte difere do arquivo "
+                            f"({declarado_sub} != {dict(contagem_sub)})"
+                        )
+                total_subcategorias += 1
+            esperados_gens = {g for g, urls_g in esperado_por_genero.items() if urls_g}
+            if gens_vistos != esperados_gens:
+                erros.append(
+                    f"dados/vod.json: subcategorias de {slug} deveriam ser "
+                    f"{sorted(esperados_gens)}; encontradas {sorted(gens_vistos)}"
+                )
+        elif subcats:
+            erros.append(f"dados/vod.json: categoria {slug} não deveria ter subcategorias")
     if slugs != set(VOD_CATEGORIAS):
         erros.append(
             f"dados/vod.json: categorias VOD deveriam ser {sorted(VOD_CATEGORIAS)}; "
@@ -697,6 +918,7 @@ def validar_vod() -> tuple[list[str], dict]:
                     f"listas VOD por categoria: {len(sobrando)} URL(s) fora da completa"
                 )
         resumo["categorias"] = len(categorias)
+        resumo["subcategorias"] = total_subcategorias
 
     # 4) Categorias próprias da TV Brasil Play (compatibilidade).
     ebc = next(
@@ -808,6 +1030,36 @@ def validar_vod() -> tuple[list[str], dict]:
                     erros.append(f"listas.json: URL raw ausente/fora do padrão em {cat_idx.get('slug')}")
                 else:
                     urls_site.append(url_cat)
+                subs_idx = [sub for sub in (cat_idx.get("subcategorias") or []) if isinstance(sub, dict)]
+                subs_site = [sub for sub in (cat_site.get("subcategorias") or []) if isinstance(sub, dict)]
+                if len(subs_site) != len(subs_idx):
+                    erros.append(
+                        f"listas.json: quantidade de subcategorias de {cat_idx.get('slug')} "
+                        "difere de dados/vod.json"
+                    )
+                for sub_idx in subs_idx:
+                    sub_site = next(
+                        (x for x in subs_site if x.get("slug") == sub_idx.get("slug")),
+                        None,
+                    )
+                    if not sub_site:
+                        erros.append(
+                            f"listas.json: subcategoria {sub_idx.get('slug')} de "
+                            f"{cat_idx.get('slug')} ausente"
+                        )
+                        continue
+                    if sub_site.get("arquivo") != sub_idx.get("arquivo"):
+                        erros.append(
+                            f"listas.json: subcategoria {sub_idx.get('slug')} diverge de dados/vod.json"
+                        )
+                    url_sub = str(sub_site.get("url_raw") or "")
+                    if not url_sub or not url_sub.endswith("/" + str(sub_idx.get("caminho") or "")):
+                        erros.append(
+                            f"listas.json: URL raw de subcategoria {sub_idx.get('slug')} "
+                            "ausente/fora do padrão"
+                        )
+                    else:
+                        urls_site.append(url_sub)
             fontes_site = vod_site.get("fontes") or []
             ids_site = {
                 f.get("id") for f in fontes_site if isinstance(f, dict)
@@ -856,7 +1108,10 @@ def validar_vod() -> tuple[list[str], dict]:
     except (OSError, ValueError) as exc:
         erros.append(f"listas.json inválido ao validar VOD: {exc}")
 
-    nomes_fontes = ("TV Brasil Play", "Pluto TV", "Retina Latina", "Internet Archive")
+    nomes_fontes = (
+        "TV Brasil Play", "Pluto TV", "Retina Latina", "Internet Archive",
+        "Wikimedia Commons", "NASA",
+    )
     index = ROOT / "index.html"
     if index.is_file():
         html = index.read_text(encoding="utf-8")

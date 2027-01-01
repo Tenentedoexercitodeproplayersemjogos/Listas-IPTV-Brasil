@@ -232,6 +232,55 @@ FONTES_EXCLUIDAS = [
 ]
 
 # ---------------------------------------------------------------------------
+# Fontes VOD avaliadas e NÃO incluídas (canais lineares não; VOD fora do escopo
+# ou sem condições técnicas/legais para links diretos estáveis)
+# ---------------------------------------------------------------------------
+FONTES_VOD_EXCLUIDAS = [
+    {"fonte": "Library of Congress — National Screening Room", "url": "https://www.loc.gov/free-to-use/national-screening-room/",
+     "motivo": "Portal com restrições de download e retorno HTTP 403 nos testes de fluxo; não fornece URLs diretas estáveis com licença explícita para playlist."},
+    {"fonte": "Plex Free Movies & TV", "url": "https://watch.plex.tv/",
+     "motivo": "DRM/autenticação e termos de uso; requer cliente Plex, não expõe streams diretos públicos."},
+    {"fonte": "Samsung TV Plus", "url": "https://www.samsung.com/us/tvs/tv-plus/",
+     "motivo": "DRM/autenticação e endpoints não documentados; termos de uso não permitem uso como fonte direta."},
+    {"fonte": "Rakuten TV (FAST/VOD)", "url": "https://rakuten.tv/",
+     "motivo": "DRM, restrições geográficas e autenticação; termos de uso e catálogo proprietário sem links diretos."},
+    {"fonte": "Xumo Play", "url": "https://play.xumo.com/",
+     "motivo": "DRM, geobloqueio e autenticação; endpoints privados e sujeitos a termos de uso."},
+    {"fonte": "Sling Freestream", "url": "https://www.sling.com/freestream",
+     "motivo": "DRM, geobloqueio e necessidade de conta; catálogo proprietário sem URLs diretas estáveis."},
+    {"fonte": "DistroTV", "url": "https://distro.tv/",
+     "motivo": "DRM/geobloqueio e termos de uso; streams proprietários sem documentação pública para inclusão."},
+    {"fonte": "Stremium", "url": "https://stremium.com/",
+     "motivo": "Requer conta/unidade familiar e DRM; termos de uso impedem extração de links diretos."},
+    {"fonte": "VIX", "url": "https://www.vix.com/",
+     "motivo": "DRM, geobloqueio, autenticação e termos de uso; catálogo proprietário."},
+    {"fonte": "Runtime", "url": "https://runtime.tv/",
+     "motivo": "DRM/geobloqueio e licenciamento restrito; catálogo sem links diretos públicos verificáveis."},
+    {"fonte": "YouTube / Dailymotion via yt-dlp", "url": "https://github.com/yt-dlp/yt-dlp",
+     "motivo": "Links assinados expiram rápido, exigem extração por ferramenta de terceiros e esbarram em termos de uso; não são streams diretos estáveis para M3U."},
+    {"fonte": "NFB — National Film Board of Canada", "url": "https://www.nfb.ca/",
+     "motivo": "Portal com geobloqueio/DRM e termos de uso próprios; não oferece URLs diretas estáveis com licença explícita."},
+    {"fonte": "BFI Player Free", "url": "https://player.bfi.org.uk/free",
+     "motivo": "Portal com geobloqueio/DRM e termos de uso; catálogo disponível apenas no player."},
+    {"fonte": "European Film Gateway (EFG)", "url": "https://www.europeanfilmgateway.eu/",
+     "motivo": "Agregador/portal que aponta para acervos de terceiros com direitos variados; sem links diretos estáveis ou licença uniforme."},
+    {"fonte": "Open Culture", "url": "https://www.openculture.com/freemoviesonline",
+     "motivo": "Portal/agregador de links de terceiros com licenças variadas; não hospeda nem fornece URLs diretas com licença verificável."},
+    {"fonte": "UbuWeb", "url": "https://ubu.com/film/",
+     "motivo": "Proveniência e licenças variadas/incertas; muitos links são externos e não há licença aberta explícita uniforme."},
+    {"fonte": "Sesc Digital", "url": "https://sesc.digital/",
+     "motivo": "Portal com geobloqueio/DRM e catálogo licenciado de forma restrita; termos de uso impedem uso como fonte direta."},
+    {"fonte": "Itaú Cultural Play", "url": "https://www.itauculturalplay.com.br/",
+     "motivo": "Portal com geobloqueio/DRM e licenciamento incerto para redistribuição como playlist."},
+    {"fonte": "BCC — Banco de Conteúdos Culturais", "url": "https://bcc.org.br/",
+     "motivo": "Portal com acervo de direitos variados/incertos e restrições técnicas; sem licença aberta explícita para links diretos."},
+    {"fonte": "Internet Archive — opensource_movies (dublagens comunitárias em português)", "url": "https://archive.org/details/opensource_movies",
+     "motivo": "Itens marcados como domínio público de forma duvidosa (dublagens comunitárias sem comprovação de direitos); rejeitados pela lista estrita de licenças explícitas."},
+    {"fonte": "Arte.tv", "url": "https://www.arte.tv/",
+     "motivo": "Geobloqueio/DRM, termos de uso e direitos mistos; avaliação opcional não implementada por não atender aos critérios de links diretos estáveis."},
+]
+
+# ---------------------------------------------------------------------------
 # Ferramentas de apoio (NÃO são players/apps de IPTV)
 # ---------------------------------------------------------------------------
 FERRAMENTAS = [

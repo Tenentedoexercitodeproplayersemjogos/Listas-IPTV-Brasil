@@ -13,24 +13,18 @@
       "descricao": "Filmes, séries, documentários, infantis e novelas em PT-BR do catálogo público da TV Brasil Play (EBC), com streams HLS oficiais da EBC.",
       "arquivo": "TV-Brasil-Play-VOD.m3u",
       "caminho": "listas-prontas/vod/TV-Brasil-Play-VOD.m3u",
-      "entradas": 1508,
+      "entradas": 1517,
       "filmes": 161,
-      "episodios": 1347,
-      "conteudos": 264,
-      "bytes": 624788,
+      "episodios": 1356,
+      "conteudos": 266,
+      "bytes": 650383,
       "verificacao_streams": {
-        "verificacao_habilitada": true,
+        "verificacao_habilitada": false,
         "urls_unicas": 1518,
-        "urls_testadas": 1372,
-        "urls_ok": 1362,
-        "urls_indisponiveis_404": 10,
-        "urls_sem_resposta_ou_geo": 146,
-        "pais_egresso": "US",
-        "streams_geo_nao_testados": 146,
-        "entradas_removidas_indisponiveis": 10,
+        "entradas_removidas_indisponiveis": 0,
         "entradas_removidas_stream_repetido": 6,
-        "entradas_removidas_duplicadas": 0,
-        "tempo_segundos": 176.0
+        "entradas_removidas_duplicadas": 1,
+        "tempo_segundos": 1.2
       },
       "categorias": [
         {
@@ -42,7 +36,7 @@
           "filmes": 74,
           "episodios": 0,
           "conteudos": 74,
-          "bytes": 26608
+          "bytes": 28178
         },
         {
           "slug": "series",
@@ -53,29 +47,29 @@
           "filmes": 0,
           "episodios": 198,
           "conteudos": 14,
-          "bytes": 80183
+          "bytes": 83763
         },
         {
           "slug": "documentarios",
           "nome": "Documentários",
           "arquivo": "TV-Brasil-Play-Documentarios.m3u",
           "caminho": "listas-prontas/vod/por-categoria/TV-Brasil-Play-Documentarios.m3u",
-          "entradas": 582,
+          "entradas": 589,
           "filmes": 82,
-          "episodios": 500,
-          "conteudos": 137,
-          "bytes": 249809
+          "episodios": 507,
+          "conteudos": 139,
+          "bytes": 257307
         },
         {
           "slug": "infantil",
           "nome": "Infantil",
           "arquivo": "TV-Brasil-Play-Infantil.m3u",
           "caminho": "listas-prontas/vod/por-categoria/TV-Brasil-Play-Infantil.m3u",
-          "entradas": 650,
+          "entradas": 652,
           "filmes": 5,
-          "episodios": 645,
+          "episodios": 647,
           "conteudos": 38,
-          "bytes": 266796
+          "bytes": 279671
         },
         {
           "slug": "novelas",
@@ -86,7 +80,7 @@
           "filmes": 0,
           "episodios": 4,
           "conteudos": 1,
-          "bytes": 1424
+          "bytes": 1496
         }
       ]
     },
@@ -105,19 +99,14 @@
       "filmes": 2295,
       "episodios": 27101,
       "conteudos": 3072,
-      "bytes": 24832238,
+      "bytes": 25535196,
       "verificacao_streams": {
-        "verificacao_habilitada": true,
+        "verificacao_habilitada": false,
         "urls_unicas": 29396,
-        "urls_testadas": 80,
-        "urls_ok": 80,
-        "urls_indisponiveis_404": 0,
-        "urls_sem_resposta_ou_geo": 29316,
-        "modo": "amostra de 80",
         "entradas_removidas_indisponiveis": 0,
         "entradas_removidas_stream_repetido": 0,
         "entradas_removidas_duplicadas": 0,
-        "tempo_segundos": 6.6
+        "tempo_segundos": 9.0
       },
       "categorias": []
     },
@@ -136,66 +125,110 @@
       "filmes": 331,
       "episodios": 237,
       "conteudos": 353,
-      "bytes": 333212,
+      "bytes": 339608,
       "verificacao_streams": {
-        "verificacao_habilitada": true,
+        "verificacao_habilitada": false,
         "urls_unicas": 568,
-        "urls_testadas": 568,
-        "urls_ok": 415,
-        "urls_indisponiveis_404": 0,
-        "urls_sem_resposta_ou_geo": 153,
         "entradas_removidas_indisponiveis": 0,
         "entradas_removidas_stream_repetido": 0,
         "entradas_removidas_duplicadas": 0,
-        "tempo_segundos": 344.4
+        "tempo_segundos": 6.6
       },
       "categorias": []
     },
     {
       "id": "ia",
-      "nome": "Internet Archive (Blender Open Movies)",
+      "nome": "Internet Archive (Domínio Público e CC)",
       "fonte": "Internet Archive",
       "url": "https://archive.org/",
-      "idiomas": "Inglês (maioria sem diálogos)",
+      "idiomas": "Inglês (principal), português, espanhol e outros",
       "pais": "Internacional",
-      "licenca": "Creative Commons (CC BY / CC BY-ND) — curadoria Blender Foundation/Studio",
-      "descricao": "Curadoria restrita de filmes abertos oficiais da Blender Foundation/Studio no Internet Archive, com licença Creative Commons explícita (CC BY/CC BY-ND) e arquivos MP4 diretos.",
+      "licenca": "Domínio público / CC0 / Creative Commons (CC BY, BY-SA, BY-ND) — curadoria",
+      "descricao": "Filmes abertos da Blender Foundation/Studio e curadoria de acervos públicos no Internet Archive (Prelinger, FedFlix/usgovfilms, feature_films, silent_films, classic_cartoons, animationandcartoons, classic_tv e ficção científica/terror), com licença PD/CC0/CC BY explícita nos metadados e arquivos MP4 diretos.",
       "arquivo": "Internet-Archive-VOD.m3u",
       "caminho": "listas-prontas/vod/Internet-Archive-VOD.m3u",
-      "entradas": 14,
-      "filmes": 14,
-      "episodios": 0,
-      "conteudos": 14,
-      "bytes": 5301,
+      "entradas": 486,
+      "filmes": 475,
+      "episodios": 11,
+      "conteudos": 481,
+      "bytes": 213352,
       "verificacao_streams": {
-        "verificacao_habilitada": true,
-        "urls_unicas": 14,
-        "urls_testadas": 14,
-        "urls_ok": 14,
-        "urls_indisponiveis_404": 0,
-        "urls_sem_resposta_ou_geo": 0,
+        "verificacao_habilitada": false,
+        "urls_unicas": 486,
         "entradas_removidas_indisponiveis": 0,
         "entradas_removidas_stream_repetido": 0,
         "entradas_removidas_duplicadas": 0,
-        "tempo_segundos": 6.0
+        "tempo_segundos": 3.6
+      },
+      "categorias": []
+    },
+    {
+      "id": "wikimedia",
+      "nome": "Wikimedia Commons",
+      "fonte": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/",
+      "idiomas": "Vários (inglês, espanhol, português e outros; inclui obras mudas)",
+      "pais": "Internacional",
+      "licenca": "Domínio público / CC0 / Creative Commons (CC BY, BY-SA, BY-ND)",
+      "descricao": "Filmes, curtas, animações clássicas e documentários livres do Wikimedia Commons (domínio público e Creative Commons), com URLs diretas e estáveis do acervo upload.wikimedia.org e diretiva de User-Agent.",
+      "arquivo": "Wikimedia-Commons-VOD.m3u",
+      "caminho": "listas-prontas/vod/Wikimedia-Commons-VOD.m3u",
+      "entradas": 256,
+      "filmes": 256,
+      "episodios": 0,
+      "conteudos": 256,
+      "bytes": 139894,
+      "verificacao_streams": {
+        "verificacao_habilitada": false,
+        "urls_unicas": 256,
+        "entradas_removidas_indisponiveis": 0,
+        "entradas_removidas_stream_repetido": 0,
+        "entradas_removidas_duplicadas": 0,
+        "tempo_segundos": 39.7
+      },
+      "categorias": []
+    },
+    {
+      "id": "nasa",
+      "nome": "NASA Image and Video Library",
+      "fonte": "NASA",
+      "url": "https://images.nasa.gov/",
+      "idiomas": "Inglês",
+      "pais": "US",
+      "licenca": "Domínio público (NASA / governo dos EUA)",
+      "descricao": "Vídeos e documentários espaciais e científicos oficiais da NASA Image and Video Library, com arquivos MP4 diretos de images-assets.nasa.gov.",
+      "arquivo": "NASA-VOD.m3u",
+      "caminho": "listas-prontas/vod/NASA-VOD.m3u",
+      "entradas": 119,
+      "filmes": 119,
+      "episodios": 0,
+      "conteudos": 119,
+      "bytes": 76253,
+      "verificacao_streams": {
+        "verificacao_habilitada": false,
+        "urls_unicas": 119,
+        "entradas_removidas_indisponiveis": 0,
+        "entradas_removidas_stream_repetido": 0,
+        "entradas_removidas_duplicadas": 0,
+        "tempo_segundos": 0.3
       },
       "categorias": []
     }
   ],
-  "descricao": "Listas VOD (sob demanda) reunindo filmes, séries, documentários, infantis e novelas de fontes públicas, gratuitas e legais: TV Brasil Play (EBC), Pluto TV Brasil, Retina Latina e Internet Archive (filmes abertos da Blender com licença Creative Commons explícita). Sem EPG. Entradas com tvg-type=\"movie\"/\"series\" e group-title reconhecidos por apps como o Saimo TV.",
-  "observacao": "O VOD fica separado das listas de canais lineares. Há uma lista completa unificada (VOD-Todas-Fontes.m3u), listas completas por fonte e categorias unificadas; a TV Brasil Play também mantém suas categorias próprias. Alguns streams são restritos ao Brasil (EBC /geo) ou podem variar por região; a Retina Latina usa MP4 direto com User-Agent de navegador (diretiva EXTVLCOPT) e o Internet Archive traz a licença no atributo licenca.",
-  "total_entradas": 31486,
-  "total_filmes": 2801,
-  "total_episodios": 28685,
-  "total_conteudos": 3703,
+  "descricao": "Listas VOD (sob demanda) reunindo filmes, séries, documentários, infantis e novelas de fontes públicas, gratuitas e legais: TV Brasil Play (EBC), Pluto TV Brasil, Retina Latina, Internet Archive (Blender e acervos de domínio público/Creative Commons), Wikimedia Commons e NASA Image and Video Library. Sem EPG. Entradas com tvg-type=\"movie\"/\"series\" e group-title reconhecidos por apps como o Saimo TV.",
+  "observacao": "O VOD fica separado das listas de canais lineares. Há uma lista completa unificada (VOD-Todas-Fontes.m3u), listas completas por fonte e categorias unificadas; as categorias Filmes e Séries também têm subcategorias por gênero (por-categoria/filmes e por-categoria/series), e a TV Brasil Play mantém suas categorias próprias. Alguns streams são restritos ao Brasil (EBC /geo) ou podem variar por região; a Retina Latina e o Wikimedia Commons usam MP4/WebM direto com User-Agent de navegador (diretiva EXTVLCOPT); o Internet Archive, o Wikimedia Commons e a NASA trazem a licença no atributo licenca (domínio público, CC0 ou CC BY/BY-SA/BY-ND).",
+  "total_entradas": 32342,
+  "total_filmes": 3637,
+  "total_episodios": 28705,
+  "total_conteudos": 4547,
   "completa": {
     "arquivo": "VOD-Todas-Fontes.m3u",
     "caminho": "listas-prontas/vod/VOD-Todas-Fontes.m3u",
-    "entradas": 31486,
-    "filmes": 2801,
-    "episodios": 28685,
-    "conteudos": 3703,
-    "bytes": 25795515
+    "entradas": 32342,
+    "filmes": 3637,
+    "episodios": 28705,
+    "conteudos": 4547,
+    "bytes": 26954646
   },
   "categorias": [
     {
@@ -203,11 +236,11 @@
       "nome": "Filmes",
       "arquivo": "VOD-Filmes.m3u",
       "caminho": "listas-prontas/vod/por-categoria/VOD-Filmes.m3u",
-      "entradas": 2203,
-      "filmes": 2203,
+      "entradas": 2679,
+      "filmes": 2679,
       "episodios": 0,
-      "conteudos": 2203,
-      "bytes": 1708970,
+      "conteudos": 2679,
+      "bytes": 1989034,
       "por_fonte": [
         {
           "id": "ebc",
@@ -223,7 +256,663 @@
         },
         {
           "id": "ia",
-          "entradas": 14
+          "entradas": 296
+        },
+        {
+          "id": "wikimedia",
+          "entradas": 194
+        }
+      ],
+      "subcategorias": [
+        {
+          "slug": "acao",
+          "nome": "Ação",
+          "categoria": "filmes",
+          "arquivo": "acao.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/filmes/acao.m3u",
+          "entradas": 397,
+          "filmes": 397,
+          "episodios": 0,
+          "conteudos": 397,
+          "bytes": 329082,
+          "por_fonte": [
+            {
+              "id": "ebc",
+              "entradas": 3
+            },
+            {
+              "id": "pluto",
+              "entradas": 382
+            },
+            {
+              "id": "ia",
+              "entradas": 11
+            },
+            {
+              "id": "wikimedia",
+              "entradas": 1
+            }
+          ]
+        },
+        {
+          "slug": "aventura",
+          "nome": "Aventura",
+          "categoria": "filmes",
+          "arquivo": "aventura.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/filmes/aventura.m3u",
+          "entradas": 366,
+          "filmes": 366,
+          "episodios": 0,
+          "conteudos": 366,
+          "bytes": 302368,
+          "por_fonte": [
+            {
+              "id": "ebc",
+              "entradas": 1
+            },
+            {
+              "id": "pluto",
+              "entradas": 348
+            },
+            {
+              "id": "ia",
+              "entradas": 17
+            }
+          ]
+        },
+        {
+          "slug": "comedia",
+          "nome": "Comédia",
+          "categoria": "filmes",
+          "arquivo": "comedia.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/filmes/comedia.m3u",
+          "entradas": 539,
+          "filmes": 539,
+          "episodios": 0,
+          "conteudos": 539,
+          "bytes": 386701,
+          "por_fonte": [
+            {
+              "id": "ebc",
+              "entradas": 1
+            },
+            {
+              "id": "pluto",
+              "entradas": 352
+            },
+            {
+              "id": "ia",
+              "entradas": 136
+            },
+            {
+              "id": "wikimedia",
+              "entradas": 50
+            }
+          ]
+        },
+        {
+          "slug": "drama",
+          "nome": "Drama",
+          "categoria": "filmes",
+          "arquivo": "drama.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/filmes/drama.m3u",
+          "entradas": 471,
+          "filmes": 471,
+          "episodios": 0,
+          "conteudos": 471,
+          "bytes": 375978,
+          "por_fonte": [
+            {
+              "id": "pluto",
+              "entradas": 433
+            },
+            {
+              "id": "ia",
+              "entradas": 32
+            },
+            {
+              "id": "wikimedia",
+              "entradas": 6
+            }
+          ]
+        },
+        {
+          "slug": "romance",
+          "nome": "Romance",
+          "categoria": "filmes",
+          "arquivo": "romance.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/filmes/romance.m3u",
+          "entradas": 259,
+          "filmes": 259,
+          "episodios": 0,
+          "conteudos": 259,
+          "bytes": 208108,
+          "por_fonte": [
+            {
+              "id": "ebc",
+              "entradas": 6
+            },
+            {
+              "id": "pluto",
+              "entradas": 234
+            },
+            {
+              "id": "ia",
+              "entradas": 18
+            },
+            {
+              "id": "wikimedia",
+              "entradas": 1
+            }
+          ]
+        },
+        {
+          "slug": "suspense",
+          "nome": "Suspense",
+          "categoria": "filmes",
+          "arquivo": "suspense.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/filmes/suspense.m3u",
+          "entradas": 250,
+          "filmes": 250,
+          "episodios": 0,
+          "conteudos": 250,
+          "bytes": 195838,
+          "por_fonte": [
+            {
+              "id": "pluto",
+              "entradas": 219
+            },
+            {
+              "id": "ia",
+              "entradas": 30
+            },
+            {
+              "id": "wikimedia",
+              "entradas": 1
+            }
+          ]
+        },
+        {
+          "slug": "terror",
+          "nome": "Terror",
+          "categoria": "filmes",
+          "arquivo": "terror.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/filmes/terror.m3u",
+          "entradas": 327,
+          "filmes": 327,
+          "episodios": 0,
+          "conteudos": 327,
+          "bytes": 248858,
+          "por_fonte": [
+            {
+              "id": "pluto",
+              "entradas": 266
+            },
+            {
+              "id": "ia",
+              "entradas": 61
+            }
+          ]
+        },
+        {
+          "slug": "ficcao-cientifica",
+          "nome": "Ficção Científica",
+          "categoria": "filmes",
+          "arquivo": "ficcao-cientifica.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/filmes/ficcao-cientifica.m3u",
+          "entradas": 231,
+          "filmes": 231,
+          "episodios": 0,
+          "conteudos": 231,
+          "bytes": 164625,
+          "por_fonte": [
+            {
+              "id": "pluto",
+              "entradas": 148
+            },
+            {
+              "id": "ia",
+              "entradas": 83
+            }
+          ]
+        },
+        {
+          "slug": "fantasia",
+          "nome": "Fantasia",
+          "categoria": "filmes",
+          "arquivo": "fantasia.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/filmes/fantasia.m3u",
+          "entradas": 141,
+          "filmes": 141,
+          "episodios": 0,
+          "conteudos": 141,
+          "bytes": 115851,
+          "por_fonte": [
+            {
+              "id": "pluto",
+              "entradas": 128
+            },
+            {
+              "id": "ia",
+              "entradas": 12
+            },
+            {
+              "id": "wikimedia",
+              "entradas": 1
+            }
+          ]
+        },
+        {
+          "slug": "ficcao",
+          "nome": "Ficção",
+          "categoria": "filmes",
+          "arquivo": "ficcao.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/filmes/ficcao.m3u",
+          "entradas": 149,
+          "filmes": 149,
+          "episodios": 0,
+          "conteudos": 149,
+          "bytes": 85057,
+          "por_fonte": [
+            {
+              "id": "retina",
+              "entradas": 140
+            },
+            {
+              "id": "ia",
+              "entradas": 8
+            },
+            {
+              "id": "wikimedia",
+              "entradas": 1
+            }
+          ]
+        },
+        {
+          "slug": "animacao",
+          "nome": "Animação",
+          "categoria": "filmes",
+          "arquivo": "animacao.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/filmes/animacao.m3u",
+          "entradas": 192,
+          "filmes": 192,
+          "episodios": 0,
+          "conteudos": 192,
+          "bytes": 108746,
+          "por_fonte": [
+            {
+              "id": "pluto",
+              "entradas": 28
+            },
+            {
+              "id": "retina",
+              "entradas": 47
+            },
+            {
+              "id": "ia",
+              "entradas": 76
+            },
+            {
+              "id": "wikimedia",
+              "entradas": 41
+            }
+          ]
+        },
+        {
+          "slug": "anime",
+          "nome": "Anime",
+          "categoria": "filmes",
+          "arquivo": "anime.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/filmes/anime.m3u",
+          "entradas": 28,
+          "filmes": 28,
+          "episodios": 0,
+          "conteudos": 28,
+          "bytes": 24759,
+          "por_fonte": [
+            {
+              "id": "pluto",
+              "entradas": 28
+            }
+          ]
+        },
+        {
+          "slug": "crime",
+          "nome": "Crime",
+          "categoria": "filmes",
+          "arquivo": "crime.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/filmes/crime.m3u",
+          "entradas": 155,
+          "filmes": 155,
+          "episodios": 0,
+          "conteudos": 155,
+          "bytes": 125156,
+          "por_fonte": [
+            {
+              "id": "pluto",
+              "entradas": 142
+            },
+            {
+              "id": "ia",
+              "entradas": 13
+            }
+          ]
+        },
+        {
+          "slug": "faroeste",
+          "nome": "Faroeste",
+          "categoria": "filmes",
+          "arquivo": "faroeste.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/filmes/faroeste.m3u",
+          "entradas": 130,
+          "filmes": 130,
+          "episodios": 0,
+          "conteudos": 130,
+          "bytes": 99473,
+          "por_fonte": [
+            {
+              "id": "pluto",
+              "entradas": 110
+            },
+            {
+              "id": "ia",
+              "entradas": 15
+            },
+            {
+              "id": "wikimedia",
+              "entradas": 5
+            }
+          ]
+        },
+        {
+          "slug": "guerra",
+          "nome": "Guerra",
+          "categoria": "filmes",
+          "arquivo": "guerra.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/filmes/guerra.m3u",
+          "entradas": 69,
+          "filmes": 69,
+          "episodios": 0,
+          "conteudos": 69,
+          "bytes": 54200,
+          "por_fonte": [
+            {
+              "id": "ebc",
+              "entradas": 1
+            },
+            {
+              "id": "pluto",
+              "entradas": 55
+            },
+            {
+              "id": "wikimedia",
+              "entradas": 13
+            }
+          ]
+        },
+        {
+          "slug": "musical",
+          "nome": "Musical",
+          "categoria": "filmes",
+          "arquivo": "musical.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/filmes/musical.m3u",
+          "entradas": 57,
+          "filmes": 57,
+          "episodios": 0,
+          "conteudos": 57,
+          "bytes": 36447,
+          "por_fonte": [
+            {
+              "id": "ebc",
+              "entradas": 13
+            },
+            {
+              "id": "pluto",
+              "entradas": 31
+            },
+            {
+              "id": "ia",
+              "entradas": 10
+            },
+            {
+              "id": "wikimedia",
+              "entradas": 3
+            }
+          ]
+        },
+        {
+          "slug": "infantil",
+          "nome": "Infantil",
+          "categoria": "filmes",
+          "arquivo": "infantil.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/filmes/infantil.m3u",
+          "entradas": 107,
+          "filmes": 107,
+          "episodios": 0,
+          "conteudos": 107,
+          "bytes": 52444,
+          "por_fonte": [
+            {
+              "id": "ia",
+              "entradas": 67
+            },
+            {
+              "id": "wikimedia",
+              "entradas": 40
+            }
+          ]
+        },
+        {
+          "slug": "familia",
+          "nome": "Família",
+          "categoria": "filmes",
+          "arquivo": "familia.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/filmes/familia.m3u",
+          "entradas": 53,
+          "filmes": 53,
+          "episodios": 0,
+          "conteudos": 53,
+          "bytes": 38483,
+          "por_fonte": [
+            {
+              "id": "ebc",
+              "entradas": 8
+            },
+            {
+              "id": "pluto",
+              "entradas": 37
+            },
+            {
+              "id": "ia",
+              "entradas": 7
+            },
+            {
+              "id": "wikimedia",
+              "entradas": 1
+            }
+          ]
+        },
+        {
+          "slug": "religioso",
+          "nome": "Religioso",
+          "categoria": "filmes",
+          "arquivo": "religioso.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/filmes/religioso.m3u",
+          "entradas": 39,
+          "filmes": 39,
+          "episodios": 0,
+          "conteudos": 39,
+          "bytes": 31164,
+          "por_fonte": [
+            {
+              "id": "ebc",
+              "entradas": 2
+            },
+            {
+              "id": "pluto",
+              "entradas": 37
+            }
+          ]
+        },
+        {
+          "slug": "esportes",
+          "nome": "Esportes",
+          "categoria": "filmes",
+          "arquivo": "esportes.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/filmes/esportes.m3u",
+          "entradas": 5,
+          "filmes": 5,
+          "episodios": 0,
+          "conteudos": 5,
+          "bytes": 2266,
+          "por_fonte": [
+            {
+              "id": "ebc",
+              "entradas": 3
+            },
+            {
+              "id": "wikimedia",
+              "entradas": 2
+            }
+          ]
+        },
+        {
+          "slug": "noticias",
+          "nome": "Notícias",
+          "categoria": "filmes",
+          "arquivo": "noticias.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/filmes/noticias.m3u",
+          "entradas": 2,
+          "filmes": 2,
+          "episodios": 0,
+          "conteudos": 2,
+          "bytes": 903,
+          "por_fonte": [
+            {
+              "id": "ia",
+              "entradas": 2
+            }
+          ]
+        },
+        {
+          "slug": "jornalismo",
+          "nome": "Jornalismo",
+          "categoria": "filmes",
+          "arquivo": "jornalismo.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/filmes/jornalismo.m3u",
+          "entradas": 3,
+          "filmes": 3,
+          "episodios": 0,
+          "conteudos": 3,
+          "bytes": 1246,
+          "por_fonte": [
+            {
+              "id": "ebc",
+              "entradas": 3
+            }
+          ]
+        },
+        {
+          "slug": "entretenimento",
+          "nome": "Entretenimento",
+          "categoria": "filmes",
+          "arquivo": "entretenimento.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/filmes/entretenimento.m3u",
+          "entradas": 37,
+          "filmes": 37,
+          "episodios": 0,
+          "conteudos": 37,
+          "bytes": 14091,
+          "por_fonte": [
+            {
+              "id": "ebc",
+              "entradas": 36
+            },
+            {
+              "id": "ia",
+              "entradas": 1
+            }
+          ]
+        },
+        {
+          "slug": "culinaria",
+          "nome": "Culinária",
+          "categoria": "filmes",
+          "arquivo": "culinaria.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/filmes/culinaria.m3u",
+          "entradas": 2,
+          "filmes": 2,
+          "episodios": 0,
+          "conteudos": 2,
+          "bytes": 1057,
+          "por_fonte": [
+            {
+              "id": "ia",
+              "entradas": 1
+            },
+            {
+              "id": "wikimedia",
+              "entradas": 1
+            }
+          ]
+        },
+        {
+          "slug": "educativo",
+          "nome": "Educativo",
+          "categoria": "filmes",
+          "arquivo": "educativo.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/filmes/educativo.m3u",
+          "entradas": 4,
+          "filmes": 4,
+          "episodios": 0,
+          "conteudos": 4,
+          "bytes": 2261,
+          "por_fonte": [
+            {
+              "id": "ebc",
+              "entradas": 1
+            },
+            {
+              "id": "wikimedia",
+              "entradas": 3
+            }
+          ]
+        },
+        {
+          "slug": "jovem-adulto",
+          "nome": "Jovem Adulto",
+          "categoria": "filmes",
+          "arquivo": "jovem-adulto.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/filmes/jovem-adulto.m3u",
+          "entradas": 1,
+          "filmes": 1,
+          "episodios": 0,
+          "conteudos": 1,
+          "bytes": 865,
+          "por_fonte": [
+            {
+              "id": "pluto",
+              "entradas": 1
+            }
+          ]
+        },
+        {
+          "slug": "experimental",
+          "nome": "Experimental",
+          "categoria": "filmes",
+          "arquivo": "experimental.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/filmes/experimental.m3u",
+          "entradas": 30,
+          "filmes": 30,
+          "episodios": 0,
+          "conteudos": 30,
+          "bytes": 17679,
+          "por_fonte": [
+            {
+              "id": "retina",
+              "entradas": 30
+            }
+          ]
         }
       ]
     },
@@ -232,11 +921,11 @@
       "nome": "Séries",
       "arquivo": "VOD-Series.m3u",
       "caminho": "listas-prontas/vod/por-categoria/VOD-Series.m3u",
-      "entradas": 16239,
+      "entradas": 16250,
       "filmes": 0,
-      "episodios": 16239,
-      "conteudos": 431,
-      "bytes": 13580084,
+      "episodios": 16250,
+      "conteudos": 437,
+      "bytes": 13953459,
       "por_fonte": [
         {
           "id": "ebc",
@@ -249,6 +938,610 @@
         {
           "id": "retina",
           "entradas": 90
+        },
+        {
+          "id": "ia",
+          "entradas": 11
+        }
+      ],
+      "subcategorias": [
+        {
+          "slug": "acao",
+          "nome": "Ação",
+          "categoria": "series",
+          "arquivo": "acao.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/series/acao.m3u",
+          "entradas": 1117,
+          "filmes": 0,
+          "episodios": 1117,
+          "conteudos": 35,
+          "bytes": 955659,
+          "por_fonte": [
+            {
+              "id": "pluto",
+              "entradas": 1116
+            },
+            {
+              "id": "ia",
+              "entradas": 1
+            }
+          ]
+        },
+        {
+          "slug": "aventura",
+          "nome": "Aventura",
+          "categoria": "series",
+          "arquivo": "aventura.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/series/aventura.m3u",
+          "entradas": 1090,
+          "filmes": 0,
+          "episodios": 1090,
+          "conteudos": 33,
+          "bytes": 933150,
+          "por_fonte": [
+            {
+              "id": "pluto",
+              "entradas": 1090
+            }
+          ]
+        },
+        {
+          "slug": "comedia",
+          "nome": "Comédia",
+          "categoria": "series",
+          "arquivo": "comedia.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/series/comedia.m3u",
+          "entradas": 2944,
+          "filmes": 0,
+          "episodios": 2944,
+          "conteudos": 59,
+          "bytes": 2528062,
+          "por_fonte": [
+            {
+              "id": "pluto",
+              "entradas": 2943
+            },
+            {
+              "id": "ia",
+              "entradas": 1
+            }
+          ]
+        },
+        {
+          "slug": "drama",
+          "nome": "Drama",
+          "categoria": "series",
+          "arquivo": "drama.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/series/drama.m3u",
+          "entradas": 799,
+          "filmes": 0,
+          "episodios": 799,
+          "conteudos": 22,
+          "bytes": 683104,
+          "por_fonte": [
+            {
+              "id": "pluto",
+              "entradas": 799
+            }
+          ]
+        },
+        {
+          "slug": "romance",
+          "nome": "Romance",
+          "categoria": "series",
+          "arquivo": "romance.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/series/romance.m3u",
+          "entradas": 9,
+          "filmes": 0,
+          "episodios": 9,
+          "conteudos": 9,
+          "bytes": 7683,
+          "por_fonte": [
+            {
+              "id": "pluto",
+              "entradas": 9
+            }
+          ]
+        },
+        {
+          "slug": "suspense",
+          "nome": "Suspense",
+          "categoria": "series",
+          "arquivo": "suspense.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/series/suspense.m3u",
+          "entradas": 373,
+          "filmes": 0,
+          "episodios": 373,
+          "conteudos": 12,
+          "bytes": 335754,
+          "por_fonte": [
+            {
+              "id": "pluto",
+              "entradas": 371
+            },
+            {
+              "id": "ia",
+              "entradas": 2
+            }
+          ]
+        },
+        {
+          "slug": "terror",
+          "nome": "Terror",
+          "categoria": "series",
+          "arquivo": "terror.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/series/terror.m3u",
+          "entradas": 5,
+          "filmes": 0,
+          "episodios": 5,
+          "conteudos": 2,
+          "bytes": 3619,
+          "por_fonte": [
+            {
+              "id": "pluto",
+              "entradas": 4
+            },
+            {
+              "id": "ia",
+              "entradas": 1
+            }
+          ]
+        },
+        {
+          "slug": "ficcao-cientifica",
+          "nome": "Ficção Científica",
+          "categoria": "series",
+          "arquivo": "ficcao-cientifica.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/series/ficcao-cientifica.m3u",
+          "entradas": 1255,
+          "filmes": 0,
+          "episodios": 1255,
+          "conteudos": 27,
+          "bytes": 1124978,
+          "por_fonte": [
+            {
+              "id": "pluto",
+              "entradas": 1252
+            },
+            {
+              "id": "ia",
+              "entradas": 3
+            }
+          ]
+        },
+        {
+          "slug": "fantasia",
+          "nome": "Fantasia",
+          "categoria": "series",
+          "arquivo": "fantasia.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/series/fantasia.m3u",
+          "entradas": 1252,
+          "filmes": 0,
+          "episodios": 1252,
+          "conteudos": 25,
+          "bytes": 1123545,
+          "por_fonte": [
+            {
+              "id": "pluto",
+              "entradas": 1252
+            }
+          ]
+        },
+        {
+          "slug": "ficcao",
+          "nome": "Ficção",
+          "categoria": "series",
+          "arquivo": "ficcao.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/series/ficcao.m3u",
+          "entradas": 54,
+          "filmes": 0,
+          "episodios": 54,
+          "conteudos": 7,
+          "bytes": 33598,
+          "por_fonte": [
+            {
+              "id": "retina",
+              "entradas": 54
+            }
+          ]
+        },
+        {
+          "slug": "animacao",
+          "nome": "Animação",
+          "categoria": "series",
+          "arquivo": "animacao.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/series/animacao.m3u",
+          "entradas": 4359,
+          "filmes": 0,
+          "episodios": 4359,
+          "conteudos": 90,
+          "bytes": 3858814,
+          "por_fonte": [
+            {
+              "id": "pluto",
+              "entradas": 4350
+            },
+            {
+              "id": "retina",
+              "entradas": 9
+            }
+          ]
+        },
+        {
+          "slug": "anime",
+          "nome": "Anime",
+          "categoria": "series",
+          "arquivo": "anime.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/series/anime.m3u",
+          "entradas": 4350,
+          "filmes": 0,
+          "episodios": 4350,
+          "conteudos": 88,
+          "bytes": 3852716,
+          "por_fonte": [
+            {
+              "id": "pluto",
+              "entradas": 4350
+            }
+          ]
+        },
+        {
+          "slug": "crime",
+          "nome": "Crime",
+          "categoria": "series",
+          "arquivo": "crime.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/series/crime.m3u",
+          "entradas": 520,
+          "filmes": 0,
+          "episodios": 520,
+          "conteudos": 13,
+          "bytes": 465760,
+          "por_fonte": [
+            {
+              "id": "pluto",
+              "entradas": 520
+            }
+          ]
+        },
+        {
+          "slug": "faroeste",
+          "nome": "Faroeste",
+          "categoria": "series",
+          "arquivo": "faroeste.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/series/faroeste.m3u",
+          "entradas": 101,
+          "filmes": 0,
+          "episodios": 101,
+          "conteudos": 6,
+          "bytes": 82785,
+          "por_fonte": [
+            {
+              "id": "pluto",
+              "entradas": 101
+            }
+          ]
+        },
+        {
+          "slug": "guerra",
+          "nome": "Guerra",
+          "categoria": "series",
+          "arquivo": "guerra.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/series/guerra.m3u",
+          "entradas": 25,
+          "filmes": 0,
+          "episodios": 25,
+          "conteudos": 2,
+          "bytes": 21088,
+          "por_fonte": [
+            {
+              "id": "pluto",
+              "entradas": 25
+            }
+          ]
+        },
+        {
+          "slug": "musical",
+          "nome": "Musical",
+          "categoria": "series",
+          "arquivo": "musical.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/series/musical.m3u",
+          "entradas": 185,
+          "filmes": 0,
+          "episodios": 185,
+          "conteudos": 12,
+          "bytes": 87443,
+          "por_fonte": [
+            {
+              "id": "ebc",
+              "entradas": 160
+            },
+            {
+              "id": "pluto",
+              "entradas": 23
+            },
+            {
+              "id": "ia",
+              "entradas": 2
+            }
+          ]
+        },
+        {
+          "slug": "familia",
+          "nome": "Família",
+          "categoria": "series",
+          "arquivo": "familia.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/series/familia.m3u",
+          "entradas": 2,
+          "filmes": 0,
+          "episodios": 2,
+          "conteudos": 2,
+          "bytes": 1403,
+          "por_fonte": [
+            {
+              "id": "pluto",
+              "entradas": 1
+            },
+            {
+              "id": "ia",
+              "entradas": 1
+            }
+          ]
+        },
+        {
+          "slug": "religioso",
+          "nome": "Religioso",
+          "categoria": "series",
+          "arquivo": "religioso.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/series/religioso.m3u",
+          "entradas": 23,
+          "filmes": 0,
+          "episodios": 23,
+          "conteudos": 10,
+          "bytes": 18873,
+          "por_fonte": [
+            {
+              "id": "pluto",
+              "entradas": 23
+            }
+          ]
+        },
+        {
+          "slug": "esportes",
+          "nome": "Esportes",
+          "categoria": "series",
+          "arquivo": "esportes.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/series/esportes.m3u",
+          "entradas": 386,
+          "filmes": 0,
+          "episodios": 386,
+          "conteudos": 6,
+          "bytes": 338240,
+          "por_fonte": [
+            {
+              "id": "pluto",
+              "entradas": 386
+            }
+          ]
+        },
+        {
+          "slug": "noticias",
+          "nome": "Notícias",
+          "categoria": "series",
+          "arquivo": "noticias.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/series/noticias.m3u",
+          "entradas": 407,
+          "filmes": 0,
+          "episodios": 407,
+          "conteudos": 11,
+          "bytes": 352160,
+          "por_fonte": [
+            {
+              "id": "pluto",
+              "entradas": 407
+            }
+          ]
+        },
+        {
+          "slug": "jornalismo",
+          "nome": "Jornalismo",
+          "categoria": "series",
+          "arquivo": "jornalismo.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/series/jornalismo.m3u",
+          "entradas": 13,
+          "filmes": 0,
+          "episodios": 13,
+          "conteudos": 2,
+          "bytes": 5994,
+          "por_fonte": [
+            {
+              "id": "ebc",
+              "entradas": 13
+            }
+          ]
+        },
+        {
+          "slug": "reality",
+          "nome": "Reality",
+          "categoria": "series",
+          "arquivo": "reality.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/series/reality.m3u",
+          "entradas": 1943,
+          "filmes": 0,
+          "episodios": 1943,
+          "conteudos": 53,
+          "bytes": 1625972,
+          "por_fonte": [
+            {
+              "id": "pluto",
+              "entradas": 1943
+            }
+          ]
+        },
+        {
+          "slug": "variedades",
+          "nome": "Variedades",
+          "categoria": "series",
+          "arquivo": "variedades.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/series/variedades.m3u",
+          "entradas": 79,
+          "filmes": 0,
+          "episodios": 79,
+          "conteudos": 10,
+          "bytes": 65657,
+          "por_fonte": [
+            {
+              "id": "pluto",
+              "entradas": 78
+            },
+            {
+              "id": "ia",
+              "entradas": 1
+            }
+          ]
+        },
+        {
+          "slug": "entretenimento",
+          "nome": "Entretenimento",
+          "categoria": "series",
+          "arquivo": "entretenimento.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/series/entretenimento.m3u",
+          "entradas": 25,
+          "filmes": 0,
+          "episodios": 25,
+          "conteudos": 4,
+          "bytes": 10379,
+          "por_fonte": [
+            {
+              "id": "ebc",
+              "entradas": 25
+            }
+          ]
+        },
+        {
+          "slug": "talk-show",
+          "nome": "Talk Show",
+          "categoria": "series",
+          "arquivo": "talk-show.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/series/talk-show.m3u",
+          "entradas": 259,
+          "filmes": 0,
+          "episodios": 259,
+          "conteudos": 11,
+          "bytes": 219115,
+          "por_fonte": [
+            {
+              "id": "pluto",
+              "entradas": 259
+            }
+          ]
+        },
+        {
+          "slug": "game-show",
+          "nome": "Game Show",
+          "categoria": "series",
+          "arquivo": "game-show.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/series/game-show.m3u",
+          "entradas": 505,
+          "filmes": 0,
+          "episodios": 505,
+          "conteudos": 6,
+          "bytes": 427930,
+          "por_fonte": [
+            {
+              "id": "pluto",
+              "entradas": 505
+            }
+          ]
+        },
+        {
+          "slug": "culinaria",
+          "nome": "Culinária",
+          "categoria": "series",
+          "arquivo": "culinaria.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/series/culinaria.m3u",
+          "entradas": 412,
+          "filmes": 0,
+          "episodios": 412,
+          "conteudos": 17,
+          "bytes": 345970,
+          "por_fonte": [
+            {
+              "id": "pluto",
+              "entradas": 412
+            }
+          ]
+        },
+        {
+          "slug": "educativo",
+          "nome": "Educativo",
+          "categoria": "series",
+          "arquivo": "educativo.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/series/educativo.m3u",
+          "entradas": 443,
+          "filmes": 0,
+          "episodios": 443,
+          "conteudos": 6,
+          "bytes": 379059,
+          "por_fonte": [
+            {
+              "id": "pluto",
+              "entradas": 443
+            }
+          ]
+        },
+        {
+          "slug": "estilo-de-vida",
+          "nome": "Estilo de Vida",
+          "categoria": "series",
+          "arquivo": "estilo-de-vida.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/series/estilo-de-vida.m3u",
+          "entradas": 107,
+          "filmes": 0,
+          "episodios": 107,
+          "conteudos": 10,
+          "bytes": 88592,
+          "por_fonte": [
+            {
+              "id": "pluto",
+              "entradas": 107
+            }
+          ]
+        },
+        {
+          "slug": "jovem-adulto",
+          "nome": "Jovem Adulto",
+          "categoria": "series",
+          "arquivo": "jovem-adulto.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/series/jovem-adulto.m3u",
+          "entradas": 177,
+          "filmes": 0,
+          "episodios": 177,
+          "conteudos": 4,
+          "bytes": 152113,
+          "por_fonte": [
+            {
+              "id": "pluto",
+              "entradas": 177
+            }
+          ]
+        },
+        {
+          "slug": "experimental",
+          "nome": "Experimental",
+          "categoria": "series",
+          "arquivo": "experimental.m3u",
+          "caminho": "listas-prontas/vod/por-categoria/series/experimental.m3u",
+          "entradas": 36,
+          "filmes": 0,
+          "episodios": 36,
+          "conteudos": 2,
+          "bytes": 22298,
+          "por_fonte": [
+            {
+              "id": "retina",
+              "entradas": 36
+            }
+          ]
         }
       ]
     },
@@ -257,15 +1550,15 @@
       "nome": "Documentários",
       "arquivo": "VOD-Documentarios.m3u",
       "caminho": "listas-prontas/vod/por-categoria/VOD-Documentarios.m3u",
-      "entradas": 2922,
-      "filmes": 397,
-      "episodios": 2525,
-      "conteudos": 609,
-      "bytes": 2139246,
+      "entradas": 3289,
+      "filmes": 757,
+      "episodios": 2532,
+      "conteudos": 971,
+      "bytes": 2358778,
       "por_fonte": [
         {
           "id": "ebc",
-          "entradas": 582
+          "entradas": 589
         },
         {
           "id": "pluto",
@@ -274,6 +1567,18 @@
         {
           "id": "retina",
           "entradas": 308
+        },
+        {
+          "id": "ia",
+          "entradas": 179
+        },
+        {
+          "id": "wikimedia",
+          "entradas": 62
+        },
+        {
+          "id": "nasa",
+          "entradas": 119
         }
       ]
     },
@@ -282,15 +1587,15 @@
       "nome": "Infantil",
       "arquivo": "VOD-Infantil.m3u",
       "caminho": "listas-prontas/vod/por-categoria/VOD-Infantil.m3u",
-      "entradas": 8680,
+      "entradas": 8682,
       "filmes": 201,
-      "episodios": 8479,
+      "episodios": 8481,
       "conteudos": 444,
-      "bytes": 7140380,
+      "bytes": 7412982,
       "por_fonte": [
         {
           "id": "ebc",
-          "entradas": 650
+          "entradas": 652
         },
         {
           "id": "pluto",
@@ -307,7 +1612,7 @@
       "filmes": 0,
       "episodios": 1442,
       "conteudos": 16,
-      "bytes": 1226867,
+      "bytes": 1240425,
       "por_fonte": [
         {
           "id": "ebc",
@@ -321,67 +1626,64 @@
     }
   ],
   "verificacao_streams": {
-    "verificacao_habilitada": true,
+    "verificacao_habilitada": false,
     "por_fonte": {
       "ebc": {
-        "verificacao_habilitada": true,
+        "verificacao_habilitada": false,
         "urls_unicas": 1518,
-        "urls_testadas": 1372,
-        "urls_ok": 1362,
-        "urls_indisponiveis_404": 10,
-        "urls_sem_resposta_ou_geo": 146,
-        "pais_egresso": "US",
-        "streams_geo_nao_testados": 146,
-        "entradas_removidas_indisponiveis": 10,
+        "entradas_removidas_indisponiveis": 0,
         "entradas_removidas_stream_repetido": 6,
-        "entradas_removidas_duplicadas": 0,
-        "tempo_segundos": 176.0
+        "entradas_removidas_duplicadas": 1,
+        "tempo_segundos": 1.2
       },
       "pluto": {
-        "verificacao_habilitada": true,
+        "verificacao_habilitada": false,
         "urls_unicas": 29396,
-        "urls_testadas": 80,
-        "urls_ok": 80,
-        "urls_indisponiveis_404": 0,
-        "urls_sem_resposta_ou_geo": 29316,
-        "modo": "amostra de 80",
+        "entradas_removidas_indisponiveis": 0,
+        "entradas_removidas_stream_repetido": 0,
+        "entradas_removidas_duplicadas": 0,
+        "tempo_segundos": 9.0
+      },
+      "retina": {
+        "verificacao_habilitada": false,
+        "urls_unicas": 568,
         "entradas_removidas_indisponiveis": 0,
         "entradas_removidas_stream_repetido": 0,
         "entradas_removidas_duplicadas": 0,
         "tempo_segundos": 6.6
       },
-      "retina": {
-        "verificacao_habilitada": true,
-        "urls_unicas": 568,
-        "urls_testadas": 568,
-        "urls_ok": 415,
-        "urls_indisponiveis_404": 0,
-        "urls_sem_resposta_ou_geo": 153,
-        "entradas_removidas_indisponiveis": 0,
-        "entradas_removidas_stream_repetido": 0,
-        "entradas_removidas_duplicadas": 0,
-        "tempo_segundos": 344.4
-      },
       "ia": {
-        "verificacao_habilitada": true,
-        "urls_unicas": 14,
-        "urls_testadas": 14,
-        "urls_ok": 14,
-        "urls_indisponiveis_404": 0,
-        "urls_sem_resposta_ou_geo": 0,
+        "verificacao_habilitada": false,
+        "urls_unicas": 486,
         "entradas_removidas_indisponiveis": 0,
         "entradas_removidas_stream_repetido": 0,
         "entradas_removidas_duplicadas": 0,
-        "tempo_segundos": 6.0
+        "tempo_segundos": 3.6
+      },
+      "wikimedia": {
+        "verificacao_habilitada": false,
+        "urls_unicas": 256,
+        "entradas_removidas_indisponiveis": 0,
+        "entradas_removidas_stream_repetido": 0,
+        "entradas_removidas_duplicadas": 0,
+        "tempo_segundos": 39.7
+      },
+      "nasa": {
+        "verificacao_habilitada": false,
+        "urls_unicas": 119,
+        "entradas_removidas_indisponiveis": 0,
+        "entradas_removidas_stream_repetido": 0,
+        "entradas_removidas_duplicadas": 0,
+        "tempo_segundos": 0.3
       }
     },
-    "urls_unicas": 31496,
-    "urls_testadas": 2034,
-    "urls_ok": 1871,
-    "urls_indisponiveis_404": 10,
-    "urls_sem_resposta_ou_geo": 29615,
-    "entradas_removidas_indisponiveis": 10,
+    "urls_unicas": 32343,
+    "urls_testadas": 0,
+    "urls_ok": 0,
+    "urls_indisponiveis_404": 0,
+    "urls_sem_resposta_ou_geo": 0,
+    "entradas_removidas_indisponiveis": 0,
     "entradas_removidas_stream_repetido": 6,
-    "entradas_removidas_duplicadas": 0
+    "entradas_removidas_duplicadas": 1
   }
 }

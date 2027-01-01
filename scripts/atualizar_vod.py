@@ -11,9 +11,16 @@ Fontes:
 - Retina Latina: cinema público latino-americano (retinalatina.org), catálogo
   ativo com streams MP4 diretos (storage.cdnmedia.tv); obras em espanhol (e
   eventuais versões em português/inglês).
-- Internet Archive: curadoria restrita de filmes abertos da Blender Foundation /
-  Blender Studio com licença Creative Commons explícita nos metadados
-  (CC BY / CC BY-ND), baixados dos arquivos oficiais do archive.org.
+- Internet Archive: filmes abertos da Blender Foundation/Blender Studio e uma
+  curadoria de acervos de domínio público / Creative Commons (Prelinger,
+  FedFlix/usgovfilms, feature_films, silent_films, classic_cartoons,
+  animationandcartoons, classic_tv e ficção científica/terror), sempre com
+  licença explícita PD/CC0/CC BY (sem NC) nos metadados.
+- Wikimedia Commons: filmes, curtas, animações e documentários livres
+  (domínio público / CC0 / CC BY / CC BY-SA / CC BY-ND), com URLs diretas
+  upload.wikimedia.org (preferencialmente WebM/OGV/MP4).
+- NASA Image and Video Library: vídeos e documentários oficiais da NASA
+  (domínio público dos EUA), com arquivos MP4 diretos de images-assets.nasa.gov.
 
 O que entra:
 - Filmes e especiais (não documentais)
@@ -42,6 +49,7 @@ from __future__ import annotations
 
 import argparse
 import concurrent.futures
+import hashlib
 import html as html_lib
 import json
 import random
@@ -53,7 +61,7 @@ from collections import Counter, defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.error import HTTPError, URLError
-from urllib.parse import parse_qsl, quote, urlencode, urljoin, urlsplit, urlunsplit
+from urllib.parse import parse_qsl, quote, unquote, urlencode, urljoin, urlsplit, urlunsplit
 from urllib.request import Request, urlopen
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -80,7 +88,7 @@ RETINA_UA_DIRECTIVA = "#EXTVLCOPT:http-user-agent=" + UA_BROWSER
 # ---------------------------------------------------------------------------
 # Metadados das fontes e categorias
 # ---------------------------------------------------------------------------
-FONTES_ORDEM = ["ebc", "pluto", "retina", "ia"]
+FONTES_ORDEM = ["ebc", "pluto", "retina", "ia", "wikimedia", "nasa"]
 FONTES = {
     "ebc": {
         "id": "ebc",
@@ -132,18 +140,52 @@ FONTES = {
     },
     "ia": {
         "id": "ia",
-        "nome": "Internet Archive (Blender Open Movies)",
+        "nome": "Internet Archive (Domínio Público e CC)",
         "fonte": "Internet Archive",
         "url": "https://archive.org/",
         "arquivo": "Internet-Archive-VOD.m3u",
         "arquivo_base": "Internet-Archive",
-        "idiomas": "Inglês (maioria sem diálogos)",
+        "idiomas": "Inglês (principal), português, espanhol e outros",
         "pais": "Internacional",
-        "licenca": "Creative Commons (CC BY / CC BY-ND) — curadoria Blender Foundation/Studio",
+        "licenca": "Domínio público / CC0 / Creative Commons (CC BY, BY-SA, BY-ND) — curadoria",
         "descricao": (
-            "Curadoria restrita de filmes abertos oficiais da Blender Foundation/Studio "
-            "no Internet Archive, com licença Creative Commons explícita (CC BY/CC BY-ND) "
-            "e arquivos MP4 diretos."
+            "Filmes abertos da Blender Foundation/Studio e curadoria de acervos públicos "
+            "no Internet Archive (Prelinger, FedFlix/usgovfilms, feature_films, silent_films, "
+            "classic_cartoons, animationandcartoons, classic_tv e ficção científica/terror), "
+            "com licença PD/CC0/CC BY explícita nos metadados e arquivos MP4 diretos."
+        ),
+        "categorias_proprias": False,
+    },
+    "wikimedia": {
+        "id": "wikimedia",
+        "nome": "Wikimedia Commons",
+        "fonte": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/",
+        "arquivo": "Wikimedia-Commons-VOD.m3u",
+        "arquivo_base": "Wikimedia-Commons",
+        "idiomas": "Vários (inglês, espanhol, português e outros; inclui obras mudas)",
+        "pais": "Internacional",
+        "licenca": "Domínio público / CC0 / Creative Commons (CC BY, BY-SA, BY-ND)",
+        "descricao": (
+            "Filmes, curtas, animações clássicas e documentários livres do Wikimedia Commons "
+            "(domínio público e Creative Commons), com URLs diretas e estáveis do acervo "
+            "upload.wikimedia.org e diretiva de User-Agent."
+        ),
+        "categorias_proprias": False,
+    },
+    "nasa": {
+        "id": "nasa",
+        "nome": "NASA Image and Video Library",
+        "fonte": "NASA",
+        "url": "https://images.nasa.gov/",
+        "arquivo": "NASA-VOD.m3u",
+        "arquivo_base": "NASA",
+        "idiomas": "Inglês",
+        "pais": "US",
+        "licenca": "Domínio público (NASA / governo dos EUA)",
+        "descricao": (
+            "Vídeos e documentários espaciais e científicos oficiais da NASA Image and Video "
+            "Library, com arquivos MP4 diretos de images-assets.nasa.gov."
         ),
         "categorias_proprias": False,
     },
@@ -169,6 +211,45 @@ GRUPOS = {
     ("infantil", "series"): "Séries Infantis",
     ("novelas", "series"): "Novelas",
 }
+
+# Subcategorias de gênero (criadas dentro de Filmes e Séries).
+GENEROS = [
+    ("acao", "Ação"),
+    ("aventura", "Aventura"),
+    ("comedia", "Comédia"),
+    ("drama", "Drama"),
+    ("romance", "Romance"),
+    ("suspense", "Suspense"),
+    ("terror", "Terror"),
+    ("ficcao-cientifica", "Ficção Científica"),
+    ("fantasia", "Fantasia"),
+    ("ficcao", "Ficção"),
+    ("animacao", "Animação"),
+    ("anime", "Anime"),
+    ("crime", "Crime"),
+    ("faroeste", "Faroeste"),
+    ("guerra", "Guerra"),
+    ("musical", "Musical"),
+    ("infantil", "Infantil"),
+    ("familia", "Família"),
+    ("religioso", "Religioso"),
+    ("esportes", "Esportes"),
+    ("noticias", "Notícias"),
+    ("jornalismo", "Jornalismo"),
+    ("reality", "Reality"),
+    ("variedades", "Variedades"),
+    ("entretenimento", "Entretenimento"),
+    ("talk-show", "Talk Show"),
+    ("game-show", "Game Show"),
+    ("culinaria", "Culinária"),
+    ("educativo", "Educativo"),
+    ("estilo-de-vida", "Estilo de Vida"),
+    ("jovem-adulto", "Jovem Adulto"),
+    ("experimental", "Experimental"),
+]
+GENERO_NOME = dict(GENEROS)
+GENERO_ORDEM = {slug: i for i, (slug, _nome) in enumerate(GENEROS)}
+CATEGORIAS_COM_SUBCATEGORIAS = ("filmes", "series")
 
 RE_EPISODIO_GENERICO = re.compile(
     r"^(?:epis[oó]dio|ep\.?|cap[ií]tulo|cap\.?|epis[oó]dio\s+\d+|temporada\s+\d+\s*epis[oó]dio\s+\d+)\s*\d*\s*$",
@@ -245,6 +326,245 @@ def strip_accents(texto: str) -> str:
 
 def base_conteudo(e: dict) -> str:
     return RE_SUFIXO_EP.sub("", e["tvg_id"])
+
+
+# ---------------------------------------------------------------------------
+# Gêneros (metadados das fontes -> subcategorias PT-BR)
+# ---------------------------------------------------------------------------
+GENERO_MAPA = {
+    # Inglês (Pluto TV etc.)
+    "action adventure": ["acao", "aventura"],
+    "action": ["acao"],
+    "adventure": ["aventura"],
+    "comedy": ["comedia"],
+    "drama": ["drama"],
+    "romance": ["romance"],
+    "thriller": ["suspense"],
+    "mystery": ["suspense"],
+    "horror": ["terror"],
+    "sci fi fantasy": ["ficcao-cientifica", "fantasia"],
+    "sci fi": ["ficcao-cientifica"],
+    "science fiction": ["ficcao-cientifica"],
+    "fantasy": ["fantasia"],
+    "fiction": ["ficcao"],
+    "animation": ["animacao"],
+    "anime": ["anime", "animacao"],
+    "crime": ["crime"],
+    "western": ["faroeste"],
+    "war": ["guerra"],
+    "music": ["musical"],
+    "musical": ["musical"],
+    "children family": ["infantil", "familia"],
+    "children": ["infantil"],
+    "kids": ["infantil"],
+    "family": ["familia"],
+    "faith spirituality": ["religioso"],
+    "faith": ["religioso"],
+    "religion": ["religioso"],
+    "sports": ["esportes"],
+    "sport": ["esportes"],
+    "news information": ["noticias"],
+    "news": ["noticias"],
+    "reality": ["reality"],
+    "variety show": ["variedades"],
+    "variety": ["variedades"],
+    "entertainment": ["entretenimento"],
+    "talk show": ["talk-show"],
+    "game show": ["game-show"],
+    "food cooking": ["culinaria"],
+    "cooking": ["culinaria"],
+    "instructional educational": ["educativo"],
+    "educational": ["educativo"],
+    "home lifestyle": ["estilo-de-vida"],
+    "lifestyle": ["estilo-de-vida"],
+    "young adult": ["jovem-adulto"],
+    "experimental": ["experimental"],
+    # Português
+    "acao": ["acao"],
+    "aventura": ["aventura"],
+    "comedia": ["comedia"],
+    "drama": ["drama"],
+    "romance": ["romance"],
+    "suspense": ["suspense"],
+    "terror": ["terror"],
+    "horror": ["terror"],
+    "ficcao cientifica": ["ficcao-cientifica"],
+    "ficcao": ["ficcao"],
+    "fantasia": ["fantasia"],
+    "animacao": ["animacao"],
+    "anime": ["anime", "animacao"],
+    "crime": ["crime"],
+    "policial": ["crime"],
+    "faroeste": ["faroeste"],
+    "bang bang": ["faroeste"],
+    "guerra": ["guerra"],
+    "musical": ["musical"],
+    "musica": ["musical"],
+    "infantil": ["infantil"],
+    "familia": ["familia"],
+    "religioso": ["religioso"],
+    "esportes": ["esportes"],
+    "esporte": ["esportes"],
+    "noticias": ["noticias"],
+    "jornalismo": ["jornalismo"],
+    "reality": ["reality"],
+    "variedades": ["variedades"],
+    "entretenimento": ["entretenimento"],
+    "talk show": ["talk-show"],
+    "game show": ["game-show"],
+    "culinaria": ["culinaria"],
+    "educativo": ["educativo"],
+    "estilo de vida": ["estilo-de-vida"],
+    "jovem adulto": ["jovem-adulto"],
+    "experimental": ["experimental"],
+    # Espanhol (Retina Latina e afins)
+    "ficcion": ["ficcao"],
+    "animacion": ["animacao"],
+    "misterio": ["suspense"],
+    "suspenso": ["suspense"],
+    "ciencia ficcion": ["ficcao-cientifica"],
+    "belico": ["guerra"],
+    "policiaca": ["crime"],
+    "policiaco": ["crime"],
+    "deporte": ["esportes"],
+    "deportes": ["esportes"],
+    "noticiero": ["noticias"],
+}
+
+# Palavras-chave usadas apenas quando a fonte não traz gênero específico
+# (ex.: EBC com nm_genero "Entretenimento" ou vazio).
+GENERO_PALAVRAS = [
+    ("ficcao-cientifica", re.compile(r"\b(ficcao cientifica|nave espacial|espacia[lr]|alienigena|rob[oô]|inteligencia artificial|futurista)\b")),
+    ("terror", re.compile(r"\b(terror|horror|assombrad[oa]|zumbi|demonio|sobrenatural)\b")),
+    ("suspense", re.compile(r"\b(suspense|misterio|investigac[aã]o|detetive|serial killer|sequestrad[oa]|assassino)\b")),
+    ("romance", re.compile(r"\b(romance|romantico|apaixonad[oa]s?|se apaixona|historia de amor|casal)\b")),
+    ("comedia", re.compile(r"\b(comedia|humor|engracad[oa]|divertid[oa]|situacao comica)\b")),
+    ("acao", re.compile(r"\b(acao|policial|vinganca|assalto|sequestro|resgate|explosao|perseguic[aã]o|artes marciais|heroi|heroina|combate)\b")),
+    ("faroeste", re.compile(r"\b(faroeste|velho oeste|cangaco|cangaceir[oa])\b")),
+    ("guerra", re.compile(r"\b(guerra|batalha|soldado|militar|exercito|conflito armado)\b")),
+    ("aventura", re.compile(r"\b(aventura|jornada|expedic[aã]o|explorac[aã]o|tesouro)\b")),
+    ("musical", re.compile(r"\b(musical|show|concerto|orquestra|samba|bossa nova|rock|mpb|forro|sertanejo|festival de musica|bailar)\b")),
+    ("esportes", re.compile(r"\b(futebol|esporte|esportiv[oa]|olimpiada|olimpic[oa]|campeonato|atletismo|boxe|surfe|skate)\b")),
+    ("religioso", re.compile(r"\b(religios[oa]|espiritual|igreja|deus|fe|crista[oa]|evangelic[oa])\b")),
+    ("educativo", re.compile(r"\b(educativ[oa]|documentario|aprendizagem|escola|professor|aula)\b")),
+    ("familia", re.compile(r"\b(familia|infantil|criancas?|filhos?)\b")),
+]
+
+
+def _normalizar_chave_genero(texto) -> str:
+    s = strip_accents(normalizar_espacos(texto)).lower()
+    return re.sub(r"[^a-z0-9]+", " ", s).strip()
+
+
+def generos_de_texto(texto) -> list[str]:
+    chave = _normalizar_chave_genero(texto)
+    if not chave:
+        return []
+    if chave in GENERO_MAPA:
+        return list(GENERO_MAPA[chave])
+    saida: list[str] = []
+    for termo, slugs in GENERO_MAPA.items():
+        if len(termo) >= 4 and re.search(r"(?<![a-z0-9])" + re.escape(termo) + r"(?![a-z0-9])", chave):
+            saida.extend(slugs)
+    return sorted(set(saida), key=lambda g: GENERO_ORDEM.get(g, 999))
+
+
+def normalizar_generos(valores) -> list[str]:
+    saida: set[str] = set()
+    for valor in valores or []:
+        for slug in generos_de_texto(valor):
+            if slug in GENERO_ORDEM:
+                saida.add(slug)
+    return sorted(saida, key=lambda g: GENERO_ORDEM[g])
+
+
+def generos_por_palavras(texto) -> list[str]:
+    base = strip_accents(normalizar_espacos(texto)).lower()
+    if not base:
+        return []
+    saida: list[str] = []
+    for slug, rx in GENERO_PALAVRAS:
+        if rx.search(base):
+            saida.append(slug)
+    return sorted(set(saida), key=lambda g: GENERO_ORDEM[g])
+
+
+def ebc_generos(conteudo: dict) -> list[str]:
+    genero = _normalizar_chave_genero(conteudo.get("nm_genero"))
+    diretos = {
+        "acao": ["acao"],
+        "animacao": ["animacao"],
+        "infantil": ["infantil"],
+        "musical": ["musical"],
+        "esportes": ["esportes"],
+        "jornalismo": ["jornalismo"],
+        "entretenimento": ["entretenimento"],
+    }.get(genero, [])
+    if diretos and diretos != ["entretenimento"]:
+        return normalizar_generos(diretos)
+    texto = " ".join(
+        str(x or "")
+        for x in (
+            conteudo.get("nm_conteudo"),
+            conteudo.get("ds_sinopse"),
+            conteudo.get("ds_sinopse_reduzida"),
+            conteudo.get("descritores"),
+        )
+    )
+    inferidos = generos_por_palavras(texto)
+    if inferidos:
+        return normalizar_generos(inferidos)
+    return normalizar_generos(diretos)
+
+
+def pluto_generos(item: dict, categorias: set[str]) -> list[str]:
+    valores: list[str] = []
+    if item.get("genre"):
+        valores.append(str(item["genre"]))
+    mapa_cats = {
+        "cine suspense": ["suspense"],
+        "cine romance": ["romance"],
+        "cine comedia": ["comedia"],
+        "cine acao": ["acao"],
+        "cine drama": ["drama"],
+        "cine familia": ["familia"],
+        "cine crime": ["crime"],
+        "cine terror": ["terror"],
+        "cine terror trash": ["terror"],
+        "classicos do terror": ["terror"],
+        "cine bang bang": ["faroeste"],
+        "ficcao cientifica": ["ficcao-cientifica"],
+        "cine comedia romantica": ["comedia", "romance"],
+        "dramas de guerra": ["drama", "guerra"],
+        "anime": ["anime", "animacao"],
+        "cine anime": ["anime", "animacao"],
+        "saga naruto shippuden": ["anime", "animacao"],
+        "saga boruto naruto next generations": ["anime", "animacao"],
+        "desenhos": ["animacao", "infantil"],
+        "cineminha": ["infantil", "animacao"],
+        "turma da monica": ["infantil", "animacao"],
+        "nick jr club": ["infantil", "animacao"],
+        "junior": ["infantil"],
+        "infantil": ["infantil"],
+        "esportes": ["esportes"],
+        "musica sertaneja": ["musical"],
+        "investigacao": ["crime", "suspense"],
+        "serial killers": ["crime", "suspense"],
+        "vida real": ["reality"],
+        "adrenalina pura tv": ["acao"],
+        "estrelas de acao": ["acao"],
+        "filmes aventura": ["aventura"],
+    }
+    for cat in categorias:
+        chave = _normalizar_chave_genero(cat)
+        slugs = mapa_cats.get(chave)
+        if slugs:
+            valores.extend(slugs)
+    return normalizar_generos(valores)
+
+
+def retina_generos(info: dict) -> list[str]:
+    return normalizar_generos(info.get("generos") or [])
 
 
 # ---------------------------------------------------------------------------
@@ -369,6 +689,7 @@ def ebc_montar_entradas(conteudos: list[dict], episodios_por_conteudo: dict[int,
             continue
         slug, media = classe
         grupo = GRUPOS[(slug, media)]
+        generos = ebc_generos(conteudo)
         titulo = normalizar_espacos(conteudo.get("nm_conteudo") or conteudo.get("nm_conteudo_curto") or f"Conteúdo {cid}")
         eps = episodios_por_conteudo.get(cid) or []
         ordenados = sorted(eps, key=lambda e: (int(e.get("id_episodio") or 0),))
@@ -423,6 +744,7 @@ def ebc_montar_entradas(conteudos: list[dict], episodios_por_conteudo: dict[int,
                 "slug": slug,
                 "media": media,
                 "group": grupo,
+                "generos": list(generos),
                 "season": season,
                 "episode": episode,
                 "display": display,
@@ -813,7 +1135,7 @@ def pluto_montar_entradas(pages: list[dict], seasons_por_serie: dict[str, dict])
 
     def montar_base(item: dict, *, tvg_id: str, display: str, slug: str, media: str,
                     season: int, episode: int, titulo: str, url: str, logo: str,
-                    duracao: int, ep_titulo: str = "") -> dict:
+                    duracao: int, ep_titulo: str = "", generos: list[str] | None = None) -> dict:
         grupo = GRUPOS.get((slug, media), GRUPOS[(("filmes" if media == "movie" else "series"), media)])
         return {
             "source_id": "pluto",
@@ -823,6 +1145,7 @@ def pluto_montar_entradas(pages: list[dict], seasons_por_serie: dict[str, dict])
             "slug": slug,
             "media": media,
             "group": grupo,
+            "generos": list(generos or []),
             "season": season,
             "episode": episode,
             "display": sanitize_name(display)[:300].strip(),
@@ -843,6 +1166,7 @@ def pluto_montar_entradas(pages: list[dict], seasons_por_serie: dict[str, dict])
         tipo = item.get("type")
         cats = cats_por_item.get(iid) or set()
         slug_base = pluto_classificar(item, cats)
+        generos = pluto_generos(item, cats)
         titulo = normalizar_espacos(item.get("name") or f"Pluto {iid}")
         logo = pluto_logo(item)
 
@@ -860,6 +1184,7 @@ def pluto_montar_entradas(pages: list[dict], seasons_por_serie: dict[str, dict])
             entradas.append(montar_base(
                 item, tvg_id=f"pluto-vod-{iid}", display=display, slug=slug, media="movie",
                 season=0, episode=0, titulo=titulo, url=url, logo=logo, duracao=duracao,
+                generos=generos,
             ))
             continue
 
@@ -914,7 +1239,7 @@ def pluto_montar_entradas(pages: list[dict], seasons_por_serie: dict[str, dict])
                     tvg_id=f"pluto-vod-{iid}-s{season_num:02d}e{episode_num:02d}",
                     display=display, slug=slug, media="series",
                     season=season_num, episode=episode_num, titulo=titulo, url=url,
-                    logo=ep_logo, duracao=duracao, ep_titulo=ep_titulo,
+                    logo=ep_logo, duracao=duracao, ep_titulo=ep_titulo, generos=generos,
                 ))
     return entradas
 
@@ -980,7 +1305,12 @@ def coletar_fonte_pluto(args, pais_global: str, amostra: int) -> tuple[list[dict
 def verificar_url_generico(url: str, source_id: str, timeout: int = 20) -> tuple[str, int]:
     codigo = 0
     headers = dict(STREAM_HEADERS)
-    eh_mp4 = source_id in ("retina", "ia") or ".mp4" in url.lower()
+    eh_mp4 = (
+        source_id in ("retina", "ia", "wikimedia", "nasa")
+        or ".mp4" in url.lower()
+        or ".webm" in url.lower()
+        or ".ogv" in url.lower()
+    )
     if eh_mp4:
         headers["Range"] = "bytes=0-1023"
     for tentativa in range(2):
@@ -1012,6 +1342,43 @@ def verificar_url_generico(url: str, source_id: str, timeout: int = 20) -> tuple
                 continue
             return "unknown", 0
     return "unknown", codigo
+
+
+def verificar_lote_amostra(entradas: list[dict], source_id: str, workers: int,
+                         max_testes: int = 60, timeout: int = 12) -> tuple[dict[str, str], dict]:
+    """Verifica uma amostra determinística de URLs (limita o tempo em catálogos grandes)."""
+    urls = sorted({e["url"] for e in entradas})
+    if not urls:
+        return {}, {"urls_unicas": 0, "urls_testadas": 0}
+    if len(urls) > max_testes:
+        passo = len(urls) / max_testes
+        testar = sorted({urls[min(len(urls) - 1, int(i * passo))] for i in range(max_testes)})
+    else:
+        testar = urls
+    with concurrent.futures.ThreadPoolExecutor(max_workers=max(1, min(workers, 32))) as ex:
+        resultados = list(ex.map(
+            lambda u: verificar_url_generico(u, source_id, timeout=timeout), testar
+        ))
+    status_url = {u: st for u, (st, _code) in zip(testar, resultados)}
+    contagem = Counter(status_url.values())
+    mortos = contagem.get("dead", 0)
+    if len(testar) >= 5 and mortos / len(testar) > 0.25:
+        print(
+            f"AVISO {source_id}: {mortos}/{len(testar)} URLs testadas retornaram 404/410; "
+            "mantendo todas as entradas.",
+            file=sys.stderr,
+        )
+        status_url = {u: "unknown" for u in urls}
+        contagem = Counter(status_url.values())
+    resumo = {
+        "urls_unicas": len(urls),
+        "urls_testadas": len(testar),
+        "urls_ok": contagem.get("ok", 0),
+        "urls_indisponiveis_404": contagem.get("dead", 0),
+        "urls_sem_resposta_ou_geo": contagem.get("unknown", 0),
+        "amostra_limitada": len(testar) < len(urls),
+    }
+    return status_url, resumo
 
 
 # ---------------------------------------------------------------------------
@@ -1088,7 +1455,7 @@ def retina_idioma(raw: str) -> str:
 def retina_analisar_pagina(url: str, html: str) -> dict:
     info: dict = {"url": url, "erro": "", "ativo": False, "uuid": "", "h1": "", "ano": None,
                   "duracao_min": None, "documental": False, "animacao": False, "idioma": "Spanish",
-                  "pais": "", "socket_br": False, "disponibilidade": "", "imagem": ""}
+                  "generos": [], "pais": "", "socket_br": False, "disponibilidade": "", "imagem": ""}
     if not html:
         info["erro"] = "vazio"
         return info
@@ -1121,14 +1488,28 @@ def retina_analisar_pagina(url: str, html: str) -> dict:
         if idx >= 0:
             ficha = texto[max(0, idx - 400):idx + 120]
     tokens = [t.strip() for t in ficha.split("|")] if ficha else []
-    info["documental"] = any(re.fullmatch(r"Documental", t, re.I) for t in tokens)
-    info["animacao"] = any(re.fullmatch(r"Animaci[oó]n", t, re.I) for t in tokens)
-    if not ficha:
-        m_gen = re.search(r'"genre"\s*:\s*\[([^\]]*)\]', html)
-        if m_gen:
-            g = m_gen.group(1)
-            info["documental"] = "Documental" in g
-            info["animacao"] = "Animación" in g or "Animacion" in g
+    generos_brutos: list[str] = []
+    m_gen = re.search(r'"genre"\s*:\s*\[([^\]]*)\]', html or "")
+    if m_gen:
+        for bruto in re.findall(r'"([^"]+)"', m_gen.group(1)):
+            valor = normalizar_espacos(html_lib.unescape(bruto))
+            if valor:
+                generos_brutos.append(valor)
+    for t in tokens:
+        chave = _normalizar_chave_genero(t)
+        if chave in GENERO_MAPA or re.fullmatch(r"Documental", t, re.I):
+            generos_brutos.append(t)
+    info["generos"] = list(dict.fromkeys(generos_brutos))
+    info["documental"] = (
+        any(re.fullmatch(r"Documental", t, re.I) for t in tokens)
+        or any(re.fullmatch(r"Documental", g, re.I) for g in info["generos"])
+        or "Documental" in (m_gen.group(1) if m_gen else "")
+    )
+    info["animacao"] = (
+        any(re.fullmatch(r"Animaci[oó]n", t, re.I) for t in tokens)
+        or any(re.fullmatch(r"Animaci[oó]n", g, re.I) for g in info["generos"])
+        or ("Animación" in (m_gen.group(1) if m_gen else "") or "Animacion" in (m_gen.group(1) if m_gen else ""))
+    )
     m_idioma = re.search(r"Idioma:\s*([^|]{1,80})", ficha or texto)
     if m_idioma:
         info["idioma"] = retina_idioma(m_idioma.group(1))
@@ -1306,7 +1687,11 @@ def retina_series_info(cache: dict, usar_cache: bool, slugs: list[str], workers:
 
 def retina_buscar_paginas(urls: list[str], cache: dict, usar_cache: bool, workers: int) -> dict[str, dict]:
     atual: dict = cache.get("paginas") if isinstance(cache.get("paginas"), dict) else {}
-    faltando = [u for u in urls if u not in atual]
+    # Caches antigos não tinham 'generos'; rebaixa uma vez para preencher os gêneros.
+    faltando = [
+        u for u in urls
+        if u not in atual or not isinstance(atual.get(u), dict) or "generos" not in atual[u]
+    ]
     if faltando:
         def baixar(url: str):
             try:
@@ -1419,6 +1804,7 @@ def retina_montar_entradas(catalog_links: list[str], series_info: dict[str, dict
             "slug": slug,
             "media": media,
             "group": grupo,
+            "generos": retina_generos(info),
             "season": season,
             "episode": episode,
             "display": sanitize_name(display)[:300].strip(),
@@ -1560,104 +1946,218 @@ def coletar_fonte_retina(args, pais_global: str) -> tuple[list[dict], dict]:
 
 
 # ---------------------------------------------------------------------------
-# Internet Archive: curadoria estrita de Blender Open Movies
+# Internet Archive: curadoria Blender + acervos públicos/CC
 # ---------------------------------------------------------------------------
 IA_METADATA_BASE = "https://archive.org/metadata/"
 IA_DOWNLOAD_BASE = "https://archive.org/download/"
 IA_THUMB_BASE = "https://archive.org/services/img/"
+IA_SEARCH_BASE = "https://archive.org/advancedsearch.php"
 IA_CURADORIA = [
     {
         "id": "BigBuckBunnyFULLHD60FPS",
         "titulo": "Big Buck Bunny",
         "ano": 2008,
         "arquivo": "Big Buck Bunny - FULL HD 60FPS.mp4",
+        "generos": ["animacao", "comedia", "infantil"],
     },
     {
         "id": "Sintel",
         "titulo": "Sintel",
         "ano": 2010,
         "arquivo": "sintel-2048-stereo.mp4",
+        "generos": ["animacao", "fantasia", "aventura"],
     },
     {
         "id": "ElephantsDream_628",
         "titulo": "Elephants Dream",
         "ano": 2006,
         "arquivo": "ElephantsDream_720p_DivXPlus_512kb.mp4",
+        "generos": ["animacao", "ficcao-cientifica"],
     },
     {
         "id": "CosmosLaundromatFirstCycle",
         "titulo": "Cosmos Laundromat: First Cycle",
         "ano": 2015,
         "arquivo": "Cosmos Laundromat - First Cycle (1080p).mp4",
+        "generos": ["animacao", "drama", "ficcao"],
     },
     {
         "id": "Glass_201703",
         "titulo": "Glass",
         "ano": 2015,
         "arquivo": "Glass.mp4",
+        "generos": ["animacao", "drama"],
     },
     {
         "id": "CaminandesLlamigos",
         "titulo": "Caminandes 3: Llamigos",
         "ano": 2016,
         "arquivo": "Caminandes_ Llamigos-1080p.mp4",
+        "generos": ["animacao", "comedia", "infantil"],
     },
     {
         "id": "agent327operationbarbershop",
         "titulo": "Agent 327: Operation Barbershop",
         "ano": 2017,
         "arquivo": "agent327-1080.mp4",
+        "generos": ["animacao", "acao", "comedia"],
     },
     {
         "id": "hero_20260106",
         "titulo": "Hero",
         "ano": 2018,
         "arquivo": "hero.mp4",
+        "generos": ["animacao", "acao"],
     },
     {
         "id": "springopenmovie",
         "titulo": "Spring",
         "ano": 2019,
         "arquivo": "springopenmovie.mp4",
+        "generos": ["animacao", "fantasia"],
     },
     {
         "id": "sprite-fright",
         "titulo": "Sprite Fright",
         "ano": 2021,
         "arquivo": "Sprite Fright - Open Movie by Blender Studio-804p.mp4",
+        "generos": ["animacao", "terror", "comedia"],
     },
     {
         "id": "wing_it",
         "titulo": "Wing It!",
         "ano": 2023,
         "arquivo": "wing_it.mp4",
+        "generos": ["animacao", "infantil", "aventura"],
     },
     {
         "id": "Tears-of-Steel",
         "titulo": "Tears of Steel",
         "ano": 2012,
         "arquivo": "tears_of_steel_1080p.mp4",
+        "generos": ["ficcao-cientifica", "acao"],
     },
     {
         "id": "charge_202601",
         "titulo": "Charge",
         "ano": 2022,
         "arquivo": "Charge.mp4",
+        "generos": ["animacao", "ficcao-cientifica", "acao"],
     },
     {
         "id": "coffee-run",
         "titulo": "Coffee Run",
         "ano": 2020,
         "arquivo": "Coffee Run.mp4",
+        "generos": ["animacao", "comedia"],
     },
 ]
 
+# Grupos de acervos do Internet Archive. Só entram itens com licença aberta
+# (domínio público, CC0 ou CC BY/BY-SA/BY-ND; NC é sempre rejeitada).
+IA_GRUPOS = [
+    {
+        "chave": "prelinger",
+        "consulta": "collection:prelinger AND mediatype:movies AND licenseurl:*creativecommons*",
+        "limite": 110,
+        "ordenar": "downloads desc",
+        "categoria": "documentarios",
+        "generos_base": ["educativo"],
+    },
+    {
+        "chave": "feature_films",
+        "consulta": "collection:feature_films AND mediatype:movies AND licenseurl:*creativecommons*",
+        "limite": 150,
+        "ordenar": "downloads desc",
+    },
+    {
+        "chave": "silent_films",
+        "consulta": "collection:silent_films AND mediatype:movies AND licenseurl:*creativecommons*",
+        "limite": 55,
+        "ordenar": "downloads desc",
+    },
+    {
+        "chave": "scifi_horror",
+        "consulta": "collection:(SciFi_Horror OR film_scifi) AND mediatype:movies AND licenseurl:*creativecommons*",
+        "limite": 80,
+        "ordenar": "downloads desc",
+    },
+    {
+        "chave": "cartoons",
+        "consulta": "collection:(classic_cartoons OR animationandcartoons OR more_animation) AND mediatype:movies AND licenseurl:*creativecommons*",
+        "limite": 70,
+        "ordenar": "downloads desc",
+        "generos_base": ["animacao", "infantil", "comedia"],
+    },
+    {
+        "chave": "usgovfilms",
+        "consulta": "collection:usgovfilms AND mediatype:movies",
+        "limite": 70,
+        "ordenar": "downloads desc",
+        "categoria": "documentarios",
+        "generos_base": ["educativo"],
+        "licenca_padrao": ("Domínio público (EUA)", ""),
+    },
+    {
+        "chave": "classic_tv",
+        "consulta": "collection:classic_tv AND mediatype:movies AND licenseurl:*creativecommons*",
+        "limite": 60,
+        "linhas": 300,
+        "ordenar": "downloads desc",
+        "episodios": True,
+    },
+    {
+        "chave": "portugues",
+        "consulta": (
+            'language:(por OR Portuguese OR "Português") AND mediatype:movies '
+            "AND licenseurl:*creativecommons* AND collection:(feature_films OR silent_films "
+            "OR prelinger OR classic_cartoons OR animationandcartoons OR classic_tv OR usgovfilms)"
+        ),
+        "limite": 30,
+        "ordenar": "downloads desc",
+    },
+]
 
-def ia_licenca(raw_url: str) -> tuple[str, str] | None:
-    """Valida URL Creative Commons e retorna (rótulo, url) ou None.
+IA_IDIOMAS = {
+    "eng": "English", "english": "English", "en": "English",
+    "por": "Portuguese", "portuguese": "Portuguese", "português": "Portuguese",
+    "portugues": "Portuguese", "pt": "Portuguese",
+    "spa": "Spanish", "spanish": "Spanish", "español": "Spanish", "espanol": "Spanish", "es": "Spanish",
+    "fre": "French", "fra": "French", "french": "French", "français": "French", "fr": "French",
+    "deu": "German", "ger": "German", "german": "German", "deutsch": "German", "de": "German",
+    "ita": "Italian", "italian": "Italian", "it": "Italian",
+    "rus": "Russian", "russian": "Russian", "ru": "Russian",
+    "jpn": "Japanese", "japanese": "Japanese", "ja": "Japanese",
+    "silent": "English",
+}
+IA_PAIS_IDIOMA = {
+    "English": "US",
+    "Portuguese": "BR",
+    "Spanish": "ES",
+    "French": "FR",
+    "German": "DE",
+    "Italian": "IT",
+    "Russian": "RU",
+    "Japanese": "JP",
+}
+IA_GENERO_COLECOES = (
+    ("comedy", ["comedia"]),
+    ("scifi", ["ficcao-cientifica"]),
+    ("sci fi", ["ficcao-cientifica"]),
+    ("sci_fi", ["ficcao-cientifica"]),
+    ("horror", ["terror"]),
+    ("western", ["faroeste"]),
+    ("romance", ["romance"]),
+    ("drama", ["drama"]),
+    ("action", ["acao"]),
+    ("war", ["guerra"]),
+    ("animation", ["animacao"]),
+    ("cartoon", ["animacao"]),
+)
 
-    Aceita apenas CC BY / CC BY-ND / CC BY-SA (sem NC), em creativecommons.org.
-    """
+
+def licenca_aberta(raw_url: str) -> tuple[str, str] | None:
+    """Classifica licenseurl em rótulo padronizado ou None (rejeita NC/desconhecida)."""
     url = str(raw_url or "").strip()
     if not url:
         return None
@@ -1666,25 +2166,235 @@ def ia_licenca(raw_url: str) -> tuple[str, str] | None:
     if host not in ("creativecommons.org", "www.creativecommons.org"):
         return None
     segs = [s for s in partes.path.split("/") if s]
-    if len(segs) < 3 or segs[0].lower() != "licenses":
+    if not segs:
         return None
-    codigo = segs[1].upper()
-    versao = segs[2]
-    if codigo not in ("BY", "BY-ND", "BY-SA"):
-        return None
-    if not re.fullmatch(r"\d\.\d", versao):
-        return None
-    juris = ""
-    if len(segs) >= 4 and re.fullmatch(r"[a-z]{2}", segs[3].lower()):
-        juris = " " + segs[3].upper()
-    return f"CC {codigo} {versao}{juris}", url
+    low = [s.lower() for s in segs]
+    if low[0] == "publicdomain":
+        if len(low) >= 2 and low[1] == "zero":
+            return "CC0 1.0", url
+        return "Domínio público", url
+    if low[0] == "licenses":
+        if len(low) >= 2 and low[1] == "publicdomain":
+            return "Domínio público", url
+        if len(low) < 3:
+            return None
+        codigo = low[1].upper()
+        if codigo not in ("BY", "BY-ND", "BY-SA"):
+            return None
+        versao = low[2]
+        if not re.fullmatch(r"\d\.\d", versao):
+            return None
+        juris = ""
+        if len(low) >= 4 and not low[3].startswith("deed"):
+            seg = low[3]
+            if seg == "igo":
+                juris = " IGO"
+            elif re.fullmatch(r"[a-z]{2}", seg):
+                juris = " " + seg.upper()
+            else:
+                return None
+        return f"CC {codigo} {versao}{juris}", url
+    return None
 
 
-def ia_coletar_metadata(usar_cache: bool, workers: int) -> dict[str, dict]:
+def ia_licenca(raw_url: str) -> tuple[str, str] | None:
+    """Compatibilidade: valida licença aberta (PD/CC0/CC BY/BY-SA/BY-ND, sem NC)."""
+    return licenca_aberta(raw_url)
+
+
+def ia_titulo(valor) -> str:
+    if isinstance(valor, list):
+        valor = valor[0] if valor else ""
+    return normalizar_espacos(valor)
+
+
+def ia_ano(valor) -> int | None:
+    m = re.search(r"(?:^|\D)((?:18|19|20)\d{2})(?:\D|$)", str(valor or ""))
+    if not m:
+        return None
+    ano = int(m.group(1))
+    return ano if 1880 <= ano <= 2030 else None
+
+
+def ia_normalizar_idioma(valor) -> tuple[str, str]:
+    if isinstance(valor, list):
+        texto = " ".join(str(v) for v in valor)
+    else:
+        texto = str(valor or "")
+    chave = strip_accents(texto).lower().strip()
+    if chave in IA_IDIOMAS:
+        idioma = IA_IDIOMAS[chave]
+    else:
+        idioma = "English"
+        for termo, nome in (
+            ("portug", "Portuguese"), ("spanish", "Spanish"), ("espanol", "Spanish"),
+            ("french", "French"), ("francais", "French"), ("german", "German"),
+            ("italian", "Italian"), ("russian", "Russian"), ("japanese", "Japanese"),
+            ("english", "English"),
+        ):
+            if termo in chave:
+                idioma = nome
+                break
+    return idioma, IA_PAIS_IDIOMA.get(idioma, "US")
+
+
+def ia_parse_episodio(titulo: str) -> tuple[str, int, int, str] | None:
+    """Extrai (série, temporada, episódio, título do episódio) de títulos de TV clássica."""
+    t = normalizar_espacos(titulo)
+    if not t:
+        return None
+    baixo = strip_accents(t).lower()
+    if re.search(r"\b(complete series|complete collection|all episodes|todos os episodios|colecao completa)\b", baixo):
+        return None
+    show = ep_titulo = ""
+    season = episode = 0
+    m = re.search(r"(?<![0-9A-Za-z])S\s*(\d{1,2})\s*[Ee]\s*(\d{1,3})(?![0-9A-Za-z])", t)
+    if m:
+        season, episode = int(m.group(1)), int(m.group(2))
+        show = t[:m.start()]
+        ep_titulo = t[m.end():]
+    else:
+        m = re.search(
+            r"(?<![0-9A-Za-z])(?:temporada|season)\s*(\d{1,2})\s*(?:episodio|episode|ep\.?)\s*(\d{1,3})(?![0-9A-Za-z])",
+            t, re.I,
+        )
+        if m:
+            season, episode = int(m.group(1)), int(m.group(2))
+            show = t[:m.start()]
+            ep_titulo = t[m.end():]
+        else:
+            m = re.search(r"(?<![0-9A-Za-z])Ep(?:isode)?\.?\s*(\d{1,3})(?![0-9A-Za-z])", t, re.I)
+            if m:
+                season, episode = 1, int(m.group(1))
+                show = t[:m.start()]
+                ep_titulo = t[m.end():]
+    if not episode:
+        return None
+    show = re.sub(r"^\s*(?:\d{2,4}[ .-]\d{1,2}[ .-]\d{1,2}\s+|\d{2,4}\s+)", "", show)
+    show = re.sub(r"[\s\-–—:|,;]+$", "", normalizar_espacos(show)).strip(" \"'()[]")
+    show = re.sub(r"^(?:the\s+)?(?=\w)", lambda mm: mm.group(0), show)
+    if len(show) < 2 or len(show) > 90:
+        return None
+    if re.fullmatch(r"[\d .-]+", show):
+        return None
+    ep_titulo = re.sub(r"^[\s\-–—:,;|]+", "", normalizar_espacos(ep_titulo)).strip(" \"'()[]")
+    if episode > 999 or season > 99:
+        return None
+    return show, season, episode, ep_titulo
+
+
+def ia_escolher_arquivo(arquivos) -> tuple[dict | None, int]:
+    candidatos: list[tuple[int, int, str, dict]] = []
+    for f in arquivos or []:
+        if not isinstance(f, dict):
+            continue
+        if f.get("private"):
+            continue
+        nome = str(f.get("name") or "")
+        baixo = nome.lower()
+        if not baixo.endswith(".mp4"):
+            continue
+        if any(x in baixo for x in ("_64kb.mp4", "_256kb.mp4", "thumb", "sample")):
+            continue
+        if baixo.endswith("_512kb.mp4"):
+            rank = 0
+        elif baixo.endswith(".ia.mp4"):
+            rank = 1
+        elif baixo.endswith("_edit.mp4"):
+            rank = 4
+        else:
+            rank = 2
+        try:
+            tamanho = int(float(f.get("size") or 0))
+        except (TypeError, ValueError):
+            tamanho = 0
+        candidatos.append((rank, tamanho, nome, f))
+    if not candidatos:
+        return None, 0
+    candidatos.sort(key=lambda x: (x[0], x[1], x[2]))
+    _rank, _tam, _nome, melhor = candidatos[0]
+    try:
+        duracao = int(float(melhor.get("length") or 0))
+    except (TypeError, ValueError):
+        duracao = 0
+    return melhor, duracao
+
+
+def ia_buscar_grupo(consulta: str, linhas: int, ordenar: str) -> list[dict]:
+    pares = [
+        ("q", consulta),
+        ("rows", str(max(1, linhas))),
+        ("page", "1"),
+        ("output", "json"),
+        ("sort[]", ordenar),
+    ]
+    for campo in ("identifier", "title", "year", "licenseurl", "collection", "language", "subject", "downloads"):
+        pares.append(("fl[]", campo))
+    url = IA_SEARCH_BASE + "?" + urlencode(pares)
+    bruto = http_get(url, timeout=45, tries=3, headers=HTML_HEADERS)
+    dados = json.loads(bruto.decode("utf-8", "replace"))
+    resp = dados.get("response") if isinstance(dados, dict) else None
+    docs = resp.get("docs") if isinstance(resp, dict) else None
+    return [d for d in (docs or []) if isinstance(d, dict) and d.get("identifier")]
+
+
+def ia_coletar_catalogo(usar_cache: bool, workers: int) -> list[dict]:
+    cache_nome = "ia_catalogo.json"
+    em_cache = ler_cache(cache_nome)
+    if usar_cache and isinstance(em_cache, dict) and isinstance(em_cache.get("itens"), list):
+        itens_cache = [x for x in em_cache["itens"] if isinstance(x, dict) and x.get("id")]
+        if itens_cache:
+            return itens_cache
+    fixos = {r["id"] for r in IA_CURADORIA}
+    vistos = set(fixos)
+    itens: list[dict] = []
+    for grupo in IA_GRUPOS:
+        chave = grupo["chave"]
+        linhas = int(grupo.get("linhas") or grupo["limite"])
+        try:
+            docs = ia_buscar_grupo(grupo["consulta"], linhas, grupo.get("ordenar") or "downloads desc")
+        except Exception as exc:  # noqa: BLE001
+            print(f"AVISO Internet Archive: busca do grupo {chave} falhou: {exc}", file=sys.stderr)
+            continue
+        aceitos = 0
+        for doc in docs:
+            if aceitos >= int(grupo["limite"]):
+                break
+            iid = str(doc.get("identifier") or "").strip()
+            if not iid or iid in vistos:
+                continue
+            titulo = ia_titulo(doc.get("title"))
+            if not titulo:
+                continue
+            if grupo.get("episodios"):
+                ep = ia_parse_episodio(titulo)
+                if ep is None:
+                    continue
+                item = {
+                    "id": iid, "titulo": titulo, "ano": ia_ano(doc.get("year")),
+                    "grupo": chave, "ep_show": ep[0], "ep_season": ep[1],
+                    "ep_episode": ep[2], "ep_titulo": ep[3],
+                }
+            else:
+                item = {
+                    "id": iid, "titulo": titulo, "ano": ia_ano(doc.get("year")),
+                    "grupo": chave,
+                }
+            vistos.add(iid)
+            itens.append(item)
+            aceitos += 1
+        print(f"Internet Archive catálogo [{chave}]: {aceitos} itens selecionados")
+    gravar_cache(cache_nome, {"itens": itens})
+    return itens
+
+
+def ia_coletar_metadata(usar_cache: bool, workers: int, ids: list[str] | None = None) -> dict[str, dict]:
     cache_nome = "ia_metadata.json"
     em_cache = ler_cache(cache_nome)
     resultado: dict[str, dict] = dict(em_cache) if isinstance(em_cache, dict) else {}
-    ids = [r["id"] for r in IA_CURADORIA]
+    if ids is None:
+        ids = [r["id"] for r in IA_CURADORIA]
+    ids = list(dict.fromkeys(str(i) for i in ids if i))
     if not usar_cache:
         resultado = {}
     faltando = [i for i in ids if i not in resultado]
@@ -1701,7 +2411,8 @@ def ia_coletar_metadata(usar_cache: bool, workers: int) -> dict[str, dict]:
             return iid, None, str(exc)
 
     if faltando:
-        with concurrent.futures.ThreadPoolExecutor(max_workers=max(1, min(workers, 8))) as ex:
+        print(f"Internet Archive: baixando metadados de {len(faltando)} itens...")
+        with concurrent.futures.ThreadPoolExecutor(max_workers=max(1, min(workers, 16))) as ex:
             for iid, dados, erro in ex.map(baixar, faltando):
                 if erro is not None:
                     print(f"AVISO Internet Archive: falha em {iid}: {erro}", file=sys.stderr)
@@ -1711,7 +2422,41 @@ def ia_coletar_metadata(usar_cache: bool, workers: int) -> dict[str, dict]:
     return resultado
 
 
-def ia_montar_entradas(metadata: dict[str, dict]) -> list[dict]:
+def ia_colecoes(campos: dict) -> list[str]:
+    valor = campos.get("collection")
+    if isinstance(valor, list):
+        vals = [str(v) for v in valor]
+    else:
+        vals = [str(valor or "")]
+    return [strip_accents(v).lower() for v in vals if v]
+
+
+def ia_generos(campos: dict, titulo: str, grupo: dict, colecoes: list[str]) -> list[str]:
+    valores: list[str] = []
+    subject = campos.get("subject")
+    if isinstance(subject, list):
+        valores.extend(str(s) for s in subject)
+    elif subject:
+        valores.append(str(subject))
+    descricao = ia_titulo(campos.get("description"))[:400]
+    texto = " ".join([titulo, descricao])
+    valores.extend(normalizar_generos(valores))
+    valores.extend(normalizar_generos([texto]))
+    for termo, slugs in IA_GENERO_COLECOES:
+        if any(termo in c for c in colecoes):
+            valores.extend(slugs)
+    if any("scifi" in c or "sci-fi" in c or "sci_fi" in c for c in colecoes):
+        valores.append("ficcao-cientifica")
+    if any("horror" in c for c in colecoes):
+        if re.search(r"\b(horror|terror|vampire|zombie|ghost|haunted|monster|vampiro|assombrad)\b", strip_accents(texto).lower()):
+            valores.append("terror")
+    base = grupo.get("generos_base") or []
+    if base:
+        valores.extend(base)
+    return normalizar_generos(valores)
+
+
+def ia_montar_entradas(metadata: dict[str, dict], catalogo: list[dict] | None = None) -> list[dict]:
     meta = FONTES["ia"]
     entradas: list[dict] = []
     for reg in IA_CURADORIA:
@@ -1722,7 +2467,7 @@ def ia_montar_entradas(metadata: dict[str, dict]) -> list[dict]:
         campos = dados.get("metadata") or {}
         licenca = ia_licenca(campos.get("licenseurl"))
         if licenca is None:
-            print(f"AVISO Internet Archive: {iid} sem licença CC BY/BY-ND/BY-SA explícita; ignorado.", file=sys.stderr)
+            print(f"AVISO Internet Archive: {iid} sem licença aberta explícita; ignorado.", file=sys.stderr)
             continue
         rotulo_lic, _url_lic = licenca
         criador = f"{campos.get('creator') or ''} {campos.get('publisher') or ''}".lower()
@@ -1746,7 +2491,7 @@ def ia_montar_entradas(metadata: dict[str, dict]) -> list[dict]:
         display = titulo
         if reg.get("ano") and not RE_ANO_FINAL.search(display):
             display = f"{titulo} ({int(reg['ano'])})"
-        url = f"{IA_DOWNLOAD_BASE}{quote(iid, safe='')}/{quote(reg['arquivo'], safe='')}"
+        url = f"{IA_DOWNLOAD_BASE}{quote(iid, safe='')}/{quote(reg['arquivo'], safe='/')}"
         entradas.append({
             "source_id": "ia",
             "content_id": iid,
@@ -1755,6 +2500,7 @@ def ia_montar_entradas(metadata: dict[str, dict]) -> list[dict]:
             "slug": "filmes",
             "media": "movie",
             "group": GRUPOS[("filmes", "movie")],
+            "generos": normalizar_generos(reg.get("generos") or []),
             "season": 0,
             "episode": 0,
             "display": sanitize_name(display)[:300].strip(),
@@ -1771,42 +2517,766 @@ def ia_montar_entradas(metadata: dict[str, dict]) -> list[dict]:
             "licenca_url": _url_lic,
             "directives": [],
         })
+
+    grupos_por_chave = {g["chave"]: g for g in IA_GRUPOS}
+    fixos = {r["id"] for r in IA_CURADORIA}
+    for cand in catalogo or []:
+        iid = str(cand.get("id") or "").strip()
+        if not iid or iid in fixos:
+            continue
+        dados = metadata.get(iid)
+        if not isinstance(dados, dict):
+            continue
+        campos = dados.get("metadata") or {}
+        grupo = grupos_por_chave.get(str(cand.get("grupo") or ""), {})
+        colecoes = ia_colecoes(campos)
+        lic_raw = campos.get("licenseurl")
+        licenca = licenca_aberta(lic_raw) if lic_raw else None
+        if licenca is None and not lic_raw and grupo.get("licenca_padrao"):
+            lp = grupo["licenca_padrao"]
+            if any(("usgovfilms" in c or "fedflix" in c) for c in colecoes):
+                licenca = (lp[0], lp[1])
+        if licenca is None:
+            continue
+        rotulo_lic, url_lic = licenca
+        alvo, duracao = ia_escolher_arquivo(dados.get("files") or [])
+        if alvo is None:
+            continue
+        nome_arq = str(alvo.get("name") or "")
+        url = f"{IA_DOWNLOAD_BASE}{quote(iid, safe='')}/{quote(nome_arq, safe='/')}"
+        titulo_base = ia_titulo(campos.get("title")) or str(cand.get("titulo") or "").strip()
+        if not titulo_base:
+            continue
+        ano = ia_ano(campos.get("year")) or ia_ano(campos.get("date")) or cand.get("ano")
+        idioma, pais = ia_normalizar_idioma(campos.get("language"))
+        generos = ia_generos(campos, titulo_base, grupo, colecoes)
+        ep = ia_parse_episodio(titulo_base) if grupo.get("episodios") else None
+        if grupo.get("episodios") and ep is None:
+            continue
+        if ep is not None:
+            show, season, episode, ep_titulo = ep
+            if season <= 0:
+                season = 1
+            if episode <= 0:
+                continue
+            show_hash = hashlib.sha1(norm_sort(show).encode("utf-8")).hexdigest()[:10]
+            base_key = f"ia-vod-serie-{show_hash}"
+            tvg_id = f"{base_key}-s{season:02d}e{episode:02d}"
+            display = f"{show} - S{season:02d}E{episode:02d}"
+            if ep_titulo:
+                display += f" - {ep_titulo}"
+            entradas.append({
+                "source_id": "ia",
+                "content_id": iid,
+                "content_key": base_key,
+                "id_episodio": 0,
+                "slug": "series",
+                "media": "series",
+                "group": GRUPOS[("series", "series")],
+                "generos": generos,
+                "season": season,
+                "episode": episode,
+                "display": sanitize_name(display)[:300].strip(),
+                "tvg_id": tvg_id,
+                "logo": f"{IA_THUMB_BASE}{quote(iid, safe='')}",
+                "url": url,
+                "duracao": duracao,
+                "titulo": show,
+                "ep_titulo": ep_titulo,
+                "fonte": meta["fonte"],
+                "language": idioma,
+                "country": pais,
+                "licenca": rotulo_lic,
+                "licenca_url": url_lic,
+                "directives": [],
+            })
+            continue
+        slug = grupo.get("categoria") or "filmes"
+        texto_cat = strip_accents(" ".join([titulo_base, ia_titulo(campos.get("description"))[:200]])).lower()
+        if slug == "filmes" and re.search(r"\b(documentary|documentario|documentário)\b", texto_cat):
+            slug = "documentarios"
+        if slug == "filmes" and (generos and "animacao" in generos) and any(
+            x in " ".join(colecoes) for x in ("cartoon", "animation")
+        ):
+            # Curtas de animação clássicos ficam em Filmes com subcategorias de gênero.
+            pass
+        display = titulo_base
+        if ano and not RE_ANO_FINAL.search(display):
+            display = f"{titulo_base} ({int(ano)})"
+        id_limpo = re.sub(r"[^A-Za-z0-9_.-]+", "-", iid).strip("-")
+        if not id_limpo or len(id_limpo) > 80:
+            id_limpo = "ia-" + hashlib.sha1(iid.encode("utf-8")).hexdigest()[:12]
+        tvg_id = f"ia-vod-{id_limpo}"
+        entradas.append({
+            "source_id": "ia",
+            "content_id": iid,
+            "content_key": tvg_id,
+            "id_episodio": 0,
+            "slug": slug,
+            "media": "movie",
+            "group": GRUPOS[(slug, "movie")],
+            "generos": generos,
+            "season": 0,
+            "episode": 0,
+            "display": sanitize_name(display)[:300].strip(),
+            "tvg_id": tvg_id,
+            "logo": f"{IA_THUMB_BASE}{quote(iid, safe='')}",
+            "url": url,
+            "duracao": duracao,
+            "titulo": titulo_base,
+            "ep_titulo": "",
+            "fonte": meta["fonte"],
+            "language": idioma,
+            "country": pais,
+            "licenca": rotulo_lic,
+            "licenca_url": url_lic,
+            "directives": [],
+        })
     return entradas
 
 
 def coletar_fonte_ia(args, pais_global: str) -> tuple[list[dict], dict]:
     t0 = time.time()
-    metadata = ia_coletar_metadata(args.usar_cache, workers=args.workers)
-    entradas = ia_montar_entradas(metadata)
+    catalogo = ia_coletar_catalogo(args.usar_cache, workers=args.workers)
+    ids = [r["id"] for r in IA_CURADORIA] + [str(c["id"]) for c in catalogo if c.get("id")]
+    metadata = ia_coletar_metadata(args.usar_cache, workers=args.workers, ids=ids)
+    entradas = ia_montar_entradas(metadata, catalogo)
     if not entradas:
         raise RuntimeError("nenhuma entrada do Internet Archive passou na curadoria")
-    print(f"Internet Archive: {len(entradas)} filmes Blender com licença CC explícita")
+    por_grupo = Counter()
+    grupos_por_id = {c["id"]: c.get("grupo") for c in catalogo if isinstance(c, dict)}
+    curados = {r["id"] for r in IA_CURADORIA}
+    for e in entradas:
+        por_grupo[grupos_por_id.get(e.get("content_id")) or ("blender" if e.get("content_id") in curados else "outros")] += 1
+    detalhe = ", ".join(f"{k}={v}" for k, v in sorted(por_grupo.items()))
+    print(f"Internet Archive: {len(entradas)} entradas ({detalhe})")
 
     resumo: dict = {"verificacao_habilitada": not args.sem_verificar_streams}
     urls = sorted({e["url"] for e in entradas})
-    status_url: dict[str, str] = {}
     if not args.sem_verificar_streams:
-        with concurrent.futures.ThreadPoolExecutor(max_workers=max(1, args.workers)) as ex:
-            resultados = list(ex.map(lambda u: verificar_url_generico(u, "ia", timeout=25), urls))
-        for url, (status, _code) in zip(urls, resultados):
-            status_url[url] = status
-        contagem = Counter(status_url.values())
-        mortos = contagem.get("dead", 0)
-        if len(urls) >= 5 and mortos / len(urls) > 0.25:
-            print(f"AVISO Internet Archive: {mortos}/{len(urls)} arquivos retornaram 404/410; mantendo todas as entradas.", file=sys.stderr)
-            status_url = {u: "unknown" for u in urls}
-            contagem = Counter(status_url.values())
-        resumo.update({
-            "urls_unicas": len(urls),
-            "urls_testadas": len(urls),
-            "urls_ok": contagem.get("ok", 0),
-            "urls_indisponiveis_404": contagem.get("dead", 0),
-            "urls_sem_resposta_ou_geo": contagem.get("unknown", 0),
-        })
-        print(f"Internet Archive: MP4 {contagem.get('ok', 0)} ok, {contagem.get('dead', 0)} 404/410, {contagem.get('unknown', 0)} sem resposta")
+        status_url, resumo_v = verificar_lote_amostra(
+            entradas, "ia", max(16, args.workers), max_testes=80, timeout=12
+        )
+        resumo.update(resumo_v)
+        print(
+            f"Internet Archive: MP4 {resumo_v.get('urls_ok', 0)} ok, "
+            f"{resumo_v.get('urls_indisponiveis_404', 0)} 404/410, "
+            f"{resumo_v.get('urls_sem_resposta_ou_geo', 0)} sem resposta "
+            f"(amostra de {resumo_v.get('urls_testadas', 0)}/{len(urls)})"
+        )
     else:
+        status_url = {}
         resumo["urls_unicas"] = len(urls)
 
+    finais, removidos = resolver_generico(entradas, status_url)
+    resumo.update(removidos)
+    resumo["tempo_segundos"] = round(time.time() - t0, 1)
+    return finais, resumo
+
+
+# ---------------------------------------------------------------------------
+# Wikimedia Commons: filmes, animações e documentários livres
+# ---------------------------------------------------------------------------
+WIKIMEDIA_API = "https://commons.wikimedia.org/w/api.php"
+WIKIMEDIA_HEADERS = {
+    "User-Agent": (
+        "Listas-IPTV-Brasil/1.0 (https://github.com/Tenentedoexercitodeproproplayersemjogos/"
+        "Listas-IPTV-Brasil)"
+    ),
+    "Accept": "application/json",
+}
+WIKIMEDIA_GRUPOS = [
+    {
+        "chave": "pd_films",
+        "consulta": 'filetype:video incategory:"Films in the public domain"',
+        "limite": 30,
+        "categoria": "filmes",
+    },
+    {
+        "chave": "pd_us",
+        "consulta": 'filetype:video hastemplate:"PD-US"',
+        "limite": 80,
+        "categoria": "filmes",
+    },
+    {
+        "chave": "pd_old",
+        "consulta": 'filetype:video hastemplate:"PD-old"',
+        "limite": 50,
+        "categoria": "filmes",
+    },
+    {
+        "chave": "silent",
+        "consulta": 'filetype:video incategory:"Silent films"',
+        "limite": 20,
+        "categoria": "filmes",
+    },
+    {
+        "chave": "cartoons",
+        "consulta": 'filetype:video incategory:"PD cartoons"',
+        "limite": 20,
+        "categoria": "filmes",
+        "generos_base": ["animacao", "infantil", "comedia"],
+    },
+    {
+        "chave": "mickey",
+        "consulta": 'filetype:video incategory:"Mickey Mouse Public Domain"',
+        "limite": 20,
+        "categoria": "filmes",
+        "generos_base": ["animacao", "infantil", "comedia"],
+    },
+    {
+        "chave": "doc",
+        "consulta": 'filetype:video incategory:"Documentary films"',
+        "limite": 15,
+        "categoria": "documentarios",
+        "generos_base": ["educativo"],
+    },
+    {
+        "chave": "gov",
+        "consulta": 'filetype:video hastemplate:"PD-USGov"',
+        "limite": 50,
+        "categoria": "documentarios",
+        "generos_base": ["educativo"],
+    },
+]
+WIKIMEDIA_IDIOMAS = (
+    ("portuguese-language", "Portuguese", "BR"),
+    ("spanish-language", "Spanish", "ES"),
+    ("french-language", "French", "FR"),
+    ("german-language", "German", "DE"),
+    ("italian-language", "Italian", "IT"),
+    ("english-language", "English", "US"),
+)
+
+
+def wikimedia_limpo(valor) -> str:
+    texto = html_lib.unescape(str(valor or ""))
+    texto = re.sub(r"<[^>]+>", " ", texto)
+    return normalizar_espacos(texto)
+
+
+def wikimedia_licenca(extmeta: dict) -> tuple[str, str] | None:
+    extmeta = extmeta or {}
+
+    def campo(nome: str) -> str:
+        item = extmeta.get(nome)
+        if isinstance(item, dict):
+            return wikimedia_limpo(item.get("value"))
+        return wikimedia_limpo(item)
+
+    curto = campo("LicenseShortName")
+    termos = campo("UsageTerms")
+    bruto = " ".join(x for x in (curto, termos) if x)
+    low = bruto.lower()
+    if not low:
+        return None
+    if re.search(r"\b(?:by[- ]nc|nc[- ]by|noncommercial|non-commercial|non-free|fair use)\b", low):
+        return None
+    url_lic = campo("LicenseUrl")
+    if "public domain" in low or re.match(r"^pd(?:[- ]|$)", curto.lower()):
+        return "Domínio público", url_lic
+    if re.search(r"\bcc0\b|cc[- ]zero", low):
+        return "CC0 1.0", url_lic
+    base = curto or termos
+    m = re.search(r"CC[ -]BY(?:[ -](SA|ND))?[ -](\d\.\d)", base, re.I)
+    if not m:
+        m = re.search(r"Creative Commons Attribution(?:[ -](Share ?Alike|No ?Derivatives))?[ ,-]*(\d\.\d)", base, re.I)
+        if not m:
+            return None
+        tipo = (m.group(1) or "").lower()
+        sufixo_tipo = "-SA" if "share" in tipo else ("-ND" if "no" in tipo else "")
+        return f"CC BY{sufixo_tipo} {m.group(2)}", url_lic
+    codigo = "BY" + (("-" + m.group(1).upper()) if m.group(1) else "")
+    return f"CC {codigo} {m.group(2)}", url_lic
+
+
+def wikimedia_api(params: dict, timeout: int = 35) -> dict:
+    pares = [(k, str(v)) for k, v in params.items()]
+    pares.append(("format", "json"))
+    url = WIKIMEDIA_API + "?" + urlencode(pares)
+    bruto = http_get(url, timeout=timeout, tries=3, headers=WIKIMEDIA_HEADERS)
+    dados = json.loads(bruto.decode("utf-8", "replace"))
+    return dados if isinstance(dados, dict) else {}
+
+
+def wikimedia_buscar_titulos(consulta: str, limite: int) -> list[str]:
+    titulos: list[str] = []
+    offset = 0
+    while len(titulos) < limite and offset < 500:
+        dados = wikimedia_api({
+            "action": "query",
+            "list": "search",
+            "srsearch": consulta,
+            "srnamespace": "6",
+            "srlimit": str(min(50, max(1, limite - len(titulos)))),
+            "sroffset": str(offset),
+        })
+        busca = (dados.get("query") or {}).get("search") or []
+        if not busca:
+            break
+        for item in busca:
+            if isinstance(item, dict) and item.get("title"):
+                titulos.append(str(item["title"]))
+        if "continue" in dados and isinstance(dados["continue"], dict):
+            try:
+                offset = int(dados["continue"].get("sroffset") or (offset + len(busca)))
+            except (TypeError, ValueError):
+                break
+        else:
+            break
+    return list(dict.fromkeys(titulos))
+
+
+def wikimedia_info_titulos(titulos: list[str], timeout: int = 35) -> dict[str, dict]:
+    resultado: dict[str, dict] = {}
+    for i in range(0, len(titulos), 20):
+        lote = titulos[i:i + 20]
+        dados = wikimedia_api({
+            "action": "query",
+            "titles": "|".join(lote),
+            "prop": "videoinfo",
+            "viprop": "url|size|mime|extmetadata",
+        }, timeout=timeout)
+        paginas = (dados.get("query") or {}).get("pages") or {}
+        normalizacao = {}
+        # A API pode normalizar títulos (espaços/underscores); casa por índice quando preciso.
+        for p in paginas.values():
+            if not isinstance(p, dict):
+                continue
+            titulo = str(p.get("title") or "")
+            vi = p.get("videoinfo")
+            if isinstance(vi, list) and vi and isinstance(vi[0], dict):
+                resultado[titulo] = vi[0]
+    return resultado
+
+
+def wikimedia_coletar_catalogo(usar_cache: bool, workers: int) -> list[dict]:
+    cache_nome = "wikimedia_catalogo.json"
+    em_cache = ler_cache(cache_nome)
+    if usar_cache and isinstance(em_cache, dict) and isinstance(em_cache.get("itens"), list):
+        itens_cache = [x for x in em_cache["itens"] if isinstance(x, dict) and x.get("url")]
+        if itens_cache:
+            return itens_cache
+    vistos: set[str] = set()
+    itens: list[dict] = []
+    for grupo in WIKIMEDIA_GRUPOS:
+        try:
+            titulos = wikimedia_buscar_titulos(grupo["consulta"], int(grupo["limite"]) * 2)
+        except Exception as exc:  # noqa: BLE001
+            print(f"AVISO Wikimedia Commons: busca {grupo['chave']} falhou: {exc}", file=sys.stderr)
+            continue
+        info = wikimedia_info_titulos(titulos)
+        aceitos = 0
+        for titulo in titulos:
+            if aceitos >= int(grupo["limite"]):
+                break
+            chave = titulo[5:] if titulo.startswith("File:") else titulo
+            if chave in vistos:
+                continue
+            vi = info.get(titulo) or info.get(titulo.replace("_", " ")) or info.get(titulo.replace(" ", "_"))
+            if not vi:
+                # A API normaliza o título; procura por sufixo comum.
+                for k, v in info.items():
+                    if k.lower() == titulo.lower() or k.lower().replace("_", " ") == titulo.lower().replace("_", " "):
+                        vi = v
+                        break
+            if not isinstance(vi, dict):
+                continue
+            url = str(vi.get("url") or "").strip()
+            if not url:
+                continue
+            partes = urlsplit(url)
+            url_limpa = urlunsplit((partes.scheme, partes.netloc, partes.path, "", ""))
+            mime = str(vi.get("mime") or "").lower()
+            ext = url_limpa.lower().rsplit(".", 1)[-1] if "." in url_limpa else ""
+            if not (mime.startswith("video/") or ext in ("webm", "ogv", "ogg", "mp4")):
+                continue
+            host = (partes.hostname or "").lower()
+            if host != "upload.wikimedia.org":
+                continue
+            em = vi.get("extmetadata") if isinstance(vi.get("extmetadata"), dict) else {}
+            lic = wikimedia_licenca(em)
+            if lic is None:
+                continue
+            categorias_val = em.get("Categories")
+            if isinstance(categorias_val, dict):
+                categorias = wikimedia_limpo(categorias_val.get("value"))
+            else:
+                categorias = wikimedia_limpo(categorias_val)
+            descricao_val = em.get("ImageDescription")
+            if isinstance(descricao_val, dict):
+                descricao = wikimedia_limpo(descricao_val.get("value"))[:600]
+            else:
+                descricao = wikimedia_limpo(descricao_val)[:600]
+            vistos.add(chave)
+            item = {
+                "titulo": titulo,
+                "arquivo": chave,
+                "url": url_limpa,
+                "mime": mime,
+                "tamanho": vi.get("size"),
+                "duracao": vi.get("duration"),
+                "licenca": lic[0],
+                "licenca_url": lic[1] or str(vi.get("descriptionurl") or ""),
+                "categorias": categorias,
+                "descricao": descricao,
+                "grupo": grupo["chave"],
+                "categoria": grupo.get("categoria") or "filmes",
+                "generos_base": grupo.get("generos_base") or [],
+            }
+            itens.append(item)
+            aceitos += 1
+        print(f"Wikimedia Commons catálogo [{grupo['chave']}]: {aceitos} itens")
+    gravar_cache(cache_nome, {"itens": itens})
+    return itens
+
+
+def wikimedia_idioma(texto: str) -> tuple[str, str]:
+    baixo = strip_accents(texto).lower()
+    for marca, idioma, pais in WIKIMEDIA_IDIOMAS:
+        if marca in baixo:
+            return idioma, pais
+    return "English", "US"
+
+
+def wikimedia_generos(item: dict, texto_cats: str) -> list[str]:
+    texto = " ".join([
+        item.get("titulo") or "",
+        item.get("descricao") or "",
+        texto_cats,
+    ])
+    valores = normalizar_generos([texto])
+    baixo = strip_accents(texto).lower()
+    extras = []
+    for termo, slugs in (
+        ("cartoon", ["animacao", "infantil"]),
+        ("animated", ["animacao"]),
+        ("animation", ["animacao"]),
+        ("comedy", ["comedia"]),
+        ("horror", ["terror"]),
+        ("science fiction", ["ficcao-cientifica"]),
+        ("western", ["faroeste"]),
+        ("romance", ["romance"]),
+        ("drama", ["drama"]),
+        ("war", ["guerra"]),
+        ("action", ["acao"]),
+        ("documentary", ["educativo"]),
+        ("silent", []),
+    ):
+        if termo in baixo:
+            extras.extend(slugs)
+    base = item.get("generos_base") or []
+    return normalizar_generos(valores + extras + list(base))
+
+
+def wikimedia_montar_entradas(catalogo: list[dict]) -> list[dict]:
+    meta = FONTES["wikimedia"]
+    entradas: list[dict] = []
+    for item in catalogo or []:
+        titulo_arquivo = str(item.get("titulo") or "")
+        if not titulo_arquivo:
+            continue
+        base = titulo_arquivo[5:] if titulo_arquivo.startswith("File:") else titulo_arquivo
+        display = re.sub(r"\.(webm|ogv|ogg|mp4)$", "", base, flags=re.I)
+        display = normalizar_espacos(display.replace("_", " "))
+        if not display:
+            continue
+        url = str(item.get("url") or "")
+        if not re.match(r"^https://upload\.wikimedia\.org/wikipedia/commons/[0-9a-f]/[0-9a-f]{2}/", url):
+            continue
+        h = hashlib.sha1(titulo_arquivo.encode("utf-8")).hexdigest()[:12]
+        tvg_id = f"wikimedia-vod-{h}"
+        cats = str(item.get("categorias") or "")
+        slug = item.get("categoria") or "filmes"
+        texto = " ".join([display, item.get("descricao") or "", cats])
+        if slug == "filmes" and re.search(r"\b(documentary|documentario)\b", strip_accents(texto).lower()):
+            slug = "documentarios"
+        elif slug == "documentarios":
+            slug = "documentarios"
+        generos = wikimedia_generos(item, cats)
+        idioma, pais = wikimedia_idioma(texto)
+        try:
+            duracao = int(float(item.get("duracao") or 0))
+        except (TypeError, ValueError):
+            duracao = 0
+        entradas.append({
+            "source_id": "wikimedia",
+            "content_id": str(item.get("arquivo") or base),
+            "content_key": tvg_id,
+            "id_episodio": 0,
+            "slug": slug,
+            "media": "movie",
+            "group": GRUPOS[(slug, "movie")],
+            "generos": generos,
+            "season": 0,
+            "episode": 0,
+            "display": sanitize_name(display)[:300].strip(),
+            "tvg_id": tvg_id,
+            "logo": "",
+            "url": url,
+            "duracao": duracao,
+            "titulo": display,
+            "ep_titulo": "",
+            "fonte": meta["fonte"],
+            "language": idioma,
+            "country": pais,
+            "licenca": item.get("licenca") or "Domínio público",
+            "licenca_url": item.get("licenca_url") or "",
+            "directives": [f"#EXTVLCOPT:http-user-agent={UA_BROWSER}"],
+        })
+    return entradas
+
+
+def coletar_fonte_wikimedia(args, pais_global: str) -> tuple[list[dict], dict]:
+    t0 = time.time()
+    catalogo = wikimedia_coletar_catalogo(args.usar_cache, workers=args.workers)
+    entradas = wikimedia_montar_entradas(catalogo)
+    if not entradas:
+        raise RuntimeError("nenhuma entrada do Wikimedia Commons passou na curadoria")
+    print(f"Wikimedia Commons: {len(entradas)} entradas (WebM/OGV/MP4 com licença livre)")
+    resumo: dict = {"verificacao_habilitada": not args.sem_verificar_streams}
+    urls = sorted({e["url"] for e in entradas})
+    if not args.sem_verificar_streams:
+        status_url, resumo_v = verificar_lote_amostra(
+            entradas, "wikimedia", max(16, args.workers), max_testes=60, timeout=12
+        )
+        resumo.update(resumo_v)
+        print(
+            f"Wikimedia Commons: {resumo_v.get('urls_ok', 0)} ok, "
+            f"{resumo_v.get('urls_indisponiveis_404', 0)} 404/410 "
+            f"(amostra de {resumo_v.get('urls_testadas', 0)}/{len(urls)})"
+        )
+    else:
+        status_url = {}
+        resumo["urls_unicas"] = len(urls)
+    finais, removidos = resolver_generico(entradas, status_url)
+    resumo.update(removidos)
+    resumo["tempo_segundos"] = round(time.time() - t0, 1)
+    return finais, resumo
+
+
+# ---------------------------------------------------------------------------
+# NASA Image and Video Library: vídeos oficiais em domínio público
+# ---------------------------------------------------------------------------
+NASA_SEARCH_BASE = "https://images-api.nasa.gov/search"
+NASA_ASSET_BASE = "https://images-api.nasa.gov/asset/"
+NASA_CONSULTAS = [
+    ("documentary", 10),
+    ("Apollo", 12),
+    ("Artemis", 10),
+    ("Mars", 12),
+    ("Hubble", 10),
+    ("James Webb", 10),
+    ("International Space Station", 10),
+    ("Earth", 10),
+    ("science", 10),
+    ("animation", 8),
+    ("history", 8),
+    ("exploration", 10),
+]
+
+
+def nasa_url_limpa(href: str) -> str:
+    url = str(href or "").strip()
+    if url.startswith("http://"):
+        url = "https://" + url[len("http://"):]
+    partes = urlsplit(url)
+    if (partes.hostname or "").lower() != "images-assets.nasa.gov":
+        return url
+    caminho = quote(unquote(partes.path), safe="/:@!$&'()*+,;=-._~")
+    return urlunsplit(("https", partes.netloc, caminho, "", ""))
+
+
+def nasa_escolher_mp4(assets: list[dict]) -> str | None:
+    candidatos: list[tuple[int, str]] = []
+    for a in assets or []:
+        if not isinstance(a, dict):
+            continue
+        href = str(a.get("href") or "")
+        if not href.lower().endswith(".mp4"):
+            continue
+        baixo = href.lower()
+        if any(x in baixo for x in ("~mobile.mp4", "~preview.mp4", "~thumb.mp4")):
+            continue
+        if "~large.mp4" in baixo:
+            rank = 0
+        elif "~medium.mp4" in baixo:
+            rank = 1
+        elif "~orig.mp4" in baixo:
+            rank = 2
+        elif "~small.mp4" in baixo:
+            rank = 3
+        else:
+            rank = 4
+        url = nasa_url_limpa(href)
+        if not url.startswith("https://images-assets.nasa.gov/video/"):
+            continue
+        candidatos.append((rank, url))
+    if not candidatos:
+        return None
+    candidatos.sort()
+    return candidatos[0][1]
+
+
+def nasa_buscar_consulta(termo: str, limite: int) -> list[dict]:
+    url = NASA_SEARCH_BASE + "?" + urlencode({
+        "media_type": "video",
+        "q": termo,
+        "page_size": str(max(1, limite)),
+    })
+    bruto = http_get(url, timeout=35, tries=3, headers=HTML_HEADERS)
+    dados = json.loads(bruto.decode("utf-8", "replace"))
+    col = (dados.get("collection") if isinstance(dados, dict) else None) or {}
+    itens = col.get("items") if isinstance(col, dict) else None
+    saida = []
+    for it in itens or []:
+        if not isinstance(it, dict):
+            continue
+        data = it.get("data")
+        if isinstance(data, list) and data and isinstance(data[0], dict):
+            d = dict(data[0])
+        else:
+            continue
+        nasa_id = str(d.get("nasa_id") or "").strip()
+        if not nasa_id:
+            continue
+        logo = ""
+        links = it.get("links") if isinstance(it.get("links"), list) else []
+        for l in links:
+            if isinstance(l, dict) and l.get("render") == "image" and l.get("href"):
+                href = str(l["href"])
+                if href.endswith(("~medium.jpg", "~thumb.jpg", "~small.jpg")):
+                    logo = nasa_url_limpa(href)
+                    if href.endswith("~medium.jpg"):
+                        break
+        d["_logo"] = logo
+        d["_consulta"] = termo
+        saida.append(d)
+    return saida
+
+
+def nasa_coletar_catalogo(usar_cache: bool, workers: int) -> list[dict]:
+    cache_nome = "nasa_catalogo.json"
+    em_cache = ler_cache(cache_nome)
+    if usar_cache and isinstance(em_cache, dict) and isinstance(em_cache.get("itens"), list):
+        itens_cache = [x for x in em_cache["itens"] if isinstance(x, dict) and x.get("url")]
+        if itens_cache:
+            return itens_cache
+    base: dict[str, dict] = {}
+    for termo, limite in NASA_CONSULTAS:
+        try:
+            itens = nasa_buscar_consulta(termo, limite)
+        except Exception as exc:  # noqa: BLE001
+            print(f"AVISO NASA: busca {termo!r} falhou: {exc}", file=sys.stderr)
+            continue
+        for d in itens:
+            nid = str(d.get("nasa_id") or "").strip()
+            if nid and nid not in base:
+                base[nid] = d
+    if not base:
+        raise RuntimeError("NASA Image and Video Library não retornou resultados")
+
+    def resolver(nid: str):
+        try:
+            url = NASA_ASSET_BASE + quote(nid, safe="")
+            bruto = http_get(url, timeout=35, tries=3, headers=HTML_HEADERS)
+            dados = json.loads(bruto.decode("utf-8", "replace"))
+            col = (dados.get("collection") if isinstance(dados, dict) else None) or {}
+            assets = col.get("items") if isinstance(col, dict) else []
+            mp4 = nasa_escolher_mp4(assets if isinstance(assets, list) else [])
+            return nid, mp4, None
+        except Exception as exc:  # noqa: BLE001
+            return nid, None, str(exc)
+
+    itens: list[dict] = []
+    ids = sorted(base)
+    print(f"NASA: resolvendo arquivos MP4 de {len(ids)} vídeos...")
+    with concurrent.futures.ThreadPoolExecutor(max_workers=max(1, min(workers, 16))) as ex:
+        for nid, mp4, erro in ex.map(resolver, ids):
+            if erro is not None or not mp4:
+                continue
+            d = base[nid]
+            itens.append({
+                "nasa_id": nid,
+                "titulo": ia_titulo(d.get("title")) or nid,
+                "descricao": normalizar_espacos(d.get("description"))[:600],
+                "data": str(d.get("date_created") or "")[:10],
+                "keywords": d.get("keywords") if isinstance(d.get("keywords"), list) else [],
+                "logo": d.get("_logo") or "",
+                "url": mp4,
+            })
+    gravar_cache(cache_nome, {"itens": itens})
+    return itens
+
+
+def nasa_montar_entradas(catalogo: list[dict]) -> list[dict]:
+    meta = FONTES["nasa"]
+    entradas: list[dict] = []
+    for item in catalogo or []:
+        nid = str(item.get("nasa_id") or "").strip()
+        url = str(item.get("url") or "")
+        if not nid or not url:
+            continue
+        titulo = normalizar_espacos(item.get("titulo") or nid)
+        if not titulo:
+            continue
+        h = hashlib.sha1(nid.encode("utf-8")).hexdigest()[:12]
+        tvg_id = f"nasa-vod-{h}"
+        ano = ia_ano(item.get("data"))
+        display = titulo if (not ano or RE_ANO_FINAL.search(titulo)) else f"{titulo} ({ano})"
+        texto = " ".join([titulo, item.get("descricao") or "", " ".join(str(k) for k in item.get("keywords") or [])])
+        generos = normalizar_generos([texto]) + ["educativo"]
+        slug = "documentarios"
+        entradas.append({
+            "source_id": "nasa",
+            "content_id": nid,
+            "content_key": tvg_id,
+            "id_episodio": 0,
+            "slug": slug,
+            "media": "movie",
+            "group": GRUPOS[(slug, "movie")],
+            "generos": normalizar_generos(generos),
+            "season": 0,
+            "episode": 0,
+            "display": sanitize_name(display)[:300].strip(),
+            "tvg_id": tvg_id,
+            "logo": item.get("logo") or "",
+            "url": url,
+            "duracao": 0,
+            "titulo": titulo,
+            "ep_titulo": "",
+            "fonte": meta["fonte"],
+            "language": "English",
+            "country": "US",
+            "licenca": "Domínio público (NASA)",
+            "licenca_url": "",
+            "directives": [],
+        })
+    return entradas
+
+
+def coletar_fonte_nasa(args, pais_global: str) -> tuple[list[dict], dict]:
+    t0 = time.time()
+    catalogo = nasa_coletar_catalogo(args.usar_cache, workers=args.workers)
+    entradas = nasa_montar_entradas(catalogo)
+    if not entradas:
+        raise RuntimeError("nenhuma entrada da NASA passou na curadoria")
+    print(f"NASA: {len(entradas)} vídeos em MP4 direto (domínio público)")
+    resumo: dict = {"verificacao_habilitada": not args.sem_verificar_streams}
+    urls = sorted({e["url"] for e in entradas})
+    if not args.sem_verificar_streams:
+        status_url, resumo_v = verificar_lote_amostra(
+            entradas, "nasa", max(16, args.workers), max_testes=50, timeout=12
+        )
+        resumo.update(resumo_v)
+        print(
+            f"NASA: MP4 {resumo_v.get('urls_ok', 0)} ok, "
+            f"{resumo_v.get('urls_indisponiveis_404', 0)} 404/410 "
+            f"(amostra de {resumo_v.get('urls_testadas', 0)}/{len(urls)})"
+        )
+    else:
+        status_url = {}
+        resumo["urls_unicas"] = len(urls)
     finais, removidos = resolver_generico(entradas, status_url)
     resumo.update(removidos)
     resumo["tempo_segundos"] = round(time.time() - t0, 1)
@@ -1905,6 +3375,11 @@ def formatar_extinf(e: dict) -> str:
     }
     if e.get("licenca"):
         attrs["licenca"] = e["licenca"]
+    generos = e.get("generos") or []
+    if generos:
+        nomes = [GENERO_NOME[g] for g in generos if g in GENERO_NOME]
+        if nomes:
+            attrs["genero"] = ", ".join(nomes)
     partes = [f'{k}="{sanitize_attr(str(v))}"' for k, v in attrs.items() if v]
     duracao = e["duracao"] if e.get("duracao", 0) > 0 else -1
     return f"#EXTINF:{duracao} {' '.join(partes)},{sanitize_name(e['display'])}"
@@ -1957,6 +3432,46 @@ def _agregar_verificacao(resumos: dict[str, dict]) -> dict:
     return agregado
 
 
+def caminho_subcategoria(categoria_slug: str, genero_slug: str) -> Path:
+    return CAT_DIR / categoria_slug / f"{genero_slug}.m3u"
+
+
+def _gerar_subcategorias(cat_slug: str, do_cat: list[dict]) -> list[dict]:
+    """Gera as listas por gênero dentro de uma categoria (ex.: Filmes > Ação)."""
+    por_genero: dict[str, list[dict]] = defaultdict(list)
+    for e in do_cat:
+        for gen in e.get("generos") or []:
+            if gen in GENERO_ORDEM:
+                por_genero[gen].append(e)
+    subcats: list[dict] = []
+    for gen_slug, gen_nome in GENEROS:
+        entradas_gen = por_genero.get(gen_slug) or []
+        if not entradas_gen:
+            continue
+        caminho = caminho_subcategoria(cat_slug, gen_slug)
+        escrever_m3u(caminho, entradas_gen)
+        info = _stats_arquivo(caminho, entradas_gen)
+        por_fonte = [
+            {"id": sid, "entradas": sum(1 for e in entradas_gen if e["source_id"] == sid)}
+            for sid in FONTES_ORDEM
+            if any(e["source_id"] == sid for e in entradas_gen)
+        ]
+        subcats.append({
+            "slug": gen_slug,
+            "nome": gen_nome,
+            "categoria": cat_slug,
+            "arquivo": info["arquivo"],
+            "caminho": info["caminho"],
+            "entradas": info["entradas"],
+            "filmes": info["filmes"],
+            "episodios": info["episodios"],
+            "conteudos": info["conteudos"],
+            "bytes": info["bytes"],
+            "por_fonte": por_fonte,
+        })
+    return subcats
+
+
 def gerar_saidas(por_fonte: dict[str, list[dict]], resumos: dict[str, dict]) -> dict:
     completas: list[dict] = []
     for sid in FONTES_ORDEM:
@@ -2004,7 +3519,7 @@ def gerar_saidas(por_fonte: dict[str, list[dict]], resumos: dict[str, dict]) -> 
             for sid in FONTES_ORDEM
             if any(e["source_id"] == sid for e in do_cat)
         ]
-        categorias_info.append({
+        registro_cat = {
             "slug": info["slug"],
             "nome": info["nome"],
             "arquivo": info["arquivo"],
@@ -2015,7 +3530,10 @@ def gerar_saidas(por_fonte: dict[str, list[dict]], resumos: dict[str, dict]) -> 
             "conteudos": info["conteudos"],
             "bytes": info["bytes"],
             "por_fonte": info["por_fonte"],
-        })
+        }
+        if cat["slug"] in CATEGORIAS_COM_SUBCATEGORIAS:
+            registro_cat["subcategorias"] = _gerar_subcategorias(cat["slug"], do_cat)
+        categorias_info.append(registro_cat)
 
     # 4) Categorias por fonte da EBC (compatibilidade com os arquivos já publicados).
     ebc_cats_info: list[dict] = []
@@ -2050,17 +3568,21 @@ def gerar_saidas(por_fonte: dict[str, list[dict]], resumos: dict[str, dict]) -> 
         "descricao": (
             "Listas VOD (sob demanda) reunindo filmes, séries, documentários, infantis e "
             "novelas de fontes públicas, gratuitas e legais: TV Brasil Play (EBC), Pluto TV "
-            "Brasil, Retina Latina e Internet Archive (filmes abertos da Blender com licença "
-            "Creative Commons explícita). Sem EPG. Entradas com tvg-type=\"movie\"/\"series\" "
-            "e group-title reconhecidos por apps como o Saimo TV."
+            "Brasil, Retina Latina, Internet Archive (Blender e acervos de domínio público/"
+            "Creative Commons), Wikimedia Commons e NASA Image and Video Library. Sem EPG. "
+            "Entradas com tvg-type=\"movie\"/\"series\" e group-title reconhecidos por apps "
+            "como o Saimo TV."
         ),
         "observacao": (
             "O VOD fica separado das listas de canais lineares. Há uma lista completa "
             "unificada (VOD-Todas-Fontes.m3u), listas completas por fonte e categorias "
-            "unificadas; a TV Brasil Play também mantém suas categorias próprias. Alguns "
+            "unificadas; as categorias Filmes e Séries também têm subcategorias por gênero "
+            "(por-categoria/filmes e por-categoria/series), e a TV Brasil Play mantém suas "
+            "categorias próprias. Alguns "
             "streams são restritos ao Brasil (EBC /geo) ou podem variar por região; a Retina "
-            "Latina usa MP4 direto com User-Agent de navegador (diretiva EXTVLCOPT) e o "
-            "Internet Archive traz a licença no atributo licenca."
+            "Latina e o Wikimedia Commons usam MP4/WebM direto com User-Agent de navegador "
+            "(diretiva EXTVLCOPT); o Internet Archive, o Wikimedia Commons e a NASA trazem a "
+            "licença no atributo licenca (domínio público, CC0 ou CC BY/BY-SA/BY-ND)."
         ),
         "total_entradas": completa_info["entradas"],
         "total_filmes": completa_info["filmes"],
@@ -2088,6 +3610,14 @@ def limpar_arquivos_orfaos() -> None:
         for caminho in CAT_DIR.glob("*.m3u"):
             if caminho.name not in esperados_cat:
                 caminho.unlink()
+        esperados_sub = {f"{g}.m3u" for g, _nome in GENEROS}
+        for cat_slug in CATEGORIAS_COM_SUBCATEGORIAS:
+            sub_dir = CAT_DIR / cat_slug
+            if not sub_dir.is_dir():
+                continue
+            for caminho in sub_dir.glob("*.m3u"):
+                if caminho.name not in esperados_sub:
+                    caminho.unlink()
 
 
 # ---------------------------------------------------------------------------
@@ -2095,7 +3625,10 @@ def limpar_arquivos_orfaos() -> None:
 # ---------------------------------------------------------------------------
 def main() -> int:
     parser = argparse.ArgumentParser(
-        description="Gera as listas VOD públicas (EBC, Pluto TV Brasil, Retina Latina e Internet Archive)."
+        description=(
+            "Gera as listas VOD públicas (EBC, Pluto TV Brasil, Retina Latina, Internet Archive, "
+            "Wikimedia Commons e NASA)."
+        )
     )
     parser.add_argument("--usar-cache", action="store_true",
                         help="Reutiliza respostas já salvas em dados/cache/vod/ (e baixa apenas o que faltar).")
@@ -2122,6 +3655,8 @@ def main() -> int:
     por_fonte["pluto"], resumos["pluto"] = coletar_fonte_pluto(args, pais, args.amostra_pluto)
     por_fonte["retina"], resumos["retina"] = coletar_fonte_retina(args, pais)
     por_fonte["ia"], resumos["ia"] = coletar_fonte_ia(args, pais)
+    por_fonte["wikimedia"], resumos["wikimedia"] = coletar_fonte_wikimedia(args, pais)
+    por_fonte["nasa"], resumos["nasa"] = coletar_fonte_nasa(args, pais)
 
     limpar_arquivos_orfaos()
     indice = gerar_saidas(por_fonte, resumos)
@@ -2139,6 +3674,10 @@ def main() -> int:
     for c in indice["categorias"]:
         detalhe = ", ".join(f"{p['id']}={p['entradas']}" for p in c.get("por_fonte") or [])
         print(f"  - Categoria {c['nome']}: {c['entradas']} entradas ({c['arquivo']}) [{detalhe}]")
+        subcats = c.get("subcategorias") or []
+        if subcats:
+            resumo_sub = ", ".join(f"{sc['nome']}={sc['entradas']}" for sc in subcats)
+            print(f"      Subcategorias ({len(subcats)}): {resumo_sub}")
     removidas = sum(
         int(v or 0)
         for r in resumos.values()

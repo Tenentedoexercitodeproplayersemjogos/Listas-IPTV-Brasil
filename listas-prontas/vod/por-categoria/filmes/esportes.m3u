@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTINF:543 tvg-id="wikimedia-vod-818ffcac3828" tvg-name="Daredevils On Ice (1945) - 16mm - Silent with Sound - HD" group-title="Filmes e Especiais" tvg-type="movie" tvg-language="English" tvg-country="US" tipo="vod" fonte="Wikimedia Commons" licenca="Domínio público" genero="Esportes",Daredevils On Ice (1945) - 16mm - Silent with Sound - HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Mobile Safari/537.36
+https://upload.wikimedia.org/wikipedia/commons/e/ee/Daredevils_On_Ice_%281945%29_-_16mm_-_Silent_with_Sound_-_HD.webm
+#EXTINF:660 tvg-id="ebc-vod-850" tvg-name="Flores Vermelhas" tvg-logo="https://play.ebc.com.br/imagens/ECH11415_1776288525746.png" group-title="Filmes e Especiais" tvg-type="movie" tvg-language="Portuguese" tvg-country="BR" tipo="vod" fonte="TV Brasil Play (EBC)" genero="Esportes",Flores Vermelhas
+https://videos.ebc.com.br/play/TVBR0999900094202530/hls/master.m3u8
+#EXTINF:1343 tvg-id="ebc-vod-101" tvg-name="Missão Olímpica" tvg-logo="https://play.ebc.com.br/imagens/ECH1192.png" group-title="Filmes e Especiais" tvg-type="movie" tvg-language="Portuguese" tvg-country="BR" tipo="vod" fonte="TV Brasil Play (EBC)" genero="Esportes",Missão Olímpica
+https://videos.ebc.com.br/play/TVBR0557701001202010/hls/master.m3u8
+#EXTINF:660 tvg-id="ebc-vod-930" tvg-name="Time de dois" tvg-logo="https://play.ebc.com.br/imagens/ECH11978_1796383835881.jpg" group-title="Filmes e Especiais" tvg-type="movie" tvg-language="Portuguese" tvg-country="BR" tipo="vod" fonte="TV Brasil Play (EBC)" genero="Esportes",Time de dois
+https://videos.ebc.com.br/play/TVBR0999900108202530/hls/master.m3u8
+#EXTINF:538 tvg-id="wikimedia-vod-acaa50e5019d" tvg-name="Treetop Daredevils (1953) - 16mm - Sound - HD" group-title="Filmes e Especiais" tvg-type="movie" tvg-language="English" tvg-country="US" tipo="vod" fonte="Wikimedia Commons" licenca="Domínio público" genero="Esportes",Treetop Daredevils (1953) - 16mm - Sound - HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Mobile Safari/537.36
+https://upload.wikimedia.org/wikipedia/commons/f/f6/Treetop_Daredevils_%281953%29_-_16mm_-_Sound_-_HD.webm

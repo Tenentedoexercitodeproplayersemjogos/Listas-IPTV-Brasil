@@ -16,6 +16,11 @@ O que faz:
 - Recalcula dados/vod.json e dados/internacional.json (e o ZIP internacional)
   quando mexe nos respectivos arquivos, para manter a validação do projeto.
 - Atualiza dados/manifesto.json (contagens das listas principais do Brasil).
+- Quando uma URL apresenta falha definitiva (TV/rádio BR ou internacional), procura
+  automaticamente um link alternativo atualizado para o mesmo canal nas fontes em
+  cache (incluindo as descobertas automaticamente), testa os candidatos e, se
+  algum funcionar, troca a URL nas listas ativas preservando nome/tvg-id/logo/EPG.
+  O histórico de substituições fica em dados/saude_listas.json.
 
 Classificação dos testes (para não arquivar canais válidos bloqueados por região
 ou com instabilidade momentânea quando o teste roda fora do Brasil):
@@ -52,6 +57,7 @@ from urllib.parse import urlsplit
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import m3u_core as m  # noqa: E402
+import recuperar_links as rec_links  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 LISTAS_DIR = ROOT / "listas-prontas"
@@ -247,12 +253,15 @@ def coletar_ativas(arquivos: list[tuple[Path, str]]) -> dict[str, dict]:
                 rec = {
                     "grupo": grupo,
                     "nome": e.name,
+                    "attrs": dict(e.attrs or {}),
                     "directives": list(e.directives or []),
                     "arquivos": [],
                 }
                 info[url] = rec
             elif not rec["directives"] and e.directives:
                 rec["directives"] = list(e.directives or [])
+            if not rec.get("attrs") and e.attrs:
+                rec["attrs"] = dict(e.attrs or {})
             if r not in rec["arquivos"]:
                 rec["arquivos"].append(r)
     return info
@@ -738,6 +747,19 @@ def recalcular_indice_vod() -> bool:
             sid for sid in contagem if sid not in ordem
         )
         cat["por_fonte"] = [{"id": sid, "entradas": contagem[sid]} for sid in ids]
+        for sub in cat.get("subcategorias") or []:
+            if not isinstance(sub, dict) or not sub.get("caminho"):
+                continue
+            aplicar_stats(sub, sub["caminho"])
+            contagem_sub: Counter[str] = Counter()
+            for e in entradas_de(sub["caminho"]):
+                mm = re.match(r"^([a-z]+)-vod-", (e.get("tvg-id") or "").strip())
+                if mm:
+                    contagem_sub[mm.group(1)] += 1
+            ids_sub = [sid for sid in ordem if sid in contagem_sub] + sorted(
+                sid for sid in contagem_sub if sid not in ordem
+            )
+            sub["por_fonte"] = [{"id": sid, "entradas": contagem_sub[sid]} for sid in ids_sub]
     depois = json.dumps(indice, ensure_ascii=False, sort_keys=True)
     if depois == antes:
         return False
@@ -900,6 +922,10 @@ def gerar_arquivos_arquivadas(entradas: dict[str, dict], hoje_iso: str) -> None:
         "  e é retirada de todas as listas ativas em que aparecia.",
         "- Respostas incertas (HTTP 401/403/429/451/5xx, timeout, reset/SSL, bloqueio geográfico)",
         "  são registradas como inconclusivas e NÃO arquivam a entrada.",
+        "- Antes de contar a falha, o monitor procura um link alternativo atualizado do mesmo",
+        "  canal nas fontes em cache, testa os candidatos e troca a URL nas listas ativas",
+        "  preservando nome, tvg-id, logo, grupo e EPG (se houver link funcionando a entrada",
+        "  continua disponível, sem esperar o arquivamento).",
         "- Uma vez por semana as entradas arquivadas são testadas de novo; as que voltarem a",
         "  responder são devolvidas automaticamente às listas de origem.",
         "- Estado e contadores por entrada ficam em `dados/saude_listas.json`.",
@@ -950,6 +976,10 @@ def main() -> int:
                     help="Não testa as listas ativas; faz apenas a revisão das arquivadas (com --retestar-arquivadas).")
     ap.add_argument("--limitar-testes", type=int, default=0,
                     help="Limita a quantidade de URLs ativas testadas (0 = todas). Útil para diagnóstico.")
+    ap.add_argument("--sem-recuperar-links", action="store_true",
+                    help="Não procura links alternativos para as URLs com falha definitiva.")
+    ap.add_argument("--limite-candidatos-recuperacao", type=int, default=0,
+                    help="Limita os links alternativos testados por execução (0 = sem limite).")
     ap.add_argument("--verbose", action="store_true", help="Mostra exemplos de falhas/arquivamentos.")
     args = ap.parse_args()
 
@@ -990,6 +1020,7 @@ def main() -> int:
             info_ativas[url] = {
                 "grupo": rec.get("grupo") if rec.get("grupo") in GRUPO_ORDEM else "canais-brasil",
                 "nome": rec.get("nome") or "",
+                "attrs": dict(rec.get("attrs") or {}) if isinstance(rec.get("attrs"), dict) else {},
                 "directives": _directivas_da_variante(rec),
                 "arquivos": arquivos_rec,
             }
@@ -1028,8 +1059,74 @@ def main() -> int:
     itens_ativos = [(u, info_ativas[u].get("directives")) for u in ativas]
     resultados_ativos = testar_lote(itens_ativos, args.workers, args.timeout, pais, "ativas")
 
+    # 2b) Recuperação automática de links alternativos para falhas definitivas
+    substituicoes_aplicadas: dict[str, dict] = {}
+    escolhas_recuperacao: dict[str, dict] = {}
+    registros_recuperacao: list[dict] = []
+    recuperacao_testadas = 0
+    if not args.sem_recuperar_links and ativas:
+        falhas_recuperaveis = [
+            u for u in ativas
+            if (resultados_ativos.get(u) or ("", "", 0))[0] == "falha"
+            and (info_ativas.get(u) or {}).get("grupo") in ("canais-brasil", "internacional")
+        ]
+        if falhas_recuperaveis:
+            bloqueadas = {
+                u for u, r in entradas_estado.items()
+                if isinstance(r, dict) and r.get("arquivada")
+            }
+            bloqueadas.update(falhas_recuperaveis)
+            planos = rec_links.planejar_candidatos(falhas_recuperaveis, info_ativas, bloqueadas)
+            itens_candidatos = rec_links.itens_de_teste(planos)
+            if args.limite_candidatos_recuperacao > 0:
+                itens_candidatos = itens_candidatos[:args.limite_candidatos_recuperacao]
+            if itens_candidatos:
+                print(
+                    f"  Buscando links alternativos: {len(planos)} canal(is) com falha, "
+                    f"{len(itens_candidatos)} candidato(s) para testar...",
+                    flush=True,
+                )
+                resultados_candidatos = testar_lote(
+                    itens_candidatos, args.workers, args.timeout, pais, "candidatos alternativos"
+                )
+                recuperacao_testadas = len(itens_candidatos)
+                escolhas_recuperacao = rec_links.escolher_substituicoes(planos, resultados_candidatos)
+                if escolhas_recuperacao:
+                    substituicoes_aplicadas = rec_links.aplicar_substituicoes(
+                        escolhas_recuperacao, info_ativas, alterados
+                    )
+                    for antiga, info_sub in substituicoes_aplicadas.items():
+                        cand = escolhas_recuperacao[antiga]
+                        info_antiga = info_ativas.get(antiga) or {}
+                        registros_recuperacao.append({
+                            "data": hoje_iso,
+                            "url_antiga": antiga,
+                            "url_nova": cand["url"],
+                            "nome": info_antiga.get("nome") or cand.get("nome") or "",
+                            "grupo": info_antiga.get("grupo") or "canais-brasil",
+                            "origem": cand.get("origem") or "",
+                            "origem_arquivo": cand.get("origem_arquivo") or "",
+                            "arquivos": info_sub.get("arquivos") or [],
+                            "ocorrencias": info_sub.get("ocorrencias") or 0,
+                        })
+                    rec_links.registrar_historico(estado, registros_recuperacao)
+                    print(
+                        f"Links substituídos automaticamente: {len(substituicoes_aplicadas)}",
+                        flush=True,
+                    )
+                    if args.verbose:
+                        for r in registros_recuperacao[:10]:
+                            print(
+                                f"  - [{r['grupo']}] {r['nome']}: {r['url_antiga'][:80]} -> "
+                                f"{r['url_nova'][:80]} ({r['origem']})",
+                                flush=True,
+                            )
+                else:
+                    print("Links alternativos funcionando encontrados: 0", flush=True)
+
     contagem_estado = Counter()
     por_grupo: dict[str, Counter] = defaultdict(Counter)
+    recuperadas_por_grupo: Counter[str] = Counter()
     for u in ativas:
         res = resultados_ativos.get(u)
         if res is None:
@@ -1038,6 +1135,11 @@ def main() -> int:
         contagem_estado[estado_res] += 1
         grupo = info_ativas[u].get("grupo") or "canais-brasil"
         por_grupo[grupo][estado_res] += 1
+        if u in substituicoes_aplicadas:
+            # A URL antiga foi trocada por um link testado e funcionando; não conta falha.
+            entradas_estado.pop(u, None)
+            recuperadas_por_grupo[grupo] += 1
+            continue
         rec_existente = entradas_estado.get(u)
         if estado_res == "ok":
             if isinstance(rec_existente, dict) and not rec_existente.get("arquivada"):
@@ -1050,18 +1152,21 @@ def main() -> int:
                 else:
                     del entradas_estado[u]
         elif estado_res == "falha":
-            rec = rec_existente if isinstance(rec_existente, dict) else {}
-            rec["grupo"] = grupo
-            rec["nome"] = info_ativas[u].get("nome") or rec.get("nome") or ""
-            rec["status"] = motivo
-            rec["codigo"] = code
-            rec["ultima_verificacao"] = hoje_iso
-            falhas = int(rec.get("falhas") or 0)
-            if rec.get("ultima_falha") != hoje_iso:
+            rec_est = rec_existente if isinstance(rec_existente, dict) else {}
+            rec_est["grupo"] = grupo
+            rec_est["nome"] = info_ativas[u].get("nome") or rec_est.get("nome") or ""
+            attrs_atuais = info_ativas[u].get("attrs")
+            if isinstance(attrs_atuais, dict) and attrs_atuais:
+                rec_est["attrs"] = dict(attrs_atuais)
+            rec_est["status"] = motivo
+            rec_est["codigo"] = code
+            rec_est["ultima_verificacao"] = hoje_iso
+            falhas = int(rec_est.get("falhas") or 0)
+            if rec_est.get("ultima_falha") != hoje_iso:
                 falhas += 1
-                rec["ultima_falha"] = hoje_iso
-            rec["falhas"] = falhas
-            entradas_estado[u] = rec
+                rec_est["ultima_falha"] = hoje_iso
+            rec_est["falhas"] = falhas
+            entradas_estado[u] = rec_est
         else:  # inconclusivo
             if isinstance(rec_existente, dict) and not rec_existente.get("arquivada"):
                 rec_existente["status"] = motivo
@@ -1211,6 +1316,7 @@ def main() -> int:
             "ok": c.get("ok", 0),
             "falhas": c.get("falha", 0),
             "inconclusivas": c.get("inconclusivo", 0),
+            "recuperadas": recuperadas_por_grupo.get(grupo, 0),
             "arquivadas": arquivadas_grupo,
         }
     total_arquivadas = sum(
@@ -1229,7 +1335,10 @@ def main() -> int:
             "Contadores de falhas consecutivas por URL. Entradas saudáveis (0 falhas) não "
             "ficam listadas. 'falha' = erro definitivo (HTTP 404/410, DNS inexistente, "
             "conexão recusada, URL inválida); respostas incertas/geo são 'inconclusivas' e "
-            "não incrementam o contador. Após atingir limite_falhas a entrada é arquivada em "
+            "não incrementam o contador. Antes de contar a falha, o monitor procura um link "
+            "alternativo atualizado nas fontes em cache e troca a URL nas listas ativas se "
+            "algum candidato responder OK (histórico em 'substituicoes'). Após atingir "
+            "limite_falhas sem alternativa viável a entrada é arquivada em "
             "listas-prontas/arquivadas/ e passa por revisão semanal."
         ),
         "estatisticas": {
@@ -1239,6 +1348,8 @@ def main() -> int:
             "ok": contagem_estado.get("ok", 0),
             "falhas": contagem_estado.get("falha", 0),
             "inconclusivas": contagem_estado.get("inconclusivo", 0),
+            "candidatos_recuperacao_testados": recuperacao_testadas,
+            "links_recuperados": len(substituicoes_aplicadas),
             "reaparecidas_removidas": len(reaparecidas),
             "novas_arquivadas": len(novas_arquivadas),
             "restauradas": len(restauradas),
@@ -1258,7 +1369,8 @@ def main() -> int:
 
     print(
         f"Concluído em {time.time() - t0:.1f}s: ativas ok={contagem_estado.get('ok', 0)}, "
-        f"falhas={contagem_estado.get('falha', 0)}, inconclusivas={contagem_estado.get('inconclusivo', 0)}; "
+        f"falhas={contagem_estado.get('falha', 0)}, inconclusivas={contagem_estado.get('inconclusivo', 0)}, "
+        f"links recuperados={len(substituicoes_aplicadas)}; "
         f"arquivadas agora={total_arquivadas} (novas={len(novas_arquivadas)}, restauradas={len(restauradas)}), "
         f"fixadas={total_fixadas}; "
         f"falhas acumuladas={sum(1 for r in entradas_estado.values() if isinstance(r, dict) and not r.get('arquivada') and int(r.get('falhas') or 0) > 0)}",
