@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="DW.de@Espanol" tvg-name="DW Español" group-title="Espanhol · Alemanha" tvg-language="Spanish" tvg-country="DE" idioma="Espanhol" pais="Alemanha" tipo="comunitario" fonte="nexonic",DW Español
 https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
-#EXTINF:-1 tvg-id="PlutoTVZombies.de@ES" tvg-name="Pluto TV Zombies" tvg-logo="https://images.pluto.tv/channels/65786888b228b7000843ad9a/colorLogoPNG.png" group-title="Espanhol · Alemanha" tvg-language="Spanish" tvg-country="DE" idioma="Espanhol" pais="Alemanha" tipo="comunitario" fonte="nexonic",Pluto TV Zombies
-https://jmp2.uk/plu-65786888b228b7000843ad9a.m3u8
 #EXTINF:-1 tvg-id="SophiaTVEspanol.de@SD" tvg-name="Sophia TV Espanol" tvg-logo="https://i.imgur.com/T2JPCq2.png" group-title="Espanhol · Alemanha" tvg-language="Spanish" tvg-country="DE" idioma="Espanhol" pais="Alemanha" tipo="comunitario" fonte="nexonic",Sophia TV Espanol
 https://bild-und-ton.stream/sophiatv-es/smil:sophia-tv-es.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="BobEsponja.de@ES" tvg-name="Bob Esponja" tvg-logo="https://images.pluto.tv/channels/5f1aca0b4e448e00075e7c5e/colorLogoPNG.png" group-title="Espanhol · Alemanha" tvg-language="Spanish" tvg-country="DE" idioma="Espanhol" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Bob Esponja
@@ -53,6 +51,8 @@ https://jmp2.uk/plu-63eb944dc111bc0008fe7021.m3u8
 https://jmp2.uk/plu-662a69daa0a74e00087a1c72.m3u8
 #EXTINF:-1 tvg-id="PlutoTVWestern.de@ES" tvg-name="Pluto TV Western ES" tvg-logo="https://images.pluto.tv/channels/630dd3b2605f140007e002f5/colorLogoPNG_1732030684562.png" group-title="Espanhol · Alemanha" tvg-language="Spanish" tvg-country="DE" idioma="Espanhol" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Western ES
 https://jmp2.uk/plu-6385e82900ab2e000768a058.m3u8
+#EXTINF:-1 tvg-id="PlutoTVZombies.de@ES" tvg-name="Pluto TV Zombies" tvg-logo="https://images.pluto.tv/channels/65786888b228b7000843ad9a/colorLogoPNG.png" group-title="Espanhol · Alemanha" tvg-language="Spanish" tvg-country="DE" idioma="Espanhol" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Pluto TV Zombies
+https://jmp2.uk/plu-65786888b228b7000843ad9a.m3u8
 #EXTINF:-1 tvg-id="SensaCineTVxPluto.de@ES" tvg-name="SensaCine TV x Pluto" tvg-logo="https://images.pluto.tv/channels/676e7b4a4bd636000819c6a7/colorLogoPNG_1748957675934.png" group-title="Espanhol · Alemanha" tvg-language="Spanish" tvg-country="DE" idioma="Espanhol" pais="Alemanha" tipo="comunitario" fonte="iptv-org",SensaCine TV x Pluto
 https://jmp2.uk/plu-676e7b4a4bd636000819c6a7.m3u8
 #EXTINF:-1 tvg-id="SouthParkVersionOriginal.de@ES" tvg-name="South Park Version Original" tvg-logo="https://images.pluto.tv/channels/63d7a8e5a9957100086bfc23/colorLogoPNG.png" group-title="Espanhol · Alemanha" tvg-language="Spanish" tvg-country="DE" idioma="Espanhol" pais="Alemanha" tipo="comunitario" fonte="iptv-org",South Park Version Original

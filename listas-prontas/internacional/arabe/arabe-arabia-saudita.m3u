@@ -40,9 +40,9 @@ https://live.kwikmotion.com/sbrksariyadhradiolive/srpksariyadhradio/playlist.m3u
 #EXTINF:-1 tvg-id="AlkhuzamaRadio.sa@SD" tvg-name="Alkhuzama Radio" tvg-logo="https://shahid.mbc.net/mediaObject/61010cbc-91c5-4ce1-94a4-ed40adadb97b" group-title="Árabe · Arábia Saudita" tvg-language="Arabic" tvg-country="SA" idioma="Árabe" pais="Arábia Saudita" tipo="comunitario" fonte="nexonic",Alkhuzama Radio
 https://live.kwikmotion.com/sbrksakhuzamaradiolive/srpkhuzama/playlist.m3u8
 #EXTINF:-1 tvg-id="AsharqDocumentary.sa@SD" tvg-name="Asharq Documentary" tvg-logo="https://i.imgur.com/v6VsFEt.png" group-title="Árabe · Arábia Saudita" tvg-language="Arabic" tvg-country="SA" idioma="Árabe" pais="Arábia Saudita" tipo="comunitario" fonte="nexonic",Asharq Documentary
-https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8
+https://live-documentary.asharq.com/asharq.m3u8
 #EXTINF:-1 tvg-id="AsharqRadio.sa@SD" tvg-name="Asharq Radio" tvg-logo="https://i.imgur.com/M6K8cD3.jpeg" group-title="Árabe · Arábia Saudita" tvg-language="Arabic" tvg-country="SA" idioma="Árabe" pais="Arábia Saudita" tipo="comunitario" fonte="nexonic",Asharq Radio
-https://svs.itworkscdn.net/asharqradiovlive/asharqradiov/playlist.m3u8
+https://live-radio.asharq.com/asharq.m3u8
 #EXTINF:-1 tvg-id="AtfalMawahebTV.sa@SD" tvg-name="Atfal & Mawaheb TV" tvg-logo="https://i.imgur.com/Y2BqP9m.png" group-title="Árabe · Arábia Saudita" tvg-language="Arabic" tvg-country="SA" idioma="Árabe" pais="Arábia Saudita" tipo="comunitario" fonte="nexonic",Atfal & Mawaheb TV
 https://5d658d7e9f562.streamlock.net/atfal1.com/atfal2/playlist.m3u8
 #EXTINF:-1 tvg-id="BabAlHara.sa@SD" tvg-name="Bab Al Hara" tvg-logo="https://i.imgur.com/QtlnZbq.png" group-title="Árabe · Arábia Saudita" tvg-language="Arabic" tvg-country="SA" idioma="Árabe" pais="Arábia Saudita" tipo="comunitario" fonte="nexonic",Bab Al Hara
@@ -102,14 +102,6 @@ https://rotana.hibridcdn.net/rotananet/risala_net-7Y83PP5adWixDF93/playlist.m3u8
 https://stream.addresses-sat.com/Alwesam/index.m3u8
 #EXTINF:-1 tvg-id="DrPalTV.sa@SD" tvg-name="Dr Pal TV" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Dr%20Pal%20TV.jpeg" group-title="Árabe · Arábia Saudita" tvg-language="Arabic" tvg-country="SA" idioma="Árabe" pais="Arábia Saudita" tipo="comunitario" fonte="iptv-org",Dr Pal TV
 https://stream.cisk.tech/drpal/index.m3u8
-#EXTINF:-1 tvg-id="KSASports1.sa@SD" tvg-name="KSA Sports 1" tvg-logo="https://i.imgur.com/ONKNOAp.png" group-title="Árabe · Arábia Saudita" tvg-language="Arabic" tvg-country="SA" idioma="Árabe" pais="Arábia Saudita" tipo="comunitario" fonte="iptv-org",KSA Sports 1
-https://m3u8-byte.alwaysdata.net/live/9.m3u8
-#EXTINF:-1 tvg-id="KSASports2.sa@SD" tvg-name="KSA Sports 2" tvg-logo="https://i.imgur.com/v8ULLqg.png" group-title="Árabe · Arábia Saudita" tvg-language="Arabic" tvg-country="SA" idioma="Árabe" pais="Arábia Saudita" tipo="comunitario" fonte="iptv-org",KSA Sports 2
-https://m3u8-byte.alwaysdata.net/live/10.m3u8
-#EXTINF:-1 tvg-id="KSASports3.sa@SD" tvg-name="KSA Sports 3" tvg-logo="https://i.imgur.com/BXfCvez.png" group-title="Árabe · Arábia Saudita" tvg-language="Arabic" tvg-country="SA" idioma="Árabe" pais="Arábia Saudita" tipo="comunitario" fonte="iptv-org",KSA Sports 3
-https://m3u8-byte.alwaysdata.net/live/16.m3u8
-#EXTINF:-1 tvg-id="KSASports4.sa@SD" tvg-name="KSA Sports 4" tvg-logo="https://i.imgur.com/TNZEKP6.png" group-title="Árabe · Arábia Saudita" tvg-language="Arabic" tvg-country="SA" idioma="Árabe" pais="Arábia Saudita" tipo="comunitario" fonte="iptv-org",KSA Sports 4
-https://m3u8-byte.alwaysdata.net/live/17.m3u8
 #EXTINF:-1 tvg-id="LBC.sa@SD" tvg-name="LBC" tvg-logo="https://s3.eu-central-1.amazonaws.com/rotana.website/channels/1688402500.webp" group-title="Árabe · Arábia Saudita" tvg-language="Arabic" tvg-country="SA" idioma="Árabe" pais="Arábia Saudita" tipo="comunitario" fonte="iptv-org",LBC
 http://185.9.2.18/chid_327/index.m3u8
 #EXTINF:-1 tvg-id="MohammedAbdo.sa@SD" tvg-name="Mohammed Abdo" tvg-logo="https://assets.mbcmood.com/channels/1720184012Mohammed%20Abdo%20banner.png" group-title="Árabe · Arábia Saudita" tvg-language="Arabic" tvg-country="SA" idioma="Árabe" pais="Arábia Saudita" tipo="comunitario" fonte="iptv-org",Mohammed Abdo
@@ -124,7 +116,3 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_classic/live.livx/playli
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_clip/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="RotanaMusic.sa@SD" tvg-name="Rotana Music (540p)" tvg-logo="https://i.imgur.com/2zFQbQi.png" group-title="Árabe · Arábia Saudita" tvg-language="Arabic" tvg-country="SA" idioma="Árabe" pais="Arábia Saudita" tipo="comunitario" fonte="iptv-org",Rotana Music (540p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_music/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="SBC.sa@SD" tvg-name="SBC" tvg-logo="https://i.imgur.com/9JSQglj.png" group-title="Árabe · Arábia Saudita" tvg-language="Arabic" tvg-country="SA" idioma="Árabe" pais="Arábia Saudita" tipo="comunitario" fonte="iptv-org",SBC
-https://m3u8-byte.alwaysdata.net/live/1.m3u8
-#EXTINF:-1 tvg-id="ThikrayatTV.sa@SD" tvg-name="Thikrayat TV" tvg-logo="https://i.imgur.com/AKa1X9d.png" group-title="Árabe · Arábia Saudita" tvg-language="Arabic" tvg-country="SA" idioma="Árabe" pais="Arábia Saudita" tipo="comunitario" fonte="iptv-org",Thikrayat TV
-https://m3u8-byte.alwaysdata.net/live/3.m3u8

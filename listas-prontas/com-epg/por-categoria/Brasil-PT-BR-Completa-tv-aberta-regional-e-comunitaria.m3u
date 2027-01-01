@@ -18,6 +18,8 @@ https://video01.soultv.com.br/tvr/tvr/playlist.m3u8
 https://streaming.cloudecast.com/hls/tvlifeamerica/index.m3u8
 #EXTINF:-1 tvg-id="TVUFOP.br" tvg-name="TV UFOP" tvg-logo="https://raw.githubusercontent.com/daniloroxette/tvufop/refs/heads/main/images/tvufop_logo.png" group-title="TV Aberta, Regional e Comunitária" tvg-language="Portuguese" tvg-country="BR" fonte="samuelsantos-brasil" grupo-original="Público" tipo="stream",TV UFOP
 https://app.tvufop.com.br/hls/tvufop.m3u8
+#EXTINF:-1 tvg-id="TVBRICSPortuguese.br@SD" tvg-name="TV BRICS Portuguese" tvg-logo="https://i.imgur.com/vLpm8tN.png" group-title="TV Aberta, Regional e Comunitária" tvg-language="Portuguese" tvg-country="BR" fonte="barretospti-brasil" grupo-original="TV ao vivo" tipo="stream",TV BRICS Portuguese
+https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8
 #EXTINF:-1 tvg-id="PlutoTVTurbo.us@BR" tvg-name="Pluto TV Turbo" tvg-logo="https://images.pluto.tv/channels/6014761dfb91870008ea6463/colorLogoPNG.png" group-title="TV Aberta, Regional e Comunitária" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="🇧🇷 Brasil | Automotivo" tipo="stream",Pluto TV Turbo
 https://jmp2.uk/plu-6014761dfb91870008ea6463.m3u8
 #EXTINF:-1 tvg-id="TVdasArtes.br@SD" tvg-name="TV das Artes" tvg-logo="https://i.imgur.com/fSWaiKt.png" group-title="TV Aberta, Regional e Comunitária" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="🇧🇷 Brasil | Cultura" tipo="stream",TV das Artes

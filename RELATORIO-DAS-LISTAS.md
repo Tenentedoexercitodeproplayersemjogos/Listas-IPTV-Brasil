@@ -1,12 +1,12 @@
 # Relatório das Listas IPTV - Brasil (PT-BR apenas)
-**Data de geração:** 2026-12-31
-**Diretório base:** `/data/data/com.termux/files/home/Listas-IPTV-Brasil`
+**Data de geração:** 2027-01-01
+**Diretório base:** `/home/runner/work/Listas-IPTV-Brasil/Listas-IPTV-Brasil`
 
 ## Resumo das Listas Prontas
 
 - **Brasil-PT-BR-Oficial-Publico.m3u**: 32 entradas
 - **Brasil-PT-BR-Portais-Oficiais.m3u**: 84 entradas
-- **Brasil-PT-BR-Completa.m3u**: 2949 entradas
+- **Brasil-PT-BR-Completa.m3u**: 2947 entradas
 - **Radios-PT-BR.m3u**: 1778 entradas
 
 ## Fontes Processadas (apenas Brasil)
@@ -14,7 +14,7 @@
 | Fonte | Tipo | Entradas originais | Mantidas | Rejeitadas |
 |-------|------|-------------------|----------|------------|
 | 0uand-brasil | mista | 456 | 282 | 174 |
-| barretospti-brasil | mista | 224 | 175 | 49 |
+| barretospti-brasil | mista | 200 | 161 | 39 |
 | bitinfinitus-br | estrita | 10 | 10 | 0 |
 | curadoria-publicos-br | estrita | 2 | 2 | 0 |
 | curadoria-regionais-br | estrita | 6 | 6 | 0 |
@@ -27,7 +27,7 @@
 | legado-jrgmayo-pluto | legado | 58 | 58 | 0 |
 | nexonic-brasil | mista | 114 | 109 | 5 |
 | portais-web-br | mista | 2850 | 2818 | 32 |
-| samuelsantos-brasil | mista | 168 | 121 | 47 |
+| samuelsantos-brasil | mista | 170 | 123 | 47 |
 
 ## EPG (Guia de Programação)
 

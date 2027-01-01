@@ -1,5 +1,5 @@
 {
-  "data_coleta": "2026-12-31",
+  "data_coleta": "2027-01-01",
   "fontes_processadas": {
     "bitinfinitus-br": {
       "tipo": "estrita",
@@ -39,15 +39,15 @@
     },
     "samuelsantos-brasil": {
       "tipo": "mista",
-      "originais": 168,
-      "mantidas": 121,
+      "originais": 170,
+      "mantidas": 123,
       "rejeitadas": 47
     },
     "barretospti-brasil": {
       "tipo": "mista",
-      "originais": 224,
-      "mantidas": 175,
-      "rejeitadas": 49
+      "originais": 200,
+      "mantidas": 161,
+      "rejeitadas": 39
     },
     "0uand-brasil": {
       "tipo": "mista",
@@ -101,7 +101,7 @@
   "listas_geradas": {
     "Brasil-PT-BR-Oficial-Publico": 32,
     "Brasil-PT-BR-Portais-Oficiais": 84,
-    "Brasil-PT-BR-Completa": 2949,
+    "Brasil-PT-BR-Completa": 2947,
     "Radios-PT-BR": 1778
   }
 }

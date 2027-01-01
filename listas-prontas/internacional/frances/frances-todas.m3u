@@ -97,6 +97,8 @@ https://d20oth1416y9a1.cloudfront.net/playlist/amg00711-zylofast-frequencenovela
 https://event.vedge.infomaniak.com/livecast/ik:generation-tv/manifest.m3u8
 #EXTINF:-1 tvg-id="Gong.fr@SD" tvg-name="Gong" tvg-logo="https://i.imgur.com/lA9UFMG.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="nexonic",Gong
 https://amg01596-gongnetworks-gong-ono-vh5f2.amagi.tv/1080p-vtt/index.m3u8
+#EXTINF:-1 tvg-id="ILTV.fr@SD" tvg-name="ILTV" tvg-logo="https://i.imgur.com/fVhrJHK.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="nexonic",ILTV
+https://live.creacast.com/iltv/smil:iltv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="IntoCrime.fr@SD" tvg-name="Into Crime" tvg-logo="https://i.imgur.com/43at4M2.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="nexonic",Into Crime
 https://amg00711-zylo-amg00711c10-rakuten-fr-6731.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="MDL.fr@SD" tvg-name="MDL" tvg-logo="https://i.imgur.com/REN30bx.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="nexonic",MDL
@@ -129,8 +131,6 @@ https://tvf-tv5ch.otteravision.com/tvf/tv5ch/tv5ch.m3u8
 https://tv7.live-kd.com/live/tv7/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="VosgesTV.fr@SD" tvg-name="Vosges TV" tvg-logo="https://i.imgur.com/7y7ancc.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="nexonic",Vosges TV
 https://vosgestv.live-kd.com/live/vosgestv/vosgestv/playlist.m3u8
-#EXTINF:-1 tvg-id="zenith.fr@HD" tvg-name="zenith" tvg-logo="https://znth.tv/images/logo.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="nexonic",zenith
-https://live.azenagroup.com/zenith/index.m3u8
 #EXTINF:-1 tvg-id="AB1.fr@SD" tvg-name="AB1" tvg-logo="https://i.imgur.com/9C7UsOe.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",AB1
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ab1/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Action.fr@SD" tvg-name="Action (540p)" tvg-logo="https://i.imgur.com/Zv9VsVq.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",Action (540p)
@@ -175,6 +175,9 @@ https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TOULONVAR/index.m3u8?end=END&sta
 https://vdo2.pro-fhi.net:3628/live/uppodsfqlive.m3u8
 #EXTINF:-1 tvg-id="ChassePeche.fr@SD" tvg-name="Chasse & Peche (540p)" tvg-logo="https://i.imgur.com/ZIS2ZQ1.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",Chasse & Peche (540p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/chasse_et_peche/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="CinePlusClassic.fr@SD" tvg-name="Cine+ Classic" tvg-logo="https://i.imgur.com/y2zeLS3.jpeg" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",Cine+ Classic
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
+http://99.27.51.147/CineClassic/index.m3u8
 #EXTINF:-1 tvg-id="CNews.fr@SD" tvg-name="CNews" tvg-logo="https://i.imgur.com/sSNhk2g.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",CNews
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-dm.m3u8
 #EXTINF:-1 tvg-id="CNEWSPRIME.fr@HD" tvg-name="CNEWS PRIME" tvg-logo="https://www.cnews.fr/themes/cnews/img/cnews-prime.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",CNEWS PRIME
@@ -201,8 +204,6 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_info/live.livx/playlist.
 https://5421175365ea3.streamlock.net/live/smil:switch.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="HistoireTV.fr@SD" tvg-name="Histoire TV" tvg-logo="https://i.imgur.com/hxuJXll.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",Histoire TV
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/histoire/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="ILTV.fr@SD" tvg-name="ILTV" tvg-logo="https://i.imgur.com/fVhrJHK.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",ILTV
-https://live.creacast.com/iltv/smil:iltv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="KozoomTV.fr@SD" tvg-name="Kozoom TV" tvg-logo="https://i.imgur.com/M1Ee79b.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",Kozoom TV
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/fdd6f243-f971-4a1a-9510-97ac01d6b37f/manifest.m3u8
 #EXTINF:-1 tvg-id="KTO.fr@SD" tvg-name="KTO (404p)" tvg-logo="https://i.imgur.com/EY6TsdV.png" group-title="Francês · França" tvg-language="French" tvg-country="FR" idioma="Francês" pais="França" tipo="comunitario" fonte="iptv-org",KTO (404p)
@@ -899,10 +900,10 @@ https://playtv4k.live/live/EVTELE/index.m3u8
 http://51.254.199.122:8080/telecongo/index.m3u8
 #EXTINF:-1 tvg-id="AL24News.dz@SD" tvg-name="AL24 News" tvg-logo="https://i.imgur.com/vyVEXYL.png" group-title="Francês · Argélia" tvg-language="French" tvg-country="DZ" idioma="Francês" pais="Argélia" tipo="comunitario" fonte="nexonic",AL24 News
 https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_240p/chunks.m3u8
+#EXTINF:-1 tvg-id="CNA.dz@SD" tvg-name="CNA" tvg-logo="https://i.imgur.com/Ki3ySUE.png" group-title="Francês · Argélia" tvg-language="French" tvg-country="DZ" idioma="Francês" pais="Argélia" tipo="comunitario" fonte="nexonic",CNA
+https://live.creacast.com/cna/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="AmouYazidTV.dz@SD" tvg-name="Amou Yazid TV" tvg-logo="https://i.imgur.com/L8UPGPC.png" group-title="Francês · Argélia" tvg-language="French" tvg-country="DZ" idioma="Francês" pais="Argélia" tipo="comunitario" fonte="iptv-org",Amou Yazid TV
 http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8
-#EXTINF:-1 tvg-id="CNA.dz@SD" tvg-name="CNA (Algeria)" tvg-logo="https://i.imgur.com/Ki3ySUE.png" group-title="Francês · Argélia" tvg-language="French" tvg-country="DZ" idioma="Francês" pais="Argélia" tipo="comunitario" fonte="iptv-org",CNA (Algeria)
-https://live.creacast.com/cna/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="TV2.dz@SD" tvg-name="TV2 (Algeria)" tvg-logo="https://i.imgur.com/VEb631f.png" group-title="Francês · Argélia" tvg-language="French" tvg-country="DZ" idioma="Francês" pais="Argélia" tipo="comunitario" fonte="iptv-org",TV2 (Algeria)
 http://185.9.2.18/chid_347/index.m3u8
 #EXTINF:-1 tvg-id="A2iTV.it@SD" tvg-name="A2i TV" tvg-logo="https://i.imgur.com/YlDFir7.jpg" group-title="Francês · Itália" tvg-language="French" tvg-country="IT" idioma="Francês" pais="Itália" tipo="comunitario" fonte="nexonic",A2i TV

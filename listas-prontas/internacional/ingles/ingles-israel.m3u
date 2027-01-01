@@ -13,3 +13,5 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_family/live.liv
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/feel_good/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="KaraokeChannel.il@SD" tvg-name="Karaoke Channel" tvg-logo="https://www.karaoketv.co.il/images/logo.png" group-title="Inglês · Israel" tvg-language="English" tvg-country="IL" idioma="Inglês" pais="Israel" tipo="comunitario" fonte="iptv-org",Karaoke Channel
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/karaoke/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="TeenNick.il@SD" tvg-name="TeenNick" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/TeenNick_logo_2023_%28outline%29.svg/1280px-TeenNick_logo_2023_%28outline%29.svg.png" group-title="Inglês · Israel" tvg-language="English" tvg-country="IL" idioma="Inglês" pais="Israel" tipo="comunitario" fonte="iptv-org",TeenNick
+http://bethoven.af-stream.com:8080/s/jus4m2r6/teennick-il/video.m3u8

@@ -1,5 +1,5 @@
 # Fontes Avaliadas e Não Incluídas
-**Data:** 2026-12-31
+**Data:** 2027-01-01
 
 Fontes (repositórios, listas e EPGs) avaliadas durante a coleta e **excluídas** das listas finais, com motivos.
 

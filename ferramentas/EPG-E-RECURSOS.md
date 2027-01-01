@@ -1,5 +1,5 @@
 # EPG e Recursos Adicionais
-**Data:** 2026-12-31
+**Data:** 2027-01-01
 
 ## EPG próprio do projeto (pronto para usar)
 

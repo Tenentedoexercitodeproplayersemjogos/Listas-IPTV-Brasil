@@ -83,6 +83,8 @@ https://5e85d90130e77.streamlock.net/6028/6028/playlist.m3u8
 https://5e85d90130e77.streamlock.net/6014/6014/playlist.m3u8
 #EXTINF:-1 tvg-id="TelevisionOlanchana.hn@SD" tvg-name="Television Olanchana" tvg-logo="https://i.imgur.com/8LnLEQz.png" group-title="Espanhol · Honduras" tvg-language="Spanish" tvg-country="HN" idioma="Espanhol" pais="Honduras" tipo="comunitario" fonte="nexonic",Television Olanchana
 https://viewhn.com/canal30/live/playlist.m3u8
+#EXTINF:-1 tvg-id="TSi.hn@SD" tvg-name="TSi" tvg-logo="https://i.imgur.com/GEyxDnf.png" group-title="Espanhol · Honduras" tvg-language="Spanish" tvg-country="HN" idioma="Espanhol" pais="Honduras" tipo="comunitario" fonte="nexonic",TSi
+https://mdstrm.com/live-stream-playlist/6287fdc9303e3008289ab711.m3u8
 #EXTINF:-1 tvg-id="TVCentro272HD.hn@SD" tvg-name="TV Centro 27.2 HD" tvg-logo="https://i.imgur.com/Wo2scQf.jpg" group-title="Espanhol · Honduras" tvg-language="Spanish" tvg-country="HN" idioma="Espanhol" pais="Honduras" tipo="comunitario" fonte="nexonic",TV Centro 27.2 HD
 https://cloud2.streaminglivehd.com:1936/8004/8004/playlist.m3u8
 #EXTINF:-1 tvg-id="TVCentroHD.hn@SD" tvg-name="TV Centro HD" tvg-logo="https://i.imgur.com/bcfmqHb.png" group-title="Espanhol · Honduras" tvg-language="Spanish" tvg-country="HN" idioma="Espanhol" pais="Honduras" tipo="comunitario" fonte="nexonic",TV Centro HD
@@ -157,8 +159,6 @@ https://mediacp.us:8081/8034/index.m3u8
 https://raw.githubusercontent.com/BellezaEmporium/IPTV_Exception/master/channels/hn/tentv.m3u8
 #EXTINF:-1 tvg-id="TigoSports.hn@SD" tvg-name="Tigo Sports (Honduras)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png" group-title="Espanhol · Honduras" tvg-language="Spanish" tvg-country="HN" idioma="Espanhol" pais="Honduras" tipo="comunitario" fonte="iptv-org",Tigo Sports (Honduras)
 http://186.33.57.100:8000/play/a2r7/index.m3u8
-#EXTINF:-1 tvg-id="TSi.hn@SD" tvg-name="TSi" tvg-logo="https://i.imgur.com/GEyxDnf.png" group-title="Espanhol · Honduras" tvg-language="Spanish" tvg-country="HN" idioma="Espanhol" pais="Honduras" tipo="comunitario" fonte="iptv-org",TSi
-https://streaming.onnethn.com/TSI/index.m3u8
 #EXTINF:-1 tvg-id="UNAHUTV.hn@SD" tvg-name="UNAH UTV" tvg-logo="https://i.imgur.com/GhzaYbK.png" group-title="Espanhol · Honduras" tvg-language="Spanish" tvg-country="HN" idioma="Espanhol" pais="Honduras" tipo="comunitario" fonte="iptv-org",UNAH UTV
 https://live-utv.unah.edu.hn/web/salida.m3u8
 #EXTINF:-1 tvg-id="VTV.hn@SD" tvg-name="VTV (Honduras)" tvg-logo="https://i.imgur.com/CsPkwD5.png" group-title="Espanhol · Honduras" tvg-language="Spanish" tvg-country="HN" idioma="Espanhol" pais="Honduras" tipo="comunitario" fonte="iptv-org",VTV (Honduras)

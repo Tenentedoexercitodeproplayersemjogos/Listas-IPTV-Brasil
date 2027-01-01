@@ -25,6 +25,8 @@ https://627bb251f23c7.streamlock.net:444/TopRadioTV/TopRadioTV/playlist.m3u8
 https://live.11-cdn.com/TeleOnce/3fc63fe00050c646635f16b071cd33e2.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="TheRetroChannel.pr@HD" tvg-name="The Retro Channel" tvg-logo="https://i.imgur.com/t3i1HtE.jpg" group-title="Espanhol · Porto Rico" tvg-language="Spanish" tvg-country="PR" idioma="Espanhol" pais="Porto Rico" tipo="comunitario" fonte="nexonic",The Retro Channel
 https://583ed2f226ac2.streamlock.net/theretrochannel/stream/playlist.m3u8
+#EXTINF:-1 tvg-id="Triunfo969FM.pr@SD" tvg-name="Triunfo 96.9 FM" tvg-logo="https://i.ibb.co/q0qt0h5/x-SCWAc-Jfp3.png" group-title="Espanhol · Porto Rico" tvg-language="Spanish" tvg-country="PR" idioma="Espanhol" pais="Porto Rico" tipo="comunitario" fonte="nexonic",Triunfo 96.9 FM
+https://59825a54e4454.streamlock.net:8443/william652/william652/playlist.m3u8
 #EXTINF:-1 tvg-id="WELU81.pr@HD" tvg-name="WELU 8.1" tvg-logo="https://i.imgur.com/42UdwD0.png" group-title="Espanhol · Porto Rico" tvg-language="Spanish" tvg-country="PR" idioma="Espanhol" pais="Porto Rico" tipo="comunitario" fonte="nexonic",WELU 8.1
 https://video1.getstreamhosting.com:1936/8226/8226/playlist.m3u8
 #EXTINF:-1 tvg-id="WKAQTV22.pr@HD" tvg-name="WKAQ-TV 2.2" tvg-logo="https://i.imgur.com/TL6xy4y.png" group-title="Espanhol · Porto Rico" tvg-language="Spanish" tvg-country="PR" idioma="Espanhol" pais="Porto Rico" tipo="comunitario" fonte="nexonic",WKAQ-TV 2.2
@@ -37,8 +39,6 @@ https://video2.getstreamhosting.com:19360/8216/8216.m3u8
 https://stream.eleden.com/livelax/ngrp:livelax_all/playlist.m3u8
 #EXTINF:-1 tvg-id="PuraPalabra.pr@SD" tvg-name="Pura Palabra (718p)" tvg-logo="https://i.imgur.com/nl5vyIw.png" group-title="Espanhol · Porto Rico" tvg-language="Spanish" tvg-country="PR" idioma="Espanhol" pais="Porto Rico" tipo="comunitario" fonte="iptv-org",Pura Palabra (718p)
 https://59825a54e4454.streamlock.net:8443/william233/william233/playlist.m3u8
-#EXTINF:-1 tvg-id="Triunfo969FM.pr@SD" tvg-name="Triunfo 96.9 FM" tvg-logo="https://i.ibb.co/q0qt0h5/x-SCWAc-Jfp3.png" group-title="Espanhol · Porto Rico" tvg-language="Spanish" tvg-country="PR" idioma="Espanhol" pais="Porto Rico" tipo="comunitario" fonte="iptv-org",Triunfo 96.9 FM
-https://59825a54e4454.streamlock.net:8443/william652/william652/playlist.m3u8
 #EXTINF:-1 tvg-id="WAPATV41.pr@HD" tvg-name="WAPA-TV 4.1" tvg-logo="https://i.imgur.com/kqq7tD9.png" group-title="Espanhol · Porto Rico" tvg-language="Spanish" tvg-country="PR" idioma="Espanhol" pais="Porto Rico" tipo="comunitario" fonte="iptv-org",WAPA-TV 4.1
 https://wapa.hostless.app/WAPA-TV-4-1.m3u8
 #EXTINF:-1 tvg-id="WAPATV42.pr@HD" tvg-name="WAPA-TV 4.2" tvg-logo="https://i.imgur.com/5WNBFmp.png" group-title="Espanhol · Porto Rico" tvg-language="Spanish" tvg-country="PR" idioma="Espanhol" pais="Porto Rico" tipo="comunitario" fonte="iptv-org",WAPA-TV 4.2
