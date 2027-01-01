@@ -4,8 +4,7 @@
 
 Coleção organizada de listas M3U com canais em **português do Brasil (PT-BR)**, 
 separadas por origem e com listas prontas para uso direto. O foco é o Brasil; 
-há também listas **VOD (filmes e séries sob demanda)** de fontes públicas (TV Brasil Play/EBC, Pluto TV Brasil, Retina Latina e Internet Archive/Blender) em
-seção separada e uma área com listas de **outras línguas**, organizadas por idioma e país.
+há também uma área separada com listas de **outras línguas**, organizadas por idioma e país.
 
 <!-- LISTAS:INICIO -->
 ## 🔗 Links prontos para copiar
@@ -114,12 +113,11 @@ Listas-IPTV-Brasil/
 │   ├── Radios-PT-BR.m3u                        # Apenas rádios PT-BR (1778 entradas)
 │   ├── por-categoria/                          # Lista Completa por gênero (Filmes, Esportes, Notícias, Rádios, etc.) — padrão sem EPG
 │   ├── com-epg/                                # Versões com o EPG do projeto embutido no cabeçalho (Completa, Oficial, Portais e categorias)
-│   ├── vod/                                    # VOD (sob demanda) de fontes públicas: VOD-Todas-Fontes.m3u, listas por fonte e por-categoria/ (sem EPG)
 │   └── internacional/                          # Área separada de outras línguas: <idioma>/<idioma>-<pais>.m3u (sem EPG)
-├── scripts/              # Pipeline das listas (atualizar_listas_br.py, atualizar_internacional.py, atualizar_vod.py) e do EPG (gerar_epg_br.py)
+├── scripts/              # Pipeline das listas (atualizar_listas_br.py, atualizar_internacional.py) e do EPG (gerar_epg_br.py)
 ├── epg/                  # EPG gerado no deploy (não versionado): brasil.xml(.gz) e cobertura.json
 ├── ferramentas/          # Catálogo de ferramentas de gestão/validação (NÃO players)
-├── dados/                # Cache, manifestos, relatórios (inclui vod.json e internacional.json)
+├── dados/                # Cache, manifestos, relatórios
 ├── README.md             # Este arquivo
 ├── CATALOGO.md           # Catálogo detalhado de fontes e canais
 ├── FONTES-NAO-INCLUIDAS.md  # Fontes avaliadas e excluídas com motivos
@@ -132,9 +130,8 @@ Listas-IPTV-Brasil/
 - **Brasil-PT-BR-Portais-Oficiais.m3u**: 84 entradas
 - **Brasil-PT-BR-Completa.m3u**: 2947 entradas
 - **Radios-PT-BR.m3u**: 1778 entradas
-- **VOD (múltiplas fontes públicas)**: lista completa unificada `listas-prontas/vod/VOD-Todas-Fontes.m3u`, listas por fonte (`TV-Brasil-Play-VOD.m3u`, `Pluto-TV-Brasil-VOD.m3u`, `Retina-Latina-VOD.m3u`, `Internet-Archive-VOD.m3u`) e 5 categorias unificadas em `listas-prontas/vod/por-categoria/VOD-*.m3u` (mais as 5 categorias próprias da EBC `TV-Brasil-Play-*.m3u`) — sob demanda, sem EPG
 
-A **Lista Completa** reúne os canais de TV da Oficial, os comunitários/regionais filtrados, os streams de TV extraídos dos portais e as rádios; as listas por categoria saem dela. Os **Portais Oficiais** ficam separados porque são páginas/YouTube, não streams diretos. O **VOD** fica em listas próprias, separado das listas lineares.
+A **Lista Completa** reúne os canais de TV da Oficial, os comunitários/regionais filtrados, os streams de TV extraídos dos portais e as rádios; as listas por categoria saem dela. Os **Portais Oficiais** ficam separados porque são páginas/YouTube, não streams diretos.
 
 > **EPG:** a **Lista Completa** já vem com o EPG do projeto embutido no cabeçalho (`url-tvg`/`x-tvg-url`), então o player carrega a grade automaticamente. As demais listas de TV têm versão padrão sem EPG e versão com EPG embutido em `listas-prontas/com-epg/`.
 
@@ -188,13 +185,6 @@ As listas e o EPG são atualizados automaticamente **todos os dias às 23:59 e �
 - `joaoguidugli/FTA-IPTV-Brasil` (2021, arquivado) — 101 canais FTA.
 - `jrgmayo/m3u_Links/BRASIL_PLUTO.m3u` (2022) — 58 canais Pluto TV (URLs `stitcher-ipv4.pluto.tv` dão 403; `jmp2.uk` funciona).
 
-### VOD (sob demanda)
-- **TV Brasil Play (EBC)** — https://play.ebc.com.br/ — catálogo público, gratuito e legal: filmes, séries, documentários, infantis e novelas em PT-BR, com streams HLS oficiais da EBC (`videos.ebc.com.br/play` ou `/geo`). Programas jornalísticos e de entretenimento para adultos ficam de fora.
-- **Pluto TV Brasil** — https://pluto.tv/br/ — catálogo VOD público/gratuito da Pluto TV Brasil (API `api.pluto.tv/v3/vod`), com streams HLS oficiais e parâmetros fixos de dispositivo web/região BR. Filmes, séries, documentários, infantis, novelas e animações em PT-BR.
-- **Retina Latina** — https://www.retinalatina.org/ — cinema público latino-americano: catálogo ativo de filmes, curtas, documentários e séries com streams MP4 diretos do CDN da plataforma (`storage.cdnmedia.tv`). Obras em espanhol (e eventuais versões em português/inglês), classificadas por país de produção; títulos indisponíveis no Brasil são descartados.
-- **Internet Archive (Blender Open Movies)** — https://archive.org/ — curadoria estrita dos filmes abertos oficiais da Blender Foundation/Studio com licença Creative Commons explícita nos metadados (CC BY / CC BY-ND), em MP4 direto do arquivo oficial (`archive.org/download/<id>/...`). A lista traz `licenca="CC BY ..."` em cada entrada.
-- Todos gerados por `scripts/atualizar_vod.py` (pipeline multi-fonte; cache em `dados/cache/vod/`).
-
 ## ⚠️ Avisos Importantes
 
 - **EPG:** a **Lista Completa** já vem com o EPG do projeto embutido no cabeçalho (funciona direto em players que leem `url-tvg`/`x-tvg-url`). As demais listas padrão vêm sem EPG no cabeçalho; para usar o EPG do projeto automaticamente nelas, pegue a versão “Com EPG embutido” em `listas-prontas/com-epg/`; para o seu próprio guia, use a lista padrão e configure o XMLTV no app.
@@ -203,8 +193,7 @@ As listas e o EPG são atualizados automaticamente **todos os dias às 23:59 e �
 - **Curadoria própria**: os canais TVE Bahia, TVE RS, TCM 10 HD, SIC TV, Canal Rural, Canal do Boi, AgroCanal e AgroBrasil TV usam URLs oficiais das emissoras/plataformas (IRDEB, Procergs, TCM, Parecis/Stream, Cloudecast/Canal Rural, Equipea/SBA, live.agrobrasiltv.com.br), conferidas em 31/12/2026. Disponibilidade pode mudar sem aviso.
 - **AgroBrasil TV exige Referer**: o stream oficial só responde com `Referer: https://live.agrobrasiltv.com.br/ao-vivo.html`; a lista traz `#EXTVLCOPT:http-referrer=...` antes da URL. Funciona em VLC, Kodi, OTT Navigator e players que respeitam `#EXTVLCOPT`; em apps que ignoram essa diretiva, use o link oficial `https://live.agrobrasiltv.com.br/ao-vivo.html` (ou o YouTube oficial).
 - **Listas mistas**: canais comunitários/regionais podem ser retransmissões não oficiais; curadoria remove marcas pagas/hosts conhecidos, mas **não garante autorização nem disponibilidade contínua**.
-- **VOD (múltiplas fontes públicas)**: as listas de filmes e séries sob demanda ficam em `listas-prontas/vod/`, separadas das listas lineares e **sem EPG**. Reúnem TV Brasil Play (EBC), Pluto TV Brasil, Retina Latina e Internet Archive (filmes abertos da Blender com licença CC explícita), com lista completa unificada, listas completas por fonte e categorias unificadas; cada entrada traz `tvg-type="movie"`/`"series"` e `group-title` reconhecidos por apps compatíveis (como o Saimo TV) para preencher a seção “Filmes e Séries”. EBC e Pluto TV usam HLS oficial (alguns títulos da EBC são restritos ao Brasil, `/geo`); a Retina Latina usa MP4 direto com diretiva `#EXTVLCOPT:http-user-agent=...` (players que ignoram a diretiva podem receber 403 no CDN); o Internet Archive usa MP4 oficial dos filmes abertos da Blender com licença CC no atributo `licenca`. Disponibilidade e catálogo podem mudar sem aviso.
-- **Legalidade**: as listas lineares excluem canais de TV paga, VOD, adulto e credenciais conhecidos; o VOD do projeto é separado e usa apenas fontes públicas, gratuitas e legais (TV Brasil Play/EBC, Pluto TV Brasil, Retina Latina e filmes abertos oficiais da Blender no Internet Archive com licença CC explícita; sem pirataria, credenciais, torrents ou DRM). Fontes mistas filtradas; fontes estritas declaradas como abertas/legais pelos autores; curadoria própria usa os streams oficiais divulgados pelas emissoras. Responsabilidade de uso é do usuário.
+- **Legalidade**: listas excluem canais de TV paga, VOD, adulto e credenciais conhecidos. Fontes mistas filtradas; fontes estritas declaradas como abertas/legais pelos autores; curadoria própria usa os streams oficiais divulgados pelas emissoras. Responsabilidade de uso é do usuário.
 - **Atributos M3U**: `tvg-id`, `tvg-name`, `tvg-logo`, `group-title` (PT-BR), `tvg-language`, `tvg-country`, `fonte`, `grupo-original`, `tipo` (`stream`, `portal` ou `radio`).
 
 ## Ferramentas de Apoio
@@ -223,10 +212,6 @@ Ver `ferramentas/CATALOGO-FERRAMENTAS.md` para ferramentas de validação, ediç
 - iptv-org: Unlicense
 - bitinfinitus: sem licença
 - portais-web-br: streams públicos extraídos dos 22 portais (links de página descartados; filtragem de fonte mista)
-- TV Brasil Play (EBC): catálogo e streams HLS públicos/oficiais (VOD)
-- Pluto TV Brasil: catálogo VOD público/gratuito e streams HLS oficiais (VOD)
-- Retina Latina: cinema público latino-americano; MP4 diretos do CDN da plataforma (VOD)
-- Internet Archive / Blender Open Movies: filmes abertos oficiais com licenças CC BY / CC BY-ND explícitas nos metadados (VOD)
 - curadoria própria: dados do próprio projeto (Listas-IPTV-Brasil)
 
 ---

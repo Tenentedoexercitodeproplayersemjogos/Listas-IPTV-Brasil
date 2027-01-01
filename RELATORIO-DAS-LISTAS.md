@@ -27,7 +27,7 @@
 | legado-jrgmayo-pluto | legado | 58 | 58 | 0 |
 | nexonic-brasil | mista | 114 | 109 | 5 |
 | portais-web-br | mista | 2850 | 2818 | 32 |
-| samuelsantos-brasil | mista | 170 | 123 | 47 |
+| samuelsantos-brasil | mista | 168 | 121 | 47 |
 
 ## EPG (Guia de Programação)
 

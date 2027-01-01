@@ -21,16 +21,16 @@
       "verificacao_streams": {
         "verificacao_habilitada": true,
         "urls_unicas": 1518,
-        "urls_testadas": 1518,
-        "urls_ok": 1508,
+        "urls_testadas": 1372,
+        "urls_ok": 1362,
         "urls_indisponiveis_404": 10,
-        "urls_sem_resposta_ou_geo": 0,
-        "pais_egresso": "BR",
-        "streams_geo_nao_testados": 0,
+        "urls_sem_resposta_ou_geo": 146,
+        "pais_egresso": "US",
+        "streams_geo_nao_testados": 146,
         "entradas_removidas_indisponiveis": 10,
         "entradas_removidas_stream_repetido": 6,
         "entradas_removidas_duplicadas": 0,
-        "tempo_segundos": 54.1
+        "tempo_segundos": 176.0
       },
       "categorias": [
         {
@@ -117,7 +117,7 @@
         "entradas_removidas_indisponiveis": 0,
         "entradas_removidas_stream_repetido": 0,
         "entradas_removidas_duplicadas": 0,
-        "tempo_segundos": 41.3
+        "tempo_segundos": 6.6
       },
       "categorias": []
     },
@@ -141,13 +141,13 @@
         "verificacao_habilitada": true,
         "urls_unicas": 568,
         "urls_testadas": 568,
-        "urls_ok": 1,
+        "urls_ok": 415,
         "urls_indisponiveis_404": 0,
-        "urls_sem_resposta_ou_geo": 567,
+        "urls_sem_resposta_ou_geo": 153,
         "entradas_removidas_indisponiveis": 0,
         "entradas_removidas_stream_repetido": 0,
         "entradas_removidas_duplicadas": 0,
-        "tempo_segundos": 767.8
+        "tempo_segundos": 344.4
       },
       "categorias": []
     },
@@ -177,7 +177,7 @@
         "entradas_removidas_indisponiveis": 0,
         "entradas_removidas_stream_repetido": 0,
         "entradas_removidas_duplicadas": 0,
-        "tempo_segundos": 7.6
+        "tempo_segundos": 6.0
       },
       "categorias": []
     }
@@ -326,16 +326,16 @@
       "ebc": {
         "verificacao_habilitada": true,
         "urls_unicas": 1518,
-        "urls_testadas": 1518,
-        "urls_ok": 1508,
+        "urls_testadas": 1372,
+        "urls_ok": 1362,
         "urls_indisponiveis_404": 10,
-        "urls_sem_resposta_ou_geo": 0,
-        "pais_egresso": "BR",
-        "streams_geo_nao_testados": 0,
+        "urls_sem_resposta_ou_geo": 146,
+        "pais_egresso": "US",
+        "streams_geo_nao_testados": 146,
         "entradas_removidas_indisponiveis": 10,
         "entradas_removidas_stream_repetido": 6,
         "entradas_removidas_duplicadas": 0,
-        "tempo_segundos": 54.1
+        "tempo_segundos": 176.0
       },
       "pluto": {
         "verificacao_habilitada": true,
@@ -348,19 +348,19 @@
         "entradas_removidas_indisponiveis": 0,
         "entradas_removidas_stream_repetido": 0,
         "entradas_removidas_duplicadas": 0,
-        "tempo_segundos": 41.3
+        "tempo_segundos": 6.6
       },
       "retina": {
         "verificacao_habilitada": true,
         "urls_unicas": 568,
         "urls_testadas": 568,
-        "urls_ok": 1,
+        "urls_ok": 415,
         "urls_indisponiveis_404": 0,
-        "urls_sem_resposta_ou_geo": 567,
+        "urls_sem_resposta_ou_geo": 153,
         "entradas_removidas_indisponiveis": 0,
         "entradas_removidas_stream_repetido": 0,
         "entradas_removidas_duplicadas": 0,
-        "tempo_segundos": 767.8
+        "tempo_segundos": 344.4
       },
       "ia": {
         "verificacao_habilitada": true,
@@ -372,14 +372,14 @@
         "entradas_removidas_indisponiveis": 0,
         "entradas_removidas_stream_repetido": 0,
         "entradas_removidas_duplicadas": 0,
-        "tempo_segundos": 7.6
+        "tempo_segundos": 6.0
       }
     },
     "urls_unicas": 31496,
-    "urls_testadas": 2180,
-    "urls_ok": 1603,
+    "urls_testadas": 2034,
+    "urls_ok": 1871,
     "urls_indisponiveis_404": 10,
-    "urls_sem_resposta_ou_geo": 29883,
+    "urls_sem_resposta_ou_geo": 29615,
     "entradas_removidas_indisponiveis": 10,
     "entradas_removidas_stream_repetido": 6,
     "entradas_removidas_duplicadas": 0

@@ -250,7 +250,7 @@
 - **Repositório**: SamuelSantos-R/cattv-playlist (https://github.com/SamuelSantos-R/cattv-playlist)
 - **Estrelas**: 6 | **Licença**: Sem licença declarada
 - **Commit**: 560a167 (2026-12-30)
-- **Entradas**: 170 → mantidas: 123 | rejeitadas: 47
+- **Entradas**: 168 → mantidas: 121 | rejeitadas: 47
 - **Motivos rejeição**: {'host-bloqueado': 41, 'marca-paga': 6}
 - **Canais (amostra)**:
   - AWTV [Clássicos] (awtv.nuvemplay.live)
@@ -263,7 +263,7 @@
   - Rede Minas [Educação] (8hzcavccys.zoeweb.tv)
   - Unisul TV [Educação] (sitetv.brasilstream.com.br)
   - Chroma TV [Entretenimento] (5c483b9d1019c.streamlock.net)
-  - ... e mais 113
+  - ... e mais 111
 
 ## Listas Prontas - Detalhes
 
@@ -276,8 +276,8 @@
 - **Por categoria**: {'TV Pública, Educativa e Cultura': 8, 'Outros': 12, 'TV Legislativa e Justiça': 35, 'TV Aberta, Regional e Comunitária': 25, 'Entretenimento e Variedades': 4}
 
 ### Brasil-PT-BR-Completa.m3u (2947 entradas)
-- **Por fonte**: {'curadoria-publicos-br': 2, 'curadoria-regionais-br': 6, 'bitinfinitus-br': 9, 'iptv-com-brasil': 16, 'free-tv-brasil': 4, 'helenfernanda-brasil': 84, 'samuelsantos-brasil': 84, 'barretospti-brasil': 30, '0uand-brasil': 121, 'nexonic-brasil': 1, 'iptv-org-brasil': 6, 'portais-web-br': 2581, 'helenfernanda-radios': 3}
-- **Por categoria**: {'TV Pública, Educativa e Cultura': 49, 'TV Aberta, Regional e Comunitária': 97, 'TV Legislativa e Justiça': 11, 'Entretenimento e Variedades': 438, 'Religioso': 104, 'Notícias': 34, 'Filmes e Séries': 182, 'Documentários e Natureza': 17, 'Esportes': 50, 'Infantil e Animação': 55, 'Música': 73, 'Outros': 59, 'Rádios': 1778}
+- **Por fonte**: {'curadoria-publicos-br': 2, 'curadoria-regionais-br': 6, 'bitinfinitus-br': 9, 'iptv-com-brasil': 16, 'free-tv-brasil': 4, 'helenfernanda-brasil': 84, 'samuelsantos-brasil': 83, 'barretospti-brasil': 31, '0uand-brasil': 121, 'nexonic-brasil': 1, 'iptv-org-brasil': 6, 'portais-web-br': 2581, 'helenfernanda-radios': 3}
+- **Por categoria**: {'TV Pública, Educativa e Cultura': 49, 'TV Aberta, Regional e Comunitária': 96, 'TV Legislativa e Justiça': 11, 'Entretenimento e Variedades': 439, 'Religioso': 104, 'Notícias': 34, 'Filmes e Séries': 182, 'Documentários e Natureza': 17, 'Esportes': 50, 'Infantil e Animação': 55, 'Música': 73, 'Outros': 59, 'Rádios': 1778}
 
 ### Radios-PT-BR.m3u (1778 entradas)
 - **Por fonte**: {'helenfernanda-radios': 3, 'samuelsantos-brasil': 2, 'portais-web-br': 1773}
