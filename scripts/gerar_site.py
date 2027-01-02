@@ -271,7 +271,7 @@ def gerar_json(principais: list[dict], categorias: list[dict], epg: dict,
     if vod and vod.get("completa") and vod.get("categorias"):
         dados["vod"] = {
             **vod,
-            "observacao": "VOD (sob demanda) de fontes públicas, gratuitas e legais (TV Brasil Play/EBC, Pluto TV Brasil, Retina Latina, Internet Archive, Wikimedia Commons e NASA), separado das listas de canais lineares; sem EPG. Use a lista completa unificada, uma categoria (Filmes e Séries têm subcategorias por gênero, como Ação, Romance e Comédia) ou a lista de uma fonte em apps compatíveis (ex.: Saimo TV).",
+            "observacao": "VOD (sob demanda) de fontes públicas, gratuitas e legais (TV Brasil Play/EBC, Retina Latina, Internet Archive, Wikimedia Commons e NASA), separado das listas de canais lineares; sem EPG. Use a lista completa unificada, uma categoria (as listas gerais de Filmes e Séries já vêm com group-title por gênero, ex.: Filmes - Ação, Séries - Drama, e também têm subcategorias por gênero) ou a lista de uma fonte em apps compatíveis (ex.: Saimo TV).",
         }
     (ROOT / "listas.json").write_text(
         json.dumps(dados, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
@@ -416,7 +416,6 @@ VOD_ICONES = {
 
 VOD_FONTE_NOMES = {
     "ebc": "TV Brasil Play",
-    "pluto": "Pluto TV",
     "retina": "Retina Latina",
     "ia": "Internet Archive",
     "wikimedia": "Wikimedia Commons",
@@ -528,7 +527,7 @@ def vod_html(vod: dict | None) -> str:
         )
     return f"""
   <h2 id="vod">🎬 Filmes e Séries sob demanda (VOD)</h2>
-  <p style="margin:-4px 0 12px;color:var(--muted);font-size:.9rem">Listas <strong>VOD</strong> com <strong>{total} entradas</strong> ({vod.get("total_filmes", 0)} filmes e {vod.get("total_episodios", 0)} episódios de séries) de <strong>fontes públicas, gratuitas e legais</strong>: <strong>TV Brasil Play (EBC)</strong>, <strong>Pluto TV Brasil</strong>, <strong>Retina Latina</strong>, <strong>Internet Archive</strong> (Blender e acervos de domínio público/Creative Commons), <strong>Wikimedia Commons</strong> (domínio público/Creative Commons) e <strong>NASA</strong> (domínio público). Use a <strong>lista completa unificada</strong>, escolha uma <strong>categoria</strong> ou a lista de uma <strong>fonte</strong>. Cada entrada traz <code>tvg-type="movie"</code>/<code>"series"</code> e <code>group-title</code> reconhecidos por apps compatíveis (como o Saimo TV) para preencher a seção <strong>Filmes e Séries</strong>. O VOD não tem EPG; alguns títulos usam streams restritos ao Brasil e a Retina Latina e o Wikimedia Commons usam MP4/WebM direto com diretiva de User-Agent.</p>
+  <p style="margin:-4px 0 12px;color:var(--muted);font-size:.9rem">Listas <strong>VOD</strong> com <strong>{total} entradas</strong> ({vod.get("total_filmes", 0)} filmes e {vod.get("total_episodios", 0)} episódios de séries) de <strong>fontes públicas, gratuitas e legais</strong>: <strong>TV Brasil Play (EBC)</strong>, <strong>Retina Latina</strong>, <strong>Internet Archive</strong> (Blender e acervos de domínio público/Creative Commons), <strong>Wikimedia Commons</strong> (domínio público/Creative Commons) e <strong>NASA</strong> (domínio público). Use a <strong>lista completa unificada</strong>, escolha uma <strong>categoria</strong> ou a lista de uma <strong>fonte</strong>. Cada entrada traz <code>tvg-type="movie"</code>/<code>"series"</code> e <code>group-title</code> reconhecidos por apps compatíveis (como o Saimo TV) para preencher a seção <strong>Filmes e Séries</strong>; nas listas gerais de Filmes e Séries o <code>group-title</code> já vem organizado por gênero (ex.: <code>Filmes - Ação</code>, <code>Séries - Drama</code>). O VOD não tem EPG; alguns títulos usam streams restritos ao Brasil e a Retina Latina e o Wikimedia Commons usam MP4/WebM direto com diretiva de User-Agent.</p>
   <section class="grid">
 {cards_html}
   </section>{fontes_html}"""
@@ -827,7 +826,7 @@ def gerar_readme(principais: list[dict], categorias: list[dict],
             "<!-- VOD:INICIO -->",
             "## 🎬 Filmes e Séries sob demanda (VOD)",
             "",
-            "Listas **VOD (sob demanda)** de **fontes públicas, gratuitas e legais** — **TV Brasil Play (EBC)**, **Pluto TV Brasil**, **Retina Latina**, **Internet Archive** (Blender e acervos de domínio público/Creative Commons), **Wikimedia Commons** (domínio público/Creative Commons) e **NASA** (domínio público) — separadas das listas de canais lineares e **sem EPG**. Cada entrada traz `tvg-type=\"movie\"`/`\"series\"` e `group-title` reconhecidos por apps compatíveis (como o Saimo TV) para preencher a seção **Filmes e Séries**.",
+            "Listas **VOD (sob demanda)** de **fontes públicas, gratuitas e legais** — **TV Brasil Play (EBC)**, **Retina Latina**, **Internet Archive** (Blender e acervos de domínio público/Creative Commons), **Wikimedia Commons** (domínio público/Creative Commons) e **NASA** (domínio público) — separadas das listas de canais lineares e **sem EPG**. Cada entrada traz `tvg-type=\"movie\"`/`\"series\"` e `group-title` reconhecidos por apps compatíveis (como o Saimo TV) para preencher a seção **Filmes e Séries**; nas listas gerais de Filmes e Séries o `group-title` já vem agrupado por gênero (ex.: `Filmes - Ação`, `Séries - Drama`).",
             "",
             f"- **Lista completa unificada:** {comp['entradas']} entradas ({vod.get('total_filmes', comp.get('filmes', 0))} filmes/especiais e {vod.get('total_episodios', comp.get('episodios', 0))} episódios de séries, {vod.get('total_conteudos', comp.get('conteudos', 0))} títulos)",
             "",
@@ -874,7 +873,7 @@ def gerar_readme(principais: list[dict], categorias: list[dict],
         linhas_vod += [
             f"- Todos os links e botões de copiar: seção “Filmes e Séries sob demanda (VOD)” em {PAGES_URL}#vod",
             f"- Índice JSON: {PAGES_URL}listas.json (campo `vod`)",
-            "- Observações: EBC e Pluto TV usam streams HLS oficiais (alguns títulos da EBC são restritos ao Brasil, `/geo`); a Retina Latina e o Wikimedia Commons usam MP4/WebM direto com diretiva `EXTVLCOPT` de User-Agent; Internet Archive, Wikimedia Commons e NASA trazem a licença no atributo `licenca` (domínio público, CC0 ou CC BY/BY-SA/BY-ND) e arquivos diretos (MP4/WebM). O VOD não tem EPG.",
+            "- Observações: a EBC usa streams HLS oficiais (alguns títulos são restritos ao Brasil, `/geo`); a Retina Latina e o Wikimedia Commons usam MP4/WebM direto com diretiva `EXTVLCOPT` de User-Agent; Internet Archive, Wikimedia Commons e NASA trazem a licença no atributo `licenca` (domínio público, CC0 ou CC BY/BY-SA/BY-ND) e arquivos diretos (MP4/WebM). O VOD não tem EPG e não inclui fontes com links expiráveis/DRM (como o VOD da Pluto TV, cujos streams exigem token por sessão/dispositivo).",
             "- Gerado por `scripts/atualizar_vod.py`",
             "<!-- VOD:FIM -->",
         ]

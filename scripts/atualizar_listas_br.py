@@ -1018,7 +1018,7 @@ def generate_fontes_nao_incluidas():
         "- **Sem playlist M3U própria** (apenas README com links).",
         "- **Credenciais Xtream / M3U com login/senha** embutidos.",
         "- **Canais de TV paga / retransmissão não autorizada** (Globo, SporTV, Premiere, Telecine, HBO, Disney, etc.).",
-        "- **Conteúdo VOD / filmes / séries** sem licenciamento (fora do escopo de canais lineares; VOD só entra com fontes públicas/diretas de acervos abertos como EBC, Pluto TV, Retina Latina, Internet Archive, Wikimedia Commons e NASA).",
+        "- **Conteúdo VOD / filmes / séries** sem licenciamento ou com links expiráveis/DRM (fora do escopo de canais lineares; VOD só entra com fontes públicas/diretas de acervos abertos como EBC, Retina Latina, Internet Archive, Wikimedia Commons e NASA; o VOD da Pluto TV foi excluído por exigir token por sessão/dispositivo).",
         "- **Sem curadoria de origem / legalidade** (listas colaborativas sem verificação).",
         "- **Projetos abandonados/antigos** sem manutenção (exceto legado documentado).",
         "- **Foco em EPG apenas** (não é playlist).",

@@ -60,6 +60,7 @@ Plataformas, portais e acervos de filmes/séries avaliados para as listas VOD e 
 | [BCC — Banco de Conteúdos Culturais](https://bcc.org.br/) | Portal com acervo de direitos variados/incertos e restrições técnicas; sem licença aberta explícita para links diretos. |
 | [Internet Archive — opensource_movies (dublagens comunitárias em português)](https://archive.org/details/opensource_movies) | Itens marcados como domínio público de forma duvidosa (dublagens comunitárias sem comprovação de direitos); rejeitados pela lista estrita de licenças explícitas. |
 | [Arte.tv](https://www.arte.tv/) | Geobloqueio/DRM, termos de uso e direitos mistos; avaliação opcional não implementada por não atender aos critérios de links diretos estáveis. |
+| [Pluto TV Brasil — VOD](https://pluto.tv/) | O VOD da Pluto TV passou a exigir JWT por sessão/dispositivo, vinculado ao IP e com validade de 24 h; as URLs antigas do catálogo (service-stitcher) retornam apenas o clipe de indisponibilidade ("Device No Longer Available"). Links expiráveis/autenticados não são estáveis para M3U estático, então o VOD da Pluto foi removido das listas (os canais lineares Pluto via jmp2.uk continuam na lista Brasil). |
 
 ## Descoberta automática de fontes
 
@@ -80,7 +81,7 @@ Nenhuma fonte nova aprovada pela descoberta automática até o momento.
 - **Sem playlist M3U própria** (apenas README com links).
 - **Credenciais Xtream / M3U com login/senha** embutidos.
 - **Canais de TV paga / retransmissão não autorizada** (Globo, SporTV, Premiere, Telecine, HBO, Disney, etc.).
-- **Conteúdo VOD / filmes / séries** sem licenciamento (fora do escopo de canais lineares; VOD só entra com fontes públicas/diretas de acervos abertos como EBC, Pluto TV, Retina Latina, Internet Archive, Wikimedia Commons e NASA).
+- **Conteúdo VOD / filmes / séries** sem licenciamento ou com links expiráveis/DRM (fora do escopo de canais lineares; VOD só entra com fontes públicas/diretas de acervos abertos como EBC, Retina Latina, Internet Archive, Wikimedia Commons e NASA; o VOD da Pluto TV foi excluído por exigir token por sessão/dispositivo).
 - **Sem curadoria de origem / legalidade** (listas colaborativas sem verificação).
 - **Projetos abandonados/antigos** sem manutenção (exceto legado documentado).
 - **Foco em EPG apenas** (não é playlist).

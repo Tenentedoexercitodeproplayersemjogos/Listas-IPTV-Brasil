@@ -278,6 +278,8 @@ FONTES_VOD_EXCLUIDAS = [
      "motivo": "Itens marcados como domínio público de forma duvidosa (dublagens comunitárias sem comprovação de direitos); rejeitados pela lista estrita de licenças explícitas."},
     {"fonte": "Arte.tv", "url": "https://www.arte.tv/",
      "motivo": "Geobloqueio/DRM, termos de uso e direitos mistos; avaliação opcional não implementada por não atender aos critérios de links diretos estáveis."},
+    {"fonte": "Pluto TV Brasil — VOD", "url": "https://pluto.tv/",
+     "motivo": "O VOD da Pluto TV passou a exigir JWT por sessão/dispositivo, vinculado ao IP e com validade de 24 h; as URLs antigas do catálogo (service-stitcher) retornam apenas o clipe de indisponibilidade (\"Device No Longer Available\"). Links expiráveis/autenticados não são estáveis para M3U estático, então o VOD da Pluto foi removido das listas (os canais lineares Pluto via jmp2.uk continuam na lista Brasil)."},
 ]
 
 # ---------------------------------------------------------------------------

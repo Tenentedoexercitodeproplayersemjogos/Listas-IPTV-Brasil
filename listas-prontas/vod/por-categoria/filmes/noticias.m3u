@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:4354 tvg-id="ia-vod-Assignment_Outer_Space" tvg-name="Assignment Outer Space (1960)" tvg-logo="https://archive.org/services/img/Assignment_Outer_Space" group-title="Filmes e Especiais" tvg-type="movie" tvg-language="English" tvg-country="US" tipo="vod" fonte="Internet Archive" licenca="Domínio público" genero="Ficção Científica, Notícias",Assignment Outer Space (1960)
-https://archive.org/download/Assignment_Outer_Space/Assignment_Outer_Space_512kb.mp4
-#EXTINF:5504 tvg-id="ia-vod-his_girl_friday" tvg-name="His Girl Friday (1940)" tvg-logo="https://archive.org/services/img/his_girl_friday" group-title="Filmes e Especiais" tvg-type="movie" tvg-language="English" tvg-country="US" tipo="vod" fonte="Internet Archive" licenca="Domínio público" genero="Comédia, Romance, Notícias",His Girl Friday (1940)
+#EXTINF:5504 tvg-id="ia-vod-his_girl_friday" tvg-name="His Girl Friday (1940)" tvg-logo="https://archive.org/services/img/his_girl_friday" group-title="Filmes - Notícias" tvg-type="movie" tvg-language="English" tvg-country="US" tipo="vod" fonte="Internet Archive" licenca="Domínio público" genero="Comédia, Romance, Notícias",His Girl Friday (1940)
 https://archive.org/download/his_girl_friday/his_girl_friday_512kb.mp4
+#EXTINF:4354 tvg-id="ia-vod-Assignment_Outer_Space" tvg-name="Assignment Outer Space (1960)" tvg-logo="https://archive.org/services/img/Assignment_Outer_Space" group-title="Filmes - Notícias" tvg-type="movie" tvg-language="English" tvg-country="US" tipo="vod" fonte="Internet Archive" licenca="Domínio público" genero="Ficção Científica, Notícias",Assignment Outer Space (1960)
+https://archive.org/download/Assignment_Outer_Space/Assignment_Outer_Space_512kb.mp4

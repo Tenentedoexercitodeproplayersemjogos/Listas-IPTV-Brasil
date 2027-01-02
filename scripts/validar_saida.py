@@ -49,9 +49,6 @@ RE_VOD_NOME_EP = re.compile(r"(?<![0-9A-Za-z])S(\d{2,3})E(\d{1,3})(?![0-9A-Za-z]
 RE_VOD_URL_EBC = re.compile(
     r"^https://videos\.ebc\.com\.br/(geo|play)/[A-Za-z0-9_-]+/hls/master\.m3u8$"
 )
-RE_VOD_URL_PLUTO = re.compile(
-    r"^https://service-stitcher-ipv4\.clusters\.pluto\.tv/stitch/hls/[a-z]+/[a-f0-9]{24}/master\.m3u8\?"
-)
 RE_VOD_URL_RETINA = re.compile(
     r"^https://storage\.cdnmedia\.tv/video/retina/[^?#]+\.(mp4|m4v)$", re.I
 )
@@ -73,7 +70,6 @@ RE_VOD_LICENCA_WIKIMEDIA = re.compile(
 RE_VOD_LICENCA_NASA = re.compile(r"^Domínio público \(NASA\)$")
 VOD_FONTES = {
     "ebc": {"rotulo": "TV Brasil Play (EBC)", "arquivo": "TV-Brasil-Play-VOD.m3u"},
-    "pluto": {"rotulo": "Pluto TV Brasil", "arquivo": "Pluto-TV-Brasil-VOD.m3u"},
     "retina": {"rotulo": "Retina Latina", "arquivo": "Retina-Latina-VOD.m3u"},
     "ia": {"rotulo": "Internet Archive", "arquivo": "Internet-Archive-VOD.m3u"},
     "wikimedia": {"rotulo": "Wikimedia Commons", "arquivo": "Wikimedia-Commons-VOD.m3u"},
@@ -122,9 +118,14 @@ VOD_GENEROS = {
     "experimental": "Experimental",
 }
 VOD_CATEGORIAS_COM_SUBCATEGORIAS = ("filmes", "series")
+VOD_PREFIXO_GRUPO = {"filmes": "Filmes", "series": "Séries"}
+VOD_GRUPOS_GENERO = {
+    slug: {f"{prefixo} - {nome}" for nome in VOD_GENEROS.values()} | {f"{prefixo} - Outros"}
+    for slug, prefixo in VOD_PREFIXO_GRUPO.items()
+}
 VOD_GRUPOS_POR_SLUG = {
-    "filmes": {"Filmes e Especiais"},
-    "series": {"Séries"},
+    "filmes": VOD_GRUPOS_GENERO["filmes"],
+    "series": VOD_GRUPOS_GENERO["series"],
     "documentarios": {"Filmes - Documentários", "Séries - Documentários"},
     "infantil": {"Filmes Infantis", "Séries Infantis"},
     "novelas": {"Novelas"},
@@ -139,10 +140,6 @@ VOD_ID_PADROES = {
     "ebc": (
         re.compile(r"^ebc-vod-\d+$"),
         re.compile(r"^ebc-vod-\d+-s\d{2,3}e\d{2,3}$"),
-    ),
-    "pluto": (
-        re.compile(r"^pluto-vod-[a-f0-9]{24}$"),
-        re.compile(r"^pluto-vod-[a-f0-9]{24}-s\d{2,3}e\d{2,3}$"),
     ),
     "retina": (
         re.compile(r"^retina-vod-[a-z0-9-]+$"),
@@ -476,17 +473,6 @@ def _validar_vod_arquivo(caminho: Path, minimo: int = 0,
                 erros.append(f"{caminho.name}: URL EBC fora do padrão em {nome!r} ({url[:80]})")
             if lingua != "Portuguese" or pais != "BR":
                 erros.append(f"{caminho.name}: EBC deveria ter idioma Portuguese/país BR em {nome!r}")
-        elif fonte == "pluto":
-            if not RE_VOD_URL_PLUTO.match(url):
-                erros.append(f"{caminho.name}: URL Pluto TV fora do padrão em {nome!r} ({url[:80]})")
-            else:
-                qs = dict(parse_qsl(urlsplit(url).query, keep_blank_values=True))
-                if qs.get("marketingRegion") != "BR" or qs.get("deviceType") != "web":
-                    erros.append(f"{caminho.name}: URL Pluto TV sem parâmetros BR/web em {nome!r}")
-                if "clientTime" in qs:
-                    erros.append(f"{caminho.name}: URL Pluto TV ainda contém clientTime em {nome!r}")
-            if lingua != "Portuguese" or pais != "BR":
-                erros.append(f"{caminho.name}: Pluto TV deveria ter idioma Portuguese/país BR em {nome!r}")
         elif fonte == "retina":
             if not RE_VOD_URL_RETINA.match(url):
                 erros.append(f"{caminho.name}: URL Retina Latina fora do padrão MP4 em {nome!r} ({url[:80]})")
@@ -845,10 +831,12 @@ def validar_vod() -> tuple[list[str], dict]:
                 if not caminho_sub.is_file():
                     continue
                 contagem_sub: Counter[str] = Counter()
+                grupo_esperado_sub = f"{VOD_PREFIXO_GRUPO[slug]} - {gen_nome}"
                 for e_sub in entradas_sub:
-                    if (e_sub.get("group-title") or "") not in grupos_cat:
+                    if (e_sub.get("group-title") or "") != grupo_esperado_sub:
                         erros.append(
-                            f"{gen_arq}: group-title não pertence à categoria {slug} em {e_sub.name!r}"
+                            f"{gen_arq}: group-title deveria ser {grupo_esperado_sub!r} "
+                            f"em {e_sub.name!r} (encontrado {e_sub.get('group-title')!r})"
                         )
                     if e_sub.url.strip() not in urls_esta_cat:
                         erros.append(
@@ -1109,7 +1097,7 @@ def validar_vod() -> tuple[list[str], dict]:
         erros.append(f"listas.json inválido ao validar VOD: {exc}")
 
     nomes_fontes = (
-        "TV Brasil Play", "Pluto TV", "Retina Latina", "Internet Archive",
+        "TV Brasil Play", "Retina Latina", "Internet Archive",
         "Wikimedia Commons", "NASA",
     )
     index = ROOT / "index.html"

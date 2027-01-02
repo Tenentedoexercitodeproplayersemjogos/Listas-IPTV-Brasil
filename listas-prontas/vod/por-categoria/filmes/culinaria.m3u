@@ -1,6 +1,6 @@
 #EXTM3U
-#EXTINF:62 tvg-id="wikimedia-vod-88f56d10ccdd" tvg-name="Grandma and the Bad Boys (1900)" group-title="Filmes e Especiais" tvg-type="movie" tvg-language="English" tvg-country="US" tipo="vod" fonte="Wikimedia Commons" licenca="Domínio público" genero="Comédia, Culinária",Grandma and the Bad Boys (1900)
+#EXTINF:62 tvg-id="wikimedia-vod-88f56d10ccdd" tvg-name="Grandma and the Bad Boys (1900)" group-title="Filmes - Culinária" tvg-type="movie" tvg-language="English" tvg-country="US" tipo="vod" fonte="Wikimedia Commons" licenca="Domínio público" genero="Comédia, Culinária",Grandma and the Bad Boys (1900)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Mobile Safari/537.36
 https://upload.wikimedia.org/wikipedia/commons/1/12/Grandma_and_the_Bad_Boys_%281900%29.webm
-#EXTINF:393 tvg-id="ia-vod-Popeye_Cooking_With_Gags_1954" tvg-name="Popeye: Cooking With Gags (1954)" tvg-logo="https://archive.org/services/img/Popeye_Cooking_With_Gags_1954" group-title="Filmes e Especiais" tvg-type="movie" tvg-language="English" tvg-country="US" tipo="vod" fonte="Internet Archive" licenca="Domínio público" genero="Comédia, Animação, Infantil, Culinária",Popeye: Cooking With Gags (1954)
+#EXTINF:393 tvg-id="ia-vod-Popeye_Cooking_With_Gags_1954" tvg-name="Popeye: Cooking With Gags (1954)" tvg-logo="https://archive.org/services/img/Popeye_Cooking_With_Gags_1954" group-title="Filmes - Culinária" tvg-type="movie" tvg-language="English" tvg-country="US" tipo="vod" fonte="Internet Archive" licenca="Domínio público" genero="Comédia, Animação, Infantil, Culinária",Popeye: Cooking With Gags (1954)
 https://archive.org/download/Popeye_Cooking_With_Gags_1954/Popeye_Cookin_with_Gags_512kb.mp4

@@ -5,9 +5,6 @@
 Fontes:
 - TV Brasil Play (EBC): API pública play.ebc.com.br/v2 + streams HLS oficiais
   (videos.ebc.com.br/play ou /geo), em PT-BR.
-- Pluto TV Brasil: catálogo VOD público da API api.pluto.tv/v3 (filmes e séries
-  com streams HLS oficiais), em PT-BR. O catálogo é solicitado com cabeçalho de
-  região Brasil e as URLs usam os parâmetros fixos do dispositivo web.
 - Retina Latina: cinema público latino-americano (retinalatina.org), catálogo
   ativo com streams MP4 diretos (storage.cdnmedia.tv); obras em espanhol (e
   eventuais versões em português/inglês).
@@ -32,6 +29,9 @@ O que entra:
 Cada entrada recebe ``tvg-type="movie"`` ou ``tvg-type="series"`` e um
 ``group-title`` com token reconhecido por apps como o Saimo TV (filmes, séries,
 novelas etc.), além de nomes de episódios no padrão ``S01E01``.
+Nas listas gerais de Filmes e Séries o ``group-title`` inclui o gênero
+principal (``Filmes - Ação``, ``Séries - Drama`` etc.) para que a lista geral
+já chegue organizada por categoria no app.
 
 Saída:
 - listas-prontas/vod/VOD-Todas-Fontes.m3u (lista completa unificada)
@@ -52,7 +52,6 @@ import concurrent.futures
 import hashlib
 import html as html_lib
 import json
-import random
 import re
 import sys
 import time
@@ -88,7 +87,7 @@ RETINA_UA_DIRECTIVA = "#EXTVLCOPT:http-user-agent=" + UA_BROWSER
 # ---------------------------------------------------------------------------
 # Metadados das fontes e categorias
 # ---------------------------------------------------------------------------
-FONTES_ORDEM = ["ebc", "pluto", "retina", "ia", "wikimedia", "nasa"]
+FONTES_ORDEM = ["ebc", "retina", "ia", "wikimedia", "nasa"]
 FONTES = {
     "ebc": {
         "id": "ebc",
@@ -105,22 +104,6 @@ FONTES = {
             "público da TV Brasil Play (EBC), com streams HLS oficiais da EBC."
         ),
         "categorias_proprias": True,
-    },
-    "pluto": {
-        "id": "pluto",
-        "nome": "Pluto TV Brasil",
-        "fonte": "Pluto TV Brasil",
-        "url": "https://pluto.tv/br/",
-        "arquivo": "Pluto-TV-Brasil-VOD.m3u",
-        "arquivo_base": "Pluto-TV-Brasil",
-        "idiomas": "Português (PT-BR)",
-        "pais": "BR",
-        "licenca": "Catálogo público/gratuito da Pluto TV Brasil (streams HLS oficiais)",
-        "descricao": (
-            "Filmes e séries do catálogo VOD público da Pluto TV Brasil, com streams "
-            "HLS oficiais da Pluto TV e parâmetros fixos de dispositivo web/região BR."
-        ),
-        "categorias_proprias": False,
     },
     "retina": {
         "id": "retina",
@@ -332,7 +315,7 @@ def base_conteudo(e: dict) -> str:
 # Gêneros (metadados das fontes -> subcategorias PT-BR)
 # ---------------------------------------------------------------------------
 GENERO_MAPA = {
-    # Inglês (Pluto TV etc.)
+    # Inglês
     "action adventure": ["acao", "aventura"],
     "action": ["acao"],
     "adventure": ["aventura"],
@@ -515,52 +498,6 @@ def ebc_generos(conteudo: dict) -> list[str]:
     if inferidos:
         return normalizar_generos(inferidos)
     return normalizar_generos(diretos)
-
-
-def pluto_generos(item: dict, categorias: set[str]) -> list[str]:
-    valores: list[str] = []
-    if item.get("genre"):
-        valores.append(str(item["genre"]))
-    mapa_cats = {
-        "cine suspense": ["suspense"],
-        "cine romance": ["romance"],
-        "cine comedia": ["comedia"],
-        "cine acao": ["acao"],
-        "cine drama": ["drama"],
-        "cine familia": ["familia"],
-        "cine crime": ["crime"],
-        "cine terror": ["terror"],
-        "cine terror trash": ["terror"],
-        "classicos do terror": ["terror"],
-        "cine bang bang": ["faroeste"],
-        "ficcao cientifica": ["ficcao-cientifica"],
-        "cine comedia romantica": ["comedia", "romance"],
-        "dramas de guerra": ["drama", "guerra"],
-        "anime": ["anime", "animacao"],
-        "cine anime": ["anime", "animacao"],
-        "saga naruto shippuden": ["anime", "animacao"],
-        "saga boruto naruto next generations": ["anime", "animacao"],
-        "desenhos": ["animacao", "infantil"],
-        "cineminha": ["infantil", "animacao"],
-        "turma da monica": ["infantil", "animacao"],
-        "nick jr club": ["infantil", "animacao"],
-        "junior": ["infantil"],
-        "infantil": ["infantil"],
-        "esportes": ["esportes"],
-        "musica sertaneja": ["musical"],
-        "investigacao": ["crime", "suspense"],
-        "serial killers": ["crime", "suspense"],
-        "vida real": ["reality"],
-        "adrenalina pura tv": ["acao"],
-        "estrelas de acao": ["acao"],
-        "filmes aventura": ["aventura"],
-    }
-    for cat in categorias:
-        chave = _normalizar_chave_genero(cat)
-        slugs = mapa_cats.get(chave)
-        if slugs:
-            valores.extend(slugs)
-    return normalizar_generos(valores)
 
 
 def retina_generos(info: dict) -> list[str]:
@@ -957,349 +894,6 @@ def coletar_fonte_ebc(args, pais_global: str) -> tuple[list[dict], dict]:
 
 
 # ---------------------------------------------------------------------------
-# Pluto TV Brasil
-# ---------------------------------------------------------------------------
-PLUTO_API_BASE = "https://api.pluto.tv/v3/vod"
-PLUTO_DEVICE_ID = "11111111-1111-4111-8111-111111111111"
-PLUTO_SID = "22222222-2222-4222-8222-222222222222"
-PLUTO_PARAMS_FIXOS = {
-    "deviceType": "web",
-    "deviceMake": "Chrome",
-    "deviceModel": "Chrome",
-    "deviceVersion": "124.0",
-    "appName": "web",
-    "appVersion": "unknown",
-    "deviceDNT": "0",
-    "deviceId": PLUTO_DEVICE_ID,
-    "sid": PLUTO_SID,
-    "marketingRegion": "BR",
-    "deviceLat": "-23.5500",
-    "deviceLon": "-46.6300",
-}
-PLUTO_HEADERS = {
-    "User-Agent": UA_BROWSER,
-    "Accept": "application/json, text/plain, */*",
-    "Referer": "https://pluto.tv/",
-    "Origin": "https://pluto.tv",
-    # Força o catálogo brasileiro mesmo quando o pipeline roda fora do Brasil.
-    "X-Forwarded-For": "200.160.2.3",
-    "X-Real-IP": "200.160.2.3",
-}
-PLUTO_CATS_INFANTIL = {
-    "infantil", "top 10 infantis", "desenhos", "desenhos classicos", "nick jr. club",
-    "junior", "turma da monica", "colecao patati patata", "cineminha",
-}
-PLUTO_CATS_NOVELAS = {"novelas", "series novelescas"}
-
-
-def pluto_fix_url(raw: str) -> str:
-    parts = urlsplit(raw)
-    q = dict(parse_qsl(parts.query, keep_blank_values=True))
-    q.update(PLUTO_PARAMS_FIXOS)
-    q.pop("clientTime", None)
-    return urlunsplit((parts.scheme, parts.netloc, parts.path, urlencode(q), ""))
-
-
-def pluto_api_get(url: str, timeout: int = 40, tries: int = 3) -> dict:
-    dados = json.loads(http_get(url, timeout=timeout, tries=tries, headers=PLUTO_HEADERS,
-                                retry_status=(429, 500, 502, 503)))
-    if not isinstance(dados, dict):
-        raise RuntimeError("resposta inesperada da API Pluto TV")
-    return dados
-
-
-def pluto_coletar_categorias(usar_cache: bool) -> list[dict]:
-    cache_nome = "pluto_catalogo_paginas.json"
-    if usar_cache:
-        em_cache = ler_cache(cache_nome)
-        if em_cache and em_cache.get("pages"):
-            return em_cache["pages"]
-    pages: list[dict] = []
-    page = 1
-    total_pages = 1
-    while page <= min(total_pages, 50):
-        url = (
-            f"{PLUTO_API_BASE}/categories?includeItems=true&deviceType=web"
-            f"&sid={PLUTO_SID}&deviceId={PLUTO_DEVICE_ID}&page={page}&marketingRegion=BR"
-        )
-        dados = pluto_api_get(url)
-        pages.append(dados)
-        total_pages = int(dados.get("totalPages") or 1)
-        page += 1
-    if not pages:
-        raise RuntimeError("catálogo Pluto TV vazio")
-    nomes = [str(c.get("name") or "") for c in (pages[0].get("categories") or [])]
-    if not any(n in nomes for n in ("Em Destaque", "Top 10 Filmes", "Novidades Na Pluto")):
-        raise RuntimeError(
-            "catálogo Pluto TV não parece ser o do Brasil (categorias: "
-            + ", ".join(nomes[:4]) + ")"
-        )
-    gravar_cache(cache_nome, {"pages": pages})
-    return pages
-
-
-def pluto_coletar_seasons(series_ids: list[str], usar_cache: bool, workers: int = 12) -> dict[str, dict]:
-    cache_nome = "pluto_series_seasons.json"
-    em_cache = ler_cache(cache_nome) if usar_cache else None
-    resultado: dict[str, dict] = dict(em_cache) if isinstance(em_cache, dict) else {}
-    faltando = [sid for sid in series_ids if sid not in resultado]
-    if faltando:
-        print(f"Pluto TV: baixando temporadas/episódios de {len(faltando)} séries...")
-
-        def baixar(sid: str):
-            url = (
-                f"{PLUTO_API_BASE}/series/{sid}/seasons?includeItems=true"
-                f"&deviceType=web&sid={PLUTO_SID}&deviceId={PLUTO_DEVICE_ID}"
-            )
-            try:
-                return sid, pluto_api_get(url, timeout=45, tries=3), None
-            except Exception as exc:  # noqa: BLE001
-                return sid, None, str(exc)
-
-        erros: list[str] = []
-        with concurrent.futures.ThreadPoolExecutor(max_workers=max(1, workers)) as ex:
-            for sid, dados, erro in ex.map(baixar, faltando):
-                if erro is not None:
-                    erros.append(f"{sid}: {erro}")
-                    continue
-                if isinstance(dados, dict):
-                    resultado[sid] = dados
-        if erros:
-            print(f"AVISO Pluto TV: {len(erros)} séries sem temporadas: {erros[:3]}", file=sys.stderr)
-            if len(erros) > max(10, len(series_ids) * 0.1):
-                raise RuntimeError("muitas falhas ao baixar séries da Pluto TV; abortando")
-    gravar_cache(cache_nome, resultado)
-    return resultado
-
-
-def pluto_logo(item: dict) -> str:
-    for chave in ("poster16_9", "featuredImage"):
-        obj = item.get(chave)
-        if isinstance(obj, dict) and obj.get("path"):
-            return normalizar_espacos(obj["path"])
-    covers = item.get("covers") or []
-    if isinstance(covers, list) and covers:
-        primeiro = covers[0]
-        if isinstance(primeiro, dict) and primeiro.get("url"):
-            return normalizar_espacos(primeiro["url"])
-    return ""
-
-
-def pluto_ano_slug(slug: str) -> int | None:
-    m = re.search(r"-(19\d{2}|20\d{2})-\d+-\d+(?:-|$)", str(slug or ""))
-    if m:
-        try:
-            return int(m.group(1))
-        except ValueError:
-            return None
-    return None
-
-
-def pluto_classificar(item: dict, categorias: set[str]) -> str:
-    genero = normalizar_espacos(item.get("genre"))
-    cats = {strip_accents(c).lower() for c in categorias}
-    if genero == "Telenovela" or (cats & PLUTO_CATS_NOVELAS):
-        return "novelas"
-    if genero == "Children & Family" or (cats & PLUTO_CATS_INFANTIL):
-        return "infantil"
-    if genero == "Documentary":
-        return "documentarios"
-    return "filmes"
-
-
-def pluto_slug_por_media(slug: str, media: str) -> str:
-    if slug == "novelas" and media == "movie":
-        return "filmes"
-    if slug == "filmes" and media == "series":
-        return "series"
-    return slug
-
-
-def pluto_montar_entradas(pages: list[dict], seasons_por_serie: dict[str, dict]) -> list[dict]:
-    itens: dict[str, dict] = {}
-    cats_por_item: dict[str, set[str]] = defaultdict(set)
-    for pg in pages:
-        for cat in pg.get("categories") or []:
-            nome_cat = str(cat.get("name") or "")
-            for it in cat.get("items") or []:
-                if not isinstance(it, dict):
-                    continue
-                iid = str(it.get("_id") or "")
-                if not iid or it.get("type") not in ("movie", "series"):
-                    continue
-                itens.setdefault(iid, it)
-                cats_por_item[iid].add(nome_cat)
-
-    meta = FONTES["pluto"]
-    entradas: list[dict] = []
-
-    def montar_base(item: dict, *, tvg_id: str, display: str, slug: str, media: str,
-                    season: int, episode: int, titulo: str, url: str, logo: str,
-                    duracao: int, ep_titulo: str = "", generos: list[str] | None = None) -> dict:
-        grupo = GRUPOS.get((slug, media), GRUPOS[(("filmes" if media == "movie" else "series"), media)])
-        return {
-            "source_id": "pluto",
-            "content_id": str(item.get("_id") or ""),
-            "content_key": RE_SUFIXO_EP.sub("", tvg_id),
-            "id_episodio": 0,
-            "slug": slug,
-            "media": media,
-            "group": grupo,
-            "generos": list(generos or []),
-            "season": season,
-            "episode": episode,
-            "display": sanitize_name(display)[:300].strip(),
-            "tvg_id": tvg_id,
-            "logo": logo,
-            "url": url,
-            "duracao": duracao,
-            "titulo": titulo,
-            "ep_titulo": ep_titulo,
-            "fonte": meta["fonte"],
-            "language": "Portuguese",
-            "country": "BR",
-            "licenca": "",
-            "directives": [],
-        }
-
-    for iid, item in itens.items():
-        tipo = item.get("type")
-        cats = cats_por_item.get(iid) or set()
-        slug_base = pluto_classificar(item, cats)
-        generos = pluto_generos(item, cats)
-        titulo = normalizar_espacos(item.get("name") or f"Pluto {iid}")
-        logo = pluto_logo(item)
-
-        if tipo == "movie":
-            urls = ((item.get("stitched") or {}).get("urls") or [])
-            if not urls or not urls[0].get("url"):
-                continue
-            url = pluto_fix_url(urls[0]["url"])
-            slug = pluto_slug_por_media(slug_base, "movie")
-            ano = pluto_ano_slug(item.get("slug", ""))
-            display = titulo
-            if ano and not RE_ANO_FINAL.search(display):
-                display = f"{titulo} ({ano})"
-            duracao = int(item.get("duration") or 0) // 1000
-            entradas.append(montar_base(
-                item, tvg_id=f"pluto-vod-{iid}", display=display, slug=slug, media="movie",
-                season=0, episode=0, titulo=titulo, url=url, logo=logo, duracao=duracao,
-                generos=generos,
-            ))
-            continue
-
-        # Série: usa temporadas/episódios da API de seasons.
-        dados = seasons_por_serie.get(iid)
-        if not isinstance(dados, dict):
-            continue
-        slug = pluto_slug_por_media(slug_base, "series")
-        temporadas = dados.get("seasons") or []
-        if not isinstance(temporadas, list) or not temporadas:
-            continue
-        for temporada in temporadas:
-            if not isinstance(temporada, dict):
-                continue
-            try:
-                season_num = int(temporada.get("number") or 0)
-            except (TypeError, ValueError):
-                season_num = 0
-            if season_num <= 0:
-                season_num = 1
-            eps = temporada.get("episodes") or []
-            if not isinstance(eps, list):
-                continue
-            for idx, ep in enumerate(eps, start=1):
-                if not isinstance(ep, dict):
-                    continue
-                urls = ((ep.get("stitched") or {}).get("urls") or [])
-                if not urls or not urls[0].get("url"):
-                    continue
-                try:
-                    episode_num = int(ep.get("number") or idx)
-                except (TypeError, ValueError):
-                    episode_num = idx
-                if episode_num <= 0:
-                    episode_num = idx
-                url = pluto_fix_url(urls[0]["url"])
-                ep_titulo = normalizar_espacos(ep.get("name"))
-                display = f"{titulo} - S{season_num:02d}E{episode_num:02d}"
-                if (
-                    ep_titulo
-                    and ep_titulo.lower() != titulo.lower()
-                    and not RE_EPISODIO_GENERICO.match(ep_titulo)
-                ):
-                    display += f" - {ep_titulo}"
-                ep_logo = pluto_logo(ep) or logo
-                try:
-                    duracao = int(ep.get("duration") or 0) // 1000
-                except (TypeError, ValueError):
-                    duracao = 0
-                entradas.append(montar_base(
-                    item,
-                    tvg_id=f"pluto-vod-{iid}-s{season_num:02d}e{episode_num:02d}",
-                    display=display, slug=slug, media="series",
-                    season=season_num, episode=episode_num, titulo=titulo, url=url,
-                    logo=ep_logo, duracao=duracao, ep_titulo=ep_titulo, generos=generos,
-                ))
-    return entradas
-
-
-def coletar_fonte_pluto(args, pais_global: str, amostra: int) -> tuple[list[dict], dict]:
-    t0 = time.time()
-    pages = pluto_coletar_categorias(args.usar_cache)
-    itens: dict[str, dict] = {}
-    for pg in pages:
-        for cat in pg.get("categories") or []:
-            for it in cat.get("items") or []:
-                if isinstance(it, dict) and it.get("_id") and it.get("type") in ("movie", "series"):
-                    itens[str(it["_id"])] = it
-    movies = [it for it in itens.values() if it.get("type") == "movie"]
-    series = [it for it in itens.values() if it.get("type") == "series"]
-    print(f"Pluto TV Brasil: {len(itens)} itens ({len(movies)} filmes, {len(series)} séries)")
-    seasons = pluto_coletar_seasons([str(s["_id"]) for s in series], args.usar_cache, workers=args.workers)
-    entradas = pluto_montar_entradas(pages, seasons)
-    if not entradas:
-        raise RuntimeError("nenhuma entrada Pluto TV montada")
-    print(f"Pluto TV Brasil: {len(entradas)} entradas ({sum(1 for e in entradas if e['media'] == 'movie')} filmes, {sum(1 for e in entradas if e['media'] == 'series')} episódios)")
-
-    resumo: dict = {"verificacao_habilitada": not args.sem_verificar_streams}
-    status_url: dict[str, str] = {}
-    urls = sorted({e["url"] for e in entradas})
-    if not args.sem_verificar_streams:
-        aleatorio = random.Random(20270101)
-        if amostra <= 0 or amostra >= len(urls):
-            alvo = urls
-        else:
-            alvo = sorted(aleatorio.sample(urls, amostra))
-        with concurrent.futures.ThreadPoolExecutor(max_workers=max(1, args.workers)) as ex:
-            resultados = list(ex.map(lambda u: verificar_url_generico(u, "pluto"), alvo))
-        for url, (status, _code) in zip(alvo, resultados):
-            status_url[url] = status
-        contagem = Counter(status_url.values())
-        mortos = contagem.get("dead", 0)
-        if len(alvo) >= 20 and mortos / len(alvo) > 0.25:
-            print(f"AVISO Pluto TV: {mortos}/{len(alvo)} streams da amostra retornaram 404/410; mantendo todas as entradas.", file=sys.stderr)
-            status_url = {}
-            contagem = Counter()
-        resumo.update({
-            "urls_unicas": len(urls),
-            "urls_testadas": len(alvo),
-            "urls_ok": contagem.get("ok", 0),
-            "urls_indisponiveis_404": contagem.get("dead", 0),
-            "urls_sem_resposta_ou_geo": len(urls) - sum(contagem.values()),
-            "modo": "todos" if (amostra <= 0 or amostra >= len(urls)) else f"amostra de {len(alvo)}",
-        })
-        print(f"Pluto TV Brasil: verificação ({resumo['modo']}) {contagem.get('ok', 0)} ok, {contagem.get('dead', 0)} 404/410")
-    else:
-        resumo["urls_unicas"] = len(urls)
-
-    finais, removidos = resolver_generico(entradas, status_url)
-    resumo.update(removidos)
-    resumo["tempo_segundos"] = round(time.time() - t0, 1)
-    return finais, resumo
-
-
-# ---------------------------------------------------------------------------
 # Verificação genérica de streams (HLS/MP4)
 # ---------------------------------------------------------------------------
 def verificar_url_generico(url: str, source_id: str, timeout: int = 20) -> tuple[str, int]:
@@ -1320,7 +914,7 @@ def verificar_url_generico(url: str, source_id: str, timeout: int = 20) -> tuple
                 codigo = int(resp.status)
                 if codigo in (200, 206):
                     ct = (resp.headers.get("Content-Type") or "").lower()
-                    if source_id == "pluto" or ".m3u8" in url.lower():
+                    if ".m3u8" in url.lower():
                         inicio = resp.read(64)
                         return ("ok", codigo) if inicio.startswith(b"#EXTM3U") else ("unknown", codigo)
                     if "html" in ct:
@@ -3286,11 +2880,19 @@ def coletar_fonte_nasa(args, pais_global: str) -> tuple[list[dict], dict]:
 # ---------------------------------------------------------------------------
 # Resolução de duplicados e ordenação global
 # ---------------------------------------------------------------------------
+def _ordem_genero_primario(e: dict) -> int:
+    if e.get("slug") not in CATEGORIAS_COM_SUBCATEGORIAS:
+        return len(GENEROS)
+    gen = _genero_primario(e)
+    return GENERO_ORDEM.get(gen, len(GENEROS)) if gen else len(GENEROS)
+
+
 def chave_ordenacao_global(e: dict):
     fonte_rank = FONTES_ORDEM.index(e["source_id"]) if e.get("source_id") in FONTES_ORDEM else 99
     return (
         ORDEM_CATEGORIA.get(e["slug"], 99),
         0 if e["media"] == "movie" else 1,
+        _ordem_genero_primario(e),
         norm_sort(e.get("titulo") or e.get("display") or ""),
         fonte_rank,
         int(e.get("season") or 0),
@@ -3361,12 +2963,41 @@ def resolver_generico(entradas: list[dict], status_url: dict[str, str]) -> tuple
 # ---------------------------------------------------------------------------
 # Geração dos M3U e do índice
 # ---------------------------------------------------------------------------
-def formatar_extinf(e: dict) -> str:
+PREFIXO_GRUPO_GENERO = {"filmes": "Filmes", "series": "Séries"}
+
+
+def _genero_primario(e: dict) -> str | None:
+    for gen in e.get("generos") or []:
+        if gen in GENERO_ORDEM:
+            return gen
+    return None
+
+
+def grupo_exibicao(e: dict, categoria_slug: str | None = None,
+                   genero_slug: str | None = None) -> str:
+    """Define o group-title da entrada.
+
+    Filmes e Séries usam ``<Categoria> - <Gênero>`` (ex.: ``Filmes - Ação``)
+    para que a lista geral já chegue organizada por gênero em apps de IPTV.
+    Nas subcategorias o grupo é fixado no gênero da própria lista.
+    """
+    prefixo = PREFIXO_GRUPO_GENERO.get(categoria_slug or "")
+    if not prefixo:
+        return e["group"]
+    if genero_slug and genero_slug in GENERO_NOME:
+        return f"{prefixo} - {GENERO_NOME[genero_slug]}"
+    gen = _genero_primario(e)
+    if gen:
+        return f"{prefixo} - {GENERO_NOME[gen]}"
+    return f"{prefixo} - Outros"
+
+
+def formatar_extinf(e: dict, grupo: str | None = None) -> str:
     attrs = {
         "tvg-id": e["tvg_id"],
         "tvg-name": e["display"],
         "tvg-logo": e.get("logo") or "",
-        "group-title": e["group"],
+        "group-title": grupo or grupo_exibicao(e, categoria_slug=e.get("slug")),
         "tvg-type": e["media"],
         "tvg-language": e.get("language") or "Portuguese",
         "tvg-country": e.get("country") or "BR",
@@ -3385,10 +3016,10 @@ def formatar_extinf(e: dict) -> str:
     return f"#EXTINF:{duracao} {' '.join(partes)},{sanitize_name(e['display'])}"
 
 
-def escrever_m3u(caminho: Path, entradas: list[dict]) -> None:
+def escrever_m3u(caminho: Path, entradas: list[dict], grupo: str | None = None) -> None:
     linhas = ["#EXTM3U"]
     for e in entradas:
-        linhas.append(formatar_extinf(e))
+        linhas.append(formatar_extinf(e, grupo=grupo))
         for d in e.get("directives") or []:
             d = str(d).replace("\r", " ").replace("\n", " ").strip()
             if d:
@@ -3444,12 +3075,16 @@ def _gerar_subcategorias(cat_slug: str, do_cat: list[dict]) -> list[dict]:
             if gen in GENERO_ORDEM:
                 por_genero[gen].append(e)
     subcats: list[dict] = []
+    gerados: set[str] = set()
     for gen_slug, gen_nome in GENEROS:
         entradas_gen = por_genero.get(gen_slug) or []
         if not entradas_gen:
             continue
         caminho = caminho_subcategoria(cat_slug, gen_slug)
-        escrever_m3u(caminho, entradas_gen)
+        gerados.add(caminho.name)
+        escrever_m3u(caminho, entradas_gen, grupo=grupo_exibicao(
+            entradas_gen[0], categoria_slug=cat_slug, genero_slug=gen_slug
+        ))
         info = _stats_arquivo(caminho, entradas_gen)
         por_fonte = [
             {"id": sid, "entradas": sum(1 for e in entradas_gen if e["source_id"] == sid)}
@@ -3469,6 +3104,11 @@ def _gerar_subcategorias(cat_slug: str, do_cat: list[dict]) -> list[dict]:
             "bytes": info["bytes"],
             "por_fonte": por_fonte,
         })
+    sub_dir = CAT_DIR / cat_slug
+    if sub_dir.is_dir():
+        for caminho in sub_dir.glob("*.m3u"):
+            if caminho.name not in gerados:
+                caminho.unlink()
     return subcats
 
 
@@ -3567,17 +3207,20 @@ def gerar_saidas(por_fonte: dict[str, list[dict]], resumos: dict[str, dict]) -> 
         "fontes": fontes_info,
         "descricao": (
             "Listas VOD (sob demanda) reunindo filmes, séries, documentários, infantis e "
-            "novelas de fontes públicas, gratuitas e legais: TV Brasil Play (EBC), Pluto TV "
-            "Brasil, Retina Latina, Internet Archive (Blender e acervos de domínio público/"
-            "Creative Commons), Wikimedia Commons e NASA Image and Video Library. Sem EPG. "
-            "Entradas com tvg-type=\"movie\"/\"series\" e group-title reconhecidos por apps "
-            "como o Saimo TV."
+            "novelas de fontes públicas, gratuitas e legais: TV Brasil Play (EBC), Retina "
+            "Latina, Internet Archive (Blender e acervos de domínio público/Creative Commons), "
+            "Wikimedia Commons e NASA Image and Video Library. Sem EPG. Entradas com "
+            "tvg-type=\"movie\"/\"series\" e group-title reconhecidos por apps como o Saimo TV; "
+            "nas listas gerais de Filmes e Séries o group-title inclui o gênero principal "
+            "(ex.: \"Filmes - Ação\", \"Séries - Drama\")."
         ),
         "observacao": (
             "O VOD fica separado das listas de canais lineares. Há uma lista completa "
             "unificada (VOD-Todas-Fontes.m3u), listas completas por fonte e categorias "
-            "unificadas; as categorias Filmes e Séries também têm subcategorias por gênero "
-            "(por-categoria/filmes e por-categoria/series), e a TV Brasil Play mantém suas "
+            "unificadas; as listas gerais de Filmes e Séries já chegam agrupadas por gênero "
+            "no group-title (ex.: \"Filmes - Ação\", \"Séries - Drama\", com \"Outros\" para "
+            "itens sem gênero) e também têm subcategorias por gênero "
+            "(por-categoria/filmes e por-categoria/series); a TV Brasil Play mantém suas "
             "categorias próprias. Alguns "
             "streams são restritos ao Brasil (EBC /geo) ou podem variar por região; a Retina "
             "Latina e o Wikimedia Commons usam MP4/WebM direto com User-Agent de navegador "
@@ -3626,7 +3269,7 @@ def limpar_arquivos_orfaos() -> None:
 def main() -> int:
     parser = argparse.ArgumentParser(
         description=(
-            "Gera as listas VOD públicas (EBC, Pluto TV Brasil, Retina Latina, Internet Archive, "
+            "Gera as listas VOD públicas (EBC, Retina Latina, Internet Archive, "
             "Wikimedia Commons e NASA)."
         )
     )
@@ -3638,8 +3281,6 @@ def main() -> int:
                         help="País do egresso (ex.: BR). Detectado automaticamente; fora do BR os streams /geo da EBC não são descartados.")
     parser.add_argument("--workers", type=int, default=16,
                         help="Conexões simultâneas por etapa (padrão: 16).")
-    parser.add_argument("--amostra-pluto", type=int, default=80,
-                        help="Quantidade de streams Pluto TV testados (0 = todos; padrão: 80).")
     args = parser.parse_args()
 
     t0 = time.time()
@@ -3652,7 +3293,6 @@ def main() -> int:
     por_fonte: dict[str, list[dict]] = {}
     resumos: dict[str, dict] = {}
     por_fonte["ebc"], resumos["ebc"] = coletar_fonte_ebc(args, pais)
-    por_fonte["pluto"], resumos["pluto"] = coletar_fonte_pluto(args, pais, args.amostra_pluto)
     por_fonte["retina"], resumos["retina"] = coletar_fonte_retina(args, pais)
     por_fonte["ia"], resumos["ia"] = coletar_fonte_ia(args, pais)
     por_fonte["wikimedia"], resumos["wikimedia"] = coletar_fonte_wikimedia(args, pais)

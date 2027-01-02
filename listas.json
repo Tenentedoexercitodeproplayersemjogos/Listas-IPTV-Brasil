@@ -2,7 +2,7 @@
   "repositorio": "https://github.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil",
   "pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/",
   "branch": "main",
-  "atualizado_em": "2027-01-01",
+  "atualizado_em": "2027-01-02",
   "observacao": "url_raw é o link principal de cada lista; a Lista Completa já traz o EPG do projeto embutido no cabeçalho (url-tvg/x-tvg-url). Nas demais listas de TV, url_raw é a versão padrão sem EPG e url_com_epg_raw é a versão com o EPG embutido.",
   "epg": {
     "url_xml": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/epg/brasil.xml",
@@ -4944,7 +4944,7 @@
     ]
   },
   "vod": {
-    "gerado_em": "2027-01-01",
+    "gerado_em": "2027-01-02",
     "fonte": "Múltiplas fontes públicas",
     "fontes": [
       {
@@ -4962,14 +4962,14 @@
         "filmes": 161,
         "episodios": 1356,
         "conteudos": 266,
-        "bytes": 650383,
+        "bytes": 652700,
         "verificacao_streams": {
           "verificacao_habilitada": false,
           "urls_unicas": 1518,
           "entradas_removidas_indisponiveis": 0,
           "entradas_removidas_stream_repetido": 6,
           "entradas_removidas_duplicadas": 1,
-          "tempo_segundos": 1.2
+          "tempo_segundos": 0.7
         },
         "categorias": [
           {
@@ -4981,7 +4981,7 @@
             "filmes": 74,
             "episodios": 0,
             "conteudos": 74,
-            "bytes": 28178,
+            "bytes": 28301,
             "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/TV-Brasil-Play-Filmes.m3u",
             "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/vod/por-categoria/TV-Brasil-Play-Filmes.m3u"
           },
@@ -4994,7 +4994,7 @@
             "filmes": 0,
             "episodios": 198,
             "conteudos": 14,
-            "bytes": 83763,
+            "bytes": 85957,
             "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/TV-Brasil-Play-Series.m3u",
             "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/vod/por-categoria/TV-Brasil-Play-Series.m3u"
           },
@@ -5042,34 +5042,6 @@
         "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/vod/TV-Brasil-Play-VOD.m3u"
       },
       {
-        "id": "pluto",
-        "nome": "Pluto TV Brasil",
-        "fonte": "Pluto TV Brasil",
-        "url": "https://pluto.tv/br/",
-        "idiomas": "Português (PT-BR)",
-        "pais": "BR",
-        "licenca": "Catálogo público/gratuito da Pluto TV Brasil (streams HLS oficiais)",
-        "descricao": "Filmes e séries do catálogo VOD público da Pluto TV Brasil, com streams HLS oficiais da Pluto TV e parâmetros fixos de dispositivo web/região BR.",
-        "arquivo": "Pluto-TV-Brasil-VOD.m3u",
-        "caminho": "listas-prontas/vod/Pluto-TV-Brasil-VOD.m3u",
-        "entradas": 29396,
-        "filmes": 2295,
-        "episodios": 27101,
-        "conteudos": 3072,
-        "bytes": 25535196,
-        "verificacao_streams": {
-          "verificacao_habilitada": false,
-          "urls_unicas": 29396,
-          "entradas_removidas_indisponiveis": 0,
-          "entradas_removidas_stream_repetido": 0,
-          "entradas_removidas_duplicadas": 0,
-          "tempo_segundos": 9.0
-        },
-        "categorias": [],
-        "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/Pluto-TV-Brasil-VOD.m3u",
-        "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/vod/Pluto-TV-Brasil-VOD.m3u"
-      },
-      {
         "id": "retina",
         "nome": "Retina Latina",
         "fonte": "Retina Latina",
@@ -5084,14 +5056,14 @@
         "filmes": 331,
         "episodios": 237,
         "conteudos": 353,
-        "bytes": 339608,
+        "bytes": 340676,
         "verificacao_streams": {
           "verificacao_habilitada": false,
           "urls_unicas": 568,
           "entradas_removidas_indisponiveis": 0,
           "entradas_removidas_stream_repetido": 0,
           "entradas_removidas_duplicadas": 0,
-          "tempo_segundos": 6.6
+          "tempo_segundos": 0.2
         },
         "categorias": [],
         "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/Retina-Latina-VOD.m3u",
@@ -5112,14 +5084,14 @@
         "filmes": 475,
         "episodios": 11,
         "conteudos": 481,
-        "bytes": 213352,
+        "bytes": 213164,
         "verificacao_streams": {
           "verificacao_habilitada": false,
           "urls_unicas": 486,
           "entradas_removidas_indisponiveis": 0,
           "entradas_removidas_stream_repetido": 0,
           "entradas_removidas_duplicadas": 0,
-          "tempo_segundos": 3.6
+          "tempo_segundos": 3.5
         },
         "categorias": [],
         "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/Internet-Archive-VOD.m3u",
@@ -5140,14 +5112,14 @@
         "filmes": 256,
         "episodios": 0,
         "conteudos": 256,
-        "bytes": 139894,
+        "bytes": 139479,
         "verificacao_streams": {
           "verificacao_habilitada": false,
           "urls_unicas": 256,
           "entradas_removidas_indisponiveis": 0,
           "entradas_removidas_stream_repetido": 0,
           "entradas_removidas_duplicadas": 0,
-          "tempo_segundos": 39.7
+          "tempo_segundos": 0.7
         },
         "categorias": [],
         "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/Wikimedia-Commons-VOD.m3u",
@@ -5182,20 +5154,20 @@
         "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/vod/NASA-VOD.m3u"
       }
     ],
-    "descricao": "Listas VOD (sob demanda) reunindo filmes, séries, documentários, infantis e novelas de fontes públicas, gratuitas e legais: TV Brasil Play (EBC), Pluto TV Brasil, Retina Latina, Internet Archive (Blender e acervos de domínio público/Creative Commons), Wikimedia Commons e NASA Image and Video Library. Sem EPG. Entradas com tvg-type=\"movie\"/\"series\" e group-title reconhecidos por apps como o Saimo TV.",
-    "observacao": "VOD (sob demanda) de fontes públicas, gratuitas e legais (TV Brasil Play/EBC, Pluto TV Brasil, Retina Latina, Internet Archive, Wikimedia Commons e NASA), separado das listas de canais lineares; sem EPG. Use a lista completa unificada, uma categoria (Filmes e Séries têm subcategorias por gênero, como Ação, Romance e Comédia) ou a lista de uma fonte em apps compatíveis (ex.: Saimo TV).",
-    "total_entradas": 32342,
-    "total_filmes": 3637,
-    "total_episodios": 28705,
-    "total_conteudos": 4547,
+    "descricao": "Listas VOD (sob demanda) reunindo filmes, séries, documentários, infantis e novelas de fontes públicas, gratuitas e legais: TV Brasil Play (EBC), Retina Latina, Internet Archive (Blender e acervos de domínio público/Creative Commons), Wikimedia Commons e NASA Image and Video Library. Sem EPG. Entradas com tvg-type=\"movie\"/\"series\" e group-title reconhecidos por apps como o Saimo TV; nas listas gerais de Filmes e Séries o group-title inclui o gênero principal (ex.: \"Filmes - Ação\", \"Séries - Drama\").",
+    "observacao": "VOD (sob demanda) de fontes públicas, gratuitas e legais (TV Brasil Play/EBC, Retina Latina, Internet Archive, Wikimedia Commons e NASA), separado das listas de canais lineares; sem EPG. Use a lista completa unificada, uma categoria (as listas gerais de Filmes e Séries já vêm com group-title por gênero, ex.: Filmes - Ação, Séries - Drama, e também têm subcategorias por gênero) ou a lista de uma fonte em apps compatíveis (ex.: Saimo TV).",
+    "total_entradas": 2946,
+    "total_filmes": 1342,
+    "total_episodios": 1604,
+    "total_conteudos": 1475,
     "completa": {
       "arquivo": "VOD-Todas-Fontes.m3u",
       "caminho": "listas-prontas/vod/VOD-Todas-Fontes.m3u",
-      "entradas": 32342,
-      "filmes": 3637,
-      "episodios": 28705,
-      "conteudos": 4547,
-      "bytes": 26954646,
+      "entradas": 2946,
+      "filmes": 1342,
+      "episodios": 1604,
+      "conteudos": 1475,
+      "bytes": 1422240,
       "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/VOD-Todas-Fontes.m3u",
       "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/vod/VOD-Todas-Fontes.m3u"
     },
@@ -5205,19 +5177,15 @@
         "nome": "Filmes",
         "arquivo": "VOD-Filmes.m3u",
         "caminho": "listas-prontas/vod/por-categoria/VOD-Filmes.m3u",
-        "entradas": 2679,
-        "filmes": 2679,
+        "entradas": 734,
+        "filmes": 734,
         "episodios": 0,
-        "conteudos": 2679,
-        "bytes": 1989034,
+        "conteudos": 734,
+        "bytes": 362209,
         "por_fonte": [
           {
             "id": "ebc",
             "entradas": 74
-          },
-          {
-            "id": "pluto",
-            "entradas": 1945
           },
           {
             "id": "retina",
@@ -5239,19 +5207,15 @@
             "categoria": "filmes",
             "arquivo": "acao.m3u",
             "caminho": "listas-prontas/vod/por-categoria/filmes/acao.m3u",
-            "entradas": 397,
-            "filmes": 397,
+            "entradas": 15,
+            "filmes": 15,
             "episodios": 0,
-            "conteudos": 397,
-            "bytes": 329082,
+            "conteudos": 15,
+            "bytes": 6369,
             "por_fonte": [
               {
                 "id": "ebc",
                 "entradas": 3
-              },
-              {
-                "id": "pluto",
-                "entradas": 382
               },
               {
                 "id": "ia",
@@ -5271,19 +5235,15 @@
             "categoria": "filmes",
             "arquivo": "aventura.m3u",
             "caminho": "listas-prontas/vod/por-categoria/filmes/aventura.m3u",
-            "entradas": 366,
-            "filmes": 366,
+            "entradas": 18,
+            "filmes": 18,
             "episodios": 0,
-            "conteudos": 366,
-            "bytes": 302368,
+            "conteudos": 18,
+            "bytes": 7655,
             "por_fonte": [
               {
                 "id": "ebc",
                 "entradas": 1
-              },
-              {
-                "id": "pluto",
-                "entradas": 348
               },
               {
                 "id": "ia",
@@ -5299,19 +5259,15 @@
             "categoria": "filmes",
             "arquivo": "comedia.m3u",
             "caminho": "listas-prontas/vod/por-categoria/filmes/comedia.m3u",
-            "entradas": 539,
-            "filmes": 539,
+            "entradas": 187,
+            "filmes": 187,
             "episodios": 0,
-            "conteudos": 539,
-            "bytes": 386701,
+            "conteudos": 187,
+            "bytes": 89684,
             "por_fonte": [
               {
                 "id": "ebc",
                 "entradas": 1
-              },
-              {
-                "id": "pluto",
-                "entradas": 352
               },
               {
                 "id": "ia",
@@ -5331,16 +5287,12 @@
             "categoria": "filmes",
             "arquivo": "drama.m3u",
             "caminho": "listas-prontas/vod/por-categoria/filmes/drama.m3u",
-            "entradas": 471,
-            "filmes": 471,
+            "entradas": 38,
+            "filmes": 38,
             "episodios": 0,
-            "conteudos": 471,
-            "bytes": 375978,
+            "conteudos": 38,
+            "bytes": 16887,
             "por_fonte": [
-              {
-                "id": "pluto",
-                "entradas": 433
-              },
               {
                 "id": "ia",
                 "entradas": 32
@@ -5359,19 +5311,15 @@
             "categoria": "filmes",
             "arquivo": "romance.m3u",
             "caminho": "listas-prontas/vod/por-categoria/filmes/romance.m3u",
-            "entradas": 259,
-            "filmes": 259,
+            "entradas": 25,
+            "filmes": 25,
             "episodios": 0,
-            "conteudos": 259,
-            "bytes": 208108,
+            "conteudos": 25,
+            "bytes": 10612,
             "por_fonte": [
               {
                 "id": "ebc",
                 "entradas": 6
-              },
-              {
-                "id": "pluto",
-                "entradas": 234
               },
               {
                 "id": "ia",
@@ -5391,16 +5339,12 @@
             "categoria": "filmes",
             "arquivo": "suspense.m3u",
             "caminho": "listas-prontas/vod/por-categoria/filmes/suspense.m3u",
-            "entradas": 250,
-            "filmes": 250,
+            "entradas": 31,
+            "filmes": 31,
             "episodios": 0,
-            "conteudos": 250,
-            "bytes": 195838,
+            "conteudos": 31,
+            "bytes": 13506,
             "por_fonte": [
-              {
-                "id": "pluto",
-                "entradas": 219
-              },
               {
                 "id": "ia",
                 "entradas": 30
@@ -5419,16 +5363,12 @@
             "categoria": "filmes",
             "arquivo": "terror.m3u",
             "caminho": "listas-prontas/vod/por-categoria/filmes/terror.m3u",
-            "entradas": 327,
-            "filmes": 327,
+            "entradas": 61,
+            "filmes": 61,
             "episodios": 0,
-            "conteudos": 327,
-            "bytes": 248858,
+            "conteudos": 61,
+            "bytes": 27317,
             "por_fonte": [
-              {
-                "id": "pluto",
-                "entradas": 266
-              },
               {
                 "id": "ia",
                 "entradas": 61
@@ -5443,16 +5383,12 @@
             "categoria": "filmes",
             "arquivo": "ficcao-cientifica.m3u",
             "caminho": "listas-prontas/vod/por-categoria/filmes/ficcao-cientifica.m3u",
-            "entradas": 231,
-            "filmes": 231,
+            "entradas": 83,
+            "filmes": 83,
             "episodios": 0,
-            "conteudos": 231,
-            "bytes": 164625,
+            "conteudos": 83,
+            "bytes": 38521,
             "por_fonte": [
-              {
-                "id": "pluto",
-                "entradas": 148
-              },
               {
                 "id": "ia",
                 "entradas": 83
@@ -5467,16 +5403,12 @@
             "categoria": "filmes",
             "arquivo": "fantasia.m3u",
             "caminho": "listas-prontas/vod/por-categoria/filmes/fantasia.m3u",
-            "entradas": 141,
-            "filmes": 141,
+            "entradas": 13,
+            "filmes": 13,
             "episodios": 0,
-            "conteudos": 141,
-            "bytes": 115851,
+            "conteudos": 13,
+            "bytes": 6000,
             "por_fonte": [
-              {
-                "id": "pluto",
-                "entradas": 128
-              },
               {
                 "id": "ia",
                 "entradas": 12
@@ -5499,7 +5431,7 @@
             "filmes": 149,
             "episodios": 0,
             "conteudos": 149,
-            "bytes": 85057,
+            "bytes": 84908,
             "por_fonte": [
               {
                 "id": "retina",
@@ -5523,16 +5455,12 @@
             "categoria": "filmes",
             "arquivo": "animacao.m3u",
             "caminho": "listas-prontas/vod/por-categoria/filmes/animacao.m3u",
-            "entradas": 192,
-            "filmes": 192,
+            "entradas": 164,
+            "filmes": 164,
             "episodios": 0,
-            "conteudos": 192,
-            "bytes": 108746,
+            "conteudos": 164,
+            "bytes": 84159,
             "por_fonte": [
-              {
-                "id": "pluto",
-                "entradas": 28
-              },
               {
                 "id": "retina",
                 "entradas": 47
@@ -5550,41 +5478,17 @@
             "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/vod/por-categoria/filmes/animacao.m3u"
           },
           {
-            "slug": "anime",
-            "nome": "Anime",
-            "categoria": "filmes",
-            "arquivo": "anime.m3u",
-            "caminho": "listas-prontas/vod/por-categoria/filmes/anime.m3u",
-            "entradas": 28,
-            "filmes": 28,
-            "episodios": 0,
-            "conteudos": 28,
-            "bytes": 24759,
-            "por_fonte": [
-              {
-                "id": "pluto",
-                "entradas": 28
-              }
-            ],
-            "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/filmes/anime.m3u",
-            "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/vod/por-categoria/filmes/anime.m3u"
-          },
-          {
             "slug": "crime",
             "nome": "Crime",
             "categoria": "filmes",
             "arquivo": "crime.m3u",
             "caminho": "listas-prontas/vod/por-categoria/filmes/crime.m3u",
-            "entradas": 155,
-            "filmes": 155,
+            "entradas": 13,
+            "filmes": 13,
             "episodios": 0,
-            "conteudos": 155,
-            "bytes": 125156,
+            "conteudos": 13,
+            "bytes": 5522,
             "por_fonte": [
-              {
-                "id": "pluto",
-                "entradas": 142
-              },
               {
                 "id": "ia",
                 "entradas": 13
@@ -5599,16 +5503,12 @@
             "categoria": "filmes",
             "arquivo": "faroeste.m3u",
             "caminho": "listas-prontas/vod/por-categoria/filmes/faroeste.m3u",
-            "entradas": 130,
-            "filmes": 130,
+            "entradas": 20,
+            "filmes": 20,
             "episodios": 0,
-            "conteudos": 130,
-            "bytes": 99473,
+            "conteudos": 20,
+            "bytes": 9283,
             "por_fonte": [
-              {
-                "id": "pluto",
-                "entradas": 110
-              },
               {
                 "id": "ia",
                 "entradas": 15
@@ -5627,19 +5527,15 @@
             "categoria": "filmes",
             "arquivo": "guerra.m3u",
             "caminho": "listas-prontas/vod/por-categoria/filmes/guerra.m3u",
-            "entradas": 69,
-            "filmes": 69,
+            "entradas": 14,
+            "filmes": 14,
             "episodios": 0,
-            "conteudos": 69,
-            "bytes": 54200,
+            "conteudos": 14,
+            "bytes": 7376,
             "por_fonte": [
               {
                 "id": "ebc",
                 "entradas": 1
-              },
-              {
-                "id": "pluto",
-                "entradas": 55
               },
               {
                 "id": "wikimedia",
@@ -5655,19 +5551,15 @@
             "categoria": "filmes",
             "arquivo": "musical.m3u",
             "caminho": "listas-prontas/vod/por-categoria/filmes/musical.m3u",
-            "entradas": 57,
-            "filmes": 57,
+            "entradas": 26,
+            "filmes": 26,
             "episodios": 0,
-            "conteudos": 57,
-            "bytes": 36447,
+            "conteudos": 26,
+            "bytes": 11455,
             "por_fonte": [
               {
                 "id": "ebc",
                 "entradas": 13
-              },
-              {
-                "id": "pluto",
-                "entradas": 31
               },
               {
                 "id": "ia",
@@ -5691,7 +5583,7 @@
             "filmes": 107,
             "episodios": 0,
             "conteudos": 107,
-            "bytes": 52444,
+            "bytes": 52337,
             "por_fonte": [
               {
                 "id": "ia",
@@ -5711,19 +5603,15 @@
             "categoria": "filmes",
             "arquivo": "familia.m3u",
             "caminho": "listas-prontas/vod/por-categoria/filmes/familia.m3u",
-            "entradas": 53,
-            "filmes": 53,
+            "entradas": 16,
+            "filmes": 16,
             "episodios": 0,
-            "conteudos": 53,
-            "bytes": 38483,
+            "conteudos": 16,
+            "bytes": 6676,
             "por_fonte": [
               {
                 "id": "ebc",
                 "entradas": 8
-              },
-              {
-                "id": "pluto",
-                "entradas": 37
               },
               {
                 "id": "ia",
@@ -5743,19 +5631,15 @@
             "categoria": "filmes",
             "arquivo": "religioso.m3u",
             "caminho": "listas-prontas/vod/por-categoria/filmes/religioso.m3u",
-            "entradas": 39,
-            "filmes": 39,
+            "entradas": 2,
+            "filmes": 2,
             "episodios": 0,
-            "conteudos": 39,
-            "bytes": 31164,
+            "conteudos": 2,
+            "bytes": 742,
             "por_fonte": [
               {
                 "id": "ebc",
                 "entradas": 2
-              },
-              {
-                "id": "pluto",
-                "entradas": 37
               }
             ],
             "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/filmes/religioso.m3u",
@@ -5771,7 +5655,7 @@
             "filmes": 5,
             "episodios": 0,
             "conteudos": 5,
-            "bytes": 2266,
+            "bytes": 2261,
             "por_fonte": [
               {
                 "id": "ebc",
@@ -5815,7 +5699,7 @@
             "filmes": 3,
             "episodios": 0,
             "conteudos": 3,
-            "bytes": 1246,
+            "bytes": 1249,
             "por_fonte": [
               {
                 "id": "ebc",
@@ -5835,7 +5719,7 @@
             "filmes": 37,
             "episodios": 0,
             "conteudos": 37,
-            "bytes": 14091,
+            "bytes": 14276,
             "por_fonte": [
               {
                 "id": "ebc",
@@ -5859,7 +5743,7 @@
             "filmes": 2,
             "episodios": 0,
             "conteudos": 2,
-            "bytes": 1057,
+            "bytes": 1059,
             "por_fonte": [
               {
                 "id": "ia",
@@ -5898,26 +5782,6 @@
             "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/vod/por-categoria/filmes/educativo.m3u"
           },
           {
-            "slug": "jovem-adulto",
-            "nome": "Jovem Adulto",
-            "categoria": "filmes",
-            "arquivo": "jovem-adulto.m3u",
-            "caminho": "listas-prontas/vod/por-categoria/filmes/jovem-adulto.m3u",
-            "entradas": 1,
-            "filmes": 1,
-            "episodios": 0,
-            "conteudos": 1,
-            "bytes": 865,
-            "por_fonte": [
-              {
-                "id": "pluto",
-                "entradas": 1
-              }
-            ],
-            "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/filmes/jovem-adulto.m3u",
-            "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/vod/por-categoria/filmes/jovem-adulto.m3u"
-          },
-          {
             "slug": "experimental",
             "nome": "Experimental",
             "categoria": "filmes",
@@ -5927,7 +5791,7 @@
             "filmes": 30,
             "episodios": 0,
             "conteudos": 30,
-            "bytes": 17679,
+            "bytes": 17769,
             "por_fonte": [
               {
                 "id": "retina",
@@ -5946,19 +5810,15 @@
         "nome": "Séries",
         "arquivo": "VOD-Series.m3u",
         "caminho": "listas-prontas/vod/por-categoria/VOD-Series.m3u",
-        "entradas": 16250,
+        "entradas": 299,
         "filmes": 0,
-        "episodios": 16250,
-        "conteudos": 437,
-        "bytes": 13953459,
+        "episodios": 299,
+        "conteudos": 29,
+        "bytes": 148247,
         "por_fonte": [
           {
             "id": "ebc",
             "entradas": 198
-          },
-          {
-            "id": "pluto",
-            "entradas": 15951
           },
           {
             "id": "retina",
@@ -5976,16 +5836,12 @@
             "categoria": "series",
             "arquivo": "acao.m3u",
             "caminho": "listas-prontas/vod/por-categoria/series/acao.m3u",
-            "entradas": 1117,
+            "entradas": 1,
             "filmes": 0,
-            "episodios": 1117,
-            "conteudos": 35,
-            "bytes": 955659,
+            "episodios": 1,
+            "conteudos": 1,
+            "bytes": 428,
             "por_fonte": [
-              {
-                "id": "pluto",
-                "entradas": 1116
-              },
               {
                 "id": "ia",
                 "entradas": 1
@@ -5995,41 +5851,17 @@
             "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/vod/por-categoria/series/acao.m3u"
           },
           {
-            "slug": "aventura",
-            "nome": "Aventura",
-            "categoria": "series",
-            "arquivo": "aventura.m3u",
-            "caminho": "listas-prontas/vod/por-categoria/series/aventura.m3u",
-            "entradas": 1090,
-            "filmes": 0,
-            "episodios": 1090,
-            "conteudos": 33,
-            "bytes": 933150,
-            "por_fonte": [
-              {
-                "id": "pluto",
-                "entradas": 1090
-              }
-            ],
-            "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/series/aventura.m3u",
-            "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/vod/por-categoria/series/aventura.m3u"
-          },
-          {
             "slug": "comedia",
             "nome": "Comédia",
             "categoria": "series",
             "arquivo": "comedia.m3u",
             "caminho": "listas-prontas/vod/por-categoria/series/comedia.m3u",
-            "entradas": 2944,
+            "entradas": 1,
             "filmes": 0,
-            "episodios": 2944,
-            "conteudos": 59,
-            "bytes": 2528062,
+            "episodios": 1,
+            "conteudos": 1,
+            "bytes": 550,
             "por_fonte": [
-              {
-                "id": "pluto",
-                "entradas": 2943
-              },
               {
                 "id": "ia",
                 "entradas": 1
@@ -6039,61 +5871,17 @@
             "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/vod/por-categoria/series/comedia.m3u"
           },
           {
-            "slug": "drama",
-            "nome": "Drama",
-            "categoria": "series",
-            "arquivo": "drama.m3u",
-            "caminho": "listas-prontas/vod/por-categoria/series/drama.m3u",
-            "entradas": 799,
-            "filmes": 0,
-            "episodios": 799,
-            "conteudos": 22,
-            "bytes": 683104,
-            "por_fonte": [
-              {
-                "id": "pluto",
-                "entradas": 799
-              }
-            ],
-            "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/series/drama.m3u",
-            "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/vod/por-categoria/series/drama.m3u"
-          },
-          {
-            "slug": "romance",
-            "nome": "Romance",
-            "categoria": "series",
-            "arquivo": "romance.m3u",
-            "caminho": "listas-prontas/vod/por-categoria/series/romance.m3u",
-            "entradas": 9,
-            "filmes": 0,
-            "episodios": 9,
-            "conteudos": 9,
-            "bytes": 7683,
-            "por_fonte": [
-              {
-                "id": "pluto",
-                "entradas": 9
-              }
-            ],
-            "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/series/romance.m3u",
-            "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/vod/por-categoria/series/romance.m3u"
-          },
-          {
             "slug": "suspense",
             "nome": "Suspense",
             "categoria": "series",
             "arquivo": "suspense.m3u",
             "caminho": "listas-prontas/vod/por-categoria/series/suspense.m3u",
-            "entradas": 373,
+            "entradas": 2,
             "filmes": 0,
-            "episodios": 373,
-            "conteudos": 12,
-            "bytes": 335754,
+            "episodios": 2,
+            "conteudos": 1,
+            "bytes": 994,
             "por_fonte": [
-              {
-                "id": "pluto",
-                "entradas": 371
-              },
               {
                 "id": "ia",
                 "entradas": 2
@@ -6108,16 +5896,12 @@
             "categoria": "series",
             "arquivo": "terror.m3u",
             "caminho": "listas-prontas/vod/por-categoria/series/terror.m3u",
-            "entradas": 5,
+            "entradas": 1,
             "filmes": 0,
-            "episodios": 5,
-            "conteudos": 2,
-            "bytes": 3619,
+            "episodios": 1,
+            "conteudos": 1,
+            "bytes": 440,
             "por_fonte": [
-              {
-                "id": "pluto",
-                "entradas": 4
-              },
               {
                 "id": "ia",
                 "entradas": 1
@@ -6132,16 +5916,12 @@
             "categoria": "series",
             "arquivo": "ficcao-cientifica.m3u",
             "caminho": "listas-prontas/vod/por-categoria/series/ficcao-cientifica.m3u",
-            "entradas": 1255,
+            "entradas": 3,
             "filmes": 0,
-            "episodios": 1255,
-            "conteudos": 27,
-            "bytes": 1124978,
+            "episodios": 3,
+            "conteudos": 2,
+            "bytes": 1510,
             "por_fonte": [
-              {
-                "id": "pluto",
-                "entradas": 1252
-              },
               {
                 "id": "ia",
                 "entradas": 3
@@ -6149,26 +5929,6 @@
             ],
             "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/series/ficcao-cientifica.m3u",
             "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/vod/por-categoria/series/ficcao-cientifica.m3u"
-          },
-          {
-            "slug": "fantasia",
-            "nome": "Fantasia",
-            "categoria": "series",
-            "arquivo": "fantasia.m3u",
-            "caminho": "listas-prontas/vod/por-categoria/series/fantasia.m3u",
-            "entradas": 1252,
-            "filmes": 0,
-            "episodios": 1252,
-            "conteudos": 25,
-            "bytes": 1123545,
-            "por_fonte": [
-              {
-                "id": "pluto",
-                "entradas": 1252
-              }
-            ],
-            "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/series/fantasia.m3u",
-            "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/vod/por-categoria/series/fantasia.m3u"
           },
           {
             "slug": "ficcao",
@@ -6180,7 +5940,7 @@
             "filmes": 0,
             "episodios": 54,
             "conteudos": 7,
-            "bytes": 33598,
+            "bytes": 34192,
             "por_fonte": [
               {
                 "id": "retina",
@@ -6196,16 +5956,12 @@
             "categoria": "series",
             "arquivo": "animacao.m3u",
             "caminho": "listas-prontas/vod/por-categoria/series/animacao.m3u",
-            "entradas": 4359,
+            "entradas": 9,
             "filmes": 0,
-            "episodios": 4359,
-            "conteudos": 90,
-            "bytes": 3858814,
+            "episodios": 9,
+            "conteudos": 2,
+            "bytes": 6223,
             "por_fonte": [
-              {
-                "id": "pluto",
-                "entradas": 4350
-              },
               {
                 "id": "retina",
                 "entradas": 9
@@ -6215,104 +5971,20 @@
             "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/vod/por-categoria/series/animacao.m3u"
           },
           {
-            "slug": "anime",
-            "nome": "Anime",
-            "categoria": "series",
-            "arquivo": "anime.m3u",
-            "caminho": "listas-prontas/vod/por-categoria/series/anime.m3u",
-            "entradas": 4350,
-            "filmes": 0,
-            "episodios": 4350,
-            "conteudos": 88,
-            "bytes": 3852716,
-            "por_fonte": [
-              {
-                "id": "pluto",
-                "entradas": 4350
-              }
-            ],
-            "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/series/anime.m3u",
-            "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/vod/por-categoria/series/anime.m3u"
-          },
-          {
-            "slug": "crime",
-            "nome": "Crime",
-            "categoria": "series",
-            "arquivo": "crime.m3u",
-            "caminho": "listas-prontas/vod/por-categoria/series/crime.m3u",
-            "entradas": 520,
-            "filmes": 0,
-            "episodios": 520,
-            "conteudos": 13,
-            "bytes": 465760,
-            "por_fonte": [
-              {
-                "id": "pluto",
-                "entradas": 520
-              }
-            ],
-            "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/series/crime.m3u",
-            "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/vod/por-categoria/series/crime.m3u"
-          },
-          {
-            "slug": "faroeste",
-            "nome": "Faroeste",
-            "categoria": "series",
-            "arquivo": "faroeste.m3u",
-            "caminho": "listas-prontas/vod/por-categoria/series/faroeste.m3u",
-            "entradas": 101,
-            "filmes": 0,
-            "episodios": 101,
-            "conteudos": 6,
-            "bytes": 82785,
-            "por_fonte": [
-              {
-                "id": "pluto",
-                "entradas": 101
-              }
-            ],
-            "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/series/faroeste.m3u",
-            "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/vod/por-categoria/series/faroeste.m3u"
-          },
-          {
-            "slug": "guerra",
-            "nome": "Guerra",
-            "categoria": "series",
-            "arquivo": "guerra.m3u",
-            "caminho": "listas-prontas/vod/por-categoria/series/guerra.m3u",
-            "entradas": 25,
-            "filmes": 0,
-            "episodios": 25,
-            "conteudos": 2,
-            "bytes": 21088,
-            "por_fonte": [
-              {
-                "id": "pluto",
-                "entradas": 25
-              }
-            ],
-            "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/series/guerra.m3u",
-            "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/vod/por-categoria/series/guerra.m3u"
-          },
-          {
             "slug": "musical",
             "nome": "Musical",
             "categoria": "series",
             "arquivo": "musical.m3u",
             "caminho": "listas-prontas/vod/por-categoria/series/musical.m3u",
-            "entradas": 185,
+            "entradas": 162,
             "filmes": 0,
-            "episodios": 185,
-            "conteudos": 12,
-            "bytes": 87443,
+            "episodios": 162,
+            "conteudos": 9,
+            "bytes": 69861,
             "por_fonte": [
               {
                 "id": "ebc",
                 "entradas": 160
-              },
-              {
-                "id": "pluto",
-                "entradas": 23
               },
               {
                 "id": "ia",
@@ -6328,16 +6000,12 @@
             "categoria": "series",
             "arquivo": "familia.m3u",
             "caminho": "listas-prontas/vod/por-categoria/series/familia.m3u",
-            "entradas": 2,
+            "entradas": 1,
             "filmes": 0,
-            "episodios": 2,
-            "conteudos": 2,
-            "bytes": 1403,
+            "episodios": 1,
+            "conteudos": 1,
+            "bytes": 550,
             "por_fonte": [
-              {
-                "id": "pluto",
-                "entradas": 1
-              },
               {
                 "id": "ia",
                 "entradas": 1
@@ -6345,66 +6013,6 @@
             ],
             "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/series/familia.m3u",
             "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/vod/por-categoria/series/familia.m3u"
-          },
-          {
-            "slug": "religioso",
-            "nome": "Religioso",
-            "categoria": "series",
-            "arquivo": "religioso.m3u",
-            "caminho": "listas-prontas/vod/por-categoria/series/religioso.m3u",
-            "entradas": 23,
-            "filmes": 0,
-            "episodios": 23,
-            "conteudos": 10,
-            "bytes": 18873,
-            "por_fonte": [
-              {
-                "id": "pluto",
-                "entradas": 23
-              }
-            ],
-            "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/series/religioso.m3u",
-            "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/vod/por-categoria/series/religioso.m3u"
-          },
-          {
-            "slug": "esportes",
-            "nome": "Esportes",
-            "categoria": "series",
-            "arquivo": "esportes.m3u",
-            "caminho": "listas-prontas/vod/por-categoria/series/esportes.m3u",
-            "entradas": 386,
-            "filmes": 0,
-            "episodios": 386,
-            "conteudos": 6,
-            "bytes": 338240,
-            "por_fonte": [
-              {
-                "id": "pluto",
-                "entradas": 386
-              }
-            ],
-            "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/series/esportes.m3u",
-            "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/vod/por-categoria/series/esportes.m3u"
-          },
-          {
-            "slug": "noticias",
-            "nome": "Notícias",
-            "categoria": "series",
-            "arquivo": "noticias.m3u",
-            "caminho": "listas-prontas/vod/por-categoria/series/noticias.m3u",
-            "entradas": 407,
-            "filmes": 0,
-            "episodios": 407,
-            "conteudos": 11,
-            "bytes": 352160,
-            "por_fonte": [
-              {
-                "id": "pluto",
-                "entradas": 407
-              }
-            ],
-            "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/series/noticias.m3u",
-            "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/vod/por-categoria/series/noticias.m3u"
           },
           {
             "slug": "jornalismo",
@@ -6416,7 +6024,7 @@
             "filmes": 0,
             "episodios": 13,
             "conteudos": 2,
-            "bytes": 5994,
+            "bytes": 6163,
             "por_fonte": [
               {
                 "id": "ebc",
@@ -6427,41 +6035,17 @@
             "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/vod/por-categoria/series/jornalismo.m3u"
           },
           {
-            "slug": "reality",
-            "nome": "Reality",
-            "categoria": "series",
-            "arquivo": "reality.m3u",
-            "caminho": "listas-prontas/vod/por-categoria/series/reality.m3u",
-            "entradas": 1943,
-            "filmes": 0,
-            "episodios": 1943,
-            "conteudos": 53,
-            "bytes": 1625972,
-            "por_fonte": [
-              {
-                "id": "pluto",
-                "entradas": 1943
-              }
-            ],
-            "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/series/reality.m3u",
-            "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/vod/por-categoria/series/reality.m3u"
-          },
-          {
             "slug": "variedades",
             "nome": "Variedades",
             "categoria": "series",
             "arquivo": "variedades.m3u",
             "caminho": "listas-prontas/vod/por-categoria/series/variedades.m3u",
-            "entradas": 79,
+            "entradas": 1,
             "filmes": 0,
-            "episodios": 79,
-            "conteudos": 10,
-            "bytes": 65657,
+            "episodios": 1,
+            "conteudos": 1,
+            "bytes": 552,
             "por_fonte": [
-              {
-                "id": "pluto",
-                "entradas": 78
-              },
               {
                 "id": "ia",
                 "entradas": 1
@@ -6480,7 +6064,7 @@
             "filmes": 0,
             "episodios": 25,
             "conteudos": 4,
-            "bytes": 10379,
+            "bytes": 10804,
             "por_fonte": [
               {
                 "id": "ebc",
@@ -6489,126 +6073,6 @@
             ],
             "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/series/entretenimento.m3u",
             "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/vod/por-categoria/series/entretenimento.m3u"
-          },
-          {
-            "slug": "talk-show",
-            "nome": "Talk Show",
-            "categoria": "series",
-            "arquivo": "talk-show.m3u",
-            "caminho": "listas-prontas/vod/por-categoria/series/talk-show.m3u",
-            "entradas": 259,
-            "filmes": 0,
-            "episodios": 259,
-            "conteudos": 11,
-            "bytes": 219115,
-            "por_fonte": [
-              {
-                "id": "pluto",
-                "entradas": 259
-              }
-            ],
-            "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/series/talk-show.m3u",
-            "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/vod/por-categoria/series/talk-show.m3u"
-          },
-          {
-            "slug": "game-show",
-            "nome": "Game Show",
-            "categoria": "series",
-            "arquivo": "game-show.m3u",
-            "caminho": "listas-prontas/vod/por-categoria/series/game-show.m3u",
-            "entradas": 505,
-            "filmes": 0,
-            "episodios": 505,
-            "conteudos": 6,
-            "bytes": 427930,
-            "por_fonte": [
-              {
-                "id": "pluto",
-                "entradas": 505
-              }
-            ],
-            "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/series/game-show.m3u",
-            "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/vod/por-categoria/series/game-show.m3u"
-          },
-          {
-            "slug": "culinaria",
-            "nome": "Culinária",
-            "categoria": "series",
-            "arquivo": "culinaria.m3u",
-            "caminho": "listas-prontas/vod/por-categoria/series/culinaria.m3u",
-            "entradas": 412,
-            "filmes": 0,
-            "episodios": 412,
-            "conteudos": 17,
-            "bytes": 345970,
-            "por_fonte": [
-              {
-                "id": "pluto",
-                "entradas": 412
-              }
-            ],
-            "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/series/culinaria.m3u",
-            "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/vod/por-categoria/series/culinaria.m3u"
-          },
-          {
-            "slug": "educativo",
-            "nome": "Educativo",
-            "categoria": "series",
-            "arquivo": "educativo.m3u",
-            "caminho": "listas-prontas/vod/por-categoria/series/educativo.m3u",
-            "entradas": 443,
-            "filmes": 0,
-            "episodios": 443,
-            "conteudos": 6,
-            "bytes": 379059,
-            "por_fonte": [
-              {
-                "id": "pluto",
-                "entradas": 443
-              }
-            ],
-            "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/series/educativo.m3u",
-            "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/vod/por-categoria/series/educativo.m3u"
-          },
-          {
-            "slug": "estilo-de-vida",
-            "nome": "Estilo de Vida",
-            "categoria": "series",
-            "arquivo": "estilo-de-vida.m3u",
-            "caminho": "listas-prontas/vod/por-categoria/series/estilo-de-vida.m3u",
-            "entradas": 107,
-            "filmes": 0,
-            "episodios": 107,
-            "conteudos": 10,
-            "bytes": 88592,
-            "por_fonte": [
-              {
-                "id": "pluto",
-                "entradas": 107
-              }
-            ],
-            "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/series/estilo-de-vida.m3u",
-            "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/vod/por-categoria/series/estilo-de-vida.m3u"
-          },
-          {
-            "slug": "jovem-adulto",
-            "nome": "Jovem Adulto",
-            "categoria": "series",
-            "arquivo": "jovem-adulto.m3u",
-            "caminho": "listas-prontas/vod/por-categoria/series/jovem-adulto.m3u",
-            "entradas": 177,
-            "filmes": 0,
-            "episodios": 177,
-            "conteudos": 4,
-            "bytes": 152113,
-            "por_fonte": [
-              {
-                "id": "pluto",
-                "entradas": 177
-              }
-            ],
-            "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/series/jovem-adulto.m3u",
-            "url_pagina": "https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas-prontas/vod/por-categoria/series/jovem-adulto.m3u"
           },
           {
             "slug": "experimental",
@@ -6620,7 +6084,7 @@
             "filmes": 0,
             "episodios": 36,
             "conteudos": 2,
-            "bytes": 22298,
+            "bytes": 22838,
             "por_fonte": [
               {
                 "id": "retina",
@@ -6639,19 +6103,15 @@
         "nome": "Documentários",
         "arquivo": "VOD-Documentarios.m3u",
         "caminho": "listas-prontas/vod/por-categoria/VOD-Documentarios.m3u",
-        "entradas": 3289,
-        "filmes": 757,
-        "episodios": 2532,
-        "conteudos": 971,
-        "bytes": 2358778,
+        "entradas": 1257,
+        "filmes": 603,
+        "episodios": 654,
+        "conteudos": 673,
+        "bytes": 630649,
         "por_fonte": [
           {
             "id": "ebc",
             "entradas": 589
-          },
-          {
-            "id": "pluto",
-            "entradas": 2032
           },
           {
             "id": "retina",
@@ -6678,19 +6138,15 @@
         "nome": "Infantil",
         "arquivo": "VOD-Infantil.m3u",
         "caminho": "listas-prontas/vod/por-categoria/VOD-Infantil.m3u",
-        "entradas": 8682,
-        "filmes": 201,
-        "episodios": 8481,
-        "conteudos": 444,
-        "bytes": 7412982,
+        "entradas": 652,
+        "filmes": 5,
+        "episodios": 647,
+        "conteudos": 38,
+        "bytes": 279671,
         "por_fonte": [
           {
             "id": "ebc",
             "entradas": 652
-          },
-          {
-            "id": "pluto",
-            "entradas": 8030
           }
         ],
         "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/VOD-Infantil.m3u",
@@ -6701,19 +6157,15 @@
         "nome": "Novelas",
         "arquivo": "VOD-Novelas.m3u",
         "caminho": "listas-prontas/vod/por-categoria/VOD-Novelas.m3u",
-        "entradas": 1442,
+        "entradas": 4,
         "filmes": 0,
-        "episodios": 1442,
-        "conteudos": 16,
-        "bytes": 1240425,
+        "episodios": 4,
+        "conteudos": 1,
+        "bytes": 1496,
         "por_fonte": [
           {
             "id": "ebc",
             "entradas": 4
-          },
-          {
-            "id": "pluto",
-            "entradas": 1438
           }
         ],
         "url_raw": "https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/VOD-Novelas.m3u",
@@ -6729,15 +6181,7 @@
           "entradas_removidas_indisponiveis": 0,
           "entradas_removidas_stream_repetido": 6,
           "entradas_removidas_duplicadas": 1,
-          "tempo_segundos": 1.2
-        },
-        "pluto": {
-          "verificacao_habilitada": false,
-          "urls_unicas": 29396,
-          "entradas_removidas_indisponiveis": 0,
-          "entradas_removidas_stream_repetido": 0,
-          "entradas_removidas_duplicadas": 0,
-          "tempo_segundos": 9.0
+          "tempo_segundos": 0.7
         },
         "retina": {
           "verificacao_habilitada": false,
@@ -6745,7 +6189,7 @@
           "entradas_removidas_indisponiveis": 0,
           "entradas_removidas_stream_repetido": 0,
           "entradas_removidas_duplicadas": 0,
-          "tempo_segundos": 6.6
+          "tempo_segundos": 0.2
         },
         "ia": {
           "verificacao_habilitada": false,
@@ -6753,7 +6197,7 @@
           "entradas_removidas_indisponiveis": 0,
           "entradas_removidas_stream_repetido": 0,
           "entradas_removidas_duplicadas": 0,
-          "tempo_segundos": 3.6
+          "tempo_segundos": 3.5
         },
         "wikimedia": {
           "verificacao_habilitada": false,
@@ -6761,7 +6205,7 @@
           "entradas_removidas_indisponiveis": 0,
           "entradas_removidas_stream_repetido": 0,
           "entradas_removidas_duplicadas": 0,
-          "tempo_segundos": 39.7
+          "tempo_segundos": 0.7
         },
         "nasa": {
           "verificacao_habilitada": false,
@@ -6772,7 +6216,7 @@
           "tempo_segundos": 0.3
         }
       },
-      "urls_unicas": 32343,
+      "urls_unicas": 2947,
       "urls_testadas": 0,
       "urls_ok": 0,
       "urls_indisponiveis_404": 0,
