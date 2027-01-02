@@ -276,9 +276,9 @@
 - **Por categoria**: {'TV Pública, Educativa e Cultura': 8, 'Outros': 12, 'TV Legislativa e Justiça': 35, 'TV Aberta, Regional e Comunitária': 25, 'Entretenimento e Variedades': 4}
 
 ### Brasil-PT-BR-Completa.m3u (2947 entradas)
-- **Por fonte**: {'curadoria-publicos-br': 2, 'curadoria-regionais-br': 6, 'bitinfinitus-br': 9, 'iptv-com-brasil': 16, 'free-tv-brasil': 4, 'helenfernanda-brasil': 84, 'samuelsantos-brasil': 83, 'barretospti-brasil': 31, '0uand-brasil': 121, 'nexonic-brasil': 1, 'iptv-org-brasil': 6, 'portais-web-br': 2581, 'helenfernanda-radios': 3}
-- **Por categoria**: {'TV Pública, Educativa e Cultura': 49, 'TV Aberta, Regional e Comunitária': 96, 'TV Legislativa e Justiça': 11, 'Entretenimento e Variedades': 439, 'Religioso': 104, 'Notícias': 34, 'Filmes e Séries': 182, 'Documentários e Natureza': 17, 'Esportes': 50, 'Infantil e Animação': 55, 'Música': 73, 'Outros': 59, 'Rádios': 1778}
+- **Por fonte**: {'curadoria-publicos-br': 2, 'bitinfinitus-br': 9, 'helenfernanda-brasil': 84, 'samuelsantos-brasil': 83, 'barretospti-brasil': 31, '0uand-brasil': 121, 'portais-web-br': 2581, 'curadoria-regionais-br': 6, 'free-tv-brasil': 4, 'iptv-com-brasil': 16, 'nexonic-brasil': 1, 'iptv-org-brasil': 6, 'helenfernanda-radios': 3}
+- **Por categoria**: {'TV Pública, Educativa e Cultura': 49, 'TV Aberta, Regional e Comunitária': 96, 'TV Legislativa e Justiça': 11, 'Notícias': 34, 'Esportes': 50, 'Filmes e Séries': 182, 'Infantil e Animação': 55, 'Documentários e Natureza': 17, 'Música': 73, 'Religioso': 104, 'Entretenimento e Variedades': 439, 'Outros': 59, 'Rádios - Música': 1321, 'Rádios - Notícias': 163, 'Rádios - Religiosas': 151, 'Rádios - Esportes': 13, 'Rádios - Cultura e Educação': 15, 'Rádios - Variedades': 115}
 
 ### Radios-PT-BR.m3u (1778 entradas)
 - **Por fonte**: {'helenfernanda-radios': 3, 'samuelsantos-brasil': 2, 'portais-web-br': 1773}
-- **Por categoria**: {'Rádios': 1778}
+- **Por categoria**: {'Rádios - Música': 1321, 'Rádios - Notícias': 163, 'Rádios - Religiosas': 151, 'Rádios - Esportes': 13, 'Rádios - Cultura e Educação': 15, 'Rádios - Variedades': 115}

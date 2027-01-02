@@ -176,6 +176,31 @@ MINIMOS = {
 }
 PRINCIPAIS_TV = [k for k in MINIMOS if k != "Radios-PT-BR.m3u"]
 PREFIXOS_DIRETIVA = ("#EXTVLCOPT", "#KODIPROP", "#EXTHTTP")
+GRUPOS_TV_BR = [
+    "TV Pública, Educativa e Cultura",
+    "TV Aberta, Regional e Comunitária",
+    "TV Legislativa e Justiça",
+    "Notícias",
+    "Esportes",
+    "Filmes e Séries",
+    "Infantil e Animação",
+    "Documentários e Natureza",
+    "Música",
+    "Religioso",
+    "Entretenimento e Variedades",
+    "Outros",
+]
+GRUPOS_RADIO_BR = [
+    "Rádios - Música",
+    "Rádios - Notícias",
+    "Rádios - Religiosas",
+    "Rádios - Esportes",
+    "Rádios - Cultura e Educação",
+    "Rádios - Variedades",
+    "Rádios - Outros",
+]
+GRUPOS_RADIO_BR_SET = set(GRUPOS_RADIO_BR)
+ORDEM_GRUPOS_BR = GRUPOS_TV_BR + GRUPOS_RADIO_BR
 
 
 def validar_lista(caminho: Path, minimo: int = 1, exigir_epg: bool = False,
@@ -1130,6 +1155,66 @@ def validar_vod() -> tuple[list[str], dict]:
     return erros, resumo
 
 
+def _validar_blocos_br(rotulo: str, entradas: list, erros: list[str],
+                       apenas_radios: bool = False) -> None:
+    """Confere grupos contíguos/ordenados e tipo (TV/rádio) coerente com o group-title."""
+    ordem = GRUPOS_RADIO_BR if apenas_radios else ORDEM_GRUPOS_BR
+    indice = {g: i for i, g in enumerate(ordem)}
+    vistos: set[str] = set()
+    anterior = -1
+    ultimo = None
+    for e in entradas:
+        grupo = e.get("group-title") or ""
+        if grupo not in indice:
+            erros.append(f"{rotulo}: group-title inesperado em {e.name!r} ({grupo!r})")
+            continue
+        eh_radio = e.get("tipo") == "radio"
+        if eh_radio != (grupo in GRUPOS_RADIO_BR_SET):
+            erros.append(
+                f"{rotulo}: tipo incompatível com group-title {grupo!r} em {e.name!r}"
+            )
+        idx = indice[grupo]
+        if grupo != ultimo:
+            if grupo in vistos:
+                erros.append(f"{rotulo}: group-title {grupo!r} aparece em mais de um bloco")
+            vistos.add(grupo)
+            if idx < anterior:
+                erros.append(f"{rotulo}: group-title {grupo!r} fora da ordem esperada")
+            anterior = idx
+            ultimo = grupo
+
+
+def validar_organizacao_br() -> list[str]:
+    """Valida a organização por categoria da Lista Completa e das rádios."""
+    erros: list[str] = []
+    completa = LISTAS / "Brasil-PT-BR-Completa.m3u"
+    radios_completa: list = []
+    if completa.is_file():
+        entradas = m.parse_m3u_file(completa)
+        _validar_blocos_br(completa.name, entradas, erros)
+        radios_completa = [e for e in entradas if e.get("tipo") == "radio"]
+
+    def chave(e) -> tuple[str, str, str]:
+        return (e.name, e.get("group-title") or "", m.url_dedup_key(e.url))
+
+    radios = LISTAS / "Radios-PT-BR.m3u"
+    if radios.is_file():
+        entradas_r = m.parse_m3u_file(radios)
+        _validar_blocos_br(radios.name, entradas_r, erros, apenas_radios=True)
+        if radios_completa and [chave(e) for e in entradas_r] != [chave(e) for e in radios_completa]:
+            erros.append("Radios-PT-BR.m3u diverge do bloco de rádios da Lista Completa")
+    cat_radios = POR_CATEGORIA / "Brasil-PT-BR-Completa-radios.m3u"
+    if cat_radios.is_file() and radios_completa:
+        entradas_c = m.parse_m3u_file(cat_radios)
+        _validar_blocos_br(cat_radios.name, entradas_c, erros, apenas_radios=True)
+        if [chave(e) for e in entradas_c] != [chave(e) for e in radios_completa]:
+            erros.append(
+                "por-categoria/Brasil-PT-BR-Completa-radios.m3u diverge do bloco de rádios "
+                "da Lista Completa"
+            )
+    return erros
+
+
 def main() -> int:
     erros: list[str] = []
 
@@ -1214,6 +1299,8 @@ def main() -> int:
                        "todas-as-linguas.m3u", "Baixar M3U do idioma"):
             if trecho not in html:
                 erros.append(f"index.html não contém o atalho de download: {trecho}")
+
+    erros += validar_organizacao_br()
 
     erros_intl, n_intl_listas, n_intl_canais = validar_internacional()
     erros += erros_intl

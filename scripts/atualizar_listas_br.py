@@ -38,6 +38,37 @@ for d in [FONTES_DIR / "brasil", FONTES_DIR / "brasil" / "legado",
     d.mkdir(parents=True, exist_ok=True)
 
 
+# Ordem dos blocos de group-title na Lista Completa (TV e depois rádios).
+ORDEM_GRUPOS_TV = [
+    "TV Pública, Educativa e Cultura",
+    "TV Aberta, Regional e Comunitária",
+    "TV Legislativa e Justiça",
+    "Notícias",
+    "Esportes",
+    "Filmes e Séries",
+    "Infantil e Animação",
+    "Documentários e Natureza",
+    "Música",
+    "Religioso",
+    "Entretenimento e Variedades",
+    "Outros",
+]
+RADIOS_GENEROS = [
+    ("musica", "Música"),
+    ("noticias", "Notícias"),
+    ("religiosas", "Religiosas"),
+    ("esportes", "Esportes"),
+    ("cultura-educacao", "Cultura e Educação"),
+    ("variedades", "Variedades"),
+    ("outros", "Outros"),
+]
+ORDEM_GRUPOS_RADIO = [f"Rádios - {nome}" for _, nome in RADIOS_GENEROS]
+GRUPOS_RADIO = set(ORDEM_GRUPOS_RADIO)
+ORDEM_GRUPOS_COMPLETA = ORDEM_GRUPOS_TV + ORDEM_GRUPOS_RADIO
+ORDEM_GRUPOS_COMPLETA_INDEX = {g: i for i, g in enumerate(ORDEM_GRUPOS_COMPLETA)}
+ORDEM_GRUPOS_RADIO_INDEX = {g: i for i, g in enumerate(ORDEM_GRUPOS_RADIO)}
+
+
 # ---------------------------------------------------------------------------
 # Helpers
 # ---------------------------------------------------------------------------
@@ -343,6 +374,49 @@ def build_lista_portais_br(sources: dict) -> list[dict]:
     return rows
 
 
+def _texto_busca(texto) -> str:
+    s = unicodedata.normalize("NFKD", str(texto or ""))
+    s = "".join(c for c in s if not unicodedata.combining(c)).lower()
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def grupo_radio_br(nome: str, grupo_original: str) -> str:
+    """Classifica uma rádio em ``Rádios - <Gênero>`` para o group-title."""
+    g = _texto_busca(grupo_original)
+    n = _texto_busca(clean_channel_name(nome))
+    if "religio" in g or "gospel" in g or "crist" in g:
+        return "Rádios - Religiosas"
+    if "noticia" in g or "jornal" in g or "news" in g:
+        return "Rádios - Notícias"
+    if "esporte" in g or "futebol" in g or "sports" in g:
+        return "Rádios - Esportes"
+    if "cultura" in g or "educa" in g:
+        return "Rádios - Cultura e Educação"
+    if "musica" in g or "music" in g:
+        return "Rádios - Música"
+    if "variedade" in g or "entretenimento" in g:
+        return "Rádios - Variedades"
+    # Grupos genéricos ("Geral", "Brasil: rádios" etc.): tenta pelo nome.
+    if any(k in n for k in ("gospel", "evangel", "catolic", "crist", "jesus", "deus",
+                            "biblia", "padre", "oracao", "louvor", "igreja", "santo",
+                            "santa", "radio maria", "aparecida", "cancao nova", "fonte viva")):
+        return "Rádios - Religiosas"
+    if any(k in n for k in ("news", "noticia", "jornal", "cnn", "bandnews")):
+        return "Rádios - Notícias"
+    if any(k in n for k in ("esporte", "futebol", "estadio", "tricolor", "grenal",
+                            "torcida", "esportiva")):
+        return "Rádios - Esportes"
+    if any(k in n for k in ("cultura", "educa", "universit", "ufrgs", "faculdade",
+                            "escola", "academ", "instituto")):
+        return "Rádios - Cultura e Educação"
+    if any(k in n for k in (" fm", " am", "web radio", "web rad", "musica", "music",
+                            "rock", "pop", "samba", "pagode", "mpb", "sertanejo", "funk")):
+        return "Rádios - Música"
+    if "radio" in n or "radios" in n:
+        return "Rádios - Variedades"
+    return "Rádios - Outros"
+
+
 def build_lista_completa_br(sources: dict) -> list[dict]:
     """Lista Completa: TV (Oficial + comunitárias/regionais filtradas) + rádios."""
     pool = []
@@ -387,7 +461,8 @@ def build_lista_completa_br(sources: dict) -> list[dict]:
         priority[k] = 12 + i
     dedup = deduplicate(pool, priority)
 
-    # Rádios ficam no fim da lista, com tipo="radio" e grupo "Rádios".
+    # Rádios ficam no fim da lista, com tipo="radio" e grupo por gênero
+    # (ex.: "Rádios - Música", "Rádios - Notícias").
     radios = build_lista_radios_br(sources)
     radio_urls = {url_dedup_key(r["url"]) for r in radios}
     radio_ids = {channel_identity(r["name"]) for r in radios}
@@ -407,10 +482,14 @@ def build_lista_completa_br(sources: dict) -> list[dict]:
     for r in radios:
         rows.append({**r, "attrs": {
             **r["attrs"],
-            "group-title": "Rádios",
             "radio": "true",
             "type": "radio",
         }})
+    # Agrupa os blocos por categoria em ordem fixa (TV por gênero e depois rádios
+    # por gênero), preservando a ordem interna de prioridade das fontes.
+    rows.sort(key=lambda r: ORDEM_GRUPOS_COMPLETA_INDEX.get(
+        r["attrs"].get("group-title", ""), len(ORDEM_GRUPOS_COMPLETA)
+    ))
     return rows
 
 
@@ -468,8 +547,12 @@ def build_lista_radios_br(sources: dict) -> list[dict]:
     for e in dedup:
         src = src_obj.get(id(e)) or src_map.get(url_dedup_key(e.url), "desconhecido")
         row = enrich_entry(e, src, e.get("group-title", "Rádios"), tipo="radio")
-        row["attrs"].update({"group-title": "Rádios", "radio": "true", "type": "radio"})
+        grupo = grupo_radio_br(row["name"], row["attrs"].get("grupo-original", ""))
+        row["attrs"].update({"group-title": grupo, "radio": "true", "type": "radio"})
         rows.append(row)
+    rows.sort(key=lambda r: ORDEM_GRUPOS_RADIO_INDEX.get(
+        r["attrs"].get("group-title", ""), len(ORDEM_GRUPOS_RADIO)
+    ))
     return rows
 
 
@@ -754,7 +837,7 @@ def generate_readme_br(listas: dict, sources: dict | None = None):
         f"│   ├── Brasil-PT-BR-Portais-Oficiais.m3u       # {n_portais} portais/YouTube oficiais (EzeBRdev + Free-TV)",
         f"│   ├── Brasil-PT-BR-Completa.m3u               # Lista completa: TV (Oficial + comunitárias/regionais/portais filtrados) + rádios, com EPG embutido ({n_completa} entradas)",
         f"│   ├── Radios-PT-BR.m3u                        # Apenas rádios PT-BR ({n_radios} entradas)",
-        "│   ├── por-categoria/                          # Lista Completa por gênero (Filmes, Esportes, Notícias, Rádios, etc.) — padrão sem EPG",
+        "│   ├── por-categoria/                          # Lista Completa por categoria (TV por gênero + rádios por gênero) — padrão sem EPG",
         "│   ├── com-epg/                                # Versões com o EPG do projeto embutido no cabeçalho (Completa, Oficial, Portais e categorias)",
         "│   └── internacional/                          # Área separada de outras línguas: <idioma>/<idioma>-<pais>.m3u (sem EPG)",
         "├── scripts/              # Pipeline das listas (atualizar_listas_br.py, atualizar_internacional.py) e do EPG (gerar_epg_br.py)",
@@ -775,7 +858,7 @@ def generate_readme_br(listas: dict, sources: dict | None = None):
     
     lines += [
         "",
-        "A **Lista Completa** reúne os canais de TV da Oficial, os comunitários/regionais filtrados, os streams de TV extraídos dos portais e as rádios; as listas por categoria saem dela. Os **Portais Oficiais** ficam separados porque são páginas/YouTube, não streams diretos.",
+        "A **Lista Completa** reúne os canais de TV da Oficial, os comunitários/regionais filtrados, os streams de TV extraídos dos portais e as rádios; as listas por categoria saem dela. Os canais ficam em blocos contíguos por `group-title`: a TV nas categorias (TV Pública, TV Aberta/Regional, Notícias, Esportes, Filmes e Séries, Infantil e Animação, Documentários e Natureza, Música, Religioso, Entretenimento e Variedades, etc.) e as rádios nos subgrupos `Rádios - Música`, `Rádios - Notícias`, `Rádios - Religiosas`, `Rádios - Esportes`, `Rádios - Cultura e Educação`, `Rádios - Variedades` e `Rádios - Outros` (os mesmos usados em `Radios-PT-BR.m3u`). Os **Portais Oficiais** ficam separados porque são páginas/YouTube, não streams diretos.",
         "",
         "> **EPG:** a **Lista Completa** já vem com o EPG do projeto embutido no cabeçalho (`url-tvg`/`x-tvg-url`), então o player carrega a grade automaticamente. As demais listas de TV têm versão padrão sem EPG e versão com EPG embutido em `listas-prontas/com-epg/`.",
         "",
@@ -841,6 +924,7 @@ def generate_readme_br(listas: dict, sources: dict | None = None):
         "- **AgroBrasil TV exige Referer**: o stream oficial só responde com `Referer: https://live.agrobrasiltv.com.br/ao-vivo.html`; a lista traz `#EXTVLCOPT:http-referrer=...` antes da URL. Funciona em VLC, Kodi, OTT Navigator e players que respeitam `#EXTVLCOPT`; em apps que ignoram essa diretiva, use o link oficial `https://live.agrobrasiltv.com.br/ao-vivo.html` (ou o YouTube oficial).",
         "- **Listas mistas**: canais comunitários/regionais podem ser retransmissões não oficiais; curadoria remove marcas pagas/hosts conhecidos, mas **não garante autorização nem disponibilidade contínua**.",
         "- **Legalidade**: listas excluem canais de TV paga, VOD, adulto e credenciais conhecidos. Fontes mistas filtradas; fontes estritas declaradas como abertas/legais pelos autores; curadoria própria usa os streams oficiais divulgados pelas emissoras. Responsabilidade de uso é do usuário.",
+        "- **Rádios por gênero**: `Radios-PT-BR.m3u` e o bloco de rádios da Lista Completa usam `group-title` `Rádios - Música`, `Rádios - Notícias`, `Rádios - Religiosas`, `Rádios - Esportes`, `Rádios - Cultura e Educação`, `Rádios - Variedades` e `Rádios - Outros`.",
         "- **Atributos M3U**: `tvg-id`, `tvg-name`, `tvg-logo`, `group-title` (PT-BR), `tvg-language`, `tvg-country`, `fonte`, `grupo-original`, `tipo` (`stream`, `portal` ou `radio`).",
         "",
         "## Ferramentas de Apoio",
@@ -902,7 +986,11 @@ def generate_catalogo_br(sources: dict, listas: dict):
         lines.append(f"### {nome}.m3u ({len(rows)} entradas)")
         by_src = Counter(r["attrs"].get("fonte", "?") for r in rows)
         lines.append(f"- **Por fonte**: {dict(by_src)}")
-        by_cat = Counter(categorize_br(r["name"], r["attrs"].get("grupo-original", ""), r["url"], r["attrs"].get("tipo", "stream")) for r in rows)
+        by_cat = Counter(
+            r["attrs"].get("group-title") if r["attrs"].get("tipo") == "radio"
+            else categorize_br(r["name"], r["attrs"].get("grupo-original", ""), r["url"], r["attrs"].get("tipo", "stream"))
+            for r in rows
+        )
         lines.append(f"- **Por categoria**: {dict(by_cat)}")
         lines.append("")
     

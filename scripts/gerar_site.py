@@ -668,7 +668,7 @@ def gerar_html(principais: list[dict], categorias: list[dict], epg: dict,
   </header>
 
   <h2>⭐ Listas principais</h2>
-  <p style="margin:-4px 0 12px;color:var(--muted);font-size:.9rem">A <strong>Lista Completa</strong> reúne todos os canais de TV (Oficial + comunitários/regionais/portais filtrados) e as rádios, já com o EPG embutido no cabeçalho. Os <strong>Portais Oficiais</strong> ficam separados porque são páginas/YouTube, não streams diretos.</p>
+  <p style="margin:-4px 0 12px;color:var(--muted);font-size:.9rem">A <strong>Lista Completa</strong> reúne todos os canais de TV (Oficial + comunitários/regionais/portais filtrados) e as rádios, já com o EPG embutido no cabeçalho. Os canais ficam em blocos contíguos por categoria no <code>group-title</code> (TV por gênero e rádios em <code>Rádios - Música</code>, <code>Rádios - Notícias</code>, <code>Rádios - Religiosas</code>, <code>Rádios - Esportes</code>, <code>Rádios - Cultura e Educação</code>, <code>Rádios - Variedades</code> e <code>Rádios - Outros</code>). Os <strong>Portais Oficiais</strong> ficam separados porque são páginas/YouTube, não streams diretos.</p>
   <section class="grid">
 {cards_p}
   </section>
@@ -754,7 +754,7 @@ def gerar_readme(principais: list[dict], categorias: list[dict],
         "<!-- LISTAS:INICIO -->",
         "## 🔗 Links prontos para copiar",
         "",
-        "Copie o link da lista e cole no campo **M3U URL / Playlist URL** do seu player. A **Lista Completa** já vem com o **EPG do projeto embutido no cabeçalho** (`url-tvg`/`x-tvg-url`) — funciona direto no player. As demais listas de TV têm a versão padrão sem EPG (para usar o guia que preferir) e a versão com EPG embutido na página e em `listas-prontas/com-epg/`.",
+        "Copie o link da lista e cole no campo **M3U URL / Playlist URL** do seu player. A **Lista Completa** já vem com o **EPG do projeto embutido no cabeçalho** (`url-tvg`/`x-tvg-url`) — funciona direto no player. As demais listas de TV têm a versão padrão sem EPG (para usar o guia que preferir) e a versão com EPG embutido na página e em `listas-prontas/com-epg/`. Na **Lista Completa**, os canais ficam em blocos contíguos por categoria (`group-title`) e as rádios em subgrupos `Rádios - Música`, `Rádios - Notícias`, `Rádios - Religiosas`, `Rádios - Esportes`, `Rádios - Cultura e Educação`, `Rádios - Variedades` e `Rádios - Outros`.",
         "",
         f"🌐 **Página com todos os links, botões de copiar e a opção “Com EPG embutido”:** {PAGES_URL}",
         "",

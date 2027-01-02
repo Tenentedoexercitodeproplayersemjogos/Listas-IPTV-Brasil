@@ -70,7 +70,7 @@
       "caminho_com_epg": "listas-prontas/com-epg/Brasil-PT-BR-Completa.m3u",
       "tem_epg_embutido": true,
       "canais": 2947,
-      "bytes": 1150021,
+      "bytes": 1169133,
       "playlist": ""
     },
     {
@@ -85,7 +85,7 @@
       "caminho_com_epg": null,
       "tem_epg_embutido": false,
       "canais": 1778,
-      "bytes": 611875,
+      "bytes": 630987,
       "playlist": ""
     }
   ],
@@ -282,7 +282,7 @@
       "caminho_com_epg": "listas-prontas/com-epg/por-categoria/Brasil-PT-BR-Completa-radios.m3u",
       "tem_epg_embutido": false,
       "canais": 1778,
-      "bytes": 611875,
+      "bytes": 630987,
       "playlist": ""
     }
   ],
