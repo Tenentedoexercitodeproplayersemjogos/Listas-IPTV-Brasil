@@ -7,14 +7,12 @@ http://181.78.8.199:8000/play/a09j/index.m3u8
 http://181.78.8.199:8000/play/a09k/index.m3u8
 #EXTINF:-1 tvg-id="ValeTV.ve" tvg-name="Vale TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/98/Logo_de_VALE_TV.png" group-title="Espanhol · Venezuela" tvg-language="Spanish" tvg-country="VE" idioma="Espanhol" pais="Venezuela" tipo="publico" fonte="free-tv",Vale TV
 https://59d39900ebfb8.streamlock.net/valetv_480/valetv_480/playlist.m3u8
-#EXTINF:-1 tvg-id="TeleSUR.ve" tvg-name="Telesur" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/82/TeleSUR.png" group-title="Espanhol · Venezuela" tvg-language="Spanish" tvg-country="VE" idioma="Espanhol" pais="Venezuela" tipo="publico" fonte="free-tv",Telesur
-https://raw.githubusercontent.com/BellezaEmporium/IPTV_Exception/master/channels/ve/telesur.m3u8
 #EXTINF:-1 tvg-id="LatinaTV.ve" tvg-name="Latina TV" tvg-logo="https://intervenhosting.net/imagenes/latinatv.jpg" group-title="Espanhol · Venezuela" tvg-language="Spanish" tvg-country="VE" idioma="Espanhol" pais="Venezuela" tipo="publico" fonte="free-tv",Latina TV
 https://streamtv.latinamedios.com:3413/live/latinatvlive.m3u8
 #EXTINF:-1 tvg-id="interTV.ve" tvg-name="inter TV" tvg-logo="https://intervenhosting.net/imagenes/itv.jpg" group-title="Espanhol · Venezuela" tvg-language="Spanish" tvg-country="VE" idioma="Espanhol" pais="Venezuela" tipo="publico" fonte="free-tv",inter TV
 https://streamtv.intervenhosting.net:3439/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="AguacateTV.ve" tvg-name="Aguacate TV" tvg-logo="https://intervenhosting.net/imagenes/aguacatetv.jpg" group-title="Espanhol · Venezuela" tvg-language="Spanish" tvg-country="VE" idioma="Espanhol" pais="Venezuela" tipo="publico" fonte="free-tv",Aguacate TV
-https://streamtv.intervenhosting.net:3040/hybrid/play.m3u8
+https://stream.aguacatetv.com:3949/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="AS3SportTV.ve" tvg-name="AS3 Sport TV" tvg-logo="https://intervenhosting.net/imagenes/as3sporttv.jpg" group-title="Espanhol · Venezuela" tvg-language="Spanish" tvg-country="VE" idioma="Espanhol" pais="Venezuela" tipo="publico" fonte="free-tv",AS3 Sport TV
 https://streamtv.as3sport.online:3394/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="CanalI.ve@SD" tvg-name="Canal I" group-title="Espanhol · Venezuela" tvg-language="Spanish" tvg-country="VE" idioma="Espanhol" pais="Venezuela" tipo="comunitario" fonte="nexonic",Canal I
@@ -59,6 +57,8 @@ https://vcp.myplaytv.com/promar/promar/playlist.m3u8
 https://5bf8041cb3fed.streamlock.net/ReformaTV/ReformaTV/playlist.m3u8
 #EXTINF:-1 tvg-id="SiembraTV.ve@SD" tvg-name="Siembra TV" tvg-logo="https://i.imgur.com/zRX91Xr.png" group-title="Espanhol · Venezuela" tvg-language="Spanish" tvg-country="VE" idioma="Espanhol" pais="Venezuela" tipo="comunitario" fonte="nexonic",Siembra TV
 https://cloud2.streaminglivehd.com:1936/siembratv/siembratv/playlist.m3u8
+#EXTINF:-1 tvg-id="Teleguarico.ve@SD" tvg-name="Teleguarico" tvg-logo="https://i.imgur.com/omZQfq0.jpeg" group-title="Espanhol · Venezuela" tvg-language="Spanish" tvg-country="VE" idioma="Espanhol" pais="Venezuela" tipo="comunitario" fonte="nexonic",Teleguarico
+https://streaming5.globalhostla.com/rtplive/teleguarico/playlist.m3u8
 #EXTINF:-1 tvg-id="TelevisoradeOriente.ve@SD" tvg-name="Televisora de Oriente" tvg-logo="https://i.imgur.com/wFC6Xxq.png" group-title="Espanhol · Venezuela" tvg-language="Spanish" tvg-country="VE" idioma="Espanhol" pais="Venezuela" tipo="comunitario" fonte="nexonic",Televisora de Oriente
 https://cloud.fastchannel.es/manifiest/hls/prog9/tvo.m3u8
 #EXTINF:-1 tvg-id="TRT.ve@SD" tvg-name="TRT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/67/Canal_trt_logo.PNG" group-title="Espanhol · Venezuela" tvg-language="Spanish" tvg-country="VE" idioma="Espanhol" pais="Venezuela" tipo="comunitario" fonte="nexonic",TRT
@@ -69,8 +69,6 @@ https://astl-mainstr.qvixsolutions.com/asltvtu_ext/index.m3u8
 https://59d39900ebfb8.streamlock.net/tvfamilia_270p/tvfamilia_270p/playlist.m3u8
 #EXTINF:-1 tvg-id="TVOasisMonay.ve@SD" tvg-name="TV Oasis Monay" tvg-logo="https://i.imgur.com/hwd7osJ.jpeg" group-title="Espanhol · Venezuela" tvg-language="Spanish" tvg-country="VE" idioma="Espanhol" pais="Venezuela" tipo="comunitario" fonte="nexonic",TV Oasis Monay
 https://live.teve.pro/live/tvoasis/index.m3u8
-#EXTINF:-1 tvg-id="TVes.ve@SD" tvg-name="TVes" tvg-logo="https://i.imgur.com/QX5DVUB.png" group-title="Espanhol · Venezuela" tvg-language="Spanish" tvg-country="VE" idioma="Espanhol" pais="Venezuela" tipo="comunitario" fonte="nexonic",TVes
-https://vs20.live.opencaster.com/tves_5fd18b1e/index.m3u8
 #EXTINF:-1 tvg-id="TVS.ve@SD" tvg-name="TVS" tvg-logo="https://i.imgur.com/J8ztiAN.png" group-title="Espanhol · Venezuela" tvg-language="Spanish" tvg-country="VE" idioma="Espanhol" pais="Venezuela" tipo="comunitario" fonte="nexonic",TVS
 https://vcp10.myplaytv.com/tvs/tvs/playlist.m3u8
 #EXTINF:-1 tvg-id="UN24.ve@SD" tvg-name="UN24" tvg-logo="https://i.imgur.com/nGJlulj.png" group-title="Espanhol · Venezuela" tvg-language="Spanish" tvg-country="VE" idioma="Espanhol" pais="Venezuela" tipo="comunitario" fonte="nexonic",UN24
@@ -145,9 +143,6 @@ http://45.173.198.59:8080/hls/nginx3.m3u8?tla=
 https://ssh101stream.ssh101.com/akamaissh101/ssh101/tcbstreaming/playlist.m3u8
 #EXTINF:-1 tvg-id="Telecentro.ve@SD" tvg-name="Telecentro (Venezuela)" tvg-logo="https://i.imgur.com/QtRNfaj.png" group-title="Espanhol · Venezuela" tvg-language="Spanish" tvg-country="VE" idioma="Espanhol" pais="Venezuela" tipo="comunitario" fonte="iptv-org",Telecentro (Venezuela)
 https://streamtv.intervenhosting.net:3531/live/telecentrovelive.m3u8
-#EXTINF:-1 tvg-id="Teleguarico.ve@SD" tvg-name="Teleguarico (1280p)" tvg-logo="https://i.imgur.com/omZQfq0.jpeg" group-title="Espanhol · Venezuela" tvg-language="Spanish" tvg-country="VE" idioma="Espanhol" pais="Venezuela" tipo="comunitario" fonte="iptv-org",Teleguarico (1280p)
-#EXTVLCOPT:http-referrer=https://teleguarico.com/
-https://streaming5.globalhostla.com/rtplive/teleguarico/playlist.m3u8
 #EXTINF:-1 tvg-id="Telesur.ve@HD" tvg-name="Telesur HD" tvg-logo="https://i.imgur.com/P50VjRX.png" group-title="Espanhol · Venezuela" tvg-language="Spanish" tvg-country="VE" idioma="Espanhol" pais="Venezuela" tipo="comunitario" fonte="iptv-org",Telesur HD
 https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8
 #EXTINF:-1 tvg-id="TNORadio.ve@SD" tvg-name="TNO Radio" tvg-logo="https://i.ibb.co/0rYsbRk/Logo-TNO-2021-white.png" group-title="Espanhol · Venezuela" tvg-language="Spanish" tvg-country="VE" idioma="Espanhol" pais="Venezuela" tipo="comunitario" fonte="iptv-org",TNO Radio
@@ -158,6 +153,8 @@ https://us.streaminghd.cl/torococotelevision/video.m3u8
 https://vcp3.myplaytv.com/tvandes/tvandes/playlist.m3u8
 #EXTINF:-1 tvg-id="TVFANB.ve@SD" tvg-name="TV FANB" tvg-logo="https://i.imgur.com/yaEyv29.png" group-title="Espanhol · Venezuela" tvg-language="Spanish" tvg-country="VE" idioma="Espanhol" pais="Venezuela" tipo="comunitario" fonte="iptv-org",TV FANB
 http://200.59.191.177:8000/play/a0le/index.m3u8
+#EXTINF:-1 tvg-id="TVes.ve@SD" tvg-name="TVes" tvg-logo="https://i.imgur.com/QX5DVUB.png" group-title="Espanhol · Venezuela" tvg-language="Spanish" tvg-country="VE" idioma="Espanhol" pais="Venezuela" tipo="comunitario" fonte="iptv-org",TVes
+http://45.226.205.96:48000/play/a0dn/index.m3u8
 #EXTINF:-1 tvg-id="TVMparati.ve@SD" tvg-name="TVM para ti" tvg-logo="https://intervenhosting.net/imagenes/tvmparati.jpg" group-title="Espanhol · Venezuela" tvg-language="Spanish" tvg-country="VE" idioma="Espanhol" pais="Venezuela" tipo="comunitario" fonte="iptv-org",TVM para ti
 https://streamtv.intervenhosting.net:3529/live/tvmparatilive.m3u8
 #EXTINF:-1 tvg-id="VePlus.ve@Panregional" tvg-name="Ve Plus Panregional" tvg-logo="https://i.imgur.com/uc3zqcP.png" group-title="Espanhol · Venezuela" tvg-language="Spanish" tvg-country="VE" idioma="Espanhol" pais="Venezuela" tipo="comunitario" fonte="iptv-org",Ve Plus Panregional

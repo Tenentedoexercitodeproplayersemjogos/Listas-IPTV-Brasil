@@ -609,8 +609,6 @@ https://videos.ebc.com.br/geo/TVBR0582101009202530/hls/master.m3u8
 https://videos.ebc.com.br/play/TVBR0557401006202410/hls/master.m3u8
 #EXTINF:3200 tvg-id="ebc-vod-931" tvg-name="Feito Torto Pra Ficar Direito" tvg-logo="https://play.ebc.com.br/imagens/ECH11979_1796385068632.jpg" group-title="Filmes - Documentários" tvg-type="movie" tvg-language="Portuguese" tvg-country="BR" tipo="vod" fonte="TV Brasil Play (EBC)",Feito Torto Pra Ficar Direito
 https://videos.ebc.com.br/play/TVBR0999900068202530/hls/master.m3u8
-#EXTINF:1487 tvg-id="ebc-vod-52" tvg-name="Folia de Reis (2018)" tvg-logo="https://play.ebc.com.br/imagens/frame_documentario_folia_de_reis.jpg" group-title="Filmes - Documentários" tvg-type="movie" tvg-language="Portuguese" tvg-country="BR" tipo="vod" fonte="TV Brasil Play (EBC)" genero="Religioso, Educativo",Folia de Reis (2018)
-https://videos.ebc.com.br/play/TVBR0535901007201910/hls/master.m3u8
 #EXTINF:3000 tvg-id="ebc-vod-854" tvg-name="Futuro da Educação" tvg-logo="https://play.ebc.com.br/imagens/ECH11419_1776449494822.png" group-title="Filmes - Documentários" tvg-type="movie" tvg-language="Portuguese" tvg-country="BR" tipo="vod" fonte="TV Brasil Play (EBC)" genero="Educativo",Futuro da Educação
 https://videos.ebc.com.br/geo/TVBR0582101021202630/hls/master.m3u8
 #EXTINF:4800 tvg-id="ebc-vod-851" tvg-name="Galáxias" tvg-logo="https://play.ebc.com.br/imagens/ECH11416_1776376227354.png" group-title="Filmes - Documentários" tvg-type="movie" tvg-language="Portuguese" tvg-country="BR" tipo="vod" fonte="TV Brasil Play (EBC)" genero="Educativo",Galáxias
@@ -691,6 +689,8 @@ https://videos.ebc.com.br/geo/TVBR0582101019202530/hls/master.m3u8
 https://videos.ebc.com.br/play/TVBR0999900118202530/hls/master.m3u8
 #EXTINF:5040 tvg-id="ebc-vod-834" tvg-name="Transversais" tvg-logo="https://play.ebc.com.br/imagens/ECH11265_1773858757487.png" group-title="Filmes - Documentários" tvg-type="movie" tvg-language="Portuguese" tvg-country="BR" tipo="vod" fonte="TV Brasil Play (EBC)",Transversais
 https://videos.ebc.com.br/play/TVBR0999900149202530/hls/master.m3u8
+#EXTINF:1558 tvg-id="ebc-vod-51" tvg-name="Tropicália 50 anos (2017)" tvg-logo="https://play.ebc.com.br/imagens/frame_documentario_tropicalia.jpg" group-title="Filmes - Documentários" tvg-type="movie" tvg-language="Portuguese" tvg-country="BR" tipo="vod" fonte="TV Brasil Play (EBC)",Tropicália 50 anos (2017)
+https://videos.ebc.com.br/play/TVBR0535901007201910/hls/master.m3u8
 #EXTINF:7200 tvg-id="ebc-vod-813" tvg-name="Um Filme de Cinema" tvg-logo="https://play.ebc.com.br/imagens/ECH10907_1760125240558.png" group-title="Filmes - Documentários" tvg-type="movie" tvg-language="Portuguese" tvg-country="BR" tipo="vod" fonte="TV Brasil Play (EBC)" genero="Guerra",Um Filme de Cinema
 https://videos.ebc.com.br/play/TVBR0999900097202530/hls/master.m3u8
 #EXTINF:4500 tvg-id="ebc-vod-835" tvg-name="Um Jóquei Cearense na Coreia" tvg-logo="https://play.ebc.com.br/imagens/ECH11266_1773861769865.png" group-title="Filmes - Documentários" tvg-type="movie" tvg-language="Portuguese" tvg-country="BR" tipo="vod" fonte="TV Brasil Play (EBC)" genero="Família",Um Jóquei Cearense na Coreia
@@ -761,24 +761,12 @@ https://videos.ebc.com.br/geo/TVBR0665202001202630/hls/master.m3u8
 https://videos.ebc.com.br/geo/TVBR0665202002202630/hls/master.m3u8
 #EXTINF:1534 tvg-id="ebc-vod-903-s02e03" tvg-name="Batalha dos Alfas - S02E03 - Sociais" tvg-logo="https://play.ebc.com.br/imagens/ECH11733_1790360563165.png" group-title="Séries - Documentários" tvg-type="series" tvg-language="Portuguese" tvg-country="BR" tipo="vod" fonte="TV Brasil Play (EBC)" genero="Guerra",Batalha dos Alfas - S02E03 - Sociais
 https://videos.ebc.com.br/geo/TVBR0665202003202630/hls/master.m3u8
-#EXTINF:1716 tvg-id="ebc-vod-447-s01e01" tvg-name="Bicentenário da Justiça - S01E01 - Brasil Imperial e Primeira República" tvg-logo="https://play.ebc.com.br/imagens/ECH6798_1661882460570.jpg" group-title="Séries - Documentários" tvg-type="series" tvg-language="Portuguese" tvg-country="BR" tipo="vod" fonte="TV Brasil Play (EBC)",Bicentenário da Justiça - S01E01 - Brasil Imperial e Primeira República
-https://videos.ebc.com.br/play/TVBR0624701001202210/hls/master.m3u8
-#EXTINF:1671 tvg-id="ebc-vod-447-s01e02" tvg-name="Bicentenário da Justiça - S01E02 - O agitado Século XX" tvg-logo="https://play.ebc.com.br/imagens/ECH6815_1662406154345.png" group-title="Séries - Documentários" tvg-type="series" tvg-language="Portuguese" tvg-country="BR" tipo="vod" fonte="TV Brasil Play (EBC)",Bicentenário da Justiça - S01E02 - O agitado Século XX
-https://videos.ebc.com.br/play/TVBR0624701002202210/hls/master.m3u8
-#EXTINF:1710 tvg-id="ebc-vod-447-s01e03" tvg-name="Bicentenário da Justiça - S01E03 - Da Redemocratização aos Dias Atuais" tvg-logo="https://play.ebc.com.br/imagens/ECH6860_1663091751540.png" group-title="Séries - Documentários" tvg-type="series" tvg-language="Portuguese" tvg-country="BR" tipo="vod" fonte="TV Brasil Play (EBC)",Bicentenário da Justiça - S01E03 - Da Redemocratização aos Dias Atuais
-https://videos.ebc.com.br/play/TVBR0624701003202210/hls/master.m3u8
 #EXTINF:1560 tvg-id="ebc-vod-768-s01e01" tvg-name="Brasil e Alemanha: 200 Anos de História - S01E01 - Imigrar" tvg-logo="https://play.ebc.com.br/imagens/ECH10479_1750962488083.png" group-title="Séries - Documentários" tvg-type="series" tvg-language="Portuguese" tvg-country="BR" tipo="vod" fonte="TV Brasil Play (EBC)",Brasil e Alemanha: 200 Anos de História - S01E01 - Imigrar
 https://videos.ebc.com.br/geo/TVBR0655401001202530/hls/master.m3u8
 #EXTINF:1560 tvg-id="ebc-vod-768-s01e02" tvg-name="Brasil e Alemanha: 200 Anos de História - S01E02 - Prosperar" tvg-logo="https://play.ebc.com.br/imagens/ECH10480_1750962562045.png" group-title="Séries - Documentários" tvg-type="series" tvg-language="Portuguese" tvg-country="BR" tipo="vod" fonte="TV Brasil Play (EBC)",Brasil e Alemanha: 200 Anos de História - S01E02 - Prosperar
 https://videos.ebc.com.br/geo/TVBR0655401002202530/hls/master.m3u8
 #EXTINF:1560 tvg-id="ebc-vod-768-s01e03" tvg-name="Brasil e Alemanha: 200 Anos de História - S01E03 - Compartilhar" tvg-logo="https://play.ebc.com.br/imagens/ECH10481_1750962633258.png" group-title="Séries - Documentários" tvg-type="series" tvg-language="Portuguese" tvg-country="BR" tipo="vod" fonte="TV Brasil Play (EBC)",Brasil e Alemanha: 200 Anos de História - S01E03 - Compartilhar
 https://videos.ebc.com.br/geo/TVBR0655401003202530/hls/master.m3u8
-#EXTINF:1673 tvg-id="ebc-vod-450-s01e01" tvg-name="Brasil independente - S01E01 - Dom Pedro I" tvg-logo="https://play.ebc.com.br/imagens/ECH6836_1662752483046.jpg" group-title="Séries - Documentários" tvg-type="series" tvg-language="Portuguese" tvg-country="BR" tipo="vod" fonte="TV Brasil Play (EBC)" genero="Família",Brasil independente - S01E01 - Dom Pedro I
-https://videos.ebc.com.br/play/TVBR0626401001202210/hls/master.m3u8
-#EXTINF:1536 tvg-id="ebc-vod-450-s01e02" tvg-name="Brasil independente - S01E02 - Dona Leopoldina" tvg-logo="https://play.ebc.com.br/imagens/ECH6894_1663271232365.png" group-title="Séries - Documentários" tvg-type="series" tvg-language="Portuguese" tvg-country="BR" tipo="vod" fonte="TV Brasil Play (EBC)" genero="Família",Brasil independente - S01E02 - Dona Leopoldina
-https://videos.ebc.com.br/play/TVBR0626401002202210/hls/master.m3u8
-#EXTINF:1577 tvg-id="ebc-vod-450-s01e03" tvg-name="Brasil independente - S01E03 - Dom João VI" tvg-logo="https://play.ebc.com.br/imagens/ECH6925_1663779427773.jpg" group-title="Séries - Documentários" tvg-type="series" tvg-language="Portuguese" tvg-country="BR" tipo="vod" fonte="TV Brasil Play (EBC)" genero="Família",Brasil independente - S01E03 - Dom João VI
-https://videos.ebc.com.br/play/TVBR0626401003202210/hls/master.m3u8
 #EXTINF:1493 tvg-id="ebc-vod-119-s01e01" tvg-name="Brasil Sobre Duas Rodas - S01E01 - Praias selvagens cariocas" tvg-logo="https://play.ebc.com.br/imagens/ECH1651.jpg" group-title="Séries - Documentários" tvg-type="series" tvg-language="Portuguese" tvg-country="BR" tipo="vod" fonte="TV Brasil Play (EBC)",Brasil Sobre Duas Rodas - S01E01 - Praias selvagens cariocas
 https://videos.ebc.com.br/play/TVBR0577101001202010/hls/master.m3u8
 #EXTINF:1606 tvg-id="ebc-vod-119-s01e02" tvg-name="Brasil Sobre Duas Rodas - S01E02 - Litoral Norte do Rio Grande do Norte" tvg-logo="https://play.ebc.com.br/imagens/ECH1900.jpg" group-title="Séries - Documentários" tvg-type="series" tvg-language="Portuguese" tvg-country="BR" tipo="vod" fonte="TV Brasil Play (EBC)",Brasil Sobre Duas Rodas - S01E02 - Litoral Norte do Rio Grande do Norte
@@ -839,8 +827,6 @@ https://videos.ebc.com.br/play/TVBR0524001009201910/hls/master.m3u8
 https://videos.ebc.com.br/play/TVBR0524001010201910/hls/master.m3u8
 #EXTINF:1641 tvg-id="ebc-vod-50-s01e11" tvg-name="Bravos - S01E11 - Igor Melo" tvg-logo="https://play.ebc.com.br/imagens/ECH413.png" group-title="Séries - Documentários" tvg-type="series" tvg-language="Portuguese" tvg-country="BR" tipo="vod" fonte="TV Brasil Play (EBC)" genero="Esportes",Bravos - S01E11 - Igor Melo
 https://videos.ebc.com.br/play/TVBR0524001011201910/hls/master.m3u8
-#EXTINF:1641 tvg-id="ebc-vod-50-s01e12" tvg-name="Bravos - S01E12 - Regina Tchelly" tvg-logo="https://play.ebc.com.br/imagens/ECH414.png" group-title="Séries - Documentários" tvg-type="series" tvg-language="Portuguese" tvg-country="BR" tipo="vod" fonte="TV Brasil Play (EBC)" genero="Esportes",Bravos - S01E12 - Regina Tchelly
-https://videos.ebc.com.br/play/50615/hls/master.m3u8
 #EXTINF:1641 tvg-id="ebc-vod-50-s01e13" tvg-name="Bravos - S01E13 - Verônica Hipólito" tvg-logo="https://play.ebc.com.br/imagens/ECH415.png" group-title="Séries - Documentários" tvg-type="series" tvg-language="Portuguese" tvg-country="BR" tipo="vod" fonte="TV Brasil Play (EBC)" genero="Esportes",Bravos - S01E13 - Verônica Hipólito
 https://videos.ebc.com.br/play/TVBR0524001013201910/hls/master.m3u8
 #EXTINF:1560 tvg-id="ebc-vod-556-s01e01" tvg-name="Caçadores da Alma - S01E01 - Nas trilhas da natureza" tvg-logo="https://play.ebc.com.br/imagens/ECH8562_1699643857572.png" group-title="Séries - Documentários" tvg-type="series" tvg-language="Portuguese" tvg-country="BR" tipo="vod" fonte="TV Brasil Play (EBC)" genero="Ação, Aventura",Caçadores da Alma - S01E01 - Nas trilhas da natureza
@@ -1659,7 +1645,7 @@ https://videos.ebc.com.br/play/TVBR0546301005202010/hls/master.m3u8
 https://videos.ebc.com.br/play/TVBR0546301006202010/hls/master.m3u8
 #EXTINF:1586 tvg-id="ebc-vod-99-s01e07" tvg-name="Singulares - S01E07 - DJ Chubby Chub" tvg-logo="https://play.ebc.com.br/imagens/ECH1158_1733920508799.jpg" group-title="Séries - Documentários" tvg-type="series" tvg-language="Portuguese" tvg-country="BR" tipo="vod" fonte="TV Brasil Play (EBC)",Singulares - S01E07 - DJ Chubby Chub
 https://videos.ebc.com.br/play/TVBR0546301007202010/hls/master.m3u8
-#EXTINF:1966 tvg-id="ebc-vod-454-s01e01" tvg-name="Soldados de Caxias - S01E01 - O Oficial" tvg-logo="https://play.ebc.com.br/imagens/ECH7263_1671143227161.jpg" group-title="Séries - Documentários" tvg-type="series" tvg-language="Portuguese" tvg-country="BR" tipo="vod" fonte="TV Brasil Play (EBC)" genero="Guerra",Soldados de Caxias - S01E01 - O Oficial
+#EXTINF:1731 tvg-id="ebc-vod-454-s01e02" tvg-name="Soldados de Caxias - S01E02 - Missões de Paz" tvg-logo="https://play.ebc.com.br/imagens/ECH7276_1671828027673.jpg" group-title="Séries - Documentários" tvg-type="series" tvg-language="Portuguese" tvg-country="BR" tipo="vod" fonte="TV Brasil Play (EBC)" genero="Guerra",Soldados de Caxias - S01E02 - Missões de Paz
 https://videos.ebc.com.br/play/TVBR0625001002202210/hls/master.m3u8
 #EXTINF:1680 tvg-id="ebc-vod-454-s01e03" tvg-name="Soldados de Caxias - S01E03 - Conheça o processo de formação dos guerreiros da caatinga" tvg-logo="https://play.ebc.com.br/imagens/ECH7286_1672685740003.jpg" group-title="Séries - Documentários" tvg-type="series" tvg-language="Portuguese" tvg-country="BR" tipo="vod" fonte="TV Brasil Play (EBC)" genero="Guerra",Soldados de Caxias - S01E03 - Conheça o processo de formação dos guerreiros da caatinga
 https://videos.ebc.com.br/play/TVBR0625001003202210/hls/master.m3u8
@@ -1963,8 +1949,6 @@ https://videos.ebc.com.br/play/TVBR0262301004201910/hls/master.m3u8
 https://videos.ebc.com.br/play/TVBR0262301005201910/hls/master.m3u8
 #EXTINF:120 tvg-id="ebc-vod-951-s02e01" tvg-name="Carlos - S02E01 - Carlos vs. Torre do Pophorn" tvg-logo="https://play.ebc.com.br/imagens/ECH12041_1797361259400.png" group-title="Séries Infantis" tvg-type="series" tvg-language="Portuguese" tvg-country="BR" tipo="vod" fonte="TV Brasil Play (EBC)" genero="Infantil",Carlos - S02E01 - Carlos vs. Torre do Pophorn
 https://videos.ebc.com.br/play/TVBR0667802001202630/hls/master.m3u8
-#EXTINF:120 tvg-id="ebc-vod-951-s02e02" tvg-name="Carlos - S02E02 - Carlos vs. Dr. Topenheimer" tvg-logo="https://play.ebc.com.br/imagens/ECH12042_1797361280938.png" group-title="Séries Infantis" tvg-type="series" tvg-language="Portuguese" tvg-country="BR" tipo="vod" fonte="TV Brasil Play (EBC)" genero="Infantil",Carlos - S02E02 - Carlos vs. Dr. Topenheimer
-https://videos.ebc.com.br/play/TVBR0667802002202630/hls/master.m3u8
 #EXTINF:360 tvg-id="ebc-vod-950-s01e01" tvg-name="Carlos Babies - S01E01 - Subindo a Colina" tvg-logo="https://play.ebc.com.br/imagens/ECH12030_1797283184349.png" group-title="Séries Infantis" tvg-type="series" tvg-language="Portuguese" tvg-country="BR" tipo="vod" fonte="TV Brasil Play (EBC)" genero="Animação",Carlos Babies - S01E01 - Subindo a Colina
 https://videos.ebc.com.br/play/TVBR0667501001202630/hls/master.m3u8
 #EXTINF:360 tvg-id="ebc-vod-950-s01e02" tvg-name="Carlos Babies - S01E02 - Pula-Pula" tvg-logo="https://play.ebc.com.br/imagens/ECH12031_1797283216277.png" group-title="Séries Infantis" tvg-type="series" tvg-language="Portuguese" tvg-country="BR" tipo="vod" fonte="TV Brasil Play (EBC)" genero="Animação",Carlos Babies - S01E02 - Pula-Pula
@@ -2921,8 +2905,6 @@ https://videos.ebc.com.br/play/TVBR0666601010202630/hls/master.m3u8
 https://videos.ebc.com.br/play/TVBR0666601011202630/hls/master.m3u8
 #EXTINF:900 tvg-id="ebc-vod-906-s01e12" tvg-name="Playpolis - S01E12 - Noite Fora" tvg-logo="https://play.ebc.com.br/imagens/ECH11782_1791979264089.png" group-title="Séries Infantis" tvg-type="series" tvg-language="Portuguese" tvg-country="BR" tipo="vod" fonte="TV Brasil Play (EBC)" genero="Infantil",Playpolis - S01E12 - Noite Fora
 https://videos.ebc.com.br/play/TVBR0666601012202630/hls/master.m3u8
-#EXTINF:900 tvg-id="ebc-vod-906-s01e13" tvg-name="Playpolis - S01E13 - Escuta o Pipa" tvg-logo="https://play.ebc.com.br/imagens/ECH11783_1791979522615.png" group-title="Séries Infantis" tvg-type="series" tvg-language="Portuguese" tvg-country="BR" tipo="vod" fonte="TV Brasil Play (EBC)" genero="Infantil",Playpolis - S01E13 - Escuta o Pipa
-https://videos.ebc.com.br/play/TVBR0666601001302630/hls/master.m3u8
 #EXTINF:124 tvg-id="ebc-vod-76-s01e01" tvg-name="Teatro de Bonecos - S01E01 - Ovelha Negra" tvg-logo="https://play.ebc.com.br/imagens/ECH283.jpg" group-title="Séries Infantis" tvg-type="series" tvg-language="Portuguese" tvg-country="BR" tipo="vod" fonte="TV Brasil Play (EBC)" genero="Infantil",Teatro de Bonecos - S01E01 - Ovelha Negra
 https://videos.ebc.com.br/play/TVBR0535901008201811/hls/master.m3u8
 #EXTINF:126 tvg-id="ebc-vod-76-s01e02" tvg-name="Teatro de Bonecos - S01E02 - O Velho Da Horta" tvg-logo="https://play.ebc.com.br/imagens/ECH284.jpg" group-title="Séries Infantis" tvg-type="series" tvg-language="Portuguese" tvg-country="BR" tipo="vod" fonte="TV Brasil Play (EBC)" genero="Infantil",Teatro de Bonecos - S01E02 - O Velho Da Horta
@@ -3033,3 +3015,5 @@ https://videos.ebc.com.br/geo/TVBR0644001157202430/hls/master.m3u8
 https://videos.ebc.com.br/geo/TVBR0644001158202430/hls/master.m3u8
 #EXTINF:2520 tvg-id="ebc-vod-601-s01e159" tvg-name="Um Milagre - S01E159" tvg-logo="https://play.ebc.com.br/imagens/ECH9298_1718193284997.png" group-title="Novelas" tvg-type="series" tvg-language="Portuguese" tvg-country="BR" tipo="vod" fonte="TV Brasil Play (EBC)" genero="Família",Um Milagre - S01E159
 https://videos.ebc.com.br/geo/TVBR0644001159202430/hls/master.m3u8
+#EXTINF:2460 tvg-id="ebc-vod-601-s01e160" tvg-name="Um Milagre - S01E160" tvg-logo="https://play.ebc.com.br/imagens/ECH9299_1718193741244.png" group-title="Novelas" tvg-type="series" tvg-language="Portuguese" tvg-country="BR" tipo="vod" fonte="TV Brasil Play (EBC)" genero="Família",Um Milagre - S01E160
+https://videos.ebc.com.br/geo/TVBR0644001160202430/hls/master.m3u8

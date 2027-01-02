@@ -117,3 +117,13 @@ https://stmv.webtvninjas.com.br/gustavo2585/gustavo2585/playlist.m3u8
 https://video09.logicahost.com.br/tvbauru/tvbauru/playlist.m3u8
 #EXTINF:-1 tvg-id="ype-tv" tvg-name="Ypê TV" group-title="Outros" tvg-language="Portuguese" tvg-country="BR" fonte="portais-web-br" grupo-original="TV aberta, local e WebTV" tipo="stream",Ypê TV
 https://video01.logicahost.com.br/ypetv/ypetv/playlist.m3u8
+#EXTINF:-1 tvg-id="13920" tvg-name="C4 en Alerta" tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/psl9-8liWInQ54YdieWyOXhQqJTJ3BSwQN2WKhTA4sc.jpg" group-title="Outros" tvg-language="Portuguese" tvg-country="BR" fonte="descoberta-josemtocco-m3u-fast-br" grupo-original="Runtime.tv" tipo="stream",C4 en Alerta
+https://stream.ads.ottera.tv/cl/270102dcs8nv23rjgs73bjnu40/1280x720_3414400_0_f.m3u8?i=728_6404
+#EXTINF:-1 tvg-id="12972" tvg-name="Tratamento de Choque" tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/c5320c0e-angermanagement_runtime_channeltitle_1920x1080.jpg" group-title="Outros" tvg-language="Portuguese" tvg-country="BR" fonte="descoberta-josemtocco-m3u-fast-br" grupo-original="Runtime.tv" tipo="stream",Tratamento de Choque
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00353-lionsgatestudio-tratamentodechoque-runtimelatam/playlist.m3u8
+#EXTINF:-1 tvg-id="15612" tvg-name="Nitro" tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/Hnl6MS4-zTgHgX87Dr_Dbv7Qdjoq2dYBqxMxTvgKIko.jpg" group-title="Outros" tvg-language="Portuguese" tvg-country="BR" fonte="descoberta-josemtocco-m3u-fast-br" grupo-original="Runtime.tv" tipo="stream",Nitro
+https://api-ott-azteca-azt.ottera.tv/loggingmediaurlpassthrough/a.m3u8?version=12.5&id=823&language=pt-br&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5
+#EXTINF:-1 tvg-id="13924" tvg-name="Milenio Televisión" tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/QeC3XCHvkfJ5r1cyhW_5wyQ0Hs28MqxgN0gK712Mrug.jpg" group-title="Outros" tvg-language="Portuguese" tvg-country="BR" fonte="descoberta-josemtocco-m3u-fast-br" grupo-original="Runtime.tv" tipo="stream",Milenio Televisión
+https://stream.ads.ottera.tv/cl/270102dcs8nvh0r4ss73cukk40/1920x1080_4787200_4_f.m3u8?i=728_6403
+#EXTINF:-1 tvg-id="20390" tvg-name="Xataka" tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/LNKEeanyFUfndPOSDNDss7F3vyt9gsrHTQVAYw3K8_Q.jpg" group-title="Outros" tvg-language="Portuguese" tvg-country="BR" fonte="descoberta-josemtocco-m3u-fast-br" grupo-original="Runtime.tv" tipo="stream",Xataka
+https://stream.ads.ottera.tv/cl/270102dcs8o04f7kns73980od0/1280x720_3414400_0_f.m3u8?i=728_14075

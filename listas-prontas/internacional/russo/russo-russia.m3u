@@ -12,7 +12,7 @@ https://streaming.televizor-24-tochka.ru/live/8.m3u8
 #EXTINF:-1 tvg-id="RussiaK.ru" tvg-name="Россия-Культура" tvg-logo="https://i.imgur.com/S12gaLc.png" group-title="Russo · Rússia" tvg-language="Russian" tvg-country="RU" idioma="Russo" pais="Rússia" tipo="publico" fonte="free-tv",Россия-Культура
 https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8
 #EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Россия-24" tvg-logo="https://i.imgur.com/tpqsFzm.png" group-title="Russo · Rússia" tvg-language="Russian" tvg-country="RU" idioma="Russo" pais="Rússia" tipo="publico" fonte="free-tv",Россия-24
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/0/russia24-hd/1080p.m3u8
+https://live.mediacdn.ru/sr1/arhis24/playlist_hdhigh.m3u8
 #EXTINF:-1 tvg-id="Karusel.ru" tvg-name="Карусель" tvg-logo="https://i.imgur.com/4fFMlVq.png" group-title="Russo · Rússia" tvg-language="Russian" tvg-country="RU" idioma="Russo" pais="Rússia" tipo="publico" fonte="free-tv",Карусель
 https://streaming102.interskytech.com/live/232.m3u8
 #EXTINF:-1 tvg-id="OTR.ru" tvg-name="ОТР" tvg-logo="https://i.imgur.com/QyZvT3e.png" group-title="Russo · Rússia" tvg-language="Russian" tvg-country="RU" idioma="Russo" pais="Rússia" tipo="publico" fonte="free-tv",ОТР
@@ -289,8 +289,6 @@ https://osir.mediacdn.ru/cdn/osetia/playlist.m3u8
 https://v4.proofix.ru/0mir/index.m3u8
 #EXTINF:-1 tvg-id="OTVPrim.ru@SD" tvg-name="OTV-Prim" tvg-logo="https://i.imgur.com/2zd8trG.png" group-title="Russo · Rússia" tvg-language="Russian" tvg-country="RU" idioma="Russo" pais="Rússia" tipo="comunitario" fonte="nexonic",OTV-Prim
 https://jz2lo90hnpy.a.trbcdn.net/livemaster/yo8gr_live-5gorrrfpouq.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="PervyyRespublikanskiy.ru@SD" tvg-name="Pervyy Respublikanskiy" tvg-logo="https://i.imgur.com/ti4OMBv.png" group-title="Russo · Rússia" tvg-language="Russian" tvg-country="RU" idioma="Russo" pais="Rússia" tipo="comunitario" fonte="nexonic",Pervyy Respublikanskiy
-https://streaming.televizor-24-tochka.ru/live/27.m3u8
 #EXTINF:-1 tvg-id="Prima.ru@SD" tvg-name="Prima" tvg-logo="https://i.imgur.com/33XGMch.png" group-title="Russo · Rússia" tvg-language="Russian" tvg-country="RU" idioma="Russo" pais="Rússia" tipo="comunitario" fonte="nexonic",Prima
 https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Prima/hls/index.m3u8
 #EXTINF:-1 tvg-id="Prodvizhenie.ru@SD" tvg-name="Prodvizhenie" tvg-logo="https://i.imgur.com/KlsnfG9.png" group-title="Russo · Rússia" tvg-language="Russian" tvg-country="RU" idioma="Russo" pais="Rússia" tipo="comunitario" fonte="nexonic",Prodvizhenie
@@ -662,8 +660,6 @@ http://88.212.15.50/live/test_muzyka_pervogo/playlist.m3u8
 http://185.23.80.23:8080/NANO_HD/index.m3u8
 #EXTINF:-1 tvg-id="NasheNovoeKino.ru@SD" tvg-name="Nashe Novoe Kino" tvg-logo="https://i.imgur.com/IOxIsPj.png" group-title="Russo · Rússia" tvg-language="Russian" tvg-country="RU" idioma="Russo" pais="Rússia" tipo="comunitario" fonte="iptv-org",Nashe Novoe Kino
 http://185.121.1.163:8083/NasheNovoeKino/index.m3u8
-#EXTINF:-1 tvg-id="NationalGeographic.ru@SD" tvg-name="National Geographic (Russia)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Russo · Rússia" tvg-language="Russian" tvg-country="RU" idioma="Russo" pais="Rússia" tipo="comunitario" fonte="iptv-org",National Geographic (Russia)
-http://dtv.vol.net.ua/National_Geographic-HD/index.m3u8
 #EXTINF:-1 tvg-id="NationalGeographicWild.ru@HD" tvg-name="National Geographic Wild (Russia) HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" group-title="Russo · Rússia" tvg-language="Russian" tvg-country="RU" idioma="Russo" pais="Rússia" tipo="comunitario" fonte="iptv-org",National Geographic Wild (Russia) HD
 http://178.76.68.60:7442/50/mpegts
 #EXTINF:-1 tvg-id="Nauka.ru@SD" tvg-name="Nauka" tvg-logo="https://i.imgur.com/ZZxzueO.png" group-title="Russo · Rússia" tvg-language="Russian" tvg-country="RU" idioma="Russo" pais="Rússia" tipo="comunitario" fonte="iptv-org",Nauka
@@ -726,6 +722,8 @@ http://31.148.48.15/OTR/index.m3u8
 https://stream.smotrim.ru/hls2/static/playlist_4.m3u8
 #EXTINF:-1 tvg-id="PerviyKrymskiy.ru@SD" tvg-name="Perviy Krymskiy" tvg-logo="https://i.imgur.com/i6hg7QG.png" group-title="Russo · Rússia" tvg-language="Russian" tvg-country="RU" idioma="Russo" pais="Rússia" tipo="comunitario" fonte="iptv-org",Perviy Krymskiy
 https://live1.1tvcrimea.ru/1tvcrimea.m3u8
+#EXTINF:-1 tvg-id="PervyyRespublikanskiy.ru@SD" tvg-name="Pervyy Respublikanskiy" tvg-logo="https://i.imgur.com/ti4OMBv.png" group-title="Russo · Rússia" tvg-language="Russian" tvg-country="RU" idioma="Russo" pais="Rússia" tipo="comunitario" fonte="iptv-org",Pervyy Respublikanskiy
+https://streaming.televizor-24-tochka.ru/live/27.m3u8
 #EXTINF:-1 tvg-id="Pobeda.ru@SD" tvg-name="Pobeda" tvg-logo="https://i.imgur.com/4KiYSln.png" group-title="Russo · Rússia" tvg-language="Russian" tvg-country="RU" idioma="Russo" pais="Rússia" tipo="comunitario" fonte="iptv-org",Pobeda
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/Pobeda/HLSv3-FTA/Pobeda.m3u8

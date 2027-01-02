@@ -231,6 +231,8 @@ https://wdrlokalzeit.akamaized.net/hls/live/2018019-b/wdrlz_aachen/master.m3u8
 https://wdrlokalzeit.akamaized.net/hls/live/2018026-b/wdrlz_bielefeld/master.m3u8
 #EXTINF:-1 tvg-id="WDRFernsehen.de@Bonn" tvg-name="WDR Fernsehen (Bonn)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png" group-title="Alemão · Alemanha" tvg-language="German" tvg-country="DE" idioma="Alemão" pais="Alemanha" tipo="comunitario" fonte="nexonic",WDR Fernsehen (Bonn)
 https://wdrlokalzeit.akamaized.net/hls/live/2018021-b/wdrlz_bonn/master.m3u8
+#EXTINF:-1 tvg-id="WDRFernsehen.de@Dortmund" tvg-name="WDR Fernsehen (Dortmund)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png" group-title="Alemão · Alemanha" tvg-language="German" tvg-country="DE" idioma="Alemão" pais="Alemanha" tipo="comunitario" fonte="nexonic",WDR Fernsehen (Dortmund)
+https://wdrlokalzeit.akamaized.net/hls/live/2018022-b/wdrlz_dortmund/master.m3u8
 #EXTINF:-1 tvg-id="WDRFernsehen.de@Duisburg" tvg-name="WDR Fernsehen (Duisburg)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png" group-title="Alemão · Alemanha" tvg-language="German" tvg-country="DE" idioma="Alemão" pais="Alemanha" tipo="comunitario" fonte="nexonic",WDR Fernsehen (Duisburg)
 https://wdrlokalzeit.akamaized.net/hls/live/2018024-b/wdrlz_duisburg/master.m3u8
 #EXTINF:-1 tvg-id="WDRFernsehen.de@Dusseldorf" tvg-name="WDR Fernsehen (Dusseldorf)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png" group-title="Alemão · Alemanha" tvg-language="German" tvg-country="DE" idioma="Alemão" pais="Alemanha" tipo="comunitario" fonte="nexonic",WDR Fernsehen (Dusseldorf)
@@ -261,10 +263,6 @@ https://cdn6.goprimetime.info/feed/202306140918/LC18/index.m3u8
 https://ma.anixa.tv/clips/stream/anixesd/index.m3u8
 #EXTINF:-1 tvg-id="AnixeHDSerie.de@SD" tvg-name="Anixe HD Serie" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Anixe_HD.svg/960px-Anixe_HD.svg.png" group-title="Alemão · Alemanha" tvg-language="German" tvg-country="DE" idioma="Alemão" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Anixe HD Serie
 https://ma.anixa.tv/clips/stream/anixehd/index.m3u8
-#EXTINF:-1 tvg-id="ARDalpha.de@HD" tvg-name="ARD-alpha HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/ARD_alpha.svg/960px-ARD_alpha.svg.png" group-title="Alemão · Alemanha" tvg-language="German" tvg-country="DE" idioma="Alemão" pais="Alemanha" tipo="comunitario" fonte="iptv-org",ARD-alpha HD
-#EXTVLCOPT:http-referrer=mcdr.br.de
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 17:; SM-S936B Build/CP2A.260605.016; wv) AppleWebKit/537.36 (KHTML,like Gecko) Verslon/4.0 Chrome/161.0.8219.7 Mobile Safari/537.36
-https://mcdn.br.de/br/fs/ard_alpha/hls/de/master540p1600.m3u8
 #EXTINF:-1 tvg-id="AristoTV.de@SD" tvg-name="Aristo TV" tvg-logo="https://i.imgur.com/DLVjeno.png" group-title="Alemão · Alemanha" tvg-language="German" tvg-country="DE" idioma="Alemão" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Aristo TV
 https://ma.anixa.tv/clips/stream/aristo/index.m3u8
 #EXTINF:-1 tvg-id="arte.de@HD" tvg-name="arte (Germany) HD" tvg-logo="https://i.imgur.com/ecXMjNl.png" group-title="Alemão · Alemanha" tvg-language="German" tvg-country="DE" idioma="Alemão" pais="Alemanha" tipo="comunitario" fonte="iptv-org",arte (Germany) HD
@@ -352,10 +350,6 @@ https://s.ok54.de/ott/webstream/playlist.m3u8
 https://s.ok54.de/okweinstrasse/okweinstrasse/playlist.m3u8
 #EXTINF:-1 tvg-id="OKTVLudwigshafen.de@SD" tvg-name="OK-TV Ludwigshafen" tvg-logo="https://i.imgur.com/xiDeF8Y.png" group-title="Alemão · Alemanha" tvg-language="German" tvg-country="DE" idioma="Alemão" pais="Alemanha" tipo="comunitario" fonte="iptv-org",OK-TV Ludwigshafen
 https://s.ok54.de/oklu/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="One.de@HD" tvg-name="One (Germany) HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/One_2022.svg/960px-One_2022.svg.png" group-title="Alemão · Alemanha" tvg-language="German" tvg-country="DE" idioma="Alemão" pais="Alemanha" tipo="comunitario" fonte="iptv-org",One (Germany) HD
-#EXTVLCOPT:http-referrer=mcdn-one.ard.de
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-https://mcdn-one.ard.de/ardone/hls/master-360p-1200.m3u8
 #EXTINF:-1 tvg-id="OneAdria.de@SD" tvg-name="One Adria" tvg-logo="https://i.imgur.com/NYkMamU.png" group-title="Alemão · Alemanha" tvg-language="German" tvg-country="DE" idioma="Alemão" pais="Alemanha" tipo="comunitario" fonte="iptv-org",One Adria
 https://oneadriaapp.b-cdn.net/1080p/index.m3u8
 #EXTINF:-1 tvg-id="Parlamentsfernsehen2.de@SD" tvg-name="Parlamentsfernsehen 2" tvg-logo="https://i.imgur.com/mksEgwx.png" group-title="Alemão · Alemanha" tvg-language="German" tvg-country="DE" idioma="Alemão" pais="Alemanha" tipo="comunitario" fonte="iptv-org",Parlamentsfernsehen 2
@@ -494,7 +488,5 @@ https://dash4.antik.sk/live/test_vox_tizen/playlist.m3u8
 https://w1.hopslan.com/VOXup0/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="WDRFernsehen.de@Koln" tvg-name="WDR Fernsehen" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png" group-title="Alemão · Alemanha" tvg-language="German" tvg-country="DE" idioma="Alemão" pais="Alemanha" tipo="comunitario" fonte="iptv-org",WDR Fernsehen
 https://wdr-live.ard-mcdn.de/wdr/live/hls/de/master.m3u8
-#EXTINF:-1 tvg-id="WDRFernsehen.de@Dortmund" tvg-name="WDR Fernsehen Dortmund" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png" group-title="Alemão · Alemanha" tvg-language="German" tvg-country="DE" idioma="Alemão" pais="Alemanha" tipo="comunitario" fonte="iptv-org",WDR Fernsehen Dortmund
-https://wdrlokalzeit.akamaized.net/hls/live/2018022-b/wdrlz_dortmund/master.m3u8
 #EXTINF:-1 tvg-id="ZDF.de@HD" tvg-name="ZDF HD (540p)" tvg-logo="https://i.imgur.com/rtLb6m9.png" group-title="Alemão · Alemanha" tvg-language="German" tvg-country="DE" idioma="Alemão" pais="Alemanha" tipo="comunitario" fonte="iptv-org",ZDF HD (540p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdf/live.livx/playlist.m3u8

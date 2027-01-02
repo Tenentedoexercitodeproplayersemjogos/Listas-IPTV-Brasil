@@ -13,8 +13,6 @@ https://tvtokyo.mov3.co/hls/tvtokyo.m3u8
 https://fujitv4.mov3.co/hls/fujitv.m3u8
 #EXTINF:-1 tvg-id="ShopChannel.jp" tvg-name="ショップチャンネル" tvg-logo="https://i.imgur.com/CCMAF7W.png" group-title="Japonês · Japão" tvg-language="Japanese" tvg-country="JP" idioma="Japonês" pais="Japão" tipo="publico" fonte="free-tv",ショップチャンネル
 https://stream3.shopch.jp/HLS/master.m3u8
-#EXTINF:-1 tvg-id="QVC.jp" tvg-name="QVC" tvg-logo="https://i.imgur.com/FznYA39.png" group-title="Japonês · Japão" tvg-language="Japanese" tvg-country="JP" idioma="Japonês" pais="Japão" tipo="publico" fonte="free-tv",QVC
-https://cdn-live1.qvc.jp/iPhone/1501/1501.m3u8
 #EXTINF:-1 tvg-id="NHKWorldJapan.jp" tvg-name="NHK WORLD JAPAN" tvg-logo="https://i.imgur.com/Mhw1Ihk.png" group-title="Japonês · Japão" tvg-language="Japanese" tvg-country="JP" idioma="Japonês" pais="Japão" tipo="publico" fonte="free-tv",NHK WORLD JAPAN
 https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8
 #EXTINF:-1 tvg-id="rch_45" tvg-name="ウェザーニュースLiVE" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/106_whethernews.png" group-title="Japonês · Japão" tvg-language="Japanese" tvg-country="JP" idioma="Japonês" pais="Japão" tipo="publico" fonte="free-tv",ウェザーニュースLiVE

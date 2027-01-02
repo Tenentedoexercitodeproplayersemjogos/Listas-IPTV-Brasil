@@ -55,6 +55,8 @@ http://ar.imamhossaintv.com/live/ih2.m3u8
 https://stream.ishtartv.com/live/iShtarHD/playlist.m3u8
 #EXTINF:-1 tvg-id="KarbalaDocumentary.iq@HD" tvg-name="Karbala Documentary" tvg-logo="https://www.karbala-tv.iq/documentary/static/img/logo.png" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="comunitario" fonte="nexonic",Karbala Documentary
 https://ktvlive.online/stream/hls/ch3.m3u8
+#EXTINF:-1 tvg-id="KurdistanTV.iq@SD" tvg-name="Kurdistan TV" tvg-logo="https://i.imgur.com/mjQptpc.png" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="comunitario" fonte="nexonic",Kurdistan TV
+https://5a3ed7a72ed4b.streamlock.net/live/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="Kurdsat.iq@SD" tvg-name="Kurdsat" tvg-logo="https://i.imgur.com/UAbSwYA.png" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="comunitario" fonte="nexonic",Kurdsat
 https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8
 #EXTINF:-1 tvg-id="KurdsatNews.iq@SD" tvg-name="Kurdsat News" tvg-logo="https://i.imgur.com/F3XRwkt.png" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="comunitario" fonte="nexonic",Kurdsat News
@@ -69,8 +71,8 @@ https://livefa.marjaeyattv.com/mtv_ar/playlist.m3u8
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-iraq/e38c44b1b43474e1c39cb5b90203691e/index.m3u8
 #EXTINF:-1 tvg-id="UTV.iq@SD" tvg-name="UTV" tvg-logo="https://i.imgur.com/9qFHjnu.png" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="comunitario" fonte="nexonic",UTV
 https://utviraqi-live.lg.mncdn.com/utviraqi-live/64c80359/index.m3u8
-#EXTINF:-1 tvg-id="AfaqTV.iq@SD" tvg-name="Afaq TV" tvg-logo="https://i.imgur.com/t7CaTu3.png" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="comunitario" fonte="iptv-org",Afaq TV
-https://stream.afaq.iq/live/channel/afaqtv/playlist.m3u8
+#EXTINF:-1 tvg-id="Zagros24.iq@SD" tvg-name="Zagros 24" tvg-logo="https://zagros24.net/wp-content/uploads/2026/04/ZAGROS24-Pos-scaled.png" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="comunitario" fonte="nexonic",Zagros 24
+https://hlspackager.akamaized.net/live/DB/ZAGROS_24/HLS/ZAGROS_24.m3u8
 #EXTINF:-1 tvg-id="AlIraqiaSport.iq@SD" tvg-name="Al Iraqia Sport" tvg-logo="https://i.imgur.com/DrrlxTO.png" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="comunitario" fonte="iptv-org",Al Iraqia Sport
 https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8
 #EXTINF:-1 tvg-id="AlJanoubTV.iq@SD" tvg-name="Al Janoub TV" tvg-logo="https://i.imgur.com/rxDh6W1.png" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="comunitario" fonte="iptv-org",Al Janoub TV
@@ -84,9 +86,5 @@ https://sd343444.vodu.store:3356/live/Alghadeer/index.m3u8
 #EXTINF:-1 tvg-id="AnwarTV2.iq@SD" tvg-name="Anwar TV2" tvg-logo="https://i.imgur.com/yHZXPcn.png" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="comunitario" fonte="iptv-org",Anwar TV2
 #EXTVLCOPT:http-referrer=https://odysee.com/
 https://cloud.odysee.live/content/f92670235a1ce2bce4cf77671cc4dcc2188baa1d/master.m3u8
-#EXTINF:-1 tvg-id="KurdistanTV.iq@SD" tvg-name="Kurdistan TV" tvg-logo="https://i.imgur.com/mjQptpc.png" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="comunitario" fonte="iptv-org",Kurdistan TV
-https://5a3ed7a72ed4b.streamlock.net/live/_definst_/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="Zagros24.iq@SD" tvg-name="Zagros 24" tvg-logo="https://zagros24.net/wp-content/uploads/2026/04/ZAGROS24-Pos-scaled.png" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="comunitario" fonte="iptv-org",Zagros 24
-https://hlspackager.akamaized.net/live/DB/ZAGROS_24/HLS/ZAGROS_24.m3u8
 #EXTINF:-1 tvg-id="ZagrosTV.iq@SD" tvg-name="Zagros TV (Iraq)" tvg-logo="https://i.imgur.com/9Mspf32.png" group-title="Árabe · Iraque" tvg-language="Arabic" tvg-country="IQ" idioma="Árabe" pais="Iraque" tipo="comunitario" fonte="iptv-org",Zagros TV (Iraq)
 https://hlspackager.akamaized.net/live/DB/ZAGROS_TV/HLS/ZAGROS_TV.m3u8

@@ -112,11 +112,11 @@ http://www.palmas.to.leg.br/
 #EXTINF:-1 tvg-id="tve-bahia" tvg-name="TVE Bahia" group-title="público" tvg-language="Portuguese" tvg-country="BR" fonte="ezebrdev-portais" grupo-original="público" tipo="portal",TVE Bahia
 https://tve.ba.gov.br
 #EXTINF:-1 tvg-id="tve-rs" tvg-name="TVE RS" group-title="público" tvg-language="Portuguese" tvg-country="BR" fonte="ezebrdev-portais" grupo-original="público" tipo="portal",TVE RS
-https://www.tve.com.br/tve-ao-vivo
+https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-parana-turismo" tvg-name="TV Paraná Turismo" group-title="público" tvg-language="Portuguese" tvg-country="BR" fonte="ezebrdev-portais" grupo-original="público" tipo="portal",TV Paraná Turismo
 https://www.comunicacao.pr.gov.br/tv-ao-vivo
 #EXTINF:-1 tvg-id="tv-brasil-central" tvg-name="TV Brasil Central" group-title="público" tvg-language="Portuguese" tvg-country="BR" fonte="ezebrdev-portais" grupo-original="público" tipo="portal",TV Brasil Central
-https://www.tvbrasilcentral.com.br
+https://5a1c76baf08c0.streamlock.net/tbc/tbc/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-encontro-das-aguas" tvg-name="TV Encontro das Águas" group-title="público" tvg-language="Portuguese" tvg-country="BR" fonte="ezebrdev-portais" grupo-original="público" tipo="portal",TV Encontro das Águas
 https://tveradioencontrodasaguas.com.br
 #EXTINF:-1 tvg-id="tv-antares" tvg-name="TV Antares" group-title="público" tvg-language="Portuguese" tvg-country="BR" fonte="ezebrdev-portais" grupo-original="público" tipo="portal",TV Antares
@@ -162,7 +162,7 @@ https://tvcomunitariadf.com/2026/08/10/camara-dos-deputados-reconhece-29-anos-de
 #EXTINF:-1 tvg-id="com-brasil-tv" tvg-name="COM Brasil TV" group-title="comunitário" tvg-language="Portuguese" tvg-country="BR" fonte="ezebrdev-portais" grupo-original="comunitário" tipo="portal",COM Brasil TV
 https://combrasiltv.com.br/
 #EXTINF:-1 tvg-id="istv" tvg-name="ISTV" group-title="educação" tvg-language="Portuguese" tvg-country="BR" fonte="ezebrdev-portais" grupo-original="educação" tipo="portal",ISTV
-https://istv.com.br/home
+https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8
 #EXTINF:-1 tvg-id="SBTNacional.br" tvg-name="SBT" tvg-logo="https://logodownload.org/wp-content/uploads/2013/12/sbt-logo.png" group-title="Brazil" tvg-language="Portuguese" tvg-country="BR" fonte="free-tv-brasil" grupo-original="Brazil" tipo="portal",SBT
 https://www.youtube.com/watch?v=ABVQXgr2LW4
 #EXTINF:-1 tvg-id="RBC.br" tvg-name="RBC" tvg-logo="https://portal.rbc1.com.br/public/portal/img/layout/logorbc.png" group-title="Brazil" tvg-language="Portuguese" tvg-country="BR" fonte="free-tv-brasil" grupo-original="Brazil" tipo="portal",RBC

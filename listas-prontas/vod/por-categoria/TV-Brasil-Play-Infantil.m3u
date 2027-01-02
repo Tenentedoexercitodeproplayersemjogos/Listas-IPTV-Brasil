@@ -241,8 +241,6 @@ https://videos.ebc.com.br/play/TVBR0262301004201910/hls/master.m3u8
 https://videos.ebc.com.br/play/TVBR0262301005201910/hls/master.m3u8
 #EXTINF:120 tvg-id="ebc-vod-951-s02e01" tvg-name="Carlos - S02E01 - Carlos vs. Torre do Pophorn" tvg-logo="https://play.ebc.com.br/imagens/ECH12041_1797361259400.png" group-title="Séries Infantis" tvg-type="series" tvg-language="Portuguese" tvg-country="BR" tipo="vod" fonte="TV Brasil Play (EBC)" genero="Infantil",Carlos - S02E01 - Carlos vs. Torre do Pophorn
 https://videos.ebc.com.br/play/TVBR0667802001202630/hls/master.m3u8
-#EXTINF:120 tvg-id="ebc-vod-951-s02e02" tvg-name="Carlos - S02E02 - Carlos vs. Dr. Topenheimer" tvg-logo="https://play.ebc.com.br/imagens/ECH12042_1797361280938.png" group-title="Séries Infantis" tvg-type="series" tvg-language="Portuguese" tvg-country="BR" tipo="vod" fonte="TV Brasil Play (EBC)" genero="Infantil",Carlos - S02E02 - Carlos vs. Dr. Topenheimer
-https://videos.ebc.com.br/play/TVBR0667802002202630/hls/master.m3u8
 #EXTINF:360 tvg-id="ebc-vod-950-s01e01" tvg-name="Carlos Babies - S01E01 - Subindo a Colina" tvg-logo="https://play.ebc.com.br/imagens/ECH12030_1797283184349.png" group-title="Séries Infantis" tvg-type="series" tvg-language="Portuguese" tvg-country="BR" tipo="vod" fonte="TV Brasil Play (EBC)" genero="Animação",Carlos Babies - S01E01 - Subindo a Colina
 https://videos.ebc.com.br/play/TVBR0667501001202630/hls/master.m3u8
 #EXTINF:360 tvg-id="ebc-vod-950-s01e02" tvg-name="Carlos Babies - S01E02 - Pula-Pula" tvg-logo="https://play.ebc.com.br/imagens/ECH12031_1797283216277.png" group-title="Séries Infantis" tvg-type="series" tvg-language="Portuguese" tvg-country="BR" tipo="vod" fonte="TV Brasil Play (EBC)" genero="Animação",Carlos Babies - S01E02 - Pula-Pula
@@ -1199,8 +1197,6 @@ https://videos.ebc.com.br/play/TVBR0666601010202630/hls/master.m3u8
 https://videos.ebc.com.br/play/TVBR0666601011202630/hls/master.m3u8
 #EXTINF:900 tvg-id="ebc-vod-906-s01e12" tvg-name="Playpolis - S01E12 - Noite Fora" tvg-logo="https://play.ebc.com.br/imagens/ECH11782_1791979264089.png" group-title="Séries Infantis" tvg-type="series" tvg-language="Portuguese" tvg-country="BR" tipo="vod" fonte="TV Brasil Play (EBC)" genero="Infantil",Playpolis - S01E12 - Noite Fora
 https://videos.ebc.com.br/play/TVBR0666601012202630/hls/master.m3u8
-#EXTINF:900 tvg-id="ebc-vod-906-s01e13" tvg-name="Playpolis - S01E13 - Escuta o Pipa" tvg-logo="https://play.ebc.com.br/imagens/ECH11783_1791979522615.png" group-title="Séries Infantis" tvg-type="series" tvg-language="Portuguese" tvg-country="BR" tipo="vod" fonte="TV Brasil Play (EBC)" genero="Infantil",Playpolis - S01E13 - Escuta o Pipa
-https://videos.ebc.com.br/play/TVBR0666601001302630/hls/master.m3u8
 #EXTINF:124 tvg-id="ebc-vod-76-s01e01" tvg-name="Teatro de Bonecos - S01E01 - Ovelha Negra" tvg-logo="https://play.ebc.com.br/imagens/ECH283.jpg" group-title="Séries Infantis" tvg-type="series" tvg-language="Portuguese" tvg-country="BR" tipo="vod" fonte="TV Brasil Play (EBC)" genero="Infantil",Teatro de Bonecos - S01E01 - Ovelha Negra
 https://videos.ebc.com.br/play/TVBR0535901008201811/hls/master.m3u8
 #EXTINF:126 tvg-id="ebc-vod-76-s01e02" tvg-name="Teatro de Bonecos - S01E02 - O Velho Da Horta" tvg-logo="https://play.ebc.com.br/imagens/ECH284.jpg" group-title="Séries Infantis" tvg-type="series" tvg-language="Portuguese" tvg-country="BR" tipo="vod" fonte="TV Brasil Play (EBC)" genero="Infantil",Teatro de Bonecos - S01E02 - O Velho Da Horta

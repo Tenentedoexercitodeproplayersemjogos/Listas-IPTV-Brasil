@@ -57,8 +57,6 @@ https://cdn.pishow.tv/ott/live/224/master.m3u8
 https://mumt01.tangotv.in/O5aw8Zn3HOPECHANNELINDIA/index.m3u8
 #EXTINF:-1 tvg-id="HornbillTV.in@SD" tvg-name="Hornbill TV" tvg-logo="https://i.imgur.com/7Y4vQnG.png" group-title="Inglês · Índia" tvg-language="English" tvg-country="IN" idioma="Inglês" pais="Índia" tipo="comunitario" fonte="nexonic",Hornbill TV
 https://mumt01.tangotv.in/O5aw8Zn3HORNBILLTV/index.m3u8
-#EXTINF:-1 tvg-id="HSTV.in@SD" tvg-name="HSTV" tvg-logo="https://ibb.co/Ng5nkX6F" group-title="Inglês · Índia" tvg-language="English" tvg-country="IN" idioma="Inglês" pais="Índia" tipo="comunitario" fonte="nexonic",HSTV
-https://live.castmaxcloud.com/live/hstv.m3u8
 #EXTINF:-1 tvg-id="IndiaAhead.in@SD" tvg-name="India Ahead" tvg-logo="https://i.imgur.com/hBkTmf9.png" group-title="Inglês · Índia" tvg-language="English" tvg-country="IN" idioma="Inglês" pais="Índia" tipo="comunitario" fonte="nexonic",India Ahead
 https://mumt05.tangotv.in/87NeALx2INDIAAHEAD/index.m3u8
 #EXTINF:-1 tvg-id="IndywoodTV.in@SD" tvg-name="Indywood TV" tvg-logo="https://i.ibb.co/jT3NCPp/logo-tv.png" group-title="Inglês · Índia" tvg-language="English" tvg-country="IN" idioma="Inglês" pais="Índia" tipo="comunitario" fonte="nexonic",Indywood TV
@@ -100,6 +98,8 @@ https://dztlhgid9me95.cloudfront.net/live-tv/Vidgyor/etnow/etnow_master.m3u8
 https://dztlhgid9me95.cloudfront.net/live-tv/Vidgyor/etswadesh/etswadesh_master.m3u8
 #EXTINF:-1 tvg-id="HosannaTV.in@Global" tvg-name="Hosanna TV Global" tvg-logo="https://i.imgur.com/VYorU1L.png" group-title="Inglês · Índia" tvg-language="English" tvg-country="IN" idioma="Inglês" pais="Índia" tipo="comunitario" fonte="iptv-org",Hosanna TV Global
 https://ktismaservers.in:3349/live/hosannatvlive.m3u8
+#EXTINF:-1 tvg-id="HSTV.in@SD" tvg-name="HSTV" tvg-logo="https://ibb.co/Ng5nkX6F" group-title="Inglês · Índia" tvg-language="English" tvg-country="IN" idioma="Inglês" pais="Índia" tipo="comunitario" fonte="iptv-org",HSTV
+https://live.castmaxcloud.com/live/hstv.m3u8
 #EXTINF:-1 tvg-id="MirrorNow.in@SD" tvg-name="Mirror Now" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_MIRROR_NOW/images/LOGO_HD/image.png" group-title="Inglês · Índia" tvg-language="English" tvg-country="IN" idioma="Inglês" pais="Índia" tipo="comunitario" fonte="iptv-org",Mirror Now
 #EXTVLCOPT:http-referrer=https://www.timesnownews.com/
 https://dai.google.com/linear/hls/event/ClPOullTQky5vGPf7fMZ8g/master.m3u8

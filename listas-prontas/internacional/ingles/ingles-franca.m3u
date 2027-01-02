@@ -19,6 +19,8 @@ https://tracesportstars-klowdtv.amagi.tv/playlist.m3u8
 https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TVAlsaceInternational.fr@HD" tvg-name="TV Alsace International" tvg-logo="https://i.imgur.com/Xk7g2bW.png" group-title="Inglês · França" tvg-language="English" tvg-country="FR" idioma="Inglês" pais="França" tipo="comunitario" fonte="nexonic",TV Alsace International
 https://tvs.kasumay.international/hls/radioalsaceintl.m3u8
+#EXTINF:-1 tvg-id="Zenith.fr@HD" tvg-name="Zenith" tvg-logo="https://znth.tv/images/logo.png" group-title="Inglês · França" tvg-language="English" tvg-country="FR" idioma="Inglês" pais="França" tipo="comunitario" fonte="nexonic",Zenith
+https://live.azenagroup.com/zenith/index.m3u8
 #EXTINF:-1 tvg-id="EuronewsEnglish.fr@HD" tvg-name="Euronews English HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Euro_News.png" group-title="Inglês · França" tvg-language="English" tvg-country="FR" idioma="Inglês" pais="França" tipo="comunitario" fonte="iptv-org",Euronews English HD
 https://dash4.antik.sk/live/test_euronews/playlist.m3u8
 #EXTINF:-1 tvg-id="FashionTVSecrets.fr@HD" tvg-name="FashionTV Secrets" tvg-logo="https://i.ibb.co/fVGJyCC8/w512.png" group-title="Inglês · França" tvg-language="English" tvg-country="FR" idioma="Inglês" pais="França" tipo="comunitario" fonte="iptv-org",FashionTV Secrets
@@ -75,5 +77,3 @@ https://channels.trace.plus/Traceprod/URBAN_INTER_hd/index.m3u8
 http://103.190.232.129/stream/tvb/pacifique/master.m3u8?p=967e33767f592e1aaf3d4019f38f380bf784e113b193d89c412d047059d6300d&u=Oleg
 #EXTINF:-1 tvg-id="TZiK.fr@SD" tvg-name="TZiK" tvg-logo="https://i.imgur.com/TAagRkn.png" group-title="Inglês · França" tvg-language="English" tvg-country="FR" idioma="Inglês" pais="França" tipo="comunitario" fonte="iptv-org",TZiK
 https://54627d4fc5996.streamlock.net/tzik/tzik/chunklist.m3u8
-#EXTINF:-1 tvg-id="Zenith.fr@HD" tvg-name="Zenith" tvg-logo="https://znth.tv/images/logo.png" group-title="Inglês · França" tvg-language="English" tvg-country="FR" idioma="Inglês" pais="França" tipo="comunitario" fonte="iptv-org",Zenith
-https://live.azenagroup.com/zenith/index.ll.m3u8

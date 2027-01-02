@@ -107,7 +107,7 @@ https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8
 https://5ce9406b73c33.streamlock.net/ONFM/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioSines.pt" tvg-name="Rádio Sines" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RadioSines.pt.png" group-title="Português · Portugal" tvg-language="Portuguese" tvg-country="PT" idioma="Português" pais="Portugal" tipo="publico" fonte="m3upt",Rádio Sines
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-https://load-balancer.azotosolutions.com/cdnedge19/smil:live19.smil/playlist.m3u8
+https://load-balancer.azotosolutions.com/cdnedge19/smil:live19.smil/manifest.mpd
 #EXTINF:-1 tvg-id="Canal11.pt" tvg-name="Canal 11 Internacional" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Canal11.pt.png" group-title="Português · Portugal" tvg-language="Portuguese" tvg-country="PT" idioma="Português" pais="Portugal" tipo="publico" fonte="m3upt",Canal 11 Internacional
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 https://dy4isoelz3s0x.cloudfront.net/0_hd.m3u8
@@ -152,9 +152,13 @@ https://streaming-live.rtp.pt/liverepeater/smil:rtpacores.smil/playlist.m3u8
 https://streaming-live.rtp.pt/livetvhlsDVR/rtpndvr.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TVM.mz" tvg-name="TVM" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TVM.mz.png" group-title="Português · Moçambique" tvg-language="Portuguese" tvg-country="MZ" idioma="Português" pais="Moçambique" tipo="publico" fonte="m3upt",TVM
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-origin=https://online.tvm.co.mz
+#EXTVLCOPT:http-referrer=https://online.tvm.co.mz/
 https://stream.tvm.co.mz/hls/tvm/playlist.m3u8
 #EXTINF:-1 tvg-id="TVMInternacional.mz" tvg-name="TVM Internacional" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TVMInternacional.mz.png" group-title="Português · Moçambique" tvg-language="Portuguese" tvg-country="MZ" idioma="Português" pais="Moçambique" tipo="publico" fonte="m3upt",TVM Internacional
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-origin=https://online.tvm.co.mz
+#EXTVLCOPT:http-referrer=https://online.tvm.co.mz/
 https://stream.tvm.co.mz/hls/tvmi/playlist.m3u8
 #EXTINF:-1 tvg-id="TVManaMocambique.mz" tvg-name="TV Maná Moçambique" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TVManaMocambique.mz.png" group-title="Português · Moçambique" tvg-language="Portuguese" tvg-country="MZ" idioma="Português" pais="Moçambique" tipo="publico" fonte="m3upt",TV Maná Moçambique
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"

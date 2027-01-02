@@ -46,7 +46,7 @@ https://hms.pfs.gdn/v1/broadcast/onefm/playlist.m3u8
 #EXTINF:-1 tvg-id="OTV.lb@SD" tvg-name="OTV" tvg-logo="https://i.imgur.com/toxFMeY.png" group-title="Árabe · Líbano" tvg-language="Arabic" tvg-country="LB" idioma="Árabe" pais="Líbano" tipo="comunitario" fonte="nexonic",OTV
 https://otv.hibridcdn.net/otv/tv_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="RedTVLebanon.lb@HD" tvg-name="Red TV Lebanon" tvg-logo="https://i.imgur.com/bWwY885.png" group-title="Árabe · Líbano" tvg-language="Arabic" tvg-country="LB" idioma="Árabe" pais="Líbano" tipo="comunitario" fonte="nexonic",Red TV Lebanon
-https://live.kwikmotion.com/redtvlive/redtv.smil/playlist.m3u8
+https://cdn.maythamserver.com/live/index.m3u8
 #EXTINF:-1 tvg-id="TahaTV.lb@SD" tvg-name="Taha TV" tvg-logo="https://i.imgur.com/hdsrxvX.png" group-title="Árabe · Líbano" tvg-language="Arabic" tvg-country="LB" idioma="Árabe" pais="Líbano" tipo="comunitario" fonte="nexonic",Taha TV
 https://stream.starmenajo.com/hls/app/live/ts:fhd.m3u8
 #EXTINF:-1 tvg-id="UNews.lb@SD" tvg-name="UNews" group-title="Árabe · Líbano" tvg-language="Arabic" tvg-country="LB" idioma="Árabe" pais="Líbano" tipo="comunitario" fonte="nexonic",UNews

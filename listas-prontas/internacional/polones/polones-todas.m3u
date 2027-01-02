@@ -6,7 +6,10 @@ http://92.114.85.87:8018/play/a00k/index.m3u8
 #EXTINF:-1 tvg-id="4FunKids.pl" tvg-name="4 Fun Kids (576i)" tvg-logo="https://i.imgur.com/2JO5Y8c.png" group-title="Polonês · Polônia" tvg-language="Polish" tvg-country="PL" idioma="Polonês" pais="Polônia" tipo="publico" fonte="free-tv",4 Fun Kids (576i)
 https://stream.4fun.tv:8889/hls/4fk.m3u8
 #EXTINF:-1 tvg-id="4FunTV.pl" tvg-name="4 Fun TV" tvg-logo="https://i.imgur.com/rI1wo2l.png" group-title="Polonês · Polônia" tvg-language="Polish" tvg-country="PL" idioma="Polonês" pais="Polônia" tipo="publico" fonte="free-tv",4 Fun TV
-https://stream.4fun.tv:8888/sd/4fun_sd_high.m3u8
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-origin=https://4fun.tv
+#EXTVLCOPT:http-referrer=https://4fun.tv/
+https://stream.4fun.tv:8888/hd/4fun.m3u8
 #EXTINF:-1 tvg-id="AmericanCrimeChannel.pl" tvg-name="American Crime Channel" tvg-logo="https://provider-static.plex.tv/epg/cms/production/5d4ac35c-dd3f-4f56-a272-41ebfe3477a9/american_crime_channel_dark_logo_-_Kam_JeyRDXV2.png" group-title="Polonês · Polônia" tvg-language="Polish" tvg-country="PL" idioma="Polonês" pais="Polônia" tipo="publico" fonte="free-tv",American Crime Channel
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883104
 #EXTINF:-1 tvg-id="AXNBlack.pl" tvg-name="AXN Black (Poland) (576i)" tvg-logo="https://i.imgur.com/Nqvx6nz.png" group-title="Polonês · Polônia" tvg-language="Polish" tvg-country="PL" idioma="Polonês" pais="Polônia" tipo="publico" fonte="free-tv",AXN Black (Poland) (576i)
@@ -283,32 +286,22 @@ https://183.giatvcdn.com/giatvplayout7/giatv-211353/playlist.m3u8
 https://str10.imperiummedia.pl/TVIMPERIUM/index.m3u8
 #EXTINF:-1 tvg-id="TVKSMNT.pl@HD" tvg-name="TVK SMNT" group-title="Polonês · Polônia" tvg-language="Polish" tvg-country="PL" idioma="Polonês" pais="Polônia" tipo="comunitario" fonte="nexonic",TVK SMNT
 https://tvk.smnt.pl/memfs/cf3a66ef-133a-4579-86da-5995ab23ae2a.m3u8
-#EXTINF:-1 tvg-id="dlaCiebietv.pl@SD" tvg-name="dlaCiebie.tv" tvg-logo="https://i.imgur.com/Tf32BJa.png" group-title="Polonês · Polônia" tvg-language="Polish" tvg-country="PL" idioma="Polonês" pais="Polônia" tipo="comunitario" fonte="nexonic",dlaCiebie.tv
-https://6034e09794f07.streamlock.net/tv/dlaCiebieTv/playlist.m3u8
 #EXTINF:-1 tvg-id="RADIOCLUBDJTV.pl@HD" tvg-name="RADIO CLUB DJ TV" tvg-logo="https://radioclubdj.pro/studio/logo.png" group-title="Polonês · Polônia" tvg-language="Polish" tvg-country="PL" idioma="Polonês" pais="Polônia" tipo="comunitario" fonte="nexonic",RADIO CLUB DJ TV
 https://radioclubdj.pro/stream/tv.m3u8
 #EXTINF:-1 tvg-id="4FunTV.pl@SD" tvg-name="4 Fun TV (288p)" tvg-logo="https://i.imgur.com/rI1wo2l.png" group-title="Polonês · Polônia" tvg-language="Polish" tvg-country="PL" idioma="Polonês" pais="Polônia" tipo="comunitario" fonte="iptv-org",4 Fun TV (288p)
 https://stream.4fun.tv:8888/hls/4f.m3u8
 #EXTINF:-1 tvg-id="CrimePlusInvestigationPolsat.pl@SD" tvg-name="Crime + Investigation Polsat" tvg-logo="https://i.imgur.com/kSZCvah.png" group-title="Polonês · Polônia" tvg-language="Polish" tvg-country="PL" idioma="Polonês" pais="Polônia" tipo="comunitario" fonte="iptv-org",Crime + Investigation Polsat
 http://185.227.34.179:8080/ci_polsat_hd/index.m3u8
+#EXTINF:-1 tvg-id="dlaCiebietv.pl@SD" tvg-name="dlaCiebie.tv" tvg-logo="https://i.imgur.com/Tf32BJa.png" group-title="Polonês · Polônia" tvg-language="Polish" tvg-country="PL" idioma="Polonês" pais="Polônia" tipo="comunitario" fonte="iptv-org",dlaCiebie.tv
+https://6034e09794f07.streamlock.net/tv/dlaCiebieTv/playlist.m3u8
 #EXTINF:-1 tvg-id="PanerexTV.pl@HD" tvg-name="PanerexTV" group-title="Polonês · Polônia" tvg-language="Polish" tvg-country="PL" idioma="Polonês" pais="Polônia" tipo="comunitario" fonte="iptv-org",PanerexTV
 https://panerextv.rudd-adhara.ts.net/hls/stream.m3u8
 #EXTINF:-1 tvg-id="Polsat.pl@SD" tvg-name="Polsat" tvg-logo="https://i.imgur.com/xff6zGN.png" group-title="Polonês · Polônia" tvg-language="Polish" tvg-country="PL" idioma="Polonês" pais="Polônia" tipo="comunitario" fonte="iptv-org",Polsat
 https://cdn-s-playnow-live.pluscdn.pl/ch/1502600/308/dash/20a18c30/live.mpd
-#EXTINF:-1 tvg-id="PolsatRodzina.pl@SD" tvg-name="Polsat Rodzina" tvg-logo="https://i.imgur.com/IS0AW48.png" group-title="Polonês · Polônia" tvg-language="Polish" tvg-country="PL" idioma="Polonês" pais="Polônia" tipo="comunitario" fonte="iptv-org",Polsat Rodzina
-http://57.128.210.196:8080/197/index.m3u8
-#EXTINF:-1 tvg-id="PolsatSeriale.pl@SD" tvg-name="Polsat Seriale" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Polsat_Seriale_2021_gradient.svg/500px-Polsat_Seriale_2021_gradient.svg.png" group-title="Polonês · Polônia" tvg-language="Polish" tvg-country="PL" idioma="Polonês" pais="Polônia" tipo="comunitario" fonte="iptv-org",Polsat Seriale
-http://57.128.210.196:8080/196/index.m3u8
 #EXTINF:-1 tvg-id="PolsatSport1.pl@SD" tvg-name="Polsat Sport 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Polsat_Sport_1_2024.svg/500px-Polsat_Sport_1_2024.svg.png" group-title="Polonês · Polônia" tvg-language="Polish" tvg-country="PL" idioma="Polonês" pais="Polônia" tipo="comunitario" fonte="iptv-org",Polsat Sport 1
-http://57.128.210.196:8080/193/index.m3u8
-#EXTINF:-1 tvg-id="PolsatSport2.pl@SD" tvg-name="Polsat Sport 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Polsat_Sport_2_2024.svg/500px-Polsat_Sport_2_2024.svg.png" group-title="Polonês · Polônia" tvg-language="Polish" tvg-country="PL" idioma="Polonês" pais="Polônia" tipo="comunitario" fonte="iptv-org",Polsat Sport 2
-http://57.128.210.196:8080/195/index.m3u8
-#EXTINF:-1 tvg-id="PolsatSport3.pl@SD" tvg-name="Polsat Sport 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Polsat_Sport_3_2024.svg/500px-Polsat_Sport_3_2024.svg.png" group-title="Polonês · Polônia" tvg-language="Polish" tvg-country="PL" idioma="Polonês" pais="Polônia" tipo="comunitario" fonte="iptv-org",Polsat Sport 3
-http://57.128.210.196:8080/192/index.m3u8
+http://cdn-s-lb2.pluscdn.pl/lv/1544303/939/dash/7f74b079/live.mpd
 #EXTINF:-1 tvg-id="TTV.pl@SD" tvg-name="TTV (Poland)" tvg-logo="https://i.imgur.com/MrWB4Gc.png" group-title="Polonês · Polônia" tvg-language="Polish" tvg-country="PL" idioma="Polonês" pais="Polônia" tipo="comunitario" fonte="iptv-org",TTV (Poland)
 http://91.226.96.110:5555/TTV/index.m3u8
-#EXTINF:-1 tvg-id="TV6.pl@SD" tvg-name="TV6" tvg-logo="https://i.imgur.com/sW2PQ9z.png" group-title="Polonês · Polônia" tvg-language="Polish" tvg-country="PL" idioma="Polonês" pais="Polônia" tipo="comunitario" fonte="iptv-org",TV6
-http://57.128.210.196:8080/160/index.m3u8
 #EXTINF:-1 tvg-id="TVOkazje.pl@SD" tvg-name="TV Okazje" tvg-logo="https://i.imgur.com/DbALkkV.png" group-title="Polonês · Polônia" tvg-language="Polish" tvg-country="PL" idioma="Polonês" pais="Polônia" tipo="comunitario" fonte="iptv-org",TV Okazje
 https://lb2-e3-20.pluscdn.pl/ch/1523532/366/dash/2cf383bb/live.mpd
 #EXTINF:-1 tvg-id="TVN7.pl@SD" tvg-name="TVN 7" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/TVN7_logo_2021.svg/960px-TVN7_logo_2021.svg.png" group-title="Polonês · Polônia" tvg-language="Polish" tvg-country="PL" idioma="Polonês" pais="Polônia" tipo="comunitario" fonte="iptv-org",TVN 7
@@ -325,15 +318,7 @@ http://91.226.96.110:5555/tvnstyle/index.m3u8
 http://91.226.96.110:5555/tvnturbo/index.m3u8
 #EXTINF:-1 tvg-id="TVP1.pl@SD" tvg-name="TVP1" tvg-logo="https://i.imgur.com/ewpSjBs.png" group-title="Polonês · Polônia" tvg-language="Polish" tvg-country="PL" idioma="Polonês" pais="Polônia" tipo="comunitario" fonte="iptv-org",TVP1
 http://91.226.96.110:5555/tvp1/index.m3u8
-#EXTINF:-1 tvg-id="TVP2.pl@SD" tvg-name="TVP2" tvg-logo="https://i.imgur.com/XxCc32B.png" group-title="Polonês · Polônia" tvg-language="Polish" tvg-country="PL" idioma="Polonês" pais="Polônia" tipo="comunitario" fonte="iptv-org",TVP2
-https://tvpi.bartek.lol/tvp2.m3u8
-#EXTINF:-1 tvg-id="TVPDokument.pl@SD" tvg-name="TVP Dokument" tvg-logo="https://i.imgur.com/oQUNtzs.png" group-title="Polonês · Polônia" tvg-language="Polish" tvg-country="PL" idioma="Polonês" pais="Polônia" tipo="comunitario" fonte="iptv-org",TVP Dokument
-https://tvpi.bartek.lol/tvpdokument.m3u8
-#EXTINF:-1 tvg-id="TVPHistoria.pl@SD" tvg-name="TVP Historia" tvg-logo="https://i.imgur.com/Bc4QZiy.png" group-title="Polonês · Polônia" tvg-language="Polish" tvg-country="PL" idioma="Polonês" pais="Polônia" tipo="comunitario" fonte="iptv-org",TVP Historia
-https://tvpi.bartek.lol/tvphistoria.m3u8
-#EXTINF:-1 tvg-id="TVPNauka.pl@SD" tvg-name="TVP Nauka" tvg-logo="https://i.imgur.com/ga5Z8jf.png" group-title="Polonês · Polônia" tvg-language="Polish" tvg-country="PL" idioma="Polonês" pais="Polônia" tipo="comunitario" fonte="iptv-org",TVP Nauka
-https://tvpi.bartek.lol/tvpnauka.m3u8
 #EXTINF:-1 tvg-id="TVPSport.pl@SD" tvg-name="TVP Sport" tvg-logo="https://i.imgur.com/JUZDOCO.png" group-title="Polonês · Polônia" tvg-language="Polish" tvg-country="PL" idioma="Polonês" pais="Polônia" tipo="comunitario" fonte="iptv-org",TVP Sport
-https://tvpi.bartek.lol/tvpsport.m3u8
+http://91.226.96.110:5555/tvpsport/index.m3u8
 #EXTINF:-1 tvg-id="TVTZgorzelec.pl@SD" tvg-name="TVT Zgorzelec" tvg-logo="https://i.imgur.com/zhzVpgf.jpg" group-title="Polonês · Polônia" tvg-language="Polish" tvg-country="PL" idioma="Polonês" pais="Polônia" tipo="comunitario" fonte="iptv-org",TVT Zgorzelec
 http://gargoyle.tomkow.pl/hls/tvt.m3u8

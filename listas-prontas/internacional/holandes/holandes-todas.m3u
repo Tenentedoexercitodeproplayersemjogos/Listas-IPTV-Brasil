@@ -169,6 +169,8 @@ http://ms7.mx-cd.net/tv/212-1299944/RTV-Zulthe.smil/playlist.m3u8
 https://d11lnfpmek70tc.cloudfront.net/nlpo/clr-nlpo/2103d417/index.m3u8
 #EXTINF:-1 tvg-id="Salto2.nl@SD" tvg-name="Salto 2" tvg-logo="https://i.imgur.com/6H3ycdL.png" group-title="Holandês · Países Baixos" tvg-language="Dutch" tvg-country="NL" idioma="Holandês" pais="Países Baixos" tipo="comunitario" fonte="nexonic",Salto 2
 https://d11lnfpmek70tc.cloudfront.net/nlpo/clr-nlpo/bad78523/index.m3u8
+#EXTINF:-1 tvg-id="SBS6Classics.nl@HD" tvg-name="SBS6 Classics" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8d/SBS_6_logo_2013.png" group-title="Holandês · Países Baixos" tvg-language="Dutch" tvg-country="NL" idioma="Holandês" pais="Países Baixos" tipo="comunitario" fonte="nexonic",SBS6 Classics
+https://sbs6classic.prd1.talpatvcdn.nl/v1/master/8ada1ed2ae3b9c3db6fc5e604cfa78fc7d2d745e/sbs6classic_ssai/fea54560ba684701a2143f33a9cf4489/index.m3u8
 #EXTINF:-1 tvg-id="SchieTV.nl@SD" tvg-name="Schie TV" tvg-logo="https://i.imgur.com/kt4Aqvq.png" group-title="Holandês · Países Baixos" tvg-language="Dutch" tvg-country="NL" idioma="Holandês" pais="Países Baixos" tipo="comunitario" fonte="nexonic",Schie TV
 https://d2n2i1jp4j20kw.cloudfront.net/nlpo/clr-nlpo/schietv/index.m3u8
 #EXTINF:-1 tvg-id="SRCTV.nl@SD" tvg-name="SRC TV" tvg-logo="https://i.imgur.com/VSSbjrM.png" group-title="Holandês · Países Baixos" tvg-language="Dutch" tvg-country="NL" idioma="Holandês" pais="Países Baixos" tipo="comunitario" fonte="nexonic",SRC TV
@@ -263,8 +265,6 @@ https://salto-streams.nl/hls/sotv2.m3u8
 https://live.salto.nl/hls/at5.m3u8
 #EXTINF:-1 tvg-id="SaltoBrasaMusic.nl@SD" tvg-name="Salto Brasa Music" tvg-logo="https://i.vimeocdn.com/portrait/31947989_640x640" group-title="Holandês · Países Baixos" tvg-language="Dutch" tvg-country="NL" idioma="Holandês" pais="Países Baixos" tipo="comunitario" fonte="iptv-org",Salto Brasa Music
 https://salto-streams.nl/hls/sotv1.m3u8
-#EXTINF:-1 tvg-id="SBS6Classics.nl@HD" tvg-name="SBS6 Classics" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8d/SBS_6_logo_2013.png" group-title="Holandês · Países Baixos" tvg-language="Dutch" tvg-country="NL" idioma="Holandês" pais="Países Baixos" tipo="comunitario" fonte="iptv-org",SBS6 Classics
-https://sbs6classic.prd1.talpatvcdn.nl/v1/master/8ada1ed2ae3b9c3db6fc5e604cfa78fc7d2d745e/sbs6classic_ssai/fea54560ba684701a2143f33a9cf4489/index.m3u8
 #EXTINF:-1 tvg-id="SirisTV.nl@SD" tvg-name="Siris TV" tvg-logo="https://i.imgur.com/4qKe18X.png" group-title="Holandês · Países Baixos" tvg-language="Dutch" tvg-country="NL" idioma="Holandês" pais="Países Baixos" tipo="comunitario" fonte="iptv-org",Siris TV
 https://cdn.streammy.events/siris/playout/playlist.m3u8
 #EXTINF:-1 tvg-id="SleutelstadTV.nl@SD" tvg-name="Sleutelstad TV" tvg-logo="https://i.imgur.com/ljVGMWV.png" group-title="Holandês · Países Baixos" tvg-language="Dutch" tvg-country="NL" idioma="Holandês" pais="Países Baixos" tipo="comunitario" fonte="iptv-org",Sleutelstad TV
@@ -321,7 +321,7 @@ https://vs20.live.opencaster.com/viptvaruba_01e417ae/index.m3u8
 #EXTINF:-1 tvg-id="WavezFM.aw@SD" tvg-name="Wavez FM" tvg-logo="https://i.imgur.com/uyROZSS.png" group-title="Holandês · Aruba" tvg-language="Dutch" tvg-country="AW" idioma="Holandês" pais="Aruba" tipo="comunitario" fonte="nexonic",Wavez FM
 https://media.streambrothers.com:1936/uszqnhpjpa/uszqnhpjpa/playlist.m3u8
 #EXTINF:-1 tvg-id="ArubaTVPlus.aw@SD" tvg-name="ArubaTV +" tvg-logo="https://i.imgur.com/9s6LZJZ.png" group-title="Holandês · Aruba" tvg-language="Dutch" tvg-country="AW" idioma="Holandês" pais="Aruba" tipo="comunitario" fonte="iptv-org",ArubaTV +
-https://rtmpcontrol.com:1936/atvplus/ngrp:atvplus_all/playlist.m3u8
+https://cdn01.setar.aw/Canal49/canal49/playlist.m3u8
 #EXTINF:-1 tvg-id="BalchiTV.aw@SD" tvg-name="Balchi TV" tvg-logo="https://i.imgur.com/XlCaZvF.png" group-title="Holandês · Aruba" tvg-language="Dutch" tvg-country="AW" idioma="Holandês" pais="Aruba" tipo="comunitario" fonte="iptv-org",Balchi TV
 https://rtmpcontrol.com:1936/balchitv-1/ngrp:balchitv-1_all/playlist.m3u8
 #EXTINF:-1 tvg-id="NosTVBonaire2.bq@SD" tvg-name="NosTV Bonaire 2" group-title="Holandês · Bonaire" tvg-language="Dutch" tvg-country="BQ" idioma="Holandês" pais="Bonaire" tipo="comunitario" fonte="nexonic",NosTV Bonaire 2

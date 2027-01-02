@@ -5,16 +5,12 @@ http://play.canalsete.com.br:1935/canalsete/xpl-c7_source/playlist.m3u8
 https://video24.mais.uol.com.br/live/6146.m3u8
 #EXTINF:-1 tvg-id="ChromaTV.br@SD" tvg-name="Chroma TV" tvg-logo="https://i.imgur.com/SnaIMgj.png" group-title="Entertainment" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-com-brasil" grupo-original="Entertainment" tipo="stream",Chroma TV
 https://5c483b9d1019c.streamlock.net/8054/8054/playlist.m3u8
-#EXTINF:-1 tvg-id="CinturaoVerde.br@SD" tvg-name="Cinturão Verde" tvg-logo="https://eswqkrogupaisirwcsys.supabase.co/storage/v1/object/public/mbc-media/canais/1775688612576-u0628igjimf.png" group-title="General" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-com-brasil" grupo-original="General" tipo="stream",Cinturão Verde
-https://play.redecinturaoverde.com.br/playlist.m3u8
 #EXTINF:-1 tvg-id="ConexaoTV.br@SD" tvg-name="Conexão TV" tvg-logo="https://i.imgur.com/CJ9SPsZ.png" group-title="General" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-com-brasil" grupo-original="General" tipo="stream",Conexão TV
 https://5ffab78b24f94.streamlock.net/conexaotv/conexaotv/playlist.m3u8
 #EXTINF:-1 tvg-id="FalaLitoral.br@SD" tvg-name="Fala Litoral" tvg-logo="https://i.imgur.com/NF6PL8O.png" group-title="General" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-com-brasil" grupo-original="General" tipo="stream",Fala Litoral
 https://5c483b9d1019c.streamlock.net/falalitoraltv/falalitoraltv/playlist.m3u8
 #EXTINF:-1 tvg-id="FonteTV.br@SD" tvg-name="Fonte TV" tvg-logo="https://i.imgur.com/7q2BmNc.png" group-title="Religious" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-com-brasil" grupo-original="Religious" tipo="stream",Fonte TV
 https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/chunklist_w1224511652.m3u8
-#EXTINF:-1 tvg-id="MBCBrasilTV.br@SD" tvg-name="MBC Brasil TV" tvg-logo="https://eswqkrogupaisirwcsys.supabase.co/storage/v1/object/public/mbc-media/canais/1775702325773-d10vtu076za.png" group-title="General" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-com-brasil" grupo-original="General" tipo="stream",MBC Brasil TV
-https://play.mbcbrasil.tv.br/playlist.m3u8
 #EXTINF:-1 tvg-id="NovaEraTV.br@SD" tvg-name="Nova Era TV" tvg-logo="https://i.imgur.com/IK3F9Uq.png" group-title="Undefined" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-com-brasil" grupo-original="Undefined" tipo="stream",Nova Era TV
 http://wz3.dnip.com.br:1935/novaeratv/novaeratv.sdp/live.m3u8
 #EXTINF:-1 tvg-id="TVClube.br@SD" tvg-name="TV Clube" tvg-logo="https://i.imgur.com/CpXjcyE.png" group-title="Undefined" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-com-brasil" grupo-original="Undefined" tipo="stream",TV Clube

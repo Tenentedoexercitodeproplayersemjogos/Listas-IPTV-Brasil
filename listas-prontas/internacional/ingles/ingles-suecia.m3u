@@ -5,12 +5,16 @@ https://jmp2.uk/plu-6964b9b97d2afdec4f9390f6.m3u8
 https://jmp2.uk/plu-64e7715c4c5ed800081230e4.m3u8
 #EXTINF:-1 tvg-id="NonStopKungFu.se@NO" tvg-name="NonStop Kung Fu (NO)" tvg-logo="https://images.pluto.tv/channels/6728d2be529ac9000830dc15/colorLogoPNG_1732110461260.png" group-title="Inglês · Suécia" tvg-language="English" tvg-country="SE" idioma="Inglês" pais="Suécia" tipo="comunitario" fonte="nexonic",NonStop Kung Fu (NO)
 https://jmp2.uk/plu-6728d30cdaad7f000881d979.m3u8
+#EXTINF:-1 tvg-id="PlutoTVFilm.se@SE" tvg-name="Pluto TV Film" tvg-logo="https://images.pluto.tv/channels/61c09515fbb4b50007d221f5/colorLogoPNG.png" group-title="Inglês · Suécia" tvg-language="English" tvg-country="SE" idioma="Inglês" pais="Suécia" tipo="comunitario" fonte="nexonic",Pluto TV Film
+https://jmp2.uk/plu-61c0afa0a09bbe00078f8378.m3u8
 #EXTINF:-1 tvg-id="PlutoTVTecknadeklassiker.se@SE" tvg-name="Pluto TV Tecknade klassiker" tvg-logo="https://images.pluto.tv/channels/67f5095a3481170e6843d95d/colorLogoPNG_1748955339418.png" group-title="Inglês · Suécia" tvg-language="English" tvg-country="SE" idioma="Inglês" pais="Suécia" tipo="comunitario" fonte="nexonic",Pluto TV Tecknade klassiker
 https://jmp2.uk/plu-67f5095a3481170e6843d95d.m3u8
 #EXTINF:-1 tvg-id="SabrinatheTeenageWitch.se@DK" tvg-name="Sabrina the Teenage Witch (DK)" tvg-logo="https://images.pluto.tv/channels/6512ecf63a0d700008db506a/colorLogoPNG.png" group-title="Inglês · Suécia" tvg-language="English" tvg-country="SE" idioma="Inglês" pais="Suécia" tipo="comunitario" fonte="nexonic",Sabrina the Teenage Witch (DK)
 https://jmp2.uk/plu-6512ecf63a0d700008db506a.m3u8
 #EXTINF:-1 tvg-id="SvenskaTruckers.se@SE" tvg-name="Svenska Truckers" tvg-logo="https://images.pluto.tv/channels/61f128f68a1dfc00086470af/colorLogoPNG.png" group-title="Inglês · Suécia" tvg-language="English" tvg-country="SE" idioma="Inglês" pais="Suécia" tipo="comunitario" fonte="nexonic",Svenska Truckers
 https://jmp2.uk/plu-61f128f68a1dfc00086470af.m3u8
+#EXTINF:-1 tvg-id="TheDailyShow.se@DK" tvg-name="The Daily Show (DK)" tvg-logo="https://images.pluto.tv/channels/65c096d23ba51e0008305a75/colorLogoPNG.png" group-title="Inglês · Suécia" tvg-language="English" tvg-country="SE" idioma="Inglês" pais="Suécia" tipo="comunitario" fonte="nexonic",The Daily Show (DK)
+https://jmp2.uk/plu-65c096d23ba51e0008305a75.m3u8
 #EXTINF:-1 tvg-id="ViafreeMovies.se@DK" tvg-name="Viafree Movies (DK)" tvg-logo="https://images.pluto.tv/channels/62bebc3459624e00078209c3/colorLogoPNG.png" group-title="Inglês · Suécia" tvg-language="English" tvg-country="SE" idioma="Inglês" pais="Suécia" tipo="comunitario" fonte="nexonic",Viafree Movies (DK)
 https://jmp2.uk/plu-62bebc3459624e00078209c3.m3u8
 #EXTINF:-1 tvg-id="7thHeaven.se@SE" tvg-name="7th Heaven" tvg-logo="https://images.pluto.tv/channels/6728c9c85534bb0008b320a4/colorLogoPNG.png" group-title="Inglês · Suécia" tvg-language="English" tvg-country="SE" idioma="Inglês" pais="Suécia" tipo="comunitario" fonte="iptv-org",7th Heaven
@@ -243,8 +247,6 @@ https://jmp2.uk/plu-660d5f2a635c75000828855f.m3u8
 https://jmp2.uk/plu-62b1e2498261390007f25c98.m3u8
 #EXTINF:-1 tvg-id="PlutoTVDokumentar.se@DK" tvg-name="Pluto TV Dokumentar DK" tvg-logo="https://images.pluto.tv/channels/62b30b0060a9ca0007d628b4/colorLogoPNG.png" group-title="Inglês · Suécia" tvg-language="English" tvg-country="SE" idioma="Inglês" pais="Suécia" tipo="comunitario" fonte="iptv-org",Pluto TV Dokumentar DK
 https://jmp2.uk/plu-62b30b0060a9ca0007d628b4.m3u8
-#EXTINF:-1 tvg-id="PlutoTVFilm.se@SE" tvg-name="Pluto TV Film (Sweden)" tvg-logo="https://images.pluto.tv/channels/61c09515fbb4b50007d221f5/colorLogoPNG.png" group-title="Inglês · Suécia" tvg-language="English" tvg-country="SE" idioma="Inglês" pais="Suécia" tipo="comunitario" fonte="iptv-org",Pluto TV Film (Sweden)
-https://jmp2.uk/plu-61c0afa0a09bbe00078f8378.m3u8
 #EXTINF:-1 tvg-id="PlutoTVFilm.se@DK" tvg-name="Pluto TV Film (Sweden) DK" tvg-logo="https://images.pluto.tv/channels/61c09515fbb4b50007d221f5/colorLogoPNG.png" group-title="Inglês · Suécia" tvg-language="English" tvg-country="SE" idioma="Inglês" pais="Suécia" tipo="comunitario" fonte="iptv-org",Pluto TV Film (Sweden) DK
 https://jmp2.uk/plu-61c09515fbb4b50007d221f5.m3u8
 #EXTINF:-1 tvg-id="PlutoTVFilm.se@NO" tvg-name="Pluto TV Film (Sweden) NO" tvg-logo="https://images.pluto.tv/channels/61c09515fbb4b50007d221f5/colorLogoPNG.png" group-title="Inglês · Suécia" tvg-language="English" tvg-country="SE" idioma="Inglês" pais="Suécia" tipo="comunitario" fonte="iptv-org",Pluto TV Film (Sweden) NO
@@ -401,8 +403,6 @@ https://jmp2.uk/plu-61c1921610d254000727eebd.m3u8
 https://jmp2.uk/plu-645cc855e1979c000875ee47.m3u8
 #EXTINF:-1 tvg-id="TheDailyShow.se@SE" tvg-name="The Daily Show" tvg-logo="https://images.pluto.tv/channels/65c096d23ba51e0008305a75/colorLogoPNG.png" group-title="Inglês · Suécia" tvg-language="English" tvg-country="SE" idioma="Inglês" pais="Suécia" tipo="comunitario" fonte="iptv-org",The Daily Show
 https://jmp2.uk/plu-65c0978360eb870008bc9d5b.m3u8
-#EXTINF:-1 tvg-id="TheDailyShow.se@DK" tvg-name="The Daily Show DK" tvg-logo="https://images.pluto.tv/channels/65c096d23ba51e0008305a75/colorLogoPNG.png" group-title="Inglês · Suécia" tvg-language="English" tvg-country="SE" idioma="Inglês" pais="Suécia" tipo="comunitario" fonte="iptv-org",The Daily Show DK
-https://jmp2.uk/plu-65c096d23ba51e0008305a75.m3u8
 #EXTINF:-1 tvg-id="TheDailyShow.se@NO" tvg-name="The Daily Show NO" tvg-logo="https://images.pluto.tv/channels/65c096d23ba51e0008305a75/colorLogoPNG.png" group-title="Inglês · Suécia" tvg-language="English" tvg-country="SE" idioma="Inglês" pais="Suécia" tipo="comunitario" fonte="iptv-org",The Daily Show NO
 https://jmp2.uk/plu-65c0973311ced7000808d255.m3u8
 #EXTINF:-1 tvg-id="TheLWord.se@SE" tvg-name="The L Word" tvg-logo="https://images.pluto.tv/channels/693ae48864476d678e9b6235/colorLogoPNG_1768226798170.png" group-title="Inglês · Suécia" tvg-language="English" tvg-country="SE" idioma="Inglês" pais="Suécia" tipo="comunitario" fonte="iptv-org",The L Word

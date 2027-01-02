@@ -1,5 +1,5 @@
 {
-  "data_coleta": "2027-01-01",
+  "data_coleta": "2027-01-02",
   "fontes_processadas": {
     "bitinfinitus-br": {
       "tipo": "estrita",
@@ -9,8 +9,8 @@
     },
     "iptv-com-brasil": {
       "tipo": "estrita",
-      "originais": 16,
-      "mantidas": 16,
+      "originais": 14,
+      "mantidas": 14,
       "rejeitadas": 0
     },
     "free-tv-brasil": {
@@ -45,9 +45,9 @@
     },
     "barretospti-brasil": {
       "tipo": "mista",
-      "originais": 200,
-      "mantidas": 161,
-      "rejeitadas": 39
+      "originais": 220,
+      "mantidas": 171,
+      "rejeitadas": 49
     },
     "0uand-brasil": {
       "tipo": "mista",
@@ -57,15 +57,15 @@
     },
     "nexonic-brasil": {
       "tipo": "mista",
-      "originais": 114,
-      "mantidas": 109,
+      "originais": 113,
+      "mantidas": 108,
       "rejeitadas": 5
     },
     "iptv-org-brasil": {
       "tipo": "mista",
-      "originais": 324,
-      "mantidas": 201,
-      "rejeitadas": 123
+      "originais": 214,
+      "mantidas": 140,
+      "rejeitadas": 74
     },
     "curadoria-publicos-br": {
       "tipo": "estrita",
@@ -96,12 +96,18 @@
       "originais": 58,
       "mantidas": 58,
       "rejeitadas": 0
+    },
+    "descoberta-josemtocco-m3u-fast-br": {
+      "tipo": "mista",
+      "originais": 22,
+      "mantidas": 20,
+      "rejeitadas": 2
     }
   },
   "listas_geradas": {
-    "Brasil-PT-BR-Oficial-Publico": 32,
+    "Brasil-PT-BR-Oficial-Publico": 30,
     "Brasil-PT-BR-Portais-Oficiais": 84,
-    "Brasil-PT-BR-Completa": 2947,
+    "Brasil-PT-BR-Completa": 2954,
     "Radios-PT-BR": 1778
   }
 }

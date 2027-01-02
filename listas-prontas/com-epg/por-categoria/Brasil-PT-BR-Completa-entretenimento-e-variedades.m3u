@@ -5,14 +5,10 @@ http://play.canalsete.com.br:1935/canalsete/xpl-c7_source/playlist.m3u8
 https://video24.mais.uol.com.br/live/6146.m3u8
 #EXTINF:-1 tvg-id="ChromaTV.br@SD" tvg-name="Chroma TV" tvg-logo="https://i.imgur.com/SnaIMgj.png" group-title="Entretenimento e Variedades" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-com-brasil" grupo-original="Entertainment" tipo="stream",Chroma TV
 https://5c483b9d1019c.streamlock.net/8054/8054/playlist.m3u8
-#EXTINF:-1 tvg-id="CinturaoVerde.br@SD" tvg-name="Cinturão Verde" tvg-logo="https://eswqkrogupaisirwcsys.supabase.co/storage/v1/object/public/mbc-media/canais/1775688612576-u0628igjimf.png" group-title="Entretenimento e Variedades" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-com-brasil" grupo-original="General" tipo="stream",Cinturão Verde
-https://play.redecinturaoverde.com.br/playlist.m3u8
 #EXTINF:-1 tvg-id="ConexaoTV.br@SD" tvg-name="Conexão TV" tvg-logo="https://i.imgur.com/CJ9SPsZ.png" group-title="Entretenimento e Variedades" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-com-brasil" grupo-original="General" tipo="stream",Conexão TV
 https://5ffab78b24f94.streamlock.net/conexaotv/conexaotv/playlist.m3u8
 #EXTINF:-1 tvg-id="FalaLitoral.br@SD" tvg-name="Fala Litoral" tvg-logo="https://i.imgur.com/NF6PL8O.png" group-title="Entretenimento e Variedades" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-com-brasil" grupo-original="General" tipo="stream",Fala Litoral
 https://5c483b9d1019c.streamlock.net/falalitoraltv/falalitoraltv/playlist.m3u8
-#EXTINF:-1 tvg-id="MBCBrasilTV.br@SD" tvg-name="MBC Brasil TV" tvg-logo="https://eswqkrogupaisirwcsys.supabase.co/storage/v1/object/public/mbc-media/canais/1775702325773-d10vtu076za.png" group-title="Entretenimento e Variedades" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-com-brasil" grupo-original="General" tipo="stream",MBC Brasil TV
-https://play.mbcbrasil.tv.br/playlist.m3u8
 #EXTINF:-1 tvg-id="NovaEraTV.br@SD" tvg-name="Nova Era TV" tvg-logo="https://i.imgur.com/IK3F9Uq.png" group-title="Entretenimento e Variedades" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-com-brasil" grupo-original="Undefined" tipo="stream",Nova Era TV
 http://wz3.dnip.com.br:1935/novaeratv/novaeratv.sdp/live.m3u8
 #EXTINF:-1 tvg-id="TVClube.br@SD" tvg-name="TV Clube" tvg-logo="https://i.imgur.com/CpXjcyE.png" group-title="Entretenimento e Variedades" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-com-brasil" grupo-original="Undefined" tipo="stream",TV Clube
@@ -36,7 +32,7 @@ https://video09.logicahost.com.br/redebrasiloficial/redebrasiloficial/playlist.m
 #EXTINF:-1 tvg-id="astral-tv" tvg-name="Astral TV" tvg-logo="https://i.imgur.com/V4pVaA9.png" group-title="Entretenimento e Variedades" tvg-language="Portuguese" tvg-country="BR" fonte="helenfernanda-brasil" grupo-original="Brasil: lifestyle e realities" tipo="stream",Astral TV
 https://isaocorp.cloudecast.com/astraltv/playlist.m3u8
 #EXTINF:-1 tvg-id="bem-melhor" tvg-name="Bem Melhor" tvg-logo="https://d14vd6r4ppsx57.cloudfront.net/media/brand/Logo_Reduz.png" group-title="Entretenimento e Variedades" tvg-language="Portuguese" tvg-country="BR" fonte="helenfernanda-brasil" grupo-original="Brasil: lifestyle e realities" tipo="stream",Bem Melhor
-https://video01.soultv.com.br/bemmelhor/bemmelhor/playlist.m3u8
+https://video01.logicahost.com.br/bemmelhor/bemmelhor/chunklist_w1111299609.m3u8
 #EXTINF:-1 tvg-id="nosey-esc-ndalos" tvg-name="Nosey Escândalos" tvg-logo="https://images.pluto.tv/channels/5f9b05a99547eb0007676b02/colorLogoPNG.png" group-title="Entretenimento e Variedades" tvg-language="Portuguese" tvg-country="BR" fonte="helenfernanda-brasil" grupo-original="Brasil: lifestyle e realities" tipo="stream",Nosey Escândalos
 https://nosey-4-br.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="PetLovers.br" tvg-name="Pet Lovers" tvg-logo="https://i.imgur.com/9bGTRlb.png" group-title="Entretenimento e Variedades" tvg-language="Portuguese" tvg-country="BR" fonte="helenfernanda-brasil" grupo-original="Brasil: lifestyle e realities" tipo="stream",Pet Lovers
@@ -243,18 +239,10 @@ https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8
 https://canallibras-stream.ebc.com.br/mux_video_ts/index-1.m3u8
 #EXTINF:-1 tvg-id="CanalRicos.br@SD" tvg-name="Canal Ricos" tvg-logo="https://i.imgur.com/hs2YVJ3.png" group-title="Entretenimento e Variedades" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="🇧🇷 Brasil | Geral" tipo="stream",Canal Ricos
 https://5d82644094cc0.streamlock.net/ricostv/ricostv/playlist.m3u8
-#EXTINF:-1 tvg-id="cocoric" tvg-name="Cocoricó" group-title="Entretenimento e Variedades" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="🇧🇷 Brasil | Geral" tipo="stream",Cocoricó
-https://jmp2.uk/plu-62d969fd8451a30007f0fd94.m3u8
-#EXTINF:-1 tvg-id="estado-paranormal" tvg-name="Estado Paranormal" group-title="Entretenimento e Variedades" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="🇧🇷 Brasil | Geral" tipo="stream",Estado Paranormal
-https://jmp2.uk/plu-656e2a81954b020008ed17a4.m3u8
-#EXTINF:-1 tvg-id="hunter-x-hunter" tvg-name="Hunter x Hunter" group-title="Entretenimento e Variedades" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="🇧🇷 Brasil | Geral" tipo="stream",Hunter x Hunter
-https://jmp2.uk/plu-65d9167818036500080e8780.m3u8
-#EXTINF:-1 tvg-id="inspetor-bugiganga" tvg-name="Inspetor Bugiganga" group-title="Entretenimento e Variedades" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="🇧🇷 Brasil | Geral" tipo="stream",Inspetor Bugiganga
-https://jmp2.uk/plu-69162648d03565d6c8c8df97.m3u8
-#EXTINF:-1 tvg-id="inuyasha" tvg-name="Inuyasha" group-title="Entretenimento e Variedades" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="🇧🇷 Brasil | Geral" tipo="stream",Inuyasha
-https://jmp2.uk/plu-66b26681d2d50d00083abe8b.m3u8
-#EXTINF:-1 tvg-id="jojo-s-bizarre-adventure" tvg-name="JoJo’s Bizarre Adventure" group-title="Entretenimento e Variedades" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="🇧🇷 Brasil | Geral" tipo="stream",JoJo’s Bizarre Adventure
-https://jmp2.uk/plu-66c7982f6838ee00085f0d24.m3u8
+#EXTINF:-1 tvg-id="CinturaoVerde.br@SD" tvg-name="Cinturão Verde" tvg-logo="https://eswqkrogupaisirwcsys.supabase.co/storage/v1/object/public/mbc-media/canais/1775688612576-u0628igjimf.png" group-title="Entretenimento e Variedades" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="🇧🇷 Brasil | Geral" tipo="stream",Cinturão Verde
+https://play.redecinturaoverde.com.br/playlist.m3u8
+#EXTINF:-1 tvg-id="MBCBrasilTV.br@SD" tvg-name="MBC Brasil TV" tvg-logo="https://eswqkrogupaisirwcsys.supabase.co/storage/v1/object/public/mbc-media/canais/1775702325773-d10vtu076za.png" group-title="Entretenimento e Variedades" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="🇧🇷 Brasil | Geral" tipo="stream",MBC Brasil TV
+https://play.mbcbrasil.tv.br/playlist.m3u8
 #EXTINF:-1 tvg-id="mist-rios-sem-solu-o" tvg-name="Mistérios sem Solução" group-title="Entretenimento e Variedades" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="🇧🇷 Brasil | Geral" tipo="stream",Mistérios sem Solução
 https://jmp2.uk/plu-62b5c5a064163d0007b2efe6.m3u8
 #EXTINF:-1 tvg-id="MKKWebTV.br@SD" tvg-name="MKK Web TV" tvg-logo="https://i.imgur.com/A8Yhtid.png" group-title="Entretenimento e Variedades" tvg-language="Portuguese" tvg-country="BR" fonte="0uand-brasil" grupo-original="🇧🇷 Brasil | Geral" tipo="stream",MKK Web TV
@@ -327,12 +315,6 @@ http://cdn.tvmatic.net/tiktok.m3u8
 https://8994803e454548319ffc0775bc04e0c1.mediatailor.us-east-1.amazonaws.com/v1/master/215c0da80606fed29372070168106400a6ca7e1a/SSAI-TVZyn/index.m3u8
 #EXTINF:-1 tvg-id="ShowdoMilhao.br@SD" tvg-name="Show do Milhao" group-title="Entretenimento e Variedades" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" grupo-original="Geral" tipo="stream",Show do Milhao
 https://d38s7rrdbnh4oy.cloudfront.net/v1/master/215c0da80606fed29372070168106400a6ca7e1a/SSAI-Saudades/index.m3u8
-#EXTINF:-1 tvg-id="TVBirigui.br@SD" tvg-name="TV Birigui (320p)" group-title="Entretenimento e Variedades" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" grupo-original="Geral" tipo="stream",TV Birigui (320p)
-http://tv02.logicahost.com.br:1935/tvdigitalbirigui/tvdigitalbirigui/live.m3u8
-#EXTINF:-1 tvg-id="TVDestak.br@SD" tvg-name="TV Destak (320p)" group-title="Entretenimento e Variedades" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" grupo-original="Geral" tipo="stream",TV Destak (320p)
-https://59f2354c05961.streamlock.net:1443/pascoal/pascoal/playlist.m3u8
-#EXTINF:-1 tvg-id="TVGideoes.br@SD" tvg-name="TV Gideoes" group-title="Entretenimento e Variedades" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" grupo-original="Geral" tipo="stream",TV Gideoes
-https://streaming01.zas.media/gideoes/programacao/playlist.m3u8
 #EXTINF:-1 tvg-id="rs-play-tv" tvg-name="RS Play TV" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/263d4b567e7cffc11f7f5cdfc2be374c.webp" group-title="Entretenimento e Variedades" tvg-language="Portuguese" tvg-country="BR" fonte="portais-web-br" grupo-original="TV aberta, local e WebTV" tipo="stream",RS Play TV
 https://tv03.zas.media:1936/rsplay/rsplay/chunklist_w42821153.m3u8
 #EXTINF:-1 tvg-id="sbt-interior-sp" tvg-name="SBT Interior SP" tvg-logo="https://www.ketv.com.br/__l5e/assets-v1/d1d5b9bb-6509-4409-a426-d99d44592ce6/sbt_interior_150x150.jpg" group-title="Entretenimento e Variedades" tvg-language="Portuguese" tvg-country="BR" fonte="portais-web-br" grupo-original="TV aberta, local e WebTV" tipo="stream",SBT Interior SP

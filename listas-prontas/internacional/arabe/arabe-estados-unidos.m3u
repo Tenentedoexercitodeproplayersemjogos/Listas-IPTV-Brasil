@@ -37,7 +37,5 @@ https://5a8308add0b31.streamlock.net/logoschannel.com/logostv.smil/playlist.m3u8
 https://afghantv.app/hls2/muslimnetwork/index.m3u8
 #EXTINF:-1 tvg-id="NewsoftheWorld.us@Arabic" tvg-name="News of the World (Arabic)" tvg-logo="https://i.imgur.com/MfyRQCs.png" group-title="Árabe · Estados Unidos" tvg-language="Arabic" tvg-country="US" idioma="Árabe" pais="Estados Unidos" tipo="comunitario" fonte="nexonic",News of the World (Arabic)
 https://live.nowtelly.com/now_arabic/live/playlist.m3u8
-#EXTINF:-1 tvg-id="LLBNTVArabic.us@SD" tvg-name="LLBN TV Arabic" tvg-logo="https://i.imgur.com/fbrQpC4.png" group-title="Árabe · Estados Unidos" tvg-language="Arabic" tvg-country="US" idioma="Árabe" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",LLBN TV Arabic
-https://brightstar-arabic-pull-secure.akamaized.net/brightstararabic/stream.m3u8
 #EXTINF:-1 tvg-id="ZarinTV.us@SD" tvg-name="Zarin TV" group-title="Árabe · Estados Unidos" tvg-language="Arabic" tvg-country="US" idioma="Árabe" pais="Estados Unidos" tipo="comunitario" fonte="iptv-org",Zarin TV
 https://fl1002.bozztv.com/gf-zarintv/index.m3u8

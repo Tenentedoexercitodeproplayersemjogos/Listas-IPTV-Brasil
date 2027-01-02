@@ -13,8 +13,6 @@ https://luuchieu.truyenhinhso.vn/media/live/EC0F7C1B237EB60327827853/index.m3u8
 https://tv.ctvcamau.vn/live/tv/tv.m3u8
 #EXTINF:-1 tvg-id="CanThoTV2.vn@SD" tvg-name="Can Tho TV 2" tvg-logo="https://i.ibb.co/JjVvkMsf/cantho2-2025.png" group-title="Vietnamita · Vietnã" tvg-language="Vietnamese" tvg-country="VN" idioma="Vietnamita" pais="Vietnã" tipo="comunitario" fonte="nexonic",Can Tho TV 2
 https://live.canthotv.vn/cs2/live.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="CanThoTV3.vn@SD" tvg-name="Can Tho TV 3" tvg-logo="https://i.ibb.co/d4G2PD9s/cantho3-2025.png" group-title="Vietnamita · Vietnã" tvg-language="Vietnamese" tvg-country="VN" idioma="Vietnamita" pais="Vietnã" tipo="comunitario" fonte="nexonic",Can Tho TV 3
-https://live.canthotv.vn/cs3/tv/chunklist.m3u8
 #EXTINF:-1 tvg-id="DaNangTV1.vn@SD" tvg-name="Da Nang TV 1" tvg-logo="https://i.imgur.com/EOMuO1z.png" group-title="Vietnamita · Vietnã" tvg-language="Vietnamese" tvg-country="VN" idioma="Vietnamita" pais="Vietnã" tipo="comunitario" fonte="nexonic",Da Nang TV 1
 https://live.mediatech.vn/live/285b59a111d76974225a8e3004bfc31a509/chunklist.m3u8
 #EXTINF:-1 tvg-id="DaNangTV2.vn@SD" tvg-name="Da Nang TV2" group-title="Vietnamita · Vietnã" tvg-language="Vietnamese" tvg-country="VN" idioma="Vietnamita" pais="Vietnã" tipo="comunitario" fonte="nexonic",Da Nang TV2
@@ -87,6 +85,8 @@ https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv9/master.m3u8
 https://liveh12.vtvprime.vn/hls/ANNINHTV/index.m3u8
 #EXTINF:-1 tvg-id="BinhThuanTV.vn@SD" tvg-name="Binh Thuan TV" group-title="Vietnamita · Vietnã" tvg-language="Vietnamese" tvg-country="VN" idioma="Vietnamita" pais="Vietnã" tipo="comunitario" fonte="iptv-org",Binh Thuan TV
 https://1011154949.vnns.net/CDN-FPT02/BINHTHUAN-SD-720p/playlist.m3u8
+#EXTINF:-1 tvg-id="CanThoTV3.vn@SD" tvg-name="Can Tho TV 3" tvg-logo="https://i.ibb.co/d4G2PD9s/cantho3-2025.png" group-title="Vietnamita · Vietnã" tvg-language="Vietnamese" tvg-country="VN" idioma="Vietnamita" pais="Vietnã" tipo="comunitario" fonte="iptv-org",Can Tho TV 3
+https://tldigital-lemonplay01-mrvibes-tl2848277.duckdns.org:8443/abr/ct3/v0/playlist.m3u8
 #EXTINF:-1 tvg-id="CaoBangTV.vn@SD" tvg-name="Cao Bang TV" tvg-logo="https://i.imgur.com/dGonewm.png" group-title="Vietnamita · Vietnã" tvg-language="Vietnamese" tvg-country="VN" idioma="Vietnamita" pais="Vietnã" tipo="comunitario" fonte="iptv-org",Cao Bang TV
 https://stream.thingnet.vn/live/smil:CRTV.smil/chunklist.m3u8
 #EXTINF:-1 tvg-id="DongNaiTV2.vn@SD" tvg-name="Dong Nai TV 2" tvg-logo="https://i.imgur.com/tNKPSkO.png" group-title="Vietnamita · Vietnã" tvg-language="Vietnamese" tvg-country="VN" idioma="Vietnamita" pais="Vietnã" tipo="comunitario" fonte="iptv-org",Dong Nai TV 2

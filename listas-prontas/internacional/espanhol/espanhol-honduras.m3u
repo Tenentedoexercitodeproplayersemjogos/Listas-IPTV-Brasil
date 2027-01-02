@@ -39,8 +39,6 @@ https://60417ddeaf0d9.streamlock.net/edntv/videoedntv/playlist.m3u8
 https://live2.teve.pro/live/emanueltv/index.m3u8
 #EXTINF:-1 tvg-id="GirasolTV.hn@SD" tvg-name="Girasol TV" tvg-logo="https://i.imgur.com/2t7A2yg.png" group-title="Espanhol · Honduras" tvg-language="Spanish" tvg-country="HN" idioma="Espanhol" pais="Honduras" tipo="comunitario" fonte="nexonic",Girasol TV
 https://s.emisoras.tv:8081/girasoltv/index.m3u8
-#EXTINF:-1 tvg-id="JBNTV.hn@SD" tvg-name="JBN TV" tvg-logo="https://i.imgur.com/4EbHIvf.png" group-title="Espanhol · Honduras" tvg-language="Spanish" tvg-country="HN" idioma="Espanhol" pais="Honduras" tipo="comunitario" fonte="nexonic",JBN TV
-https://viewhn.com/jbn_live/enlace/playlist.m3u8
 #EXTINF:-1 tvg-id="JEMRTV.hn@HD" tvg-name="JEMR TV" tvg-logo="https://i.imgur.com/CnR2m66.png" group-title="Espanhol · Honduras" tvg-language="Spanish" tvg-country="HN" idioma="Espanhol" pais="Honduras" tipo="comunitario" fonte="nexonic",JEMR TV
 https://tv.webmedialive.com/jmrtv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="KerussoTV.hn@SD" tvg-name="Kerusso TV" tvg-logo="https://i.imgur.com/S79uof0.png" group-title="Espanhol · Honduras" tvg-language="Spanish" tvg-country="HN" idioma="Espanhol" pais="Honduras" tipo="comunitario" fonte="nexonic",Kerusso TV
@@ -125,6 +123,8 @@ https://tv.bitstreaming.net:8443/live/guayapetv.m3u8
 http://190.124.20.69/HCH/index.m3u8
 #EXTINF:-1 tvg-id="InmaculadaTV.hn@SD" tvg-name="Inmaculada TV" tvg-logo="https://i.imgur.com/2lisFJV.png" group-title="Espanhol · Honduras" tvg-language="Spanish" tvg-country="HN" idioma="Espanhol" pais="Honduras" tipo="comunitario" fonte="iptv-org",Inmaculada TV
 https://live20.bozztv.com/akamaissh101/ssh101/radiotvcholy/playlist.m3u8
+#EXTINF:-1 tvg-id="JBNTV.hn@SD" tvg-name="JBN TV" tvg-logo="https://i.imgur.com/4EbHIvf.png" group-title="Espanhol · Honduras" tvg-language="Spanish" tvg-country="HN" idioma="Espanhol" pais="Honduras" tipo="comunitario" fonte="iptv-org",JBN TV
+https://tv.webmedialive.com/jbn_live/enlace/playlist.m3u8
 #EXTINF:-1 tvg-id="JehovaTV.hn@SD" tvg-name="Jehova TV" tvg-logo="https://i.imgur.com/ylZKG57.png" group-title="Espanhol · Honduras" tvg-language="Spanish" tvg-country="HN" idioma="Espanhol" pais="Honduras" tipo="comunitario" fonte="iptv-org",Jehova TV
 https://mp.panelchs.com:1936/8038/8038/playlist.m3u8
 #EXTINF:-1 tvg-id="La981TV.hn@SD" tvg-name="La 98.1 TV" tvg-logo="https://i.imgur.com/7380kTN.png" group-title="Espanhol · Honduras" tvg-language="Spanish" tvg-country="HN" idioma="Espanhol" pais="Honduras" tipo="comunitario" fonte="iptv-org",La 98.1 TV

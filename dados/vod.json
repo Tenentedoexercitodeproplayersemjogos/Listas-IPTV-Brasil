@@ -13,18 +13,24 @@
       "descricao": "Filmes, séries, documentários, infantis e novelas em PT-BR do catálogo público da TV Brasil Play (EBC), com streams HLS oficiais da EBC.",
       "arquivo": "TV-Brasil-Play-VOD.m3u",
       "caminho": "listas-prontas/vod/TV-Brasil-Play-VOD.m3u",
-      "entradas": 1517,
+      "entradas": 1509,
       "filmes": 161,
-      "episodios": 1356,
-      "conteudos": 266,
-      "bytes": 652700,
+      "episodios": 1348,
+      "conteudos": 264,
+      "bytes": 649131,
       "verificacao_streams": {
-        "verificacao_habilitada": false,
-        "urls_unicas": 1518,
-        "entradas_removidas_indisponiveis": 0,
+        "verificacao_habilitada": true,
+        "urls_unicas": 1519,
+        "urls_testadas": 1372,
+        "urls_ok": 1362,
+        "urls_indisponiveis_404": 10,
+        "urls_sem_resposta_ou_geo": 147,
+        "pais_egresso": "US",
+        "streams_geo_nao_testados": 147,
+        "entradas_removidas_indisponiveis": 10,
         "entradas_removidas_stream_repetido": 6,
-        "entradas_removidas_duplicadas": 1,
-        "tempo_segundos": 0.7
+        "entradas_removidas_duplicadas": 0,
+        "tempo_segundos": 174.2
       },
       "categorias": [
         {
@@ -54,33 +60,33 @@
           "nome": "Documentários",
           "arquivo": "TV-Brasil-Play-Documentarios.m3u",
           "caminho": "listas-prontas/vod/por-categoria/TV-Brasil-Play-Documentarios.m3u",
-          "entradas": 589,
+          "entradas": 582,
           "filmes": 82,
-          "episodios": 507,
-          "conteudos": 139,
-          "bytes": 257307
+          "episodios": 500,
+          "conteudos": 137,
+          "bytes": 254204
         },
         {
           "slug": "infantil",
           "nome": "Infantil",
           "arquivo": "TV-Brasil-Play-Infantil.m3u",
           "caminho": "listas-prontas/vod/por-categoria/TV-Brasil-Play-Infantil.m3u",
-          "entradas": 652,
+          "entradas": 650,
           "filmes": 5,
-          "episodios": 647,
+          "episodios": 645,
           "conteudos": 38,
-          "bytes": 279671
+          "bytes": 278833
         },
         {
           "slug": "novelas",
           "nome": "Novelas",
           "arquivo": "TV-Brasil-Play-Novelas.m3u",
           "caminho": "listas-prontas/vod/por-categoria/TV-Brasil-Play-Novelas.m3u",
-          "entradas": 4,
+          "entradas": 5,
           "filmes": 0,
-          "episodios": 4,
+          "episodios": 5,
           "conteudos": 1,
-          "bytes": 1496
+          "bytes": 1868
         }
       ]
     },
@@ -95,18 +101,22 @@
       "descricao": "Filmes, curtas, documentários e séries do catálogo ativo da Retina Latina (cinema público da América Latina), com streams MP4 diretos do CDN da plataforma.",
       "arquivo": "Retina-Latina-VOD.m3u",
       "caminho": "listas-prontas/vod/Retina-Latina-VOD.m3u",
-      "entradas": 568,
-      "filmes": 331,
-      "episodios": 237,
-      "conteudos": 353,
-      "bytes": 340676,
+      "entradas": 559,
+      "filmes": 327,
+      "episodios": 232,
+      "conteudos": 349,
+      "bytes": 335181,
       "verificacao_streams": {
-        "verificacao_habilitada": false,
-        "urls_unicas": 568,
+        "verificacao_habilitada": true,
+        "urls_unicas": 559,
+        "urls_testadas": 559,
+        "urls_ok": 559,
+        "urls_indisponiveis_404": 0,
+        "urls_sem_resposta_ou_geo": 0,
         "entradas_removidas_indisponiveis": 0,
         "entradas_removidas_stream_repetido": 0,
         "entradas_removidas_duplicadas": 0,
-        "tempo_segundos": 0.2
+        "tempo_segundos": 285.4
       },
       "categorias": []
     },
@@ -127,12 +137,17 @@
       "conteudos": 481,
       "bytes": 213164,
       "verificacao_streams": {
-        "verificacao_habilitada": false,
+        "verificacao_habilitada": true,
         "urls_unicas": 486,
+        "urls_testadas": 80,
+        "urls_ok": 80,
+        "urls_indisponiveis_404": 0,
+        "urls_sem_resposta_ou_geo": 0,
+        "amostra_limitada": true,
         "entradas_removidas_indisponiveis": 0,
         "entradas_removidas_stream_repetido": 0,
         "entradas_removidas_duplicadas": 0,
-        "tempo_segundos": 3.5
+        "tempo_segundos": 72.5
       },
       "categorias": []
     },
@@ -147,18 +162,23 @@
       "descricao": "Filmes, curtas, animações clássicas e documentários livres do Wikimedia Commons (domínio público e Creative Commons), com URLs diretas e estáveis do acervo upload.wikimedia.org e diretiva de User-Agent.",
       "arquivo": "Wikimedia-Commons-VOD.m3u",
       "caminho": "listas-prontas/vod/Wikimedia-Commons-VOD.m3u",
-      "entradas": 256,
-      "filmes": 256,
+      "entradas": 259,
+      "filmes": 259,
       "episodios": 0,
-      "conteudos": 256,
-      "bytes": 139479,
+      "conteudos": 259,
+      "bytes": 140898,
       "verificacao_streams": {
-        "verificacao_habilitada": false,
-        "urls_unicas": 256,
+        "verificacao_habilitada": true,
+        "urls_unicas": 259,
+        "urls_testadas": 60,
+        "urls_ok": 2,
+        "urls_indisponiveis_404": 0,
+        "urls_sem_resposta_ou_geo": 58,
+        "amostra_limitada": true,
         "entradas_removidas_indisponiveis": 0,
         "entradas_removidas_stream_repetido": 0,
         "entradas_removidas_duplicadas": 0,
-        "tempo_segundos": 0.7
+        "tempo_segundos": 5.2
       },
       "categorias": []
     },
@@ -177,32 +197,37 @@
       "filmes": 119,
       "episodios": 0,
       "conteudos": 119,
-      "bytes": 76253,
+      "bytes": 76376,
       "verificacao_streams": {
-        "verificacao_habilitada": false,
+        "verificacao_habilitada": true,
         "urls_unicas": 119,
+        "urls_testadas": 50,
+        "urls_ok": 50,
+        "urls_indisponiveis_404": 0,
+        "urls_sem_resposta_ou_geo": 0,
+        "amostra_limitada": true,
         "entradas_removidas_indisponiveis": 0,
         "entradas_removidas_stream_repetido": 0,
         "entradas_removidas_duplicadas": 0,
-        "tempo_segundos": 0.3
+        "tempo_segundos": 3.1
       },
       "categorias": []
     }
   ],
   "descricao": "Listas VOD (sob demanda) reunindo filmes, séries, documentários, infantis e novelas de fontes públicas, gratuitas e legais: TV Brasil Play (EBC), Retina Latina, Internet Archive (Blender e acervos de domínio público/Creative Commons), Wikimedia Commons e NASA Image and Video Library. Sem EPG. Entradas com tvg-type=\"movie\"/\"series\" e group-title reconhecidos por apps como o Saimo TV; nas listas gerais de Filmes e Séries o group-title inclui o gênero principal (ex.: \"Filmes - Ação\", \"Séries - Drama\").",
   "observacao": "O VOD fica separado das listas de canais lineares. Há uma lista completa unificada (VOD-Todas-Fontes.m3u), listas completas por fonte e categorias unificadas; as listas gerais de Filmes e Séries já chegam agrupadas por gênero no group-title (ex.: \"Filmes - Ação\", \"Séries - Drama\", com \"Outros\" para itens sem gênero) e também têm subcategorias por gênero (por-categoria/filmes e por-categoria/series); a TV Brasil Play mantém suas categorias próprias. Alguns streams são restritos ao Brasil (EBC /geo) ou podem variar por região; a Retina Latina e o Wikimedia Commons usam MP4/WebM direto com User-Agent de navegador (diretiva EXTVLCOPT); o Internet Archive, o Wikimedia Commons e a NASA trazem a licença no atributo licenca (domínio público, CC0 ou CC BY/BY-SA/BY-ND).",
-  "total_entradas": 2946,
-  "total_filmes": 1342,
-  "total_episodios": 1604,
-  "total_conteudos": 1475,
+  "total_entradas": 2932,
+  "total_filmes": 1341,
+  "total_episodios": 1591,
+  "total_conteudos": 1472,
   "completa": {
     "arquivo": "VOD-Todas-Fontes.m3u",
     "caminho": "listas-prontas/vod/VOD-Todas-Fontes.m3u",
-    "entradas": 2946,
-    "filmes": 1342,
-    "episodios": 1604,
-    "conteudos": 1475,
-    "bytes": 1422240
+    "entradas": 2932,
+    "filmes": 1341,
+    "episodios": 1591,
+    "conteudos": 1472,
+    "bytes": 1414718
   },
   "categorias": [
     {
@@ -210,11 +235,11 @@
       "nome": "Filmes",
       "arquivo": "VOD-Filmes.m3u",
       "caminho": "listas-prontas/vod/por-categoria/VOD-Filmes.m3u",
-      "entradas": 734,
-      "filmes": 734,
+      "entradas": 735,
+      "filmes": 735,
       "episodios": 0,
-      "conteudos": 734,
-      "bytes": 362209,
+      "conteudos": 735,
+      "bytes": 362490,
       "por_fonte": [
         {
           "id": "ebc",
@@ -222,7 +247,7 @@
         },
         {
           "id": "retina",
-          "entradas": 170
+          "entradas": 168
         },
         {
           "id": "ia",
@@ -230,7 +255,7 @@
         },
         {
           "id": "wikimedia",
-          "entradas": 194
+          "entradas": 197
         }
       ],
       "subcategorias": [
@@ -288,11 +313,11 @@
           "categoria": "filmes",
           "arquivo": "comedia.m3u",
           "caminho": "listas-prontas/vod/por-categoria/filmes/comedia.m3u",
-          "entradas": 187,
-          "filmes": 187,
+          "entradas": 190,
+          "filmes": 190,
           "episodios": 0,
-          "conteudos": 187,
-          "bytes": 89684,
+          "conteudos": 190,
+          "bytes": 91145,
           "por_fonte": [
             {
               "id": "ebc",
@@ -304,7 +329,7 @@
             },
             {
               "id": "wikimedia",
-              "entradas": 50
+              "entradas": 53
             }
           ]
         },
@@ -362,19 +387,15 @@
           "categoria": "filmes",
           "arquivo": "suspense.m3u",
           "caminho": "listas-prontas/vod/por-categoria/filmes/suspense.m3u",
-          "entradas": 31,
-          "filmes": 31,
+          "entradas": 30,
+          "filmes": 30,
           "episodios": 0,
-          "conteudos": 31,
-          "bytes": 13506,
+          "conteudos": 30,
+          "bytes": 12960,
           "por_fonte": [
             {
               "id": "ia",
               "entradas": 30
-            },
-            {
-              "id": "wikimedia",
-              "entradas": 1
             }
           ]
         },
@@ -442,15 +463,15 @@
           "categoria": "filmes",
           "arquivo": "ficcao.m3u",
           "caminho": "listas-prontas/vod/por-categoria/filmes/ficcao.m3u",
-          "entradas": 149,
-          "filmes": 149,
+          "entradas": 147,
+          "filmes": 147,
           "episodios": 0,
-          "conteudos": 149,
-          "bytes": 84908,
+          "conteudos": 147,
+          "bytes": 83770,
           "por_fonte": [
             {
               "id": "retina",
-              "entradas": 140
+              "entradas": 138
             },
             {
               "id": "ia",
@@ -468,15 +489,15 @@
           "categoria": "filmes",
           "arquivo": "animacao.m3u",
           "caminho": "listas-prontas/vod/por-categoria/filmes/animacao.m3u",
-          "entradas": 164,
-          "filmes": 164,
+          "entradas": 166,
+          "filmes": 166,
           "episodios": 0,
-          "conteudos": 164,
-          "bytes": 84159,
+          "conteudos": 166,
+          "bytes": 85064,
           "por_fonte": [
             {
               "id": "retina",
-              "entradas": 47
+              "entradas": 46
             },
             {
               "id": "ia",
@@ -484,7 +505,7 @@
             },
             {
               "id": "wikimedia",
-              "entradas": 41
+              "entradas": 44
             }
           ]
         },
@@ -582,11 +603,11 @@
           "categoria": "filmes",
           "arquivo": "infantil.m3u",
           "caminho": "listas-prontas/vod/por-categoria/filmes/infantil.m3u",
-          "entradas": 107,
-          "filmes": 107,
+          "entradas": 110,
+          "filmes": 110,
           "episodios": 0,
-          "conteudos": 107,
-          "bytes": 52337,
+          "conteudos": 110,
+          "bytes": 53798,
           "por_fonte": [
             {
               "id": "ia",
@@ -594,7 +615,7 @@
             },
             {
               "id": "wikimedia",
-              "entradas": 40
+              "entradas": 43
             }
           ]
         },
@@ -791,11 +812,11 @@
       "nome": "Séries",
       "arquivo": "VOD-Series.m3u",
       "caminho": "listas-prontas/vod/por-categoria/VOD-Series.m3u",
-      "entradas": 299,
+      "entradas": 297,
       "filmes": 0,
-      "episodios": 299,
+      "episodios": 297,
       "conteudos": 29,
-      "bytes": 148247,
+      "bytes": 146994,
       "por_fonte": [
         {
           "id": "ebc",
@@ -803,7 +824,7 @@
         },
         {
           "id": "retina",
-          "entradas": 90
+          "entradas": 88
         },
         {
           "id": "ia",
@@ -907,15 +928,15 @@
           "categoria": "series",
           "arquivo": "ficcao.m3u",
           "caminho": "listas-prontas/vod/por-categoria/series/ficcao.m3u",
-          "entradas": 54,
+          "entradas": 53,
           "filmes": 0,
-          "episodios": 54,
+          "episodios": 53,
           "conteudos": 7,
-          "bytes": 34192,
+          "bytes": 33580,
           "por_fonte": [
             {
               "id": "retina",
-              "entradas": 54
+              "entradas": 53
             }
           ]
         },
@@ -1037,15 +1058,15 @@
           "categoria": "series",
           "arquivo": "experimental.m3u",
           "caminho": "listas-prontas/vod/por-categoria/series/experimental.m3u",
-          "entradas": 36,
+          "entradas": 35,
           "filmes": 0,
-          "episodios": 36,
+          "episodios": 35,
           "conteudos": 2,
-          "bytes": 22838,
+          "bytes": 22197,
           "por_fonte": [
             {
               "id": "retina",
-              "entradas": 36
+              "entradas": 35
             }
           ]
         }
@@ -1056,19 +1077,19 @@
       "nome": "Documentários",
       "arquivo": "VOD-Documentarios.m3u",
       "caminho": "listas-prontas/vod/por-categoria/VOD-Documentarios.m3u",
-      "entradas": 1257,
-      "filmes": 603,
-      "episodios": 654,
-      "conteudos": 673,
-      "bytes": 630649,
+      "entradas": 1245,
+      "filmes": 601,
+      "episodios": 644,
+      "conteudos": 669,
+      "bytes": 624565,
       "por_fonte": [
         {
           "id": "ebc",
-          "entradas": 589
+          "entradas": 582
         },
         {
           "id": "retina",
-          "entradas": 308
+          "entradas": 303
         },
         {
           "id": "ia",
@@ -1089,15 +1110,15 @@
       "nome": "Infantil",
       "arquivo": "VOD-Infantil.m3u",
       "caminho": "listas-prontas/vod/por-categoria/VOD-Infantil.m3u",
-      "entradas": 652,
+      "entradas": 650,
       "filmes": 5,
-      "episodios": 647,
+      "episodios": 645,
       "conteudos": 38,
-      "bytes": 279671,
+      "bytes": 278833,
       "por_fonte": [
         {
           "id": "ebc",
-          "entradas": 652
+          "entradas": 650
         }
       ]
     },
@@ -1106,70 +1127,95 @@
       "nome": "Novelas",
       "arquivo": "VOD-Novelas.m3u",
       "caminho": "listas-prontas/vod/por-categoria/VOD-Novelas.m3u",
-      "entradas": 4,
+      "entradas": 5,
       "filmes": 0,
-      "episodios": 4,
+      "episodios": 5,
       "conteudos": 1,
-      "bytes": 1496,
+      "bytes": 1868,
       "por_fonte": [
         {
           "id": "ebc",
-          "entradas": 4
+          "entradas": 5
         }
       ]
     }
   ],
   "verificacao_streams": {
-    "verificacao_habilitada": false,
+    "verificacao_habilitada": true,
     "por_fonte": {
       "ebc": {
-        "verificacao_habilitada": false,
-        "urls_unicas": 1518,
-        "entradas_removidas_indisponiveis": 0,
+        "verificacao_habilitada": true,
+        "urls_unicas": 1519,
+        "urls_testadas": 1372,
+        "urls_ok": 1362,
+        "urls_indisponiveis_404": 10,
+        "urls_sem_resposta_ou_geo": 147,
+        "pais_egresso": "US",
+        "streams_geo_nao_testados": 147,
+        "entradas_removidas_indisponiveis": 10,
         "entradas_removidas_stream_repetido": 6,
-        "entradas_removidas_duplicadas": 1,
-        "tempo_segundos": 0.7
+        "entradas_removidas_duplicadas": 0,
+        "tempo_segundos": 174.2
       },
       "retina": {
-        "verificacao_habilitada": false,
-        "urls_unicas": 568,
+        "verificacao_habilitada": true,
+        "urls_unicas": 559,
+        "urls_testadas": 559,
+        "urls_ok": 559,
+        "urls_indisponiveis_404": 0,
+        "urls_sem_resposta_ou_geo": 0,
         "entradas_removidas_indisponiveis": 0,
         "entradas_removidas_stream_repetido": 0,
         "entradas_removidas_duplicadas": 0,
-        "tempo_segundos": 0.2
+        "tempo_segundos": 285.4
       },
       "ia": {
-        "verificacao_habilitada": false,
+        "verificacao_habilitada": true,
         "urls_unicas": 486,
+        "urls_testadas": 80,
+        "urls_ok": 80,
+        "urls_indisponiveis_404": 0,
+        "urls_sem_resposta_ou_geo": 0,
+        "amostra_limitada": true,
         "entradas_removidas_indisponiveis": 0,
         "entradas_removidas_stream_repetido": 0,
         "entradas_removidas_duplicadas": 0,
-        "tempo_segundos": 3.5
+        "tempo_segundos": 72.5
       },
       "wikimedia": {
-        "verificacao_habilitada": false,
-        "urls_unicas": 256,
+        "verificacao_habilitada": true,
+        "urls_unicas": 259,
+        "urls_testadas": 60,
+        "urls_ok": 2,
+        "urls_indisponiveis_404": 0,
+        "urls_sem_resposta_ou_geo": 58,
+        "amostra_limitada": true,
         "entradas_removidas_indisponiveis": 0,
         "entradas_removidas_stream_repetido": 0,
         "entradas_removidas_duplicadas": 0,
-        "tempo_segundos": 0.7
+        "tempo_segundos": 5.2
       },
       "nasa": {
-        "verificacao_habilitada": false,
+        "verificacao_habilitada": true,
         "urls_unicas": 119,
+        "urls_testadas": 50,
+        "urls_ok": 50,
+        "urls_indisponiveis_404": 0,
+        "urls_sem_resposta_ou_geo": 0,
+        "amostra_limitada": true,
         "entradas_removidas_indisponiveis": 0,
         "entradas_removidas_stream_repetido": 0,
         "entradas_removidas_duplicadas": 0,
-        "tempo_segundos": 0.3
+        "tempo_segundos": 3.1
       }
     },
-    "urls_unicas": 2947,
-    "urls_testadas": 0,
-    "urls_ok": 0,
-    "urls_indisponiveis_404": 0,
-    "urls_sem_resposta_ou_geo": 0,
-    "entradas_removidas_indisponiveis": 0,
+    "urls_unicas": 2942,
+    "urls_testadas": 2121,
+    "urls_ok": 2053,
+    "urls_indisponiveis_404": 10,
+    "urls_sem_resposta_ou_geo": 205,
+    "entradas_removidas_indisponiveis": 10,
     "entradas_removidas_stream_repetido": 6,
-    "entradas_removidas_duplicadas": 1
+    "entradas_removidas_duplicadas": 0
   }
 }

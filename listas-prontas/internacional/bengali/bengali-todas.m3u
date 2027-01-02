@@ -97,30 +97,26 @@ https://amg00416-amg00416c9-samsung-in-4882.playouts.now.amagi.tv/playlist/amg00
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8
 #EXTINF:-1 tvg-id="ZodiakTV.in@SD" tvg-name="Zodiak TV" tvg-logo="https://i.imgur.com/gE166hZ.jpeg" group-title="Bengali · Índia" tvg-language="Bengali" tvg-country="IN" idioma="Bengali" pais="Índia" tipo="comunitario" fonte="iptv-org",Zodiak TV
 https://ranacable.duckdns.org/ZodiakTv/index.m3u8
-#EXTINF:-1 tvg-id="AnandaTV.bd@SD" tvg-name="Ananda TV" tvg-logo="https://i.imgur.com/jkbo7Qe.png" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="nexonic",Ananda TV
-https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="BoishakhiTV.bd@SD" tvg-name="Boishakhi TV" tvg-logo="https://i.imgur.com/gxL05Y4.png" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="nexonic",Boishakhi TV
 https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8
-#EXTINF:-1 tvg-id="ChannelS.bd@SD" tvg-name="Channel S" tvg-logo="https://www.channels.com.bd/storage/project_files/logo/2024-05-14a_n17156821814310.png" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="nexonic",Channel S
-https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="EkusheyTV.bd@SD" tvg-name="Ekushey TV" tvg-logo="https://i.imgur.com/lRpkGHj.png" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="nexonic",Ekushey TV
 https://ekusheyserver.com/etvlivesn.m3u8
-#EXTINF:-1 tvg-id="GaziTV.bd@SD" tvg-name="Gazi TV" tvg-logo="https://i.imgur.com/2Lzhiq6.png" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="nexonic",Gazi TV
-https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="MovieBangla.bd@SD" tvg-name="Movie Bangla" tvg-logo="https://www.jagobd.com/wp-content/uploads/2016/02/moviebangla.jpg?x50681" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="nexonic",Movie Bangla
 http://alvetv.com/moviebanglatv/8080/index.m3u8
-#EXTINF:-1 tvg-id="MyTV.bd@SD" tvg-name="My TV" tvg-logo="https://i.imgur.com/475qK5T.png" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="nexonic",My TV
-https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/mytv-up-off.stream/live-orgin/mytv-up-off.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="RajdhaniTV.bd@HD" tvg-name="Rajdhani TV" tvg-logo="https://i.imgur.com/MBm2gPz.jpeg" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="nexonic",Rajdhani TV
 https://stream.shariarsuvo.com/hls6/rajdhaniweb.m3u8
 #EXTINF:-1 tvg-id="RTV.bd@SD" tvg-name="RTV" tvg-logo="https://i.imgur.com/yu8ugqt.png" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="nexonic",RTV
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtv-sg.stream/index.m3u8
+#EXTINF:-1 tvg-id="AnandaTV.bd@SD" tvg-name="Ananda TV" tvg-logo="https://i.imgur.com/jkbo7Qe.png" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="iptv-org",Ananda TV
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="ATNBangla.bd@SD" tvg-name="ATN Bangla" tvg-logo="https://i.imgur.com/K1HmMRz.png" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="iptv-org",ATN Bangla
 https://tvsen5.aynaott.com/atnbangla/index.m3u8
 #EXTINF:-1 tvg-id="ATNMusic.bd@SD" tvg-name="ATN Music" tvg-logo="https://www.jagobd.com/wp-content/uploads/2015/12/atnmusic.jpg?x50681" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="iptv-org",ATN Music
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/atnmusic.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="BanglaVision.bd@SD" tvg-name="Bangla Vision" tvg-logo="https://i.imgur.com/nCWgp38.png" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="iptv-org",Bangla Vision
 https://tvsen5.aynaott.com/banglavision/index.m3u8
+#EXTINF:-1 tvg-id="ChannelS.bd@SD" tvg-name="Channel S" tvg-logo="https://www.channels.com.bd/storage/project_files/logo/2024-05-14a_n17156821814310.png" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="iptv-org",Channel S
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="DBCNews.bd@SD" tvg-name="DBC News" tvg-logo="https://i.imgur.com/Qbt6q4z.png" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="iptv-org",DBC News
 http://tvn3.chowdhury-shaheb.com/dbc/index.m3u8
 #EXTINF:-1 tvg-id="DurontoTV.bd@SD" tvg-name="Duronto TV" tvg-logo="https://i.imgur.com/gXsddRK.png" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="iptv-org",Duronto TV
@@ -128,6 +124,8 @@ http://tvn3.chowdhury-shaheb.com/dbc/index.m3u8
 https://box.bbaria.net/DurontoTV/index.m3u8
 #EXTINF:-1 tvg-id="EkhonTV.bd@SD" tvg-name="Ekhon TV" tvg-logo="https://i.imgur.com/tRrDh6z.png" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="iptv-org",Ekhon TV
 https://tplay.live/out/bangladesh/ekhontv.index.m3u8
+#EXTINF:-1 tvg-id="GaziTV.bd@SD" tvg-name="Gazi TV" tvg-logo="https://i.imgur.com/2Lzhiq6.png" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="iptv-org",Gazi TV
+http://tvn1.chowdhury-shaheb.com/gazitv/index.m3u8
 #EXTINF:-1 tvg-id="GreenTV.bd@SD" tvg-name="Green TV" tvg-logo="https://www.jagobd.com/wp-content/uploads/2022/12/green-tv.jpg" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="iptv-org",Green TV
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/greentv.stream/live-orgin/greentv.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="M3UWorld4K.bd@HD" tvg-name="M3U World 4K" tvg-logo="https://i.imgur.com/9V6lrgV.png" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="iptv-org",M3U World 4K
@@ -138,6 +136,8 @@ https://tvsen5.aynaott.com/maasrangatv/index.m3u8
 https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8
 #EXTINF:-1 tvg-id="MatribhumiTV.bd@HD" tvg-name="Matribhumi TV" tvg-logo="https://www.jagobd.com/wp-content/uploads/2024/10/matribhumi.jpg" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="iptv-org",Matribhumi TV
 http://live.playmax.live/matribhumi/index.m3u8
+#EXTINF:-1 tvg-id="MyTV.bd@SD" tvg-name="My TV (Bangladesh)" tvg-logo="https://i.imgur.com/475qK5T.png" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="iptv-org",My TV (Bangladesh)
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/mytv-up-off.stream/live-orgin/mytv-up-off.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="NANTV.bd@SD" tvg-name="NAN TV" tvg-logo="https://www.jagobd.com/wp-content/uploads/2019/11/NAN-TV-Logo-02.png" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="iptv-org",NAN TV
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/nantv.stream/live-orgin/nantv.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="News21BanglaTV.bd@SD" tvg-name="News 21 Bangla TV" tvg-logo="https://i.imgur.com/ijuJfmd.png" group-title="Bengali · Bangladesh" tvg-language="Bengali" tvg-country="BD" idioma="Bengali" pais="Bangladesh" tipo="comunitario" fonte="iptv-org",News 21 Bangla TV

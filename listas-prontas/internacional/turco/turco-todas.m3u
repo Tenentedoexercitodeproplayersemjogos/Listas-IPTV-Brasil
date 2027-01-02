@@ -210,7 +210,7 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
 #EXTINF:-1 tvg-id="MTurkTV.tr@SD" tvg-name="MTurk TV" tvg-logo="https://i.imgur.com/xj1gvrq.png" group-title="Turco · Turquia" tvg-language="Turkish" tvg-country="TR" idioma="Turco" pais="Turquia" tipo="comunitario" fonte="nexonic",MTurk TV
 https://edge.taksimbilisim.com/muglaturk/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="NOW.tr@SD" tvg-name="NOW" tvg-logo="https://i.imgur.com/5EYjWK7.png" group-title="Turco · Turquia" tvg-language="Turkish" tvg-country="TR" idioma="Turco" pais="Turquia" tipo="comunitario" fonte="nexonic",NOW
-https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8
+https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
 #EXTINF:-1 tvg-id="Number1Ask.tr@SD" tvg-name="Number 1 Ask" tvg-logo="https://i.imgur.com/slwbux7.png" group-title="Turco · Turquia" tvg-language="Turkish" tvg-country="TR" idioma="Turco" pais="Turquia" tipo="comunitario" fonte="nexonic",Number 1 Ask
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e18f9cea15_1/playlist.m3u8
 #EXTINF:-1 tvg-id="Number1Damar.tr@SD" tvg-name="Number 1 Damar" tvg-logo="https://i.imgur.com/rYtbAGZ.png" group-title="Turco · Turquia" tvg-language="Turkish" tvg-country="TR" idioma="Turco" pais="Turquia" tipo="comunitario" fonte="nexonic",Number 1 Damar
@@ -235,8 +235,6 @@ https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-2
 https://live.artidijitalmedya.com/artidijital_sunrtv/sunrtv/playlist.m3u8
 #EXTINF:-1 tvg-id="TBMMTV.tr@SD" tvg-name="TBMM TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/TBMM_TV_logo.svg/960px-TBMM_TV_logo.svg.png" group-title="Turco · Turquia" tvg-language="Turkish" tvg-country="TR" idioma="Turco" pais="Turquia" tipo="comunitario" fonte="nexonic",TBMM TV
 https://meclistv-live.ercdn.net/meclistv/meclistv.m3u8
-#EXTINF:-1 tvg-id="Tele1.tr@SD" tvg-name="Tele 1" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/4/43/Tele1_logosu.png" group-title="Turco · Turquia" tvg-language="Turkish" tvg-country="TR" idioma="Turco" pais="Turquia" tipo="comunitario" fonte="nexonic",Tele 1
-https://tele1-live.ercdn.net/tele1/tele1.m3u8
 #EXTINF:-1 tvg-id="TempoTV.tr@SD" tvg-name="Tempo TV" tvg-logo="https://i.imgur.com/tZpx32y.png" group-title="Turco · Turquia" tvg-language="Turkish" tvg-country="TR" idioma="Turco" pais="Turquia" tipo="comunitario" fonte="nexonic",Tempo TV
 https://live.artidijitalmedya.com/artidijital_tempotv/tempotv/playlist.m3u8
 #EXTINF:-1 tvg-id="Tivi6.tr@SD" tvg-name="Tivi 6" tvg-logo="https://i.imgur.com/Mbi0jbz.png" group-title="Turco · Turquia" tvg-language="Turkish" tvg-country="TR" idioma="Turco" pais="Turquia" tipo="comunitario" fonte="nexonic",Tivi 6
@@ -283,6 +281,10 @@ https://edge.taksimbilisim.com/gtv/bant1/playlist.m3u8
 https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
 #EXTINF:-1 tvg-id="KRT.tr@SD" tvg-name="KRT" tvg-logo="https://i.imgur.com/9ZKqdQJ.png" group-title="Turco · Turquia" tvg-language="Turkish" tvg-country="TR" idioma="Turco" pais="Turquia" tipo="comunitario" fonte="iptv-org",KRT
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/krthd.m3u8
+#EXTINF:-1 tvg-id="NationalGeographic.tr@SD" tvg-name="National Geographic (Turkiye)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Turco · Turquia" tvg-language="Turkish" tvg-country="TR" idioma="Turco" pais="Turquia" tipo="comunitario" fonte="iptv-org",National Geographic (Turkiye)
+https://one.st23.lol/hls/natgeo/index.m3u8
+#EXTINF:-1 tvg-id="NationalGeographicWild.tr@SD" tvg-name="National Geographic Wild (Turkiye)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" group-title="Turco · Turquia" tvg-language="Turkish" tvg-country="TR" idioma="Turco" pais="Turquia" tipo="comunitario" fonte="iptv-org",National Geographic Wild (Turkiye)
+https://one.st23.lol/hls/natgeowild/index.m3u8
 #EXTINF:-1 tvg-id="NTV.tr@SD" tvg-name="NTV (Turkiye)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/NTV_%28Turkey%29_logo.svg/960px-NTV_%28Turkey%29_logo.svg.png" group-title="Turco · Turquia" tvg-language="Turkish" tvg-country="TR" idioma="Turco" pais="Turquia" tipo="comunitario" fonte="iptv-org",NTV (Turkiye)
 https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web
 #EXTINF:-1 tvg-id="OlayTurkTV.tr@SD" tvg-name="OlayTurk TV" tvg-logo="https://i.imgur.com/e9ca6gc.png" group-title="Turco · Turquia" tvg-language="Turkish" tvg-country="TR" idioma="Turco" pais="Turquia" tipo="comunitario" fonte="iptv-org",OlayTurk TV
@@ -299,6 +301,8 @@ https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/s
 #EXTINF:-1 tvg-id="SpacetoonTurkey.tr@SD" tvg-name="Spacetoon Turkey" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/2/2b/Spacetoon_logo.png" group-title="Turco · Turquia" tvg-language="Turkish" tvg-country="TR" idioma="Turco" pais="Turquia" tipo="comunitario" fonte="iptv-org",Spacetoon Turkey
 #EXTVLCOPT:http-referrer=https://spacetoon.com.tr/
 https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
+#EXTINF:-1 tvg-id="Tele1.tr@SD" tvg-name="Tele 1" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/4/43/Tele1_logosu.png" group-title="Turco · Turquia" tvg-language="Turkish" tvg-country="TR" idioma="Turco" pais="Turquia" tipo="comunitario" fonte="iptv-org",Tele 1
+https://tele1-live.ercdn.net/tele1/tele1.m3u8
 #EXTINF:-1 tvg-id="TivibuSpor.tr@SD" tvg-name="Tivibu Spor" tvg-logo="https://i.imgur.com/qvrKQY3.png" group-title="Turco · Turquia" tvg-language="Turkish" tvg-country="TR" idioma="Turco" pais="Turquia" tipo="comunitario" fonte="iptv-org",Tivibu Spor
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tivibusporhd.m3u8
 #EXTINF:-1 tvg-id="TJKTV2.tr@SD" tvg-name="TJK TV 2" tvg-logo="https://i.imgur.com/3zHdkYG.png" group-title="Turco · Turquia" tvg-language="Turkish" tvg-country="TR" idioma="Turco" pais="Turquia" tipo="comunitario" fonte="iptv-org",TJK TV 2
@@ -339,7 +343,7 @@ https://edge.kuzeykibrissmart.tv/brt1hd/bant1/chunks.m3u8
 https://svs.itworkscdn.net/sat7turklive/sat7turk.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AdaTV.cy@SD" tvg-name="Ada TV" tvg-logo="https://i.imgur.com/YWmkUWU.png" group-title="Turco · Chipre" tvg-language="Turkish" tvg-country="CY" idioma="Turco" pais="Chipre" tipo="comunitario" fonte="iptv-org",Ada TV
 https://yayin1.canlitv.fun/live/kibrisadatv.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="KurdistanTV.iq@SD" tvg-name="Kurdistan TV" tvg-logo="https://i.imgur.com/mjQptpc.png" group-title="Turco · Iraque" tvg-language="Turkish" tvg-country="IQ" idioma="Turco" pais="Iraque" tipo="comunitario" fonte="iptv-org",Kurdistan TV
+#EXTINF:-1 tvg-id="KurdistanTV.iq@SD" tvg-name="Kurdistan TV" tvg-logo="https://i.imgur.com/mjQptpc.png" group-title="Turco · Iraque" tvg-language="Turkish" tvg-country="IQ" idioma="Turco" pais="Iraque" tipo="comunitario" fonte="nexonic",Kurdistan TV
 https://5a3ed7a72ed4b.streamlock.net/live/_definst_/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="Zagros24.iq@SD" tvg-name="Zagros 24" tvg-logo="https://zagros24.net/wp-content/uploads/2026/04/ZAGROS24-Pos-scaled.png" group-title="Turco · Iraque" tvg-language="Turkish" tvg-country="IQ" idioma="Turco" pais="Iraque" tipo="comunitario" fonte="iptv-org",Zagros 24
+#EXTINF:-1 tvg-id="Zagros24.iq@SD" tvg-name="Zagros 24" tvg-logo="https://zagros24.net/wp-content/uploads/2026/04/ZAGROS24-Pos-scaled.png" group-title="Turco · Iraque" tvg-language="Turkish" tvg-country="IQ" idioma="Turco" pais="Iraque" tipo="comunitario" fonte="nexonic",Zagros 24
 https://hlspackager.akamaized.net/live/DB/ZAGROS_24/HLS/ZAGROS_24.m3u8

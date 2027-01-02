@@ -73,8 +73,6 @@ http://arcast.net:1935/mp/mp/playlist.m3u8
 https://stream.arcast.net:4443/gualeguay/gualeguay/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal2NexTVRafaela.ar@SD" tvg-name="Canal 2 NexTV Rafaela" tvg-logo="https://i.imgur.com/hgj3CaR.jpeg" group-title="Espanhol · Argentina" tvg-language="Spanish" tvg-country="AR" idioma="Espanhol" pais="Argentina" tipo="comunitario" fonte="nexonic",Canal 2 NexTV Rafaela
 https://edge.enhdtv.com/nexthd/index.m3u8
-#EXTINF:-1 tvg-id="Canal20VillaMaria.ar@SD" tvg-name="Canal 20 Villa Maria" tvg-logo="https://i.imgur.com/PaQH5JM.png" group-title="Espanhol · Argentina" tvg-language="Spanish" tvg-country="AR" idioma="Espanhol" pais="Argentina" tipo="comunitario" fonte="nexonic",Canal 20 Villa Maria
-https://stmvideo3.livecastv.com/canal20/canal20/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal22.ar@SD" tvg-name="Canal 22" tvg-logo="https://i.imgur.com/R4wXVxf.png" group-title="Espanhol · Argentina" tvg-language="Spanish" tvg-country="AR" idioma="Espanhol" pais="Argentina" tipo="comunitario" fonte="nexonic",Canal 22
 https://media.cdnvid.com/public/7c3g8h159tip.m3u8
 #EXTINF:-1 tvg-id="Canal3Formosa.ar@SD" tvg-name="Canal 3 Formosa" tvg-logo="https://i.imgur.com/rVDrNIy.png" group-title="Espanhol · Argentina" tvg-language="Spanish" tvg-country="AR" idioma="Espanhol" pais="Argentina" tipo="comunitario" fonte="nexonic",Canal 3 Formosa
@@ -268,6 +266,9 @@ https://nd106.republicaservers.com:4433/c7827.mp4
 https://genexservicios.com:19360/canal13jujuy/canal13jujuy.m3u8
 #EXTINF:-1 tvg-id="Canal13SanLuis.ar@SD" tvg-name="Canal 13 San Luis" tvg-logo="https://i.imgur.com/NcfMC29.png" group-title="Espanhol · Argentina" tvg-language="Spanish" tvg-country="AR" idioma="Espanhol" pais="Argentina" tipo="comunitario" fonte="iptv-org",Canal 13 San Luis
 https://stream.radiosmundiales.com:19360/sanluismas/sanluismas.m3u8
+#EXTINF:-1 tvg-id="Canal20VillaMaria.ar@SD" tvg-name="Canal 20 Villa Maria" tvg-logo="https://i.imgur.com/PaQH5JM.png" group-title="Espanhol · Argentina" tvg-language="Spanish" tvg-country="AR" idioma="Espanhol" pais="Argentina" tipo="comunitario" fonte="iptv-org",Canal 20 Villa Maria
+#EXTVLCOPT:http-referrer=https://www.canal20villamaria.com.ar/
+https://stmvideo3.livecastv.com/canal20/canal20/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal21TV.ar@SD" tvg-name="Canal 21 TV" tvg-logo="https://i.imgur.com/Am7yMXg.png" group-title="Espanhol · Argentina" tvg-language="Spanish" tvg-country="AR" idioma="Espanhol" pais="Argentina" tipo="comunitario" fonte="iptv-org",Canal 21 TV
 https://iptv.ixfo.com.ar:30443/c21tv/hd/c21tv/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalOrbe21.ar@SD" tvg-name="Canal Orbe 21" tvg-logo="https://i.imgur.com/USD6Wn8.png" group-title="Espanhol · Argentina" tvg-language="Spanish" tvg-country="AR" idioma="Espanhol" pais="Argentina" tipo="comunitario" fonte="iptv-org",Canal Orbe 21

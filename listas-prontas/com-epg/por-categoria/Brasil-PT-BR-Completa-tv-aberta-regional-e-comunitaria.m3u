@@ -192,3 +192,5 @@ https://stmv1.srvif.com/ddacostenaro/ddacostenaro/playlist.m3u8
 https://srv1.zcast.com.br/joaodepaula5617/joaodepaula5617/playlist.m3u8
 #EXTINF:-1 tvg-id="webtv-campeao-de-tudo" tvg-name="WebTV Campeão de Tudo" group-title="TV Aberta, Regional e Comunitária" tvg-language="Portuguese" tvg-country="BR" fonte="portais-web-br" grupo-original="TV aberta, local e WebTV" tipo="stream",WebTV Campeão de Tudo
 https://stmv1.paineldevideo.com.br/claudiorlp/claudiorlp/playlist.m3u8
+#EXTINF:-1 tvg-id="13922" tvg-name="Canal 6 CDMX" tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/iLulYrBX1GWzxXXlZ4Mr1e5qi8qXgkmd0FqEK01LHdo.jpg" group-title="TV Aberta, Regional e Comunitária" tvg-language="Portuguese" tvg-country="BR" fonte="descoberta-josemtocco-m3u-fast-br" grupo-original="Runtime.tv" tipo="stream",Canal 6 CDMX
+https://stream.ads.ottera.tv/cl/270102dcs8o01i30tc73bdj14g/1920x1080_4787200_4_f.m3u8?i=728_6405

@@ -1,7 +1,280 @@
 {
   "schema": 1,
-  "atualizado_em": "",
-  "consultas": [],
-  "fontes": [],
-  "rejeitadas": []
+  "atualizado_em": "2027-01-02T06:56:32-03:00",
+  "consultas": [
+    {
+      "consulta": "iptv brasil legal m3u in:name,description,readme",
+      "resultados": 15,
+      "em": "2027-01-02T06:56:25-03:00"
+    },
+    {
+      "consulta": "\"canais publicos\" m3u brasil in:name,description,readme",
+      "resultados": 15,
+      "em": "2027-01-02T06:56:27-03:00"
+    },
+    {
+      "consulta": "\"tv aberta\" m3u in:name,description,readme",
+      "resultados": 15,
+      "em": "2027-01-02T06:56:28-03:00"
+    },
+    {
+      "consulta": "\"lista iptv\" brasil m3u in:name,description,readme",
+      "resultados": 15,
+      "em": "2027-01-02T06:56:30-03:00"
+    }
+  ],
+  "fontes": [
+    {
+      "chave": "descoberta-josemtocco-m3u-fast-br",
+      "repo": "josemtocco/m3u-fast-br",
+      "url_repo": "https://github.com/josemtocco/m3u-fast-br",
+      "branch": "main",
+      "arquivo": "playlists/runtime-tv.m3u",
+      "url_raw": "https://raw.githubusercontent.com/josemtocco/m3u-fast-br/main/playlists/runtime-tv.m3u",
+      "cache": "descoberta-josemtocco-m3u-fast-br.m3u",
+      "estrelas": 0,
+      "licenca": "MIT",
+      "descricao": "",
+      "data_commit": "2027-01-02",
+      "descoberto_em": "2027-01-02",
+      "ultima_verificacao": "2027-01-02",
+      "resumo": {
+        "entradas": 22,
+        "mantidas": 20,
+        "urls_unicas": 20,
+        "urls_novas": 20,
+        "rejeitadas": {
+          "nao-direto": 2
+        }
+      },
+      "bytes": 6242
+    }
+  ],
+  "rejeitadas": [
+    {
+      "repo": "optimatrix0/Matrix-IPTV-rs",
+      "url": "https://github.com/optimatrix0/Matrix-IPTV-rs",
+      "estrelas": 0,
+      "licenca": "",
+      "motivo": "sem licença aberta explícita no GitHub",
+      "data": "2027-01-02",
+      "origem": "descoberta-automatica"
+    },
+    {
+      "repo": "josemtocco/Olhos-na-TV-grok",
+      "url": "https://github.com/josemtocco/Olhos-na-TV-grok",
+      "estrelas": 0,
+      "licenca": "",
+      "motivo": "sem licença aberta explícita no GitHub",
+      "data": "2027-01-02",
+      "origem": "descoberta-automatica"
+    },
+    {
+      "repo": "josemtocco/IPTV-BR",
+      "url": "https://github.com/josemtocco/IPTV-BR",
+      "estrelas": 0,
+      "licenca": "",
+      "motivo": "sem licença aberta explícita no GitHub",
+      "data": "2027-01-02",
+      "origem": "descoberta-automatica"
+    },
+    {
+      "repo": "thanosmat/canaisthanos",
+      "url": "https://github.com/thanosmat/canaisthanos",
+      "estrelas": 0,
+      "licenca": "",
+      "motivo": "sem licença aberta explícita no GitHub",
+      "data": "2027-01-02",
+      "origem": "descoberta-automatica"
+    },
+    {
+      "repo": "Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil",
+      "url": "https://github.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil",
+      "estrelas": 0,
+      "licenca": "",
+      "motivo": "repositório do próprio projeto",
+      "data": "2027-01-02",
+      "origem": "descoberta-automatica"
+    },
+    {
+      "repo": "geraldofieg/meu-player-tv",
+      "url": "https://github.com/geraldofieg/meu-player-tv",
+      "estrelas": 0,
+      "licenca": "",
+      "motivo": "sem licença aberta explícita no GitHub",
+      "data": "2027-01-02",
+      "origem": "descoberta-automatica"
+    },
+    {
+      "repo": "Emrodev/IPVIO-Stream",
+      "url": "https://github.com/Emrodev/IPVIO-Stream",
+      "estrelas": 1045,
+      "licenca": "GPL-3.0",
+      "motivo": "repositório grande demais (186438 KB; máximo 15000 KB)",
+      "data": "2027-01-02",
+      "origem": "descoberta-automatica"
+    },
+    {
+      "repo": "freak69ize/Tivi-Inc",
+      "url": "https://github.com/freak69ize/Tivi-Inc",
+      "estrelas": 0,
+      "licenca": "GPL-3.0",
+      "motivo": "repositório grande demais (146811 KB; máximo 15000 KB)",
+      "data": "2027-01-02",
+      "origem": "descoberta-automatica"
+    },
+    {
+      "repo": "Luizfornasier/familiatv",
+      "url": "https://github.com/Luizfornasier/familiatv",
+      "estrelas": 0,
+      "licenca": "",
+      "motivo": "sem licença aberta explícita no GitHub",
+      "data": "2027-01-02",
+      "origem": "descoberta-automatica"
+    },
+    {
+      "repo": "wangyooujin/tivinbplus-site",
+      "url": "https://github.com/wangyooujin/tivinbplus-site",
+      "estrelas": 36,
+      "licenca": "",
+      "motivo": "sem licença aberta explícita no GitHub",
+      "data": "2027-01-02",
+      "origem": "descoberta-automatica"
+    },
+    {
+      "repo": "CesarOvies/FluiStream",
+      "url": "https://github.com/CesarOvies/FluiStream",
+      "estrelas": 0,
+      "licenca": "MIT",
+      "motivo": "nome/descrição indica conteúdo pago/VOD ou suspeito ('xtream')",
+      "data": "2027-01-02",
+      "origem": "descoberta-automatica"
+    },
+    {
+      "repo": "evertonldesouza/Souza_IPTV",
+      "url": "https://github.com/evertonldesouza/Souza_IPTV",
+      "estrelas": 0,
+      "licenca": "",
+      "motivo": "sem licença aberta explícita no GitHub",
+      "data": "2027-01-02",
+      "origem": "descoberta-automatica"
+    },
+    {
+      "repo": "DrivMatch/drivmatch-stream",
+      "url": "https://github.com/DrivMatch/drivmatch-stream",
+      "estrelas": 0,
+      "licenca": "",
+      "motivo": "sem licença aberta explícita no GitHub",
+      "data": "2027-01-02",
+      "origem": "descoberta-automatica"
+    },
+    {
+      "repo": "rlambaia2023-a11y/tvlivre",
+      "url": "https://github.com/rlambaia2023-a11y/tvlivre",
+      "estrelas": 0,
+      "licenca": "",
+      "motivo": "sem licença aberta explícita no GitHub",
+      "data": "2027-01-02",
+      "origem": "descoberta-automatica"
+    },
+    {
+      "repo": "AppcreatorPT/tv-casa",
+      "url": "https://github.com/AppcreatorPT/tv-casa",
+      "estrelas": 0,
+      "licenca": "",
+      "motivo": "sem licença aberta explícita no GitHub",
+      "data": "2027-01-02",
+      "origem": "descoberta-automatica"
+    },
+    {
+      "repo": "UncleEddycoolstuffs/IPTV-On-Line",
+      "url": "https://github.com/UncleEddycoolstuffs/IPTV-On-Line",
+      "estrelas": 0,
+      "licenca": "",
+      "motivo": "sem licença aberta explícita no GitHub",
+      "data": "2027-01-02",
+      "origem": "descoberta-automatica"
+    },
+    {
+      "repo": "killersfromsagres/your-daily-oi",
+      "url": "https://github.com/killersfromsagres/your-daily-oi",
+      "estrelas": 0,
+      "licenca": "",
+      "motivo": "sem licença aberta explícita no GitHub",
+      "data": "2027-01-02",
+      "origem": "descoberta-automatica"
+    },
+    {
+      "repo": "pcivad/links-bons",
+      "url": "https://github.com/pcivad/links-bons",
+      "estrelas": 0,
+      "licenca": "",
+      "motivo": "sem licença aberta explícita no GitHub",
+      "data": "2027-01-02",
+      "origem": "descoberta-automatica"
+    },
+    {
+      "repo": "EldoFarias/LISTA-ODLE-FREE-TESTE",
+      "url": "https://github.com/EldoFarias/LISTA-ODLE-FREE-TESTE",
+      "estrelas": 0,
+      "licenca": "",
+      "motivo": "sem licença aberta explícita no GitHub",
+      "data": "2027-01-02",
+      "origem": "descoberta-automatica"
+    },
+    {
+      "repo": "willianwrr1-oss/tv_online-CEL",
+      "url": "https://github.com/willianwrr1-oss/tv_online-CEL",
+      "estrelas": 0,
+      "licenca": "",
+      "motivo": "sem licença aberta explícita no GitHub",
+      "data": "2027-01-02",
+      "origem": "descoberta-automatica"
+    },
+    {
+      "repo": "adriel45dev/public-domain-catalog",
+      "url": "https://github.com/adriel45dev/public-domain-catalog",
+      "estrelas": 0,
+      "licenca": "",
+      "motivo": "sem licença aberta explícita no GitHub",
+      "data": "2027-01-02",
+      "origem": "descoberta-automatica"
+    },
+    {
+      "repo": "matheushchaves/iptv",
+      "url": "https://github.com/matheushchaves/iptv",
+      "estrelas": 1,
+      "licenca": "MIT",
+      "motivo": "nenhum arquivo M3U/M3U8 de canais localizado no repositório",
+      "data": "2027-01-02",
+      "origem": "descoberta-automatica"
+    },
+    {
+      "repo": "jcobarbosa/webiplayer",
+      "url": "https://github.com/jcobarbosa/webiplayer",
+      "estrelas": 0,
+      "licenca": "",
+      "motivo": "sem licença aberta explícita no GitHub",
+      "data": "2027-01-02",
+      "origem": "descoberta-automatica"
+    },
+    {
+      "repo": "LucasEngBr/tv-aberta-rj",
+      "url": "https://github.com/LucasEngBr/tv-aberta-rj",
+      "estrelas": 0,
+      "licenca": "",
+      "motivo": "sem licença aberta explícita no GitHub",
+      "data": "2027-01-02",
+      "origem": "descoberta-automatica"
+    },
+    {
+      "repo": "lumentvoficial-creator/biblioteca-lumentv",
+      "url": "https://github.com/lumentvoficial-creator/biblioteca-lumentv",
+      "estrelas": 0,
+      "licenca": "",
+      "motivo": "sem licença aberta explícita no GitHub",
+      "data": "2027-01-02",
+      "origem": "descoberta-automatica"
+    }
+  ]
 }

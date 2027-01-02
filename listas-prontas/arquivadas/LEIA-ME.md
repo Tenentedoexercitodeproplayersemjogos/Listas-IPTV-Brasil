@@ -1,6 +1,6 @@
 # Listas arquivadas automaticamente
 
-Atualizado em: 2027-01-01
+Atualizado em: 2027-01-02
 Total de entradas arquivadas: 0
 
 Arquivos (M3U padrão, com os blocos originais das entradas removidas):
@@ -15,6 +15,10 @@ Como funciona:
   e é retirada de todas as listas ativas em que aparecia.
 - Respostas incertas (HTTP 401/403/429/451/5xx, timeout, reset/SSL, bloqueio geográfico)
   são registradas como inconclusivas e NÃO arquivam a entrada.
+- Antes de contar a falha, o monitor procura um link alternativo atualizado do mesmo
+  canal nas fontes em cache, testa os candidatos e troca a URL nas listas ativas
+  preservando nome, tvg-id, logo, grupo e EPG (se houver link funcionando a entrada
+  continua disponível, sem esperar o arquivamento).
 - Uma vez por semana as entradas arquivadas são testadas de novo; as que voltarem a
   responder são devolvidas automaticamente às listas de origem.
 - Estado e contadores por entrada ficam em `dados/saude_listas.json`.

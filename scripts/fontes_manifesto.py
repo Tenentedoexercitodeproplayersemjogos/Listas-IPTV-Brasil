@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """Manifesto das fontes, metadados dos repositórios e catálogo de ferramentas."""
 
-DATA_COLETA = "2027-01-01"
+DATA_COLETA = "2027-01-02"
 
 # ---------------------------------------------------------------------------
 # Repositórios usados nas listas (metadados conferidos em 2026-12-30)

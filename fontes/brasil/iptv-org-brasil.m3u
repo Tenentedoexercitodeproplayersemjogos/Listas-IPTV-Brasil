@@ -1,18 +1,10 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="1001Noites.br@SD" tvg-name="1001 Noites" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",1001 Noites
 https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8
-#EXTINF:-1 tvg-id="1001Noites.br@SD" tvg-name="1001 Noites" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",1001 Noites
-https://cdn.jmvstream.com/w/LVW-8155/ngrp:LVW8155_41E1ciuCvO_all/playlist.m3u8
 #EXTINF:-1 tvg-id="PlusMaisUm.br@HD" tvg-name="+MaisUm" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",+MaisUm
 https://stream.ichibansys.com:3230/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="AdessoTV.br@SD" tvg-name="Adesso TV" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Adesso TV
 https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8
-#EXTINF:-1 tvg-id="AgroBrasilTV.br@SD" tvg-name="AgroBrasil TV" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",AgroBrasil TV
-http://45.162.230.234:1935/agrobrasiltv/agrobrasiltv/playlist.m3u8
-#EXTINF:-1 tvg-id="AgroCanal.br@SD" tvg-name="AgroCanal" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",AgroCanal
-https://aovivo.equipea.com.br:5443/aovivort/streams/pshRLrnv6isXq7RG4747567774043229.m3u8
-#EXTINF:-1 tvg-id="AlphaChannel.br@SD" tvg-name="Alpha Channel" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Alpha Channel
-https://5b01a3d32b65c.streamlock.net:1936/tvalpha/tvalpha/playlist.m3u8
 #EXTINF:-1 tvg-id="AmazonSat.br@SD" tvg-name="Amazon Sat" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Amazon Sat
 https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
 #EXTINF:-1 tvg-id="ArarunaTV.br@SD" tvg-name="Araruna TV (614p)" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Araruna TV (614p)
@@ -29,30 +21,16 @@ https://video09.logicahost.com.br/bemmaistv01/bemmaistv01/playlist.m3u8
 https://stmv1.transmissaodigital.com/blitstv/blitstv/playlist.m3u8
 #EXTINF:-1 tvg-id="BoasNovas.br@SD" tvg-name="Boas Novas" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Boas Novas
 https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8
-#EXTINF:-1 tvg-id="CaboFrioTV.br@SD" tvg-name="Cabo Frio TV" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Cabo Frio TV
-https://59f2354c05961.streamlock.net:1443/ararutv/_definst_/ararutv/playlist.m3u8
-#EXTINF:-1 tvg-id="Canal25Jundiai.br@SD" tvg-name="Canal 25 Jundiaí (404p)" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Canal 25 Jundiaí (404p)
-https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8
 #EXTINF:-1 tvg-id="Canal38.br@SD" tvg-name="Canal 38" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Canal 38
 https://cdn.jmvstream.com/w/LVW-8503/LVW8503_d0V5oduFlK/playlist.m3u8
-#EXTINF:-1 tvg-id="CanaldoCriador.br@SD" tvg-name="Canal do Criador" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Canal do Criador
-https://607d2a1a47b1f.streamlock.net/crur/smil:canaldocriador.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalEducacao.br@SD" tvg-name="Canal Educação" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Canal Educação
 https://canaleducacao-stream.ebc.com.br/index.m3u8
 #EXTINF:-1 tvg-id="CanalFDR.br@SD" tvg-name="Canal FDR" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Canal FDR
 https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8
 #EXTINF:-1 tvg-id="CanalGov.br@SD" tvg-name="Canal Gov" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Canal Gov
 https://canalgov-stream.ebc.com.br/index.m3u8
-#EXTINF:-1 tvg-id="CanalLibras.br@SD" tvg-name="Canal Libras" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Canal Libras
-https://canallibras-stream.ebc.com.br/mux_video_ts/index-1.m3u8
 #EXTINF:-1 tvg-id="CanalMetropolitanodeNoticias.br@SD" tvg-name="Canal Metropolitano de Noticias" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Canal Metropolitano de Noticias
 https://stmv5.samcast.com.br/claudio8701/claudio8701/playlist.m3u8
-#EXTINF:-1 tvg-id="CanalRicos.br@SD" tvg-name="Canal Ricos" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Canal Ricos
-https://5d82644094cc0.streamlock.net/ricostv/ricostv/playlist.m3u8
-#EXTINF:-1 tvg-id="CanalSaude.br@SD" tvg-name="Canal Saúde" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Canal Saúde
-https://eitv7.cdn.broadpeak.io/account351-i1495/event/canalsaude/format720p.m3u8
-#EXTINF:-1 tvg-id="CanalSaude.br@SD" tvg-name="Canal Saúde" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Canal Saúde
-https://arkyvbre1g.zoeweb.tv/fiocruz/fiocruz.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalSete.br@SD" tvg-name="Canal Sete" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Canal Sete
 http://play.canalsete.com.br:1935/canalsete/xpl-c7_source/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalUOL.br@SD" tvg-name="Canal UOL" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Canal UOL
@@ -67,18 +45,12 @@ https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/playlist.m3u8
 https://5c483b9d1019c.streamlock.net/8054/8054/playlist.m3u8
 #EXTINF:-1 tvg-id="CINDIETV.br@HD" tvg-name="CINDIE TV" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",CINDIE TV
 https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8
-#EXTINF:-1 tvg-id="CinturaoVerde.br@SD" tvg-name="Cinturão Verde" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Cinturão Verde
-https://play.redecinturaoverde.com.br/playlist.m3u8
 #EXTINF:-1 tvg-id="ClassiqueTV.br@SD" tvg-name="Classique TV" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Classique TV
 https://stmv1.srvif.com/classique/classique/playlist.m3u8
-#EXTINF:-1 tvg-id="COMBrasil.br@SD" tvg-name="COM Brasil" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",COM Brasil
-https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/NewCo/New_Brasil_BR/New_Brasil.m3u8
 #EXTINF:-1 tvg-id="COMBrasil.br@SD" tvg-name="COM Brasil" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",COM Brasil
 https://br5093.streamingdevideo.com.br/abc/abc/playlist.m3u8
 #EXTINF:-1 tvg-id="ConectaMaisTV.br@SD" tvg-name="Conecta Mais TV" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Conecta Mais TV
 https://adylnet.streampool.net/10324/live/hls/Conecta/index.m3u8
-#EXTINF:-1 tvg-id="ConectaMaisTV.br@SD" tvg-name="Conecta+ TV" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Conecta+ TV
-http://189.14.239.62:1935/webtv/livestream1/playlist.m3u8
 #EXTINF:-1 tvg-id="ConecTVBrasil.br@SD" tvg-name="ConecTV Brasil" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",ConecTV Brasil
 https://stream01.msolutionbrasil.com.br/hls/conectv/live.m3u8
 #EXTINF:-1 tvg-id="ConexaoTV.br@SD" tvg-name="Conexão TV" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Conexão TV
@@ -94,8 +66,6 @@ https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8
 #EXTINF:-1 tvg-id="DespertarTV.br@HD" tvg-name="Despertar TV" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Despertar TV
 https://br.conectmy.com.br/DespertarTV/index.m3u8
 #EXTINF:-1 tvg-id="ElementalChannel.br@SD" tvg-name="Elemental Channel" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Elemental Channel
-https://5d82644094cc0.streamlock.net/8116/8116/playlist.m3u8
-#EXTINF:-1 tvg-id="ElementalChannel.br@SD" tvg-name="Elemental Channel" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Elemental Channel
 https://stmv1.samcast.com.br/ricardo2194/ricardo2194/playlist.m3u8
 #EXTINF:-1 tvg-id="ElyTV.br@SD" tvg-name="ElyTV" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",ElyTV
 https://stmv1.srvsite.com/ely/ely/playlist.m3u8
@@ -103,21 +73,12 @@ https://stmv1.srvsite.com/ely/ely/playlist.m3u8
 https://srt01.logicahost.com.br/kc_eutv/index.m3u8
 #EXTINF:-1 tvg-id="EUTV.br@SD" tvg-name="EUTV" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",EUTV
 https://cdn.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8
-#EXTINF:-1 tvg-id="EUTV.br@SD" tvg-name="EUTV" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",EUTV
-https://video01.logicahost.com.br/ypetv/ypetv/playlist.m3u8
 #EXTINF:-1 tvg-id="FalaLitoral.br@SD" tvg-name="Fala Litoral" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Fala Litoral
 https://5c483b9d1019c.streamlock.net/falalitoraltv/falalitoraltv/playlist.m3u8
 #EXTINF:-1 tvg-id="FonteTV.br@SD" tvg-name="Fonte TV" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Fonte TV
 https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/chunklist_w1224511652.m3u8
 #EXTINF:-1 tvg-id="FonteTV.br@SD" tvg-name="Fonte TV" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Fonte TV
 http://flash.softhost.com.br:1935/fonte/fontetv/live.m3u8
-#EXTINF:-1 tvg-id="ForaTedioTV.br@SD" tvg-name="Fora Tedio TV" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Fora Tedio TV
-#EXTVLCOPT:http-referrer=https://www.foratedio.com
-https://stmv2.srvif.com/foratedio/foratedio/playlist.m3u8
-#EXTINF:-1 tvg-id="Geekdot.br@SD" tvg-name="Geekdot" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Geekdot
-https://stream.ichibantv.com:3764/hybrid/play.m3u8
-#EXTINF:-1 tvg-id="GhostTV.br@SD" tvg-name="Ghost TV (712p)" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Ghost TV (712p)
-https://stmv.video.expressolider.com.br/ghostv/ghostv/playlist.m3u8
 #EXTINF:-1 tvg-id="GospelCartoon.br@SD" tvg-name="Gospel Cartoon" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Gospel Cartoon
 https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8
 #EXTINF:-1 tvg-id="GospelMovieTV.br@SD" tvg-name="Gospel Movie TV" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Gospel Movie TV
@@ -131,18 +92,12 @@ https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8
 https://video01.brascast.com/d92ebb4f/d92ebb4f/playlist.m3u8
 #EXTINF:-1 tvg-id="KpopTVPlay.br@SD" tvg-name="KpopTV Play" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",KpopTV Play
 https://live.kpoptv.top/cdn/index.m3u8
-#EXTINF:-1 tvg-id="KpopTVPlay.br@SD" tvg-name="KpopTV Play" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",KpopTV Play
-https://giatv.bozztv.com/giatv/giatv-kpoptvplay/kpoptvplay/playlist.m3u8
 #EXTINF:-1 tvg-id="Lke.br@SD" tvg-name="L!ke" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",L!ke
 https://cnl-cl.otteravision.com/cnl/cl_h265/cl_h265.m3u8
 #EXTINF:-1 tvg-id="LamoreRockShowWebTV.br@SD" tvg-name="Lamore Rock Show WebTV" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Lamore Rock Show WebTV
 https://a.cdni.live/rodrigo2364/rodrigo2364/playlist.m3u8
 #EXTINF:-1 tvg-id="Loading.br@SD" tvg-name="Loading" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Loading
 https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8
-#EXTINF:-1 tvg-id="MBCBrasilTV.br@SD" tvg-name="MBC Brasil TV" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",MBC Brasil TV
-https://play.mbcbrasil.tv.br/playlist.m3u8
-#EXTINF:-1 tvg-id="MKKWebTV.br@SD" tvg-name="MKK Web TV" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",MKK Web TV
-https://video01.logicahost.com.br/mkkwebtv/mkkwebtv/playlist.m3u8
 #EXTINF:-1 tvg-id="NovaEraTV.br@SD" tvg-name="Nova Era TV" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Nova Era TV
 http://wz3.dnip.com.br:1935/novaeratv/novaeratv.sdp/live.m3u8
 #EXTINF:-1 tvg-id="NTV.br@SD" tvg-name="NTV" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",NTV
@@ -161,8 +116,6 @@ https://strv.painelvox.top/plenitude/plenitude/playlist.m3u8
 http://200.194.238.229:8383/live/primer/playlist.m3u8
 #EXTINF:-1 tvg-id="RBATV.br@SD" tvg-name="RBATV" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",RBATV
 https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8
-#EXTINF:-1 tvg-id="RCTVBrasil.br@SD" tvg-name="RCTV Brasil" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",RCTV Brasil
-https://stmv.webtvninjas.com.br/rctv/rctv/playlist.m3u8
 #EXTINF:-1 tvg-id="RecordNews.br@SD" tvg-name="Record News" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Record News
 https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8
 #EXTINF:-1 tvg-id="Record.br@SD" tvg-name="RecordTV" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",RecordTV
@@ -185,24 +138,14 @@ https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
 https://v4-slbps-sambavideos.akamaized.net/live/3282,8114,ec4b5a296d97fa99bf990662f5b4f8e1;base64np;Mc8VDxqNjXKCAf8!/amlst:Mc_tFgfGiHOdQXPB/chunklist_.m3u8
 #EXTINF:-1 tvg-id="RedeNGT.br@SD" tvg-name="Rede NGT" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Rede NGT
 https://isaocorp.cloudecast.com/ngt/index.m3u8
-#EXTINF:-1 tvg-id="RedeRC.br@SD" tvg-name="Rede RC" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Rede RC
-http://tv02.logicahost.com.br:1935/rederc/rederc/live.m3u8
 #EXTINF:-1 tvg-id="RedeSPTV.br@SD" tvg-name="Rede SPTV" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Rede SPTV
 https://video01.logicahost.com.br/websptv/websptv/playlist.m3u8
 #EXTINF:-1 tvg-id="RedeTVMais.br@SD" tvg-name="Rede TV! Mais" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Rede TV! Mais
 https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8
-#EXTINF:-1 tvg-id="RedeTV.br@SD" tvg-name="Rede TV! SP" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Rede TV! SP
-https://hls.brasilstream.com.br/live/redetv/redetv/playlist.m3u8
 #EXTINF:-1 tvg-id="RedeTVParana.br@SD" tvg-name="RedeTV! Parana" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",RedeTV! Parana
 https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8
 #EXTINF:-1 tvg-id="RITTV.br@SD" tvg-name="RIT TV" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",RIT TV
 https://acesso.ecast.site:3648/live/ritlive.m3u8
-#EXTINF:-1 tvg-id="SantaCeciliaTV.br@SD" tvg-name="Santa Cecilia TV" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Santa Cecilia TV
-https://5fb29de4928ea.streamlock.net/2063/2063/playlist.m3u8
-#EXTINF:-1 tvg-id="SantaCeciliaTV.br@SD" tvg-name="Santa Cecilia TV" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Santa Cecilia TV
-http://flash1.crossdigital.com.br/2063/2063/playlist.m3u8
-#EXTINF:-1 tvg-id="SBTCuiaba.br@SD" tvg-name="SBT Cuiaba (818p)" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",SBT Cuiaba (818p)
-https://video09.logicahost.com.br/sbtcuiaba/sbtcuiaba/playlist.m3u8
 #EXTINF:-1 tvg-id="SBTInterior.br@SD" tvg-name="SBT Interior" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",SBT Interior
 https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8
 #EXTINF:-1 tvg-id="SBTKids.br@SD" tvg-name="SBT Kids" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",SBT Kids
@@ -217,10 +160,6 @@ https://6836041ea1117.streamlock.net/cverde/cverde/playlist.m3u8
 https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8
 #EXTINF:-1 tvg-id="SBTNovaMutum.br@SD" tvg-name="SBT Nova Mutum (818p)" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",SBT Nova Mutum (818p)
 https://video09.logicahost.com.br/sbtmutum/sbtmutum/playlist.m3u8
-#EXTINF:-1 tvg-id="SBTRondonopolis.br@SD" tvg-name="SBT Rondonopolis" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",SBT Rondonopolis
-https://video09.logicahost.com.br/sbtroo/sbtroo/playlist.m3u8
-#EXTINF:-1 tvg-id="SertaoTV.br@SD" tvg-name="Sertão TV" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Sertão TV
-http://wz4.dnip.com.br/sertaotv/sertaotv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="SESCTV.br@SD" tvg-name="SESC TV" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",SESC TV
 https://slbps-ml-sambatech.akamaized.net/samba-live/2472/7424/8a00fe7cc36ac263b2c3e9324497d5ff/video/93a9920d-1b24-4c5e-a7d2-63d5489f59b5_index.m3u8
 #EXTINF:-1 tvg-id="ShowdoMilhao.br@SD" tvg-name="Show do Milhao" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Show do Milhao
@@ -237,12 +176,8 @@ https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist.m3u8
 https://live.tcm10.com.br/tcm10hd/stream.m3u8
 #EXTINF:-1 tvg-id="TerraViva.br@SD" tvg-name="Terra Viva" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Terra Viva
 https://9ada494d.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfVXBseW5rLU5ld2NvX0hMUw/playlist.m3u8
-#EXTINF:-1 tvg-id="TikTokRadioBrasil.br@HD" tvg-name="TikTok Radio Brasil" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TikTok Radio Brasil
-https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992529
 #EXTINF:-1 tvg-id="TimesBrasil.br@SD" tvg-name="Times Brasil" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",Times Brasil
 https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8
-#EXTINF:-1 tvg-id="TV3Curitiba.br@SD" tvg-name="TV 3 Curitiba" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV 3 Curitiba
-https://stmv.webtvninjas.com.br/tv3/tv3/playlist.m3u8
 #EXTINF:-1 tvg-id="TVACritica.br@SD" tvg-name="TV A Critica" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV A Critica
 https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/playlist.m3u8
 #EXTINF:-1 tvg-id="TVAldeia.br@SD" tvg-name="TV Aldeia" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV Aldeia
@@ -255,26 +190,14 @@ https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8
 https://cdn.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/playlist.m3u8
 #EXTINF:-1 tvg-id="TVArapuan.br@SD" tvg-name="TV Arapuan" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV Arapuan
 https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8
-#EXTINF:-1 tvg-id="TVAssembleiaCeara.br@SD" tvg-name="TV Assembleia Ceará" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV Assembleia Ceará
-https://jjn5dkk9bd.zoeweb.tv/z404-live/stream/playlist.m3u8
-#EXTINF:-1 tvg-id="TVAssembleiaPiaui.br@SD" tvg-name="TV Assembleia Piauí" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV Assembleia Piauí
-https://stmv1.srvstm.com/piaui8071/piaui8071/playlist.m3u8
-#EXTINF:-1 tvg-id="TVBirigui.br@SD" tvg-name="TV Birigui (640p)" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV Birigui (640p)
-https://59f2354c05961.streamlock.net:1443/tvdigitalbirigui/_definst_/tvdigitalbirigui/playlist.m3u8
-#EXTINF:-1 tvg-id="TVBirigui.br@SD" tvg-name="TV Birigui (320p)" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV Birigui (320p)
-http://tv02.logicahost.com.br:1935/tvdigitalbirigui/tvdigitalbirigui/live.m3u8
 #EXTINF:-1 tvg-id="TVBrasil.br@SD" tvg-name="TV Brasil" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV Brasil
 https://tvbrasil-stream.ebc.com.br/index.m3u8
 #EXTINF:-1 tvg-id="TVBrasilOeste.br@SD" tvg-name="TV Brasil Oeste" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV Brasil Oeste
 https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8
-#EXTINF:-1 tvg-id="TVBrusque.br@SD" tvg-name="TV Brusque" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV Brusque
-https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-cajui-web" tvg-name="TV CAJUI WEB" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV CAJUI WEB
 https://stmv2.srvif.com/tvcajui/tvcajui/playlist.m3u8
 #EXTINF:-1 tvg-id="TVCamara.br@SD" tvg-name="TV Câmara" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV Câmara
 https://stream3.camara.gov.br/tv1/manifest.m3u8
-#EXTINF:-1 tvg-id="TVCamaraSalvador.br@SD" tvg-name="TV Câmara Salvador (288p)" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV Câmara Salvador (288p)
-https://596639ebdd89b.streamlock.net/8114/8114/playlist.m3u8
 #EXTINF:-1 tvg-id="TVCaravelas.br@SD" tvg-name="TV Caravelas" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV Caravelas
 https://video09.logicahost.com.br/tvcaravelas/tvcaravelas/playlist.m3u8
 #EXTINF:-1 tvg-id="TVCidadeVerdeCuiaba.br@SD" tvg-name="TV Cidade Verde Cuiaba" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV Cidade Verde Cuiaba
@@ -288,30 +211,8 @@ https://v-us-01.wisestream.io/memfs/e8740862-7a1f-45f3-acb2-4f357e144059.m3u8
 https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
 #EXTINF:-1 tvg-id="TVCuruca.br@SD" tvg-name="TV Curuça" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV Curuça
 https://stmv1.srvif.com/tvcurucasp/tvcurucasp/playlist.m3u8
-#EXTINF:-1 tvg-id="TVdasArtes.br@SD" tvg-name="TV das Artes" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV das Artes
-http://tv02.logicahost.com.br:1935/tvdasartes/tvdasartes/playlist.m3u8
-#EXTINF:-1 tvg-id="TVDestak.br@SD" tvg-name="TV Destak" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV Destak
-http://tv02.logicahost.com.br:1935/pascoal/pascoal/live.m3u8
-#EXTINF:-1 tvg-id="TVDestak.br@SD" tvg-name="TV Destak" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV Destak
-https://59f2354c05961.streamlock.net:1443/pascoal/_definst_/pascoal/playlist.m3u8
-#EXTINF:-1 tvg-id="TVDestak.br@SD" tvg-name="TV Destak (320p)" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV Destak (320p)
-https://59f2354c05961.streamlock.net:1443/pascoal/pascoal/playlist.m3u8
-#EXTINF:-1 tvg-id="TVDiarioMacapa.br@SD" tvg-name="TV Diário Macapá" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV Diário Macapá
-https://5ad482a77183d.streamlock.net/marliomelohotmail.com/marliomelohotmail.com/playlist.m3u8
 #EXTINF:-1 tvg-id="TVDifusao.br@SD" tvg-name="TV Difusao" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV Difusao
 https://tvdsoultv.acessaradios.com.br/tvdsoultv/tvdsoultv.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="TVDigitalBirigui.br@SD" tvg-name="TV Digital Biriguí (640p)" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV Digital Biriguí (640p)
-http://wse01.logicahost.com.br:1935/tvdigitalbirigui/_definst_/tvdigitalbirigui/playlist.m3u8
-#EXTINF:-1 tvg-id="TVEmpire.br@SD" tvg-name="TV Empire Magazine" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV Empire Magazine
-https://5d82644094cc0.streamlock.net/empiremagazinetv/empiremagazinetv/playlist.m3u8
-#EXTINF:-1 tvg-id="TVEncontrodasAguas.br@SD" tvg-name="TV Encontro das Aguas" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV Encontro das Aguas
-https://stmv7.samcast.com.br/sistemaencontrodasaguas/sistemaencontrodasaguas/playlist.m3u8
-#EXTINF:-1 tvg-id="TVEvangelizar.br@SD" tvg-name="TV Evangelizar" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV Evangelizar
-https://5f593df7851db.streamlock.net/evangelizar/tv/playlist.m3u8
-#EXTINF:-1 tvg-id="TVGazeta.br@SD" tvg-name="TV Gazeta" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV Gazeta
-https://tv.nuvemplay.live/hls/40gtv/stream.m3u8
-#EXTINF:-1 tvg-id="TVGideoes.br@SD" tvg-name="TV Gideoes" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV Gideoes
-https://streaming01.zas.media/gideoes/programacao/playlist.m3u8
 #EXTINF:-1 tvg-id="TVGRANDENATALHDTVBRASIL.br@SD" tvg-name="TV Grande Natal" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV Grande Natal
 http://tvgrandenatalhd.duckdns.org:8080/hls/live.m3u8
 #EXTINF:-1 tvg-id="TVGuara.br@SD" tvg-name="TV Guará" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV Guará
@@ -320,14 +221,10 @@ https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://tvguarapari.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 https://video.welltecnologia.com.br/tvguarapari/tvguarapari/playlist.m3u8
-#EXTINF:-1 tvg-id="TVInterlagos.br@SD" tvg-name="TV Interlagos" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV Interlagos
-https://v8.ciclano.io:1443/tvinterlagos/_definst_/tvinterlagos/playlist.m3u8
 #EXTINF:-1 tvg-id="TVLifeAmerica.br@HD" tvg-name="TV Life America" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV Life America
 https://streaming.cloudecast.com/hls/tvlifeamerica/index.m3u8
 #EXTINF:-1 tvg-id="TVMaanaim.br@SD" tvg-name="TV Maanaim" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV Maanaim
 https://cpbr.appflux.com.br:2000/hls/maranatalive1/maranatalive1.m3u8
-#EXTINF:-1 tvg-id="TVMackenzie.br@SD" tvg-name="TV Mackenzie" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV Mackenzie
-https://player.internetaovivo.com:8443/live_tvmackenzieabr/tvmackenzieabr/playlist.m3u8
 #EXTINF:-1 tvg-id="TVMaisMarica.br@SD" tvg-name="TV Mais Maricá" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV Mais Maricá
 https://5cf4a2c2512a2.streamlock.net/tvmaismarica/tvmaismarica/playlist.m3u8
 #EXTINF:-1 tvg-id="TVMarajoara.br@SD" tvg-name="TV Marajoara" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV Marajoara
@@ -346,8 +243,6 @@ http://200.189.113.201/hls/tve.m3u8
 https://5a57bda70564a.streamlock.net/tvpasso/tvpasso.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="TVPetropolis.br@SD" tvg-name="TV Petropolis" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV Petropolis
 https://video02.logicahost.com.br/tvpetropolis/tvpetropolis/playlist.m3u8
-#EXTINF:-1 tvg-id="TVProfissao.br@SD" tvg-name="TV Profissao" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV Profissao
-https://stmv.webtvninjas.com.br/tvprofissao/tvprofissao/playlist.m3u8
 #EXTINF:-1 tvg-id="TVSaoRaimundo.br@SD" tvg-name="TV São Raimundo (268p)" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV São Raimundo (268p)
 https://stmv1.voxtvhd.com.br/9030/9030/playlist.m3u8
 #EXTINF:-1 tvg-id="TVShowFortaleza.br@SD" tvg-name="TV Show Fortaleza" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TV Show Fortaleza
@@ -372,38 +267,20 @@ https://srv5.zcast.com.br/tvcommaceio/tvcommaceio/playlist.m3u8
 http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8
 #EXTINF:-1 tvg-id="TVERS.br@SD" tvg-name="TVE RS" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TVE RS
 https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8
-#EXTINF:-1 tvg-id="TVEBahia.br@SD" tvg-name="TVE RS" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TVE RS
-http://selpro1348.procergs.com.br:1935/tve/stve/playlist.m3u8
 #EXTINF:-1 tvg-id="TVideoNews.br@SD" tvg-name="TVídeoNews" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TVídeoNews
 https://video01.logicahost.com.br/tvideonews/tvideonews/playlist.m3u8
 #EXTINF:-1 tvg-id="TVitape.br@SD" tvg-name="TVitapé" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TVitapé
 https://stream01.msolutionbrasil.com.br/hls/tvitape/live.m3u8
 #EXTINF:-1 tvg-id="TVLatinaSat.br@HD" tvg-name="TVLatinaSat" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TVLatinaSat
 https://www.latinasat.com.br/hls/live/stream/index.m3u8
-#EXTINF:-1 tvg-id="TVMaticComedy.br@SD" tvg-name="TVMatic Comedy" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TVMatic Comedy
-http://cdn.tvmatic.net/comedy.m3u8
-#EXTINF:-1 tvg-id="TVMaticCrafts.br@SD" tvg-name="TVMatic Crafts" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TVMatic Crafts
-http://cdn.tvmatic.net/crafts.m3u8
-#EXTINF:-1 tvg-id="TVMaticFacebook.br@SD" tvg-name="TVMatic Facebook" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TVMatic Facebook
-http://cdn.tvmatic.net/facebook.m3u8
-#EXTINF:-1 tvg-id="TVMaticFight.br@SD" tvg-name="TVMatic Fight" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TVMatic Fight
-http://cdn.tvmatic.net/fight.m3u8
-#EXTINF:-1 tvg-id="TVMaticFunny.br@SD" tvg-name="TVMatic Funny" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TVMatic Funny
-http://cdn.tvmatic.net/funny.m3u8
-#EXTINF:-1 tvg-id="TVMaticTikTok.br@SD" tvg-name="TVMatic TikTok" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TVMatic TikTok
-http://cdn.tvmatic.net/tiktok.m3u8
 #EXTINF:-1 tvg-id="TVNBN.br@SD" tvg-name="TVNBN" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",TVNBN
 https://cdn.jmvstream.com/w/LVW-8410/LVW8410_uiZOVm6vz1/playlist.m3u8
 #EXTINF:-1 tvg-id="UMATV.br@HD" tvg-name="UMA TV" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",UMA TV
 https://umatv.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="UnisulTV.br@SD" tvg-name="UNISUL TV" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",UNISUL TV
 https://sitetv.brasilstream.com.br/hls/sitetv/index.m3u8?token=
-#EXTINF:-1 tvg-id="UniTVPortoAlegre.br@SD" tvg-name="UniTV Porto Alegre" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",UniTV Porto Alegre
-http://unitvaovivo.ufrgs.br:8080/live.ogg
 #EXTINF:-1 tvg-id="VEJAPlusTV.br@HD" tvg-name="VEJA+ TV" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",VEJA+ TV
 https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8
-#EXTINF:-1 tvg-id="VRTChannel.br@SD" tvg-name="VRT Channel" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",VRT Channel
-https://sistemavrt.vrtchannel.tv.br:3473/stream/play.m3u8
 #EXTINF:-1 tvg-id="REDESBC.br@HD" tvg-name="REDE SBC" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",REDE SBC
 https://video01.brascast.com/rede1250/rede1250/playlist.m3u8
 #EXTINF:-1 tvg-id="NERYTV.br@SD" tvg-name="NERY TV" tvg-language="Portuguese" tvg-country="BR" fonte="iptv-org-brasil" tipo="stream",NERY TV

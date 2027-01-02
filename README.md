@@ -1,6 +1,6 @@
 # Listas IPTV - Brasil (foco PT-BR) + Outras línguas
 
-**Última atualização:** 2027-01-01
+**Última atualização:** 2027-01-02
 
 Coleção organizada de listas M3U com canais em **português do Brasil (PT-BR)**, 
 separadas por origem e com listas prontas para uso direto. O foco é o Brasil; 
@@ -13,7 +13,7 @@ Copie o link da lista e cole no campo **M3U URL / Playlist URL** do seu player. 
 
 🌐 **Página com todos os links, botões de copiar e a opção “Com EPG embutido”:** https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/
 
-### Brasil — Canais Públicos/Oficiais (32 canais)
+### Brasil — Canais Públicos/Oficiais (30 canais)
 
 ```text
 https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Brasil-PT-BR-Oficial-Publico.m3u
@@ -25,7 +25,7 @@ https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IP
 https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Brasil-PT-BR-Portais-Oficiais.m3u
 ```
 
-### Brasil — Lista Completa (2947 canais)
+### Brasil — Lista Completa (2954 canais)
 
 ```text
 https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/Brasil-PT-BR-Completa.m3u
@@ -52,31 +52,31 @@ https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas
 
 Listas **VOD (sob demanda)** de **fontes públicas, gratuitas e legais** — **TV Brasil Play (EBC)**, **Retina Latina**, **Internet Archive** (Blender e acervos de domínio público/Creative Commons), **Wikimedia Commons** (domínio público/Creative Commons) e **NASA** (domínio público) — separadas das listas de canais lineares e **sem EPG**. Cada entrada traz `tvg-type="movie"`/`"series"` e `group-title` reconhecidos por apps compatíveis (como o Saimo TV) para preencher a seção **Filmes e Séries**; nas listas gerais de Filmes e Séries o `group-title` já vem agrupado por gênero (ex.: `Filmes - Ação`, `Séries - Drama`).
 
-- **Lista completa unificada:** 2946 entradas (1342 filmes/especiais e 1604 episódios de séries, 1475 títulos)
+- **Lista completa unificada:** 2932 entradas (1341 filmes/especiais e 1591 episódios de séries, 1472 títulos)
 
 ```text
 https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/VOD-Todas-Fontes.m3u
 ```
 
 - **Por categoria (listas unificadas, todas as fontes):**
-  - **Filmes** (734 entradas [TV Brasil Play: 74, Retina Latina: 170, Internet Archive: 296, Wikimedia Commons: 194]) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/VOD-Filmes.m3u
+  - **Filmes** (735 entradas [TV Brasil Play: 74, Retina Latina: 168, Internet Archive: 296, Wikimedia Commons: 197]) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/VOD-Filmes.m3u
     - **Subcategorias por gênero de Filmes:**
       - **Ação** (15 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/filmes/acao.m3u
       - **Aventura** (18 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/filmes/aventura.m3u
-      - **Comédia** (187 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/filmes/comedia.m3u
+      - **Comédia** (190 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/filmes/comedia.m3u
       - **Drama** (38 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/filmes/drama.m3u
       - **Romance** (25 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/filmes/romance.m3u
-      - **Suspense** (31 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/filmes/suspense.m3u
+      - **Suspense** (30 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/filmes/suspense.m3u
       - **Terror** (61 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/filmes/terror.m3u
       - **Ficção Científica** (83 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/filmes/ficcao-cientifica.m3u
       - **Fantasia** (13 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/filmes/fantasia.m3u
-      - **Ficção** (149 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/filmes/ficcao.m3u
-      - **Animação** (164 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/filmes/animacao.m3u
+      - **Ficção** (147 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/filmes/ficcao.m3u
+      - **Animação** (166 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/filmes/animacao.m3u
       - **Crime** (13 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/filmes/crime.m3u
       - **Faroeste** (20 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/filmes/faroeste.m3u
       - **Guerra** (14 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/filmes/guerra.m3u
       - **Musical** (26 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/filmes/musical.m3u
-      - **Infantil** (107 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/filmes/infantil.m3u
+      - **Infantil** (110 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/filmes/infantil.m3u
       - **Família** (16 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/filmes/familia.m3u
       - **Religioso** (2 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/filmes/religioso.m3u
       - **Esportes** (5 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/filmes/esportes.m3u
@@ -86,38 +86,38 @@ https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IP
       - **Culinária** (2 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/filmes/culinaria.m3u
       - **Educativo** (4 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/filmes/educativo.m3u
       - **Experimental** (30 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/filmes/experimental.m3u
-  - **Séries** (299 entradas [TV Brasil Play: 198, Retina Latina: 90, Internet Archive: 11]) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/VOD-Series.m3u
+  - **Séries** (297 entradas [TV Brasil Play: 198, Retina Latina: 88, Internet Archive: 11]) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/VOD-Series.m3u
     - **Subcategorias por gênero de Séries:**
       - **Ação** (1 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/series/acao.m3u
       - **Comédia** (1 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/series/comedia.m3u
       - **Suspense** (2 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/series/suspense.m3u
       - **Terror** (1 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/series/terror.m3u
       - **Ficção Científica** (3 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/series/ficcao-cientifica.m3u
-      - **Ficção** (54 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/series/ficcao.m3u
+      - **Ficção** (53 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/series/ficcao.m3u
       - **Animação** (9 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/series/animacao.m3u
       - **Musical** (162 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/series/musical.m3u
       - **Família** (1 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/series/familia.m3u
       - **Jornalismo** (13 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/series/jornalismo.m3u
       - **Variedades** (1 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/series/variedades.m3u
       - **Entretenimento** (25 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/series/entretenimento.m3u
-      - **Experimental** (36 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/series/experimental.m3u
-  - **Documentários** (1257 entradas [TV Brasil Play: 589, Retina Latina: 308, Internet Archive: 179, Wikimedia Commons: 62, NASA: 119]) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/VOD-Documentarios.m3u
-  - **Infantil** (652 entradas [TV Brasil Play: 652]) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/VOD-Infantil.m3u
-  - **Novelas** (4 entradas [TV Brasil Play: 4]) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/VOD-Novelas.m3u
+      - **Experimental** (35 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/series/experimental.m3u
+  - **Documentários** (1245 entradas [TV Brasil Play: 582, Retina Latina: 303, Internet Archive: 179, Wikimedia Commons: 62, NASA: 119]) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/VOD-Documentarios.m3u
+  - **Infantil** (650 entradas [TV Brasil Play: 650]) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/VOD-Infantil.m3u
+  - **Novelas** (5 entradas [TV Brasil Play: 5]) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/VOD-Novelas.m3u
 
 - **Por fonte (lista completa de cada uma):**
-  - **TV Brasil Play (EBC)** — 1517 entradas (161 filmes + 1356 episódios, 266 títulos; Português (PT-BR); Conteúdo público oficial da EBC) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/TV-Brasil-Play-VOD.m3u · site: https://play.ebc.com.br/
-  - **Retina Latina** — 568 entradas (331 filmes + 237 episódios, 353 títulos; Espanhol (principal), português e inglês; Cinema público latino-americano (plataforma Retina Latina; streaming gratuito)) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/Retina-Latina-VOD.m3u · site: https://www.retinalatina.org/
+  - **TV Brasil Play (EBC)** — 1509 entradas (161 filmes + 1348 episódios, 264 títulos; Português (PT-BR); Conteúdo público oficial da EBC) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/TV-Brasil-Play-VOD.m3u · site: https://play.ebc.com.br/
+  - **Retina Latina** — 559 entradas (327 filmes + 232 episódios, 349 títulos; Espanhol (principal), português e inglês; Cinema público latino-americano (plataforma Retina Latina; streaming gratuito)) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/Retina-Latina-VOD.m3u · site: https://www.retinalatina.org/
   - **Internet Archive (Domínio Público e CC)** — 486 entradas (475 filmes + 11 episódios, 481 títulos; Inglês (principal), português, espanhol e outros; Domínio público / CC0 / Creative Commons (CC BY, BY-SA, BY-ND) — curadoria) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/Internet-Archive-VOD.m3u · site: https://archive.org/
-  - **Wikimedia Commons** — 256 entradas (256 filmes + 0 episódios, 256 títulos; Vários (inglês, espanhol, português e outros; inclui obras mudas); Domínio público / CC0 / Creative Commons (CC BY, BY-SA, BY-ND)) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/Wikimedia-Commons-VOD.m3u · site: https://commons.wikimedia.org/
+  - **Wikimedia Commons** — 259 entradas (259 filmes + 0 episódios, 259 títulos; Vários (inglês, espanhol, português e outros; inclui obras mudas); Domínio público / CC0 / Creative Commons (CC BY, BY-SA, BY-ND)) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/Wikimedia-Commons-VOD.m3u · site: https://commons.wikimedia.org/
   - **NASA Image and Video Library** — 119 entradas (119 filmes + 0 episódios, 119 títulos; Inglês; Domínio público (NASA / governo dos EUA)) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/NASA-VOD.m3u · site: https://images.nasa.gov/
 
 - **TV Brasil Play (EBC) por categoria (compatibilidade):**
   - **Filmes** (74 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/TV-Brasil-Play-Filmes.m3u
   - **Séries** (198 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/TV-Brasil-Play-Series.m3u
-  - **Documentários** (589 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/TV-Brasil-Play-Documentarios.m3u
-  - **Infantil** (652 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/TV-Brasil-Play-Infantil.m3u
-  - **Novelas** (4 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/TV-Brasil-Play-Novelas.m3u
+  - **Documentários** (582 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/TV-Brasil-Play-Documentarios.m3u
+  - **Infantil** (650 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/TV-Brasil-Play-Infantil.m3u
+  - **Novelas** (5 entradas) — https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/vod/por-categoria/TV-Brasil-Play-Novelas.m3u
 - Todos os links e botões de copiar: seção “Filmes e Séries sob demanda (VOD)” em https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/#vod
 - Índice JSON: https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/listas.json (campo `vod`)
 - Observações: a EBC usa streams HLS oficiais (alguns títulos são restritos ao Brasil, `/geo`); a Retina Latina e o Wikimedia Commons usam MP4/WebM direto com diretiva `EXTVLCOPT` de User-Agent; Internet Archive, Wikimedia Commons e NASA trazem a licença no atributo `licenca` (domínio público, CC0 ou CC BY/BY-SA/BY-ND) e arquivos diretos (MP4/WebM). O VOD não tem EPG e não inclui fontes com links expiráveis/DRM (como o VOD da Pluto TV, cujos streams exigem token por sessão/dispositivo).
@@ -129,7 +129,7 @@ https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IP
 
 Área separada das listas Brasil, organizada por **idioma → país/região** e classificada por **tipo de fonte** (Público/Oficial ou Comunitário filtrado). O EPG do projeto continua apenas para o Brasil.
 
-- **256 listas** em **20 idiomas** (8924 canais no total)
+- **255 listas** em **20 idiomas** (8901 canais no total)
 - Estrutura: `listas-prontas/internacional/<idioma>/<idioma>-<pais>.m3u`
 - **Baixar tudo (.zip):** https://tenentedoexercitodeproplayersemjogos.github.io/Listas-IPTV-Brasil/downloads/internacional-completo.zip (listas por país + M3U por idioma + M3U único + LEIA-ME)
 - **M3U único com todas as línguas:** https://raw.githubusercontent.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil/main/listas-prontas/internacional/todas-as-linguas.m3u
@@ -148,9 +148,9 @@ Listas-IPTV-Brasil/
 │   ├── brasil/           # Recortes por projeto (estritas, mistas, portais)
 │   └── brasil/legado/    # Projetos antigos/arquivados
 ├── listas-prontas/
-│   ├── Brasil-PT-BR-Oficial-Publico.m3u        # 32 canais públicos/oficiais (streams diretos)
+│   ├── Brasil-PT-BR-Oficial-Publico.m3u        # 30 canais públicos/oficiais (streams diretos)
 │   ├── Brasil-PT-BR-Portais-Oficiais.m3u       # 84 portais/YouTube oficiais (EzeBRdev + Free-TV)
-│   ├── Brasil-PT-BR-Completa.m3u               # Lista completa: TV (Oficial + comunitárias/regionais/portais filtrados) + rádios, com EPG embutido (2947 entradas)
+│   ├── Brasil-PT-BR-Completa.m3u               # Lista completa: TV (Oficial + comunitárias/regionais/portais filtrados) + rádios, com EPG embutido (2954 entradas)
 │   ├── Radios-PT-BR.m3u                        # Apenas rádios PT-BR (1778 entradas)
 │   ├── por-categoria/                          # Lista Completa por categoria (TV por gênero + rádios por gênero) — padrão sem EPG
 │   ├── com-epg/                                # Versões com o EPG do projeto embutido no cabeçalho (Completa, Oficial, Portais e categorias)
@@ -167,9 +167,9 @@ Listas-IPTV-Brasil/
 
 ## Listas Prontas - Resumo
 
-- **Brasil-PT-BR-Oficial-Publico.m3u**: 32 entradas
+- **Brasil-PT-BR-Oficial-Publico.m3u**: 30 entradas
 - **Brasil-PT-BR-Portais-Oficiais.m3u**: 84 entradas
-- **Brasil-PT-BR-Completa.m3u**: 2947 entradas
+- **Brasil-PT-BR-Completa.m3u**: 2954 entradas
 - **Radios-PT-BR.m3u**: 1778 entradas
 
 A **Lista Completa** reúne os canais de TV da Oficial, os comunitários/regionais filtrados, os streams de TV extraídos dos portais e as rádios; as listas por categoria saem dela. Os canais ficam em blocos contíguos por `group-title`: a TV nas categorias (TV Pública, TV Aberta/Regional, Notícias, Esportes, Filmes e Séries, Infantil e Animação, Documentários e Natureza, Música, Religioso, Entretenimento e Variedades, etc.) e as rádios nos subgrupos `Rádios - Música`, `Rádios - Notícias`, `Rádios - Religiosas`, `Rádios - Esportes`, `Rádios - Cultura e Educação`, `Rádios - Variedades` e `Rádios - Outros` (os mesmos usados em `Radios-PT-BR.m3u`). Os **Portais Oficiais** ficam separados porque são páginas/YouTube, não streams diretos.
@@ -223,7 +223,8 @@ O pipeline diário também procura **novas fontes públicas/legais** automaticam
 - helenfernanda/gratis, SamuelSantos-R/cattv-playlist, barretospti/iptv-unified-br, 0uand/iptv-mundial, nexonic-technologies/nexonic-iptv, iptv-org/iptv.
 - **Portais extraídos (portais-web-br)**: streams de TV e rádios extraídos de 22 portais públicos (grupos de TV aberta/local/WebTV, categorias e rádios), com links de página descartados; entram na Lista Completa, nas categorias e nas rádios como qualquer fonte mista.
 - Filtros aplicados: blocklist TV paga (rádios isentas), hosts suspeitos, idioma estrangeiro, canais Portugal, credenciais, adulto, remoções manuais; exceções para canais locais gratuitos (TCM Canal 10, PUC TV, Viva Web TV, Viva e Eduque, TV Terra Viva, Classique TV Séries, TV Diário e TV Sudoeste/Rede TV PR).
-- **Fontes descobertas automaticamente**: nenhuma fonte nova aprovada até o momento; critérios e candidatos rejeitados em `FONTES-NAO-INCLUIDAS.md`.
+- **Fontes descobertas automaticamente (1)**: aprovadas com licença aberta explícita e filtragem estrita (sem credenciais, adulto, hosts bloqueados, marcas pagas ou VOD); entram como fontes mistas na Lista Completa, categorias e rádios:
+  - `descoberta-josemtocco-m3u-fast-br` — josemtocco/m3u-fast-br (MIT, 20 canais mantidos)
 
 ### Legado
 - `joaoguidugli/FTA-IPTV-Brasil` (2021, arquivado) — 101 canais FTA.
@@ -260,4 +261,4 @@ Ver `ferramentas/CATALOGO-FERRAMENTAS.md` para ferramentas de validação, ediç
 - curadoria própria: dados do próprio projeto (Listas-IPTV-Brasil)
 
 ---
-Gerado em 2027-01-01 pelo pipeline `scripts/atualizar_listas_br.py`.
+Gerado em 2027-01-02 pelo pipeline `scripts/atualizar_listas_br.py`.

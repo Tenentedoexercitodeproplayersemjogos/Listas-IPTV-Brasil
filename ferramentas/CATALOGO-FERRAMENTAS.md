@@ -1,5 +1,5 @@
 # Catálogo de Ferramentas de Apoio a Listas IPTV
-**Data:** 2027-01-01
+**Data:** 2027-01-02
 
 > **Nota**: Estas são ferramentas para **gerenciar, validar, editar, proxy e gerar EPG** de listas M3U. 
 > **Não são players/apps de reprodução de IPTV**.

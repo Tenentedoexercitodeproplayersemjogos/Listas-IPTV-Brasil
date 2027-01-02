@@ -54,7 +54,7 @@ https://telemadrid-23-secure2.akamaized.net/master.m3u8
 #EXTINF:-1 tvg-id="LaOtra.es" tvg-name="La Otra" tvg-logo="https://i.imgur.com/W1UZyXH.png" group-title="Espanhol · Espanha" tvg-language="Spanish" tvg-country="ES" idioma="Espanhol" pais="Espanha" tipo="publico" fonte="free-tv",La Otra
 https://laotra-1-23-secure2.akamaized.net/master.m3u8
 #EXTINF:-1 tvg-id="CanalSurAndalucia.es" tvg-name="Canal Sur Andalucía" tvg-logo="https://i.imgur.com/WcVOXPr.png" group-title="Espanhol · Espanha" tvg-language="Spanish" tvg-country="ES" idioma="Espanhol" pais="Espanha" tipo="publico" fonte="free-tv",Canal Sur Andalucía
-https://d4oe4cnrgi9c9.cloudfront.net/master.m3u8
+https://dfk2a268yviz9.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ddiii1m6jt6of/CanalSurAndaluciaES.m3u8
 #EXTINF:-1 tvg-id="La8Mediterraneo.es" tvg-name="La 8 Mediterráneo" tvg-logo="https://graph.facebook.com/la8mediterraneo/picture?width=200&height=200" group-title="Espanhol · Espanha" tvg-language="Spanish" tvg-country="ES" idioma="Espanhol" pais="Espanha" tipo="publico" fonte="free-tv",La 8 Mediterráneo
 https://newscript.gestec-video.com/hls/8TVEVENTOS.m3u8
 #EXTINF:-1 tvg-id="TVCanaria.es" tvg-name="Televisión Canaria" tvg-logo="https://i.imgur.com/68LNS8e.png" group-title="Espanhol · Espanha" tvg-language="Spanish" tvg-country="ES" idioma="Espanhol" pais="Espanha" tipo="publico" fonte="free-tv",Televisión Canaria
@@ -265,6 +265,14 @@ https://streaming.rtvmarbella.tv/hls/streamingweb.m3u8
 https://common01.todostreaming.es/live/ribera-livestream.m3u8
 #EXTINF:-1 tvg-id="RTVVida.es@SD" tvg-name="RTV Vida" tvg-logo="https://i.imgur.com/EqUfEAh.png" group-title="Espanhol · Espanha" tvg-language="Spanish" tvg-country="ES" idioma="Espanhol" pais="Espanha" tipo="comunitario" fonte="nexonic",RTV Vida
 https://vidartv2.todostreaming.es/live/radiovida-emisiontvhd.m3u8
+#EXTINF:-1 tvg-id="RTVELaModerna.es@SD" tvg-name="RTVE La Moderna" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES33000036Q_20260901T054134SQUARE.png" group-title="Espanhol · Espanha" tvg-language="Spanish" tvg-country="ES" idioma="Espanhol" pais="Espanha" tipo="comunitario" fonte="nexonic",RTVE La Moderna
+https://amg02282-rtve-amg02282c2-samsung-es-5839.playouts.now.amagi.tv/playlist/amg02282-rtve-playdocs-samsunges/playlist.m3u8
+#EXTINF:-1 tvg-id="RTVELaPromesa.es@SD" tvg-name="RTVE La Promesa" tvg-logo="https://css.rtve.es/css/rtve.directos/logos_cadenas/fast-rtveplaypromesa_nac.png" group-title="Espanhol · Espanha" tvg-language="Spanish" tvg-country="ES" idioma="Espanhol" pais="Espanha" tipo="comunitario" fonte="nexonic",RTVE La Promesa
+https://amg02282-rtve-amg02282c6-samsung-es-5843.playouts.now.amagi.tv/playlist/amg02282-rtve-playepoca-samsunges/playlist.m3u8
+#EXTINF:-1 tvg-id="RTVESaberyGanar.es@SD" tvg-name="RTVE Saber y Ganar" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3300004P0_20250819T033238SQUARE.png" group-title="Espanhol · Espanha" tvg-language="Spanish" tvg-country="ES" idioma="Espanhol" pais="Espanha" tipo="comunitario" fonte="nexonic",RTVE Saber y Ganar
+https://amg02282-rtve-amg02282c4-samsung-es-5841.playouts.now.amagi.tv/playlist/amg02282-rtve-playsaberyganar-samsunges/playlist.m3u8
+#EXTINF:-1 tvg-id="RTVESomosCine.es@SD" tvg-name="RTVE Somos Cine" tvg-logo="https://css.rtve.es/css/rtve.directos/logos_cadenas/fast-rtveplaysomoscine_nac.png" group-title="Espanhol · Espanha" tvg-language="Spanish" tvg-country="ES" idioma="Espanhol" pais="Espanha" tipo="comunitario" fonte="nexonic",RTVE Somos Cine
+https://amg02282-rtve-amg02282c5-samsung-es-5842.playouts.now.amagi.tv/playlist/amg02282-rtve-playsomoscine-samsunges/playlist.m3u8
 #EXTINF:-1 tvg-id="SalTelevisionCadiz.es@SD" tvg-name="Sal Television Cadiz" tvg-logo="https://i.imgur.com/7ewYJ4Y.jpg" group-title="Espanhol · Espanha" tvg-language="Spanish" tvg-country="ES" idioma="Espanhol" pais="Espanha" tipo="comunitario" fonte="nexonic",Sal Television Cadiz
 https://nimble.tuyapro.es/saltv/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="SolMusica.es@SD" tvg-name="Sol Musica" tvg-logo="https://i.imgur.com/rbJrmPw.png" group-title="Espanhol · Espanha" tvg-language="Spanish" tvg-country="ES" idioma="Espanhol" pais="Espanha" tipo="comunitario" fonte="nexonic",Sol Musica
@@ -273,8 +281,6 @@ https://d2glyu450vvghm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 https://cloudvideo.servers10.com:8081/8026/tracks-v1a1/index.m3u8
 #EXTINF:-1 tvg-id="Squirrel2.es@SD" tvg-name="Squirrel 2" tvg-logo="https://i.imgur.com/BDv4ubA.png" group-title="Espanhol · Espanha" tvg-language="Spanish" tvg-country="ES" idioma="Espanhol" pais="Espanha" tipo="comunitario" fonte="nexonic",Squirrel 2
 https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8
-#EXTINF:-1 tvg-id="Taroteame.es@SD" tvg-name="Taroteame" group-title="Espanhol · Espanha" tvg-language="Spanish" tvg-country="ES" idioma="Espanhol" pais="Espanha" tipo="comunitario" fonte="nexonic",Taroteame
-https://5d2733224ac48.streamlock.net/taroteame/tarot_web/playlist.m3u8
 #EXTINF:-1 tvg-id="TBNEspana.es@SD" tvg-name="TBN Espana" tvg-logo="https://i.imgur.com/oGvsUH9.png" group-title="Espanhol · Espanha" tvg-language="Spanish" tvg-country="ES" idioma="Espanhol" pais="Espanha" tipo="comunitario" fonte="nexonic",TBN Espana
 https://edge.xn--tbnespaa-j3a.es/LiveApp/streams/tbnlive.m3u8
 #EXTINF:-1 tvg-id="TeleSafor.es@SD" tvg-name="Tele Safor" tvg-logo="https://i.imgur.com/EowJfr0.png" group-title="Espanhol · Espanha" tvg-language="Spanish" tvg-country="ES" idioma="Espanhol" pais="Espanha" tipo="comunitario" fonte="nexonic",Tele Safor
@@ -436,14 +442,8 @@ http://90.163.85.113:8093/stream/26/index.m3u8
 https://stream.castr.com/627a72d21914543be01c1720/live_e2ae1780dc2a11eca660b7b17b7952a5/index.m3u8
 #EXTINF:-1 tvg-id="RTVECocina.es@SD" tvg-name="RTVE Cocina" tvg-logo="https://css.rtve.es/css/rtve.directos/logos_cadenas/fast-rtveplaycocina_nac.png" group-title="Espanhol · Espanha" tvg-language="Spanish" tvg-country="ES" idioma="Espanhol" pais="Espanha" tipo="comunitario" fonte="iptv-org",RTVE Cocina
 https://amg02282-rtve-amg02282c3-samsung-es-5840.playouts.now.amagi.tv/playlist/amg02282-rtve-playcrimen-samsunges/playlist.m3u8
-#EXTINF:-1 tvg-id="RTVELaModerna.es@SD" tvg-name="RTVE La Moderna" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES33000036Q_20260901T054134SQUARE.png" group-title="Espanhol · Espanha" tvg-language="Spanish" tvg-country="ES" idioma="Espanhol" pais="Espanha" tipo="comunitario" fonte="iptv-org",RTVE La Moderna
-https://amg02282-rtve-amg02282c2-samsung-es-5839.playouts.now.amagi.tv/playlist/amg02282-rtve-playdocs-samsunges/playlist.m3u8
-#EXTINF:-1 tvg-id="RTVELaPromesa.es@SD" tvg-name="RTVE La Promesa" tvg-logo="https://css.rtve.es/css/rtve.directos/logos_cadenas/fast-rtveplaypromesa_nac.png" group-title="Espanhol · Espanha" tvg-language="Spanish" tvg-country="ES" idioma="Espanhol" pais="Espanha" tipo="comunitario" fonte="iptv-org",RTVE La Promesa
-https://amg02282-rtve-amg02282c6-samsung-es-5843.playouts.now.amagi.tv/playlist/amg02282-rtve-playepoca-samsunges/playlist.m3u8
-#EXTINF:-1 tvg-id="RTVESaberyGanar.es@SD" tvg-name="RTVE Saber y Ganar" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3300004P0_20250819T033238SQUARE.png" group-title="Espanhol · Espanha" tvg-language="Spanish" tvg-country="ES" idioma="Espanhol" pais="Espanha" tipo="comunitario" fonte="iptv-org",RTVE Saber y Ganar
-https://amg02282-rtve-amg02282c4-samsung-es-5841.playouts.now.amagi.tv/playlist/amg02282-rtve-playsaberyganar-samsunges/playlist.m3u8
-#EXTINF:-1 tvg-id="RTVESomosCine.es@SD" tvg-name="RTVE Somos Cine" tvg-logo="https://css.rtve.es/css/rtve.directos/logos_cadenas/fast-rtveplaysomoscine_nac.png" group-title="Espanhol · Espanha" tvg-language="Spanish" tvg-country="ES" idioma="Espanhol" pais="Espanha" tipo="comunitario" fonte="iptv-org",RTVE Somos Cine
-https://amg02282-rtve-amg02282c5-samsung-es-5842.playouts.now.amagi.tv/playlist/amg02282-rtve-playsomoscine-samsunges/playlist.m3u8
+#EXTINF:-1 tvg-id="Taroteame.es@SD" tvg-name="Taroteame" group-title="Espanhol · Espanha" tvg-language="Spanish" tvg-country="ES" idioma="Espanhol" pais="Espanha" tipo="comunitario" fonte="iptv-org",Taroteame
+https://5d2733224ac48.streamlock.net/taroteame/tarot_web/playlist.m3u8
 #EXTINF:-1 tvg-id="TEFEivissaiFormentera.es@SD" tvg-name="TEF Eivissa i Formentera" tvg-logo="https://i.imgur.com/WVVIDoA.png" group-title="Espanhol · Espanha" tvg-language="Spanish" tvg-country="ES" idioma="Espanhol" pais="Espanha" tipo="comunitario" fonte="iptv-org",TEF Eivissa i Formentera
 https://tef.servertv.online:3268/live/teflive.m3u8
 #EXTINF:-1 tvg-id="Tele7Bizkaia.es@SD" tvg-name="Tele 7 Bizkaia" tvg-logo="https://i.imgur.com/JcuV9ZE.png" group-title="Espanhol · Espanha" tvg-language="Spanish" tvg-country="ES" idioma="Espanhol" pais="Espanha" tipo="comunitario" fonte="iptv-org",Tele 7 Bizkaia

@@ -1,5 +1,5 @@
 # Fontes Avaliadas e Não Incluídas
-**Data:** 2027-01-01
+**Data:** 2027-01-02
 
 Fontes (repositórios, listas, portais e EPGs) avaliadas durante a coleta e **excluídas** das listas finais, com motivos.
 
@@ -71,7 +71,41 @@ O script `scripts/descobrir_fontes.py` consulta a API do GitHub por repositório
 - ausência de termos de conteúdo pago, Xtream/pirata ou VOD no nome/descrição/tópicos;
 - playlist com pelo menos 8 canais legais/diretos após filtros (sem credenciais, adulto, hosts bloqueados, marcas pagas, VOD ou idioma/país fora do escopo), proporção mínima de 35% de entradas mantidas e pelo menos 3 URLs novas em relação ao projeto.
 
-Nenhuma fonte nova aprovada pela descoberta automática até o momento.
+Fontes aprovadas até o momento (1):
+
+| Fonte | Repositório | Licença | Playlist | Mantidas/novas | Data |
+|-------|-------------|---------|----------|----------------|------|
+| `descoberta-josemtocco-m3u-fast-br` | [josemtocco/m3u-fast-br](https://github.com/josemtocco/m3u-fast-br) | MIT | `playlists/runtime-tv.m3u` | 20/22 mantidas, 20 novas | 2027-01-02 |
+
+Candidatos rejeitados pela descoberta automática (25 registrados):
+
+| Repositório | Estrelas | Licença | Motivo | Data |
+|-------------|----------|---------|--------|------|
+| [willianwrr1-oss/tv_online-CEL](https://github.com/willianwrr1-oss/tv_online-CEL) | 0 | ? | sem licença aberta explícita no GitHub | 2027-01-02 |
+| [wangyooujin/tivinbplus-site](https://github.com/wangyooujin/tivinbplus-site) | 36 | ? | sem licença aberta explícita no GitHub | 2027-01-02 |
+| [UncleEddycoolstuffs/IPTV-On-Line](https://github.com/UncleEddycoolstuffs/IPTV-On-Line) | 0 | ? | sem licença aberta explícita no GitHub | 2027-01-02 |
+| [thanosmat/canaisthanos](https://github.com/thanosmat/canaisthanos) | 0 | ? | sem licença aberta explícita no GitHub | 2027-01-02 |
+| [Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil](https://github.com/Tenentedoexercitodeproplayersemjogos/Listas-IPTV-Brasil) | 0 | ? | repositório do próprio projeto | 2027-01-02 |
+| [rlambaia2023-a11y/tvlivre](https://github.com/rlambaia2023-a11y/tvlivre) | 0 | ? | sem licença aberta explícita no GitHub | 2027-01-02 |
+| [pcivad/links-bons](https://github.com/pcivad/links-bons) | 0 | ? | sem licença aberta explícita no GitHub | 2027-01-02 |
+| [optimatrix0/Matrix-IPTV-rs](https://github.com/optimatrix0/Matrix-IPTV-rs) | 0 | ? | sem licença aberta explícita no GitHub | 2027-01-02 |
+| [matheushchaves/iptv](https://github.com/matheushchaves/iptv) | 1 | MIT | nenhum arquivo M3U/M3U8 de canais localizado no repositório | 2027-01-02 |
+| [lumentvoficial-creator/biblioteca-lumentv](https://github.com/lumentvoficial-creator/biblioteca-lumentv) | 0 | ? | sem licença aberta explícita no GitHub | 2027-01-02 |
+| [Luizfornasier/familiatv](https://github.com/Luizfornasier/familiatv) | 0 | ? | sem licença aberta explícita no GitHub | 2027-01-02 |
+| [LucasEngBr/tv-aberta-rj](https://github.com/LucasEngBr/tv-aberta-rj) | 0 | ? | sem licença aberta explícita no GitHub | 2027-01-02 |
+| [killersfromsagres/your-daily-oi](https://github.com/killersfromsagres/your-daily-oi) | 0 | ? | sem licença aberta explícita no GitHub | 2027-01-02 |
+| [josemtocco/Olhos-na-TV-grok](https://github.com/josemtocco/Olhos-na-TV-grok) | 0 | ? | sem licença aberta explícita no GitHub | 2027-01-02 |
+| [josemtocco/IPTV-BR](https://github.com/josemtocco/IPTV-BR) | 0 | ? | sem licença aberta explícita no GitHub | 2027-01-02 |
+| [jcobarbosa/webiplayer](https://github.com/jcobarbosa/webiplayer) | 0 | ? | sem licença aberta explícita no GitHub | 2027-01-02 |
+| [geraldofieg/meu-player-tv](https://github.com/geraldofieg/meu-player-tv) | 0 | ? | sem licença aberta explícita no GitHub | 2027-01-02 |
+| [freak69ize/Tivi-Inc](https://github.com/freak69ize/Tivi-Inc) | 0 | GPL-3.0 | repositório grande demais (146811 KB; máximo 15000 KB) | 2027-01-02 |
+| [evertonldesouza/Souza_IPTV](https://github.com/evertonldesouza/Souza_IPTV) | 0 | ? | sem licença aberta explícita no GitHub | 2027-01-02 |
+| [Emrodev/IPVIO-Stream](https://github.com/Emrodev/IPVIO-Stream) | 1045 | GPL-3.0 | repositório grande demais (186438 KB; máximo 15000 KB) | 2027-01-02 |
+| [EldoFarias/LISTA-ODLE-FREE-TESTE](https://github.com/EldoFarias/LISTA-ODLE-FREE-TESTE) | 0 | ? | sem licença aberta explícita no GitHub | 2027-01-02 |
+| [DrivMatch/drivmatch-stream](https://github.com/DrivMatch/drivmatch-stream) | 0 | ? | sem licença aberta explícita no GitHub | 2027-01-02 |
+| [CesarOvies/FluiStream](https://github.com/CesarOvies/FluiStream) | 0 | MIT | nome/descrição indica conteúdo pago/VOD ou suspeito ('xtream') | 2027-01-02 |
+| [AppcreatorPT/tv-casa](https://github.com/AppcreatorPT/tv-casa) | 0 | ? | sem licença aberta explícita no GitHub | 2027-01-02 |
+| [adriel45dev/public-domain-catalog](https://github.com/adriel45dev/public-domain-catalog) | 0 | ? | sem licença aberta explícita no GitHub | 2027-01-02 |
 
 
 ---

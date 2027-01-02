@@ -1,9 +1,9 @@
 {
-  "gerado_em": "2027-01-01",
+  "gerado_em": "2027-01-02",
   "total_idiomas": 20,
-  "total_listas": 256,
-  "total_canais": 8924,
-  "total_canais_todas": 8571,
+  "total_listas": 255,
+  "total_canais": 8901,
+  "total_canais_todas": 8548,
   "arquivo_todas": "todas-as-linguas.m3u",
   "caminho_todas": "listas-prontas/internacional/todas-as-linguas.m3u",
   "arquivo_zip": "downloads/internacional-completo.zip",
@@ -111,8 +111,8 @@
       "nome": "Espanhol",
       "idioma_en": "Spanish",
       "total_listas": 29,
-      "total_canais": 2270,
-      "total_canais_completo": 2270,
+      "total_canais": 2269,
+      "total_canais_completo": 2269,
       "arquivo_completo": "espanhol-todas.m3u",
       "caminho_completo": "listas-prontas/internacional/espanhol/espanhol-todas.m3u",
       "paises": [
@@ -128,8 +128,8 @@
           "comunitarios": 238,
           "fontes": {
             "free-tv": 1,
-            "iptv-org": 75,
-            "nexonic": 163
+            "iptv-org": 76,
+            "nexonic": 162
           }
         },
         {
@@ -144,8 +144,8 @@
           "comunitarios": 187,
           "fontes": {
             "free-tv": 48,
-            "iptv-org": 79,
-            "nexonic": 108
+            "iptv-org": 76,
+            "nexonic": 111
           }
         },
         {
@@ -159,8 +159,8 @@
           "publicos": 0,
           "comunitarios": 235,
           "fontes": {
-            "iptv-org": 158,
-            "nexonic": 77
+            "iptv-org": 157,
+            "nexonic": 78
           }
         },
         {
@@ -175,8 +175,8 @@
           "comunitarios": 180,
           "fontes": {
             "free-tv": 26,
-            "iptv-org": 43,
-            "nexonic": 137
+            "iptv-org": 49,
+            "nexonic": 131
           }
         },
         {
@@ -223,8 +223,8 @@
           "comunitarios": 160,
           "fontes": {
             "free-tv": 13,
-            "iptv-org": 61,
-            "nexonic": 99
+            "iptv-org": 62,
+            "nexonic": 98
           }
         },
         {
@@ -238,8 +238,8 @@
           "publicos": 0,
           "comunitarios": 129,
           "fontes": {
-            "iptv-org": 61,
-            "nexonic": 68
+            "iptv-org": 62,
+            "nexonic": 67
           }
         },
         {
@@ -253,8 +253,8 @@
           "publicos": 0,
           "comunitarios": 90,
           "fontes": {
-            "iptv-org": 45,
-            "nexonic": 45
+            "iptv-org": 47,
+            "nexonic": 43
           }
         },
         {
@@ -268,8 +268,8 @@
           "publicos": 0,
           "comunitarios": 83,
           "fontes": {
-            "iptv-org": 34,
-            "nexonic": 49
+            "iptv-org": 35,
+            "nexonic": 48
           }
         },
         {
@@ -279,11 +279,11 @@
           "bandeira": "🇻🇪",
           "arquivo": "espanhol-venezuela.m3u",
           "caminho": "listas-prontas/internacional/espanhol/espanhol-venezuela.m3u",
-          "canais": 83,
-          "publicos": 9,
+          "canais": 82,
+          "publicos": 8,
           "comunitarios": 74,
           "fontes": {
-            "free-tv": 9,
+            "free-tv": 8,
             "iptv-org": 41,
             "nexonic": 33
           }
@@ -345,8 +345,8 @@
           "publicos": 0,
           "comunitarios": 61,
           "fontes": {
-            "iptv-org": 23,
-            "nexonic": 38
+            "iptv-org": 27,
+            "nexonic": 34
           }
         },
         {
@@ -435,8 +435,8 @@
           "publicos": 0,
           "comunitarios": 10,
           "fontes": {
-            "iptv-org": 4,
-            "nexonic": 6
+            "iptv-org": 5,
+            "nexonic": 5
           }
         },
         {
@@ -564,8 +564,8 @@
       "nome": "Inglês",
       "idioma_en": "English",
       "total_listas": 86,
-      "total_canais": 2624,
-      "total_canais_completo": 2623,
+      "total_canais": 2623,
+      "total_canais_completo": 2622,
       "arquivo_completo": "ingles-todas.m3u",
       "caminho_completo": "listas-prontas/internacional/ingles/ingles-todas.m3u",
       "paises": [
@@ -576,13 +576,13 @@
           "bandeira": "🇺🇸",
           "arquivo": "ingles-estados-unidos.m3u",
           "caminho": "listas-prontas/internacional/ingles/ingles-estados-unidos.m3u",
-          "canais": 1318,
+          "canais": 1320,
           "publicos": 28,
-          "comunitarios": 1290,
+          "comunitarios": 1292,
           "fontes": {
             "free-tv": 28,
-            "iptv-org": 505,
-            "nexonic": 785
+            "iptv-org": 473,
+            "nexonic": 819
           }
         },
         {
@@ -596,8 +596,8 @@
           "publicos": 0,
           "comunitarios": 222,
           "fontes": {
-            "iptv-org": 215,
-            "nexonic": 7
+            "iptv-org": 213,
+            "nexonic": 9
           }
         },
         {
@@ -607,12 +607,12 @@
           "bandeira": "🇬🇧",
           "arquivo": "ingles-reino-unido.m3u",
           "caminho": "listas-prontas/internacional/ingles/ingles-reino-unido.m3u",
-          "canais": 204,
-          "publicos": 52,
-          "comunitarios": 152,
+          "canais": 202,
+          "publicos": 49,
+          "comunitarios": 153,
           "fontes": {
-            "free-tv": 52,
-            "iptv-org": 88,
+            "free-tv": 49,
+            "iptv-org": 89,
             "nexonic": 64
           }
         },
@@ -642,8 +642,8 @@
           "publicos": 0,
           "comunitarios": 66,
           "fontes": {
-            "iptv-org": 21,
-            "nexonic": 45
+            "iptv-org": 22,
+            "nexonic": 44
           }
         },
         {
@@ -720,8 +720,8 @@
           "publicos": 0,
           "comunitarios": 29,
           "fontes": {
-            "iptv-org": 19,
-            "nexonic": 10
+            "iptv-org": 18,
+            "nexonic": 11
           }
         },
         {
@@ -886,8 +886,8 @@
           "publicos": 0,
           "comunitarios": 13,
           "fontes": {
-            "iptv-org": 6,
-            "nexonic": 7
+            "iptv-org": 8,
+            "nexonic": 5
           }
         },
         {
@@ -1206,21 +1206,6 @@
           }
         },
         {
-          "codigo": "IQ",
-          "slug": "iraque",
-          "nome": "Iraque",
-          "bandeira": "🇮🇶",
-          "arquivo": "ingles-iraque.m3u",
-          "caminho": "listas-prontas/internacional/ingles/ingles-iraque.m3u",
-          "canais": 5,
-          "publicos": 0,
-          "comunitarios": 5,
-          "fontes": {
-            "iptv-org": 1,
-            "nexonic": 4
-          }
-        },
-        {
           "codigo": "PR",
           "slug": "porto-rico",
           "nome": "Porto Rico",
@@ -1292,6 +1277,20 @@
           "comunitarios": 4,
           "fontes": {
             "iptv-org": 4
+          }
+        },
+        {
+          "codigo": "IQ",
+          "slug": "iraque",
+          "nome": "Iraque",
+          "bandeira": "🇮🇶",
+          "arquivo": "ingles-iraque.m3u",
+          "caminho": "listas-prontas/internacional/ingles/ingles-iraque.m3u",
+          "canais": 4,
+          "publicos": 0,
+          "comunitarios": 4,
+          "fontes": {
+            "nexonic": 4
           }
         },
         {
@@ -1466,8 +1465,8 @@
           "publicos": 0,
           "comunitarios": 3,
           "fontes": {
-            "iptv-org": 1,
-            "nexonic": 2
+            "iptv-org": 2,
+            "nexonic": 1
           }
         },
         {
@@ -1569,8 +1568,7 @@
           "publicos": 0,
           "comunitarios": 2,
           "fontes": {
-            "iptv-org": 1,
-            "nexonic": 1
+            "iptv-org": 2
           }
         },
         {
@@ -1934,8 +1932,8 @@
           "publicos": 0,
           "comunitarios": 22,
           "fontes": {
-            "iptv-org": 12,
-            "nexonic": 10
+            "iptv-org": 13,
+            "nexonic": 9
           }
         },
         {
@@ -1949,8 +1947,8 @@
           "publicos": 0,
           "comunitarios": 18,
           "fontes": {
-            "iptv-org": 14,
-            "nexonic": 4
+            "iptv-org": 15,
+            "nexonic": 3
           }
         },
         {
@@ -2173,8 +2171,8 @@
           "publicos": 0,
           "comunitarios": 4,
           "fontes": {
-            "iptv-org": 2,
-            "nexonic": 2
+            "iptv-org": 3,
+            "nexonic": 1
           }
         },
         {
@@ -2372,8 +2370,8 @@
       "nome": "Alemão",
       "idioma_en": "German",
       "total_listas": 7,
-      "total_canais": 300,
-      "total_canais_completo": 300,
+      "total_canais": 298,
+      "total_canais_completo": 298,
       "arquivo_completo": "alemao-todas.m3u",
       "caminho_completo": "listas-prontas/internacional/alemao/alemao-todas.m3u",
       "paises": [
@@ -2384,13 +2382,13 @@
           "bandeira": "🇩🇪",
           "arquivo": "alemao-alemanha.m3u",
           "caminho": "listas-prontas/internacional/alemao/alemao-alemanha.m3u",
-          "canais": 241,
+          "canais": 239,
           "publicos": 34,
-          "comunitarios": 207,
+          "comunitarios": 205,
           "fontes": {
             "free-tv": 34,
-            "iptv-org": 116,
-            "nexonic": 91
+            "iptv-org": 113,
+            "nexonic": 92
           }
         },
         {
@@ -2492,8 +2490,8 @@
       "nome": "Italiano",
       "idioma_en": "Italian",
       "total_listas": 8,
-      "total_canais": 563,
-      "total_canais_completo": 563,
+      "total_canais": 564,
+      "total_canais_completo": 564,
       "arquivo_completo": "italiano-todas.m3u",
       "caminho_completo": "listas-prontas/internacional/italiano/italiano-todas.m3u",
       "paises": [
@@ -2504,13 +2502,13 @@
           "bandeira": "🇮🇹",
           "arquivo": "italiano-italia.m3u",
           "caminho": "listas-prontas/internacional/italiano/italiano-italia.m3u",
-          "canais": 511,
-          "publicos": 416,
+          "canais": 512,
+          "publicos": 417,
           "comunitarios": 95,
           "fontes": {
-            "free-tv": 416,
-            "iptv-org": 59,
-            "nexonic": 36
+            "free-tv": 417,
+            "iptv-org": 60,
+            "nexonic": 35
           }
         },
         {
@@ -2639,8 +2637,8 @@
           "comunitarios": 126,
           "fontes": {
             "free-tv": 13,
-            "iptv-org": 43,
-            "nexonic": 83
+            "iptv-org": 42,
+            "nexonic": 84
           }
         },
         {
@@ -2739,8 +2737,8 @@
       "nome": "Japonês",
       "idioma_en": "Japanese",
       "total_listas": 1,
-      "total_canais": 23,
-      "total_canais_completo": 23,
+      "total_canais": 22,
+      "total_canais_completo": 22,
       "arquivo_completo": "japones-todas.m3u",
       "caminho_completo": "listas-prontas/internacional/japones/japones-todas.m3u",
       "paises": [
@@ -2751,11 +2749,11 @@
           "bandeira": "🇯🇵",
           "arquivo": "japones-japao.m3u",
           "caminho": "listas-prontas/internacional/japones/japones-japao.m3u",
-          "canais": 23,
-          "publicos": 14,
+          "canais": 22,
+          "publicos": 13,
           "comunitarios": 9,
           "fontes": {
-            "free-tv": 14,
+            "free-tv": 13,
             "iptv-org": 4,
             "nexonic": 5
           }
@@ -2826,9 +2824,9 @@
       "slug": "arabe",
       "nome": "Árabe",
       "idioma_en": "Arabic",
-      "total_listas": 27,
-      "total_canais": 390,
-      "total_canais_completo": 389,
+      "total_listas": 26,
+      "total_canais": 385,
+      "total_canais_completo": 384,
       "arquivo_completo": "arabe-todas.m3u",
       "caminho_completo": "listas-prontas/internacional/arabe/arabe-todas.m3u",
       "paises": [
@@ -2871,13 +2869,13 @@
           "bandeira": "🇮🇶",
           "arquivo": "arabe-iraque.m3u",
           "caminho": "listas-prontas/internacional/arabe/arabe-iraque.m3u",
-          "canais": 45,
+          "canais": 44,
           "publicos": 15,
-          "comunitarios": 30,
+          "comunitarios": 29,
           "fontes": {
             "free-tv": 15,
-            "iptv-org": 10,
-            "nexonic": 20
+            "iptv-org": 7,
+            "nexonic": 22
           }
         },
         {
@@ -2913,17 +2911,33 @@
           }
         },
         {
+          "codigo": "EG",
+          "slug": "egito",
+          "nome": "Egito",
+          "bandeira": "🇪🇬",
+          "arquivo": "arabe-egito.m3u",
+          "caminho": "listas-prontas/internacional/arabe/arabe-egito.m3u",
+          "canais": 21,
+          "publicos": 12,
+          "comunitarios": 9,
+          "fontes": {
+            "free-tv": 12,
+            "iptv-org": 5,
+            "nexonic": 4
+          }
+        },
+        {
           "codigo": "US",
           "slug": "estados-unidos",
           "nome": "Estados Unidos",
           "bandeira": "🇺🇸",
           "arquivo": "arabe-estados-unidos.m3u",
           "caminho": "listas-prontas/internacional/arabe/arabe-estados-unidos.m3u",
-          "canais": 21,
+          "canais": 20,
           "publicos": 0,
-          "comunitarios": 21,
+          "comunitarios": 20,
           "fontes": {
-            "iptv-org": 2,
+            "iptv-org": 1,
             "nexonic": 19
           }
         },
@@ -2943,22 +2957,6 @@
           }
         },
         {
-          "codigo": "EG",
-          "slug": "egito",
-          "nome": "Egito",
-          "bandeira": "🇪🇬",
-          "arquivo": "arabe-egito.m3u",
-          "caminho": "listas-prontas/internacional/arabe/arabe-egito.m3u",
-          "canais": 19,
-          "publicos": 12,
-          "comunitarios": 7,
-          "fontes": {
-            "free-tv": 12,
-            "iptv-org": 4,
-            "nexonic": 3
-          }
-        },
-        {
           "codigo": "JO",
           "slug": "jordania",
           "nome": "Jordânia",
@@ -2969,8 +2967,8 @@
           "publicos": 0,
           "comunitarios": 18,
           "fontes": {
-            "iptv-org": 7,
-            "nexonic": 11
+            "iptv-org": 8,
+            "nexonic": 10
           }
         },
         {
@@ -2986,21 +2984,6 @@
           "fontes": {
             "iptv-org": 2,
             "nexonic": 10
-          }
-        },
-        {
-          "codigo": "KW",
-          "slug": "kuwait",
-          "nome": "Kuwait",
-          "bandeira": "🇰🇼",
-          "arquivo": "arabe-kuwait.m3u",
-          "caminho": "listas-prontas/internacional/arabe/arabe-kuwait.m3u",
-          "canais": 10,
-          "publicos": 0,
-          "comunitarios": 10,
-          "fontes": {
-            "iptv-org": 4,
-            "nexonic": 6
           }
         },
         {
@@ -3033,6 +3016,21 @@
           }
         },
         {
+          "codigo": "KW",
+          "slug": "kuwait",
+          "nome": "Kuwait",
+          "bandeira": "🇰🇼",
+          "arquivo": "arabe-kuwait.m3u",
+          "caminho": "listas-prontas/internacional/arabe/arabe-kuwait.m3u",
+          "canais": 8,
+          "publicos": 0,
+          "comunitarios": 8,
+          "fontes": {
+            "iptv-org": 2,
+            "nexonic": 6
+          }
+        },
+        {
           "codigo": "TR",
           "slug": "turquia",
           "nome": "Turquia",
@@ -3045,21 +3043,6 @@
           "fontes": {
             "iptv-org": 2,
             "nexonic": 5
-          }
-        },
-        {
-          "codigo": "DZ",
-          "slug": "argelia",
-          "nome": "Argélia",
-          "bandeira": "🇩🇿",
-          "arquivo": "arabe-argelia.m3u",
-          "caminho": "listas-prontas/internacional/arabe/arabe-argelia.m3u",
-          "canais": 6,
-          "publicos": 0,
-          "comunitarios": 6,
-          "fontes": {
-            "iptv-org": 4,
-            "nexonic": 2
           }
         },
         {
@@ -3090,6 +3073,21 @@
           "fontes": {
             "iptv-org": 2,
             "nexonic": 4
+          }
+        },
+        {
+          "codigo": "DZ",
+          "slug": "argelia",
+          "nome": "Argélia",
+          "bandeira": "🇩🇿",
+          "arquivo": "arabe-argelia.m3u",
+          "caminho": "listas-prontas/internacional/arabe/arabe-argelia.m3u",
+          "canais": 5,
+          "publicos": 0,
+          "comunitarios": 5,
+          "fontes": {
+            "iptv-org": 4,
+            "nexonic": 1
           }
         },
         {
@@ -3210,20 +3208,6 @@
           }
         },
         {
-          "codigo": "PK",
-          "slug": "paquistao",
-          "nome": "Paquistão",
-          "bandeira": "🇵🇰",
-          "arquivo": "arabe-paquistao.m3u",
-          "caminho": "listas-prontas/internacional/arabe/arabe-paquistao.m3u",
-          "canais": 2,
-          "publicos": 0,
-          "comunitarios": 2,
-          "fontes": {
-            "iptv-org": 2
-          }
-        },
-        {
           "codigo": "TM",
           "slug": "turcomenistao",
           "nome": "Turcomenistão",
@@ -3246,8 +3230,8 @@
       "nome": "Hindi",
       "idioma_en": "Hindi",
       "total_listas": 6,
-      "total_canais": 322,
-      "total_canais_completo": 322,
+      "total_canais": 325,
+      "total_canais_completo": 325,
       "arquivo_completo": "hindi-todas.m3u",
       "caminho_completo": "listas-prontas/internacional/hindi/hindi-todas.m3u",
       "paises": [
@@ -3258,12 +3242,12 @@
           "bandeira": "🇮🇳",
           "arquivo": "hindi-india.m3u",
           "caminho": "listas-prontas/internacional/hindi/hindi-india.m3u",
-          "canais": 301,
+          "canais": 304,
           "publicos": 0,
-          "comunitarios": 301,
+          "comunitarios": 304,
           "fontes": {
-            "iptv-org": 65,
-            "nexonic": 236
+            "iptv-org": 67,
+            "nexonic": 237
           }
         },
         {
@@ -3346,8 +3330,8 @@
       "nome": "Russo",
       "idioma_en": "Russian",
       "total_listas": 14,
-      "total_canais": 545,
-      "total_canais_completo": 545,
+      "total_canais": 544,
+      "total_canais_completo": 544,
       "arquivo_completo": "russo-todas.m3u",
       "caminho_completo": "listas-prontas/internacional/russo/russo-todas.m3u",
       "paises": [
@@ -3358,13 +3342,13 @@
           "bandeira": "🇷🇺",
           "arquivo": "russo-russia.m3u",
           "caminho": "listas-prontas/internacional/russo/russo-russia.m3u",
-          "canais": 464,
+          "canais": 463,
           "publicos": 36,
-          "comunitarios": 428,
+          "comunitarios": 427,
           "fontes": {
             "free-tv": 36,
             "iptv-org": 260,
-            "nexonic": 168
+            "nexonic": 167
           }
         },
         {
@@ -3378,8 +3362,8 @@
           "publicos": 0,
           "comunitarios": 17,
           "fontes": {
-            "iptv-org": 11,
-            "nexonic": 6
+            "iptv-org": 12,
+            "nexonic": 5
           }
         },
         {
@@ -3583,8 +3567,8 @@
           "comunitarios": 133,
           "fontes": {
             "free-tv": 19,
-            "iptv-org": 100,
-            "nexonic": 33
+            "iptv-org": 101,
+            "nexonic": 32
           }
         },
         {
@@ -3629,8 +3613,8 @@
           "publicos": 0,
           "comunitarios": 12,
           "fontes": {
-            "iptv-org": 3,
-            "nexonic": 9
+            "iptv-org": 2,
+            "nexonic": 10
           }
         },
         {
@@ -3713,8 +3697,8 @@
       "nome": "Turco",
       "idioma_en": "Turkish",
       "total_listas": 6,
-      "total_canais": 172,
-      "total_canais_completo": 171,
+      "total_canais": 174,
+      "total_canais_completo": 173,
       "arquivo_completo": "turco-todas.m3u",
       "caminho_completo": "listas-prontas/internacional/turco/turco-todas.m3u",
       "paises": [
@@ -3725,13 +3709,13 @@
           "bandeira": "🇹🇷",
           "arquivo": "turco-turquia.m3u",
           "caminho": "listas-prontas/internacional/turco/turco-turquia.m3u",
-          "canais": 155,
+          "canais": 157,
           "publicos": 16,
-          "comunitarios": 139,
+          "comunitarios": 141,
           "fontes": {
             "free-tv": 16,
-            "iptv-org": 23,
-            "nexonic": 116
+            "iptv-org": 26,
+            "nexonic": 115
           }
         },
         {
@@ -3804,7 +3788,8 @@
           "publicos": 0,
           "comunitarios": 3,
           "fontes": {
-            "iptv-org": 3
+            "iptv-org": 1,
+            "nexonic": 2
           }
         }
       ]
@@ -3815,8 +3800,8 @@
       "nome": "Polonês",
       "idioma_en": "Polish",
       "total_listas": 1,
-      "total_canais": 169,
-      "total_canais_completo": 169,
+      "total_canais": 160,
+      "total_canais_completo": 160,
       "arquivo_completo": "polones-todas.m3u",
       "caminho_completo": "listas-prontas/internacional/polones/polones-todas.m3u",
       "paises": [
@@ -3827,13 +3812,13 @@
           "bandeira": "🇵🇱",
           "arquivo": "polones-polonia.m3u",
           "caminho": "listas-prontas/internacional/polones/polones-polonia.m3u",
-          "canais": 169,
+          "canais": 160,
           "publicos": 139,
-          "comunitarios": 30,
+          "comunitarios": 21,
           "fontes": {
             "free-tv": 139,
-            "iptv-org": 25,
-            "nexonic": 5
+            "iptv-org": 17,
+            "nexonic": 4
           }
         }
       ]
@@ -3844,8 +3829,8 @@
       "nome": "Ucraniano",
       "idioma_en": "Ukrainian",
       "total_listas": 3,
-      "total_canais": 149,
-      "total_canais_completo": 149,
+      "total_canais": 140,
+      "total_canais_completo": 140,
       "arquivo_completo": "ucraniano-todas.m3u",
       "caminho_completo": "listas-prontas/internacional/ucraniano/ucraniano-todas.m3u",
       "paises": [
@@ -3856,12 +3841,12 @@
           "bandeira": "🇺🇦",
           "arquivo": "ucraniano-ucrania.m3u",
           "caminho": "listas-prontas/internacional/ucraniano/ucraniano-ucrania.m3u",
-          "canais": 145,
+          "canais": 136,
           "publicos": 46,
-          "comunitarios": 99,
+          "comunitarios": 90,
           "fontes": {
             "free-tv": 46,
-            "iptv-org": 81,
+            "iptv-org": 72,
             "nexonic": 18
           }
         },
@@ -3918,8 +3903,8 @@
           "publicos": 0,
           "comunitarios": 58,
           "fontes": {
-            "iptv-org": 16,
-            "nexonic": 42
+            "iptv-org": 17,
+            "nexonic": 41
           }
         },
         {
@@ -4018,8 +4003,8 @@
           "comunitarios": 164,
           "fontes": {
             "free-tv": 3,
-            "iptv-org": 130,
-            "nexonic": 34
+            "iptv-org": 134,
+            "nexonic": 30
           }
         }
       ]
@@ -4061,8 +4046,8 @@
           "publicos": 0,
           "comunitarios": 27,
           "fontes": {
-            "iptv-org": 18,
-            "nexonic": 9
+            "iptv-org": 22,
+            "nexonic": 5
           }
         },
         {
@@ -4098,5 +4083,5 @@
       ]
     }
   ],
-  "tamanho_zip_bytes": 1454833
+  "tamanho_zip_bytes": 1452488
 }

@@ -29,13 +29,17 @@ https://alfat7-q.com:5443/alsona/streams/096709129419176949609301.m3u8
 https://9090video.mobtada.com/hls/stream.m3u8
 #EXTINF:-1 tvg-id="MBC1Egypt.eg@HD" tvg-name="MBC 1 Egypt" tvg-logo="https://i.imgur.com/CiA3plN.png" group-title="Árabe · Egito" tvg-language="Arabic" tvg-country="EG" idioma="Árabe" pais="Egito" tipo="comunitario" fonte="nexonic",MBC 1 Egypt
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-na/eec141533c90dd34722c503a296dd0d8/index.m3u8
+#EXTINF:-1 tvg-id="NogoumFMTV.eg@SD" tvg-name="NogoumFMTV" tvg-logo="https://i.imgur.com/krp3kgv.png" group-title="Árabe · Egito" tvg-language="Arabic" tvg-country="EG" idioma="Árabe" pais="Egito" tipo="comunitario" fonte="nexonic",NogoumFMTV
+https://nogoumtv.nrpstream.com/hls/stream.m3u8
 #EXTINF:-1 tvg-id="AlMasriyah.eg@SD" tvg-name="Al Masriyah" tvg-logo="https://i.ibb.co/Kx7wmXCQ/almasriya.png" group-title="Árabe · Egito" tvg-language="Arabic" tvg-country="EG" idioma="Árabe" pais="Egito" tipo="comunitario" fonte="iptv-org",Al Masriyah
 http://185.9.2.18/chid_247/index.m3u8
 #EXTINF:-1 tvg-id="Mazzika.eg@SD" tvg-name="Mazzika" tvg-logo="https://i.imgur.com/P7PUHIx.png" group-title="Árabe · Egito" tvg-language="Arabic" tvg-country="EG" idioma="Árabe" pais="Egito" tipo="comunitario" fonte="iptv-org",Mazzika
 http://149.100.11.235:8080/Mazzika/index.m3u8
+#EXTINF:-1 tvg-id="NileCinema.eg@SD" tvg-name="Nile Cinema" tvg-logo="https://i.imgur.com/SCpizej.png" group-title="Árabe · Egito" tvg-language="Arabic" tvg-country="EG" idioma="Árabe" pais="Egito" tipo="comunitario" fonte="iptv-org",Nile Cinema
+http://185.9.2.18/chid_706/index.m3u8
 #EXTINF:-1 tvg-id="NileDrama.eg@SD" tvg-name="Nile Drama" tvg-logo="https://i.imgur.com/FasJFMM.png" group-title="Árabe · Egito" tvg-language="Arabic" tvg-country="EG" idioma="Árabe" pais="Egito" tipo="comunitario" fonte="iptv-org",Nile Drama
 #EXTVLCOPT:http-referrer=https://entv.dz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/109.0.0.0 Safari/537.36
 http://185.9.2.18/chid_352/index.m3u8
-#EXTINF:-1 tvg-id="NogoumFMTV.eg@SD" tvg-name="NogoumFMTV (672p)" tvg-logo="https://i.imgur.com/krp3kgv.png" group-title="Árabe · Egito" tvg-language="Arabic" tvg-country="EG" idioma="Árabe" pais="Egito" tipo="comunitario" fonte="iptv-org",NogoumFMTV (672p)
-https://nogoumtv.nrpstream.com/hls/stream.m3u8
+#EXTINF:-1 tvg-id="PNCFood.eg@SD" tvg-name="PNC Food" tvg-logo="https://i.imgur.com/mN5wZlP.png" group-title="Árabe · Egito" tvg-language="Arabic" tvg-country="EG" idioma="Árabe" pais="Egito" tipo="comunitario" fonte="iptv-org",PNC Food
+http://185.9.2.18/chid_367/index.m3u8

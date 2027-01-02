@@ -1,12 +1,12 @@
 # Relatório das Listas IPTV - Brasil (PT-BR apenas)
-**Data de geração:** 2027-01-01
-**Diretório base:** `/data/data/com.termux/files/home/Listas-IPTV-Brasil`
+**Data de geração:** 2027-01-02
+**Diretório base:** `/home/runner/work/Listas-IPTV-Brasil/Listas-IPTV-Brasil`
 
 ## Resumo das Listas Prontas
 
-- **Brasil-PT-BR-Oficial-Publico.m3u**: 32 entradas
+- **Brasil-PT-BR-Oficial-Publico.m3u**: 30 entradas
 - **Brasil-PT-BR-Portais-Oficiais.m3u**: 84 entradas
-- **Brasil-PT-BR-Completa.m3u**: 2947 entradas
+- **Brasil-PT-BR-Completa.m3u**: 2954 entradas
 - **Radios-PT-BR.m3u**: 1778 entradas
 
 ## Fontes Processadas (apenas Brasil)
@@ -14,18 +14,19 @@
 | Fonte | Tipo | Entradas originais | Mantidas | Rejeitadas |
 |-------|------|-------------------|----------|------------|
 | 0uand-brasil | mista | 456 | 282 | 174 |
-| barretospti-brasil | mista | 200 | 161 | 39 |
+| barretospti-brasil | mista | 220 | 171 | 49 |
 | bitinfinitus-br | estrita | 10 | 10 | 0 |
 | curadoria-publicos-br | estrita | 2 | 2 | 0 |
 | curadoria-regionais-br | estrita | 6 | 6 | 0 |
+| descoberta-josemtocco-m3u-fast-br | mista | 22 | 20 | 2 |
 | ezebrdev-portais | portais | 82 | 82 | 0 |
 | free-tv-brasil | estrita | 11 | 11 | 0 |
 | helenfernanda-brasil | mista | 114 | 100 | 14 |
-| iptv-com-brasil | estrita | 16 | 16 | 0 |
-| iptv-org-brasil | mista | 324 | 201 | 123 |
+| iptv-com-brasil | estrita | 14 | 14 | 0 |
+| iptv-org-brasil | mista | 214 | 140 | 74 |
 | legado-joaoguidugli | legado | 101 | 101 | 0 |
 | legado-jrgmayo-pluto | legado | 58 | 58 | 0 |
-| nexonic-brasil | mista | 114 | 109 | 5 |
+| nexonic-brasil | mista | 113 | 108 | 5 |
 | portais-web-br | mista | 2850 | 2818 | 32 |
 | samuelsantos-brasil | mista | 168 | 121 | 47 |
 
