@@ -65,7 +65,7 @@ jobs:
         if: (github.event_name == 'schedule') || (github.event_name == 'workflow_dispatch' && inputs.atualizar_fontes)
         run: python3 scripts/atualizar_internacional.py
 
-      - name: Atualizar listas VOD (EBC, Pluto TV, Retina Latina, Internet Archive, Wikimedia Commons e NASA)
+      - name: Atualizar listas VOD (EBC, Retina Latina, Internet Archive, Wikimedia Commons e NASA)
         if: (github.event_name == 'schedule') || (github.event_name == 'workflow_dispatch' && inputs.atualizar_fontes)
         run: python3 scripts/atualizar_vod.py
 
